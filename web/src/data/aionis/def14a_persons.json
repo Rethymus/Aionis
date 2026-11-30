@@ -1,28 +1,28 @@
 {
   "status": "ok",
-  "as_of": "2026-11-25",
+  "as_of": "2026-11-27",
   "n_filings_target": 150,
   "n_filings_processed": 150,
-  "n_with_persons": 108,
-  "coverage_pct": 72.0,
-  "n_persons_distinct": 607,
+  "n_with_persons": 107,
+  "coverage_pct": 71.3,
+  "n_persons_distinct": 597,
   "by_role": {
-    "ceo": 153,
-    "cfo": 93,
-    "coo": 34,
-    "cto": 8,
-    "chairman": 132,
-    "president": 87,
-    "vice_president": 64,
-    "treasurer": 21,
-    "secretary": 37,
-    "director": 431,
-    "officer": 109
+    "ceo": 152,
+    "cfo": 94,
+    "coo": 35,
+    "cto": 7,
+    "chairman": 134,
+    "president": 83,
+    "vice_president": 63,
+    "treasurer": 20,
+    "secretary": 38,
+    "director": 429,
+    "officer": 110
   },
   "confidence": {
-    "section_age_rows": 94,
+    "section_age_rows": 93,
     "section_name_roles": 14,
-    "unparsed_no_persons": 42,
+    "unparsed_no_persons": 43,
     "fetch_or_doc_errors": 0
   },
   "boards": [
@@ -235,16 +235,6 @@
       "n_officers": 7,
       "filed_date": "2026-11-03",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1576942/000162828026069480/sfix-20261103.htm"
-    },
-    {
-      "company": "Digi Power X Inc.",
-      "ticker": "DGXX",
-      "issuer_cik": "1854368",
-      "n_persons": 9,
-      "n_directors": 5,
-      "n_officers": 7,
-      "filed_date": "2026-11-02",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1854368/000121390026114925/ea0310068-def14a_digi.htm"
     },
     {
       "company": "COMMERCIAL METALS Co",
@@ -547,6 +537,16 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1947016/000106299326005719/formdef14a.htm"
     },
     {
+      "company": "QUANTUM X LABS INC.",
+      "ticker": "QXL",
+      "issuer_cik": "797542",
+      "n_persons": 5,
+      "n_directors": 3,
+      "n_officers": 3,
+      "filed_date": "2026-11-27",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/797542/000149315226054458/formdef14a.htm"
+    },
+    {
       "company": "INTUIT INC.",
       "ticker": "INTU",
       "issuer_cik": "896878",
@@ -677,16 +677,6 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1894954/000190359626000416/xpon_14a.htm"
     },
     {
-      "company": "Cantor Fitzgerald Income Trust, Inc.",
-      "ticker": "",
-      "issuer_cik": "1666244",
-      "n_persons": 5,
-      "n_directors": 3,
-      "n_officers": 4,
-      "filed_date": "2026-11-02",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1666244/000119312526443775/d507574ddef14a.htm"
-    },
-    {
       "company": "International Media Acquisition Corp.",
       "ticker": "",
       "issuer_cik": "1846235",
@@ -755,16 +745,6 @@
       "n_officers": 2,
       "filed_date": "2026-11-02",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226049613/formdef14a.htm"
-    },
-    {
-      "company": "Phunware, Inc.",
-      "ticker": "PHUN",
-      "issuer_cik": "1665300",
-      "n_persons": 4,
-      "n_directors": 1,
-      "n_officers": 4,
-      "filed_date": "2026-11-02",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1665300/000119312526442726/phun-20261102.htm"
     },
     {
       "company": "Streamex Corp.",
@@ -905,6 +885,16 @@
       "n_officers": 0,
       "filed_date": "2026-11-03",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1083220/000110465926121584/tm2627623d6_def14a.htm"
+    },
+    {
+      "company": "TOMI Environmental Solutions, Inc.",
+      "ticker": "TOMZ",
+      "issuer_cik": "314227",
+      "n_persons": 2,
+      "n_directors": 2,
+      "n_officers": 2,
+      "filed_date": "2026-11-27",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/314227/000165495426010174/tomz_def14a.htm"
     },
     {
       "company": "Sound Point Meridian Capital, Inc.",
@@ -1197,19 +1187,6 @@
       ]
     },
     {
-      "name": "National Instrument",
-      "roles": [
-        "director",
-        "officer"
-      ],
-      "n_companies": 2,
-      "n_director_seats": 2,
-      "companies": [
-        "Rise Gold Corp.",
-        "Digi Power X Inc."
-      ]
-    },
-    {
       "name": "Pay Versus Performance",
       "roles": [
         "director"
@@ -1219,18 +1196,6 @@
       "companies": [
         "LINDSAY CORP",
         "MICRON TECHNOLOGY INC"
-      ]
-    },
-    {
-      "name": "Adam Rossman",
-      "roles": [
-        "director",
-        "officer"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 1,
-      "companies": [
-        "Digi Power X Inc."
       ]
     },
     {
@@ -1286,18 +1251,6 @@
       "n_director_seats": 1,
       "companies": [
         "Rafael Holdings, Inc."
-      ]
-    },
-    {
-      "name": "Alec Amar",
-      "roles": [
-        "president",
-        "director"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 1,
-      "companies": [
-        "Digi Power X Inc."
       ]
     },
     {
@@ -1557,19 +1510,6 @@
       ]
     },
     {
-      "name": "Arthur F. Backal",
-      "roles": [
-        "ceo",
-        "president",
-        "director"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 1,
-      "companies": [
-        "Cantor Fitzgerald Income Trust, Inc."
-      ]
-    },
-    {
       "name": "Arthur T. Dean",
       "roles": [
         "director"
@@ -1707,14 +1647,62 @@
       "companies": [
         "Trump Media & Technology Group Corp."
       ]
+    },
+    {
+      "name": "Brad Allan Weeks",
+      "roles": [
+        "president"
+      ],
+      "n_companies": 1,
+      "n_director_seats": 0,
+      "companies": [
+        "VIVOS INC"
+      ]
+    },
+    {
+      "name": "Bradford T. Adamczyk",
+      "roles": [
+        "chairman",
+        "director"
+      ],
+      "n_companies": 1,
+      "n_director_seats": 1,
+      "companies": [
+        "APPLIED ENERGETICS, INC."
+      ]
+    },
+    {
+      "name": "Bradford T. Whitmore",
+      "roles": [
+        "director"
+      ],
+      "n_companies": 1,
+      "n_director_seats": 1,
+      "companies": [
+        "SOLESENCE, INC."
+      ]
+    },
+    {
+      "name": "Bradley S. Vizi",
+      "roles": [
+        "cfo",
+        "chairman",
+        "president",
+        "director"
+      ],
+      "n_companies": 1,
+      "n_director_seats": 1,
+      "companies": [
+        "RCM TECHNOLOGIES, INC."
+      ]
     }
   ],
   "request_accounting": {
-    "n_http_requests_last_fetch": 0,
+    "n_http_requests_last_fetch": 6,
     "budget_seconds": 2700,
     "budget_hit": false,
-    "fetched_at": "2026-11-27T10:17:34.299145+00:00"
+    "fetched_at": "2026-11-30T10:18:38.921649+00:00"
   },
-  "methodology": "DEF 14A person-level panel (\u8463\u4e8b/\u9ad8\u7ba1\u4eba\u7ea7\u6863\u6848) over the NEWEST 150 proxy filings of the /executives DEF 14A stream \u2014 a bounded lane: each filing's primary document resolved from its EDGAR filing index (<= 2 GETs per filing, idempotent per-accession caches, >= 2.1s spacing, hard 45-minute wall-clock budget; the last fetch spent 0 HTTP requests and did not hit the budget). Parsing is CONSERVATIVE and TIERED: (1) section_age_rows (HIGH) \u2014 the classic 'Name (Age) Title Since' roster row in any spelling, a 2-4 token capitalized name with a standalone age bounded 30-99 and a role word witnessed on the same row, also reconstructed from word-fragmented inline-XBRL layouts by anchor-delimiting the joined stream; (2) section_name_roles (MEDIUM) \u2014 'First M. Last' (middle-initial) + a role word inside a located directors/executives section. Everything else yields persons=[] and parsed=false \u2014 an honest NULL, never a guessed name (\u5b81\u53ef null \u4e0d\u731c\u6d4b); coverage below counts only what was processed (108/150 filings with persons = 72.0%), never an extrapolation. Roles are canonical role WORDS witnessed near the person's row or bio \u2014 they may include past or external-company titles (e.g. a director who is CEO of another firm), displayed as text-witnessed hints not employment records; boards-card director/officer counts are independent sets (a CEO-director counts in both). Distinct-person identity keys on the normalized full name across filings \u2014 same-name merges may join namesakes and hyphenated/apostrophe/initials-first names (JW Roth) are conservatively MISSED, both disclosed. Display-only, exploratory, NOT a research claim.",
-  "snapshot_ts": "2026-11-27T11:07:01.773846+00:00"
+  "methodology": "DEF 14A person-level panel (\u8463\u4e8b/\u9ad8\u7ba1\u4eba\u7ea7\u6863\u6848) over the NEWEST 150 proxy filings of the /executives DEF 14A stream \u2014 a bounded lane: each filing's primary document resolved from its EDGAR filing index (<= 2 GETs per filing, idempotent per-accession caches, >= 2.1s spacing, hard 45-minute wall-clock budget; the last fetch spent 6 HTTP requests and did not hit the budget). Parsing is CONSERVATIVE and TIERED: (1) section_age_rows (HIGH) \u2014 the classic 'Name (Age) Title Since' roster row in any spelling, a 2-4 token capitalized name with a standalone age bounded 30-99 and a role word witnessed on the same row, also reconstructed from word-fragmented inline-XBRL layouts by anchor-delimiting the joined stream; (2) section_name_roles (MEDIUM) \u2014 'First M. Last' (middle-initial) + a role word inside a located directors/executives section. Everything else yields persons=[] and parsed=false \u2014 an honest NULL, never a guessed name (\u5b81\u53ef null \u4e0d\u731c\u6d4b); coverage below counts only what was processed (107/150 filings with persons = 71.3%), never an extrapolation. Roles are canonical role WORDS witnessed near the person's row or bio \u2014 they may include past or external-company titles (e.g. a director who is CEO of another firm), displayed as text-witnessed hints not employment records; boards-card director/officer counts are independent sets (a CEO-director counts in both). Distinct-person identity keys on the normalized full name across filings \u2014 same-name merges may join namesakes and hyphenated/apostrophe/initials-first names (JW Roth) are conservatively MISSED, both disclosed. Display-only, exploratory, NOT a research claim.",
+  "snapshot_ts": "2026-11-30T11:07:06.267657+00:00"
 }

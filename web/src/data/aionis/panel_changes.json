@@ -1,9 +1,9 @@
 {
   "status": "ok",
-  "as_of": "2026-11-27",
+  "as_of": "2026-11-30",
   "n_tracked": 57,
-  "n_changed": 14,
-  "n_as_of_advanced": 2,
+  "n_changed": 22,
+  "n_as_of_advanced": 9,
   "changes": [
     {
       "file": "sigma_survey",
@@ -87,11 +87,11 @@
     },
     {
       "file": "taco",
-      "changed": false,
+      "changed": true,
       "as_of_before": null,
       "as_of_after": null,
       "sha_before": "d6fc4aebf175",
-      "sha_after": "d6fc4aebf175"
+      "sha_after": "d86233c6cfa6"
     },
     {
       "file": "freight_taco",
@@ -130,8 +130,8 @@
       "changed": true,
       "as_of_before": null,
       "as_of_after": null,
-      "sha_before": "b90663294f83",
-      "sha_after": "1fe218ac14e6"
+      "sha_before": "1fe218ac14e6",
+      "sha_after": "2f25ef9c8530"
     },
     {
       "file": "theme_signals",
@@ -183,11 +183,11 @@
     },
     {
       "file": "news_feed",
-      "changed": false,
+      "changed": true,
       "as_of_before": "2026-11-26T06:15:00Z",
-      "as_of_after": "2026-11-26T06:15:00Z",
+      "as_of_after": "2026-11-30T06:45:00Z",
       "sha_before": "7de0cdb2f2f7",
-      "sha_after": "7de0cdb2f2f7"
+      "sha_after": "cf3e61c89f4d"
     },
     {
       "file": "form_ipo",
@@ -199,11 +199,11 @@
     },
     {
       "file": "form_d",
-      "changed": false,
+      "changed": true,
       "as_of_before": "2026-11-25",
-      "as_of_after": "2026-11-25",
+      "as_of_after": "2026-11-27",
       "sha_before": "da15214c69c0",
-      "sha_after": "da15214c69c0"
+      "sha_after": "2f9aeaa6903a"
     },
     {
       "file": "form_def14a",
@@ -217,17 +217,17 @@
       "file": "def14a_persons",
       "changed": true,
       "as_of_before": "2026-11-25",
-      "as_of_after": "2026-11-25",
-      "sha_before": "24c568d0db39",
-      "sha_after": "18b40d2c39ac"
+      "as_of_after": "2026-11-27",
+      "sha_before": "18b40d2c39ac",
+      "sha_after": "61e76845e88a"
     },
     {
       "file": "filing_stream",
       "changed": true,
       "as_of_before": "2026-11-25",
-      "as_of_after": "2026-11-25",
-      "sha_before": "cdd09e9fcc57",
-      "sha_after": "c0138a452bf8"
+      "as_of_after": "2026-11-27",
+      "sha_before": "c0138a452bf8",
+      "sha_after": "b10c18d4f922"
     },
     {
       "file": "politician_trades",
@@ -279,51 +279,51 @@
     },
     {
       "file": "market_context",
-      "changed": false,
+      "changed": true,
       "as_of_before": null,
       "as_of_after": null,
       "sha_before": "2609ab33f7d3",
-      "sha_after": "2609ab33f7d3"
+      "sha_after": "3614ce05fe96"
     },
     {
       "file": "macro_drivers",
-      "changed": false,
+      "changed": true,
       "as_of_before": null,
       "as_of_after": null,
       "sha_before": "0a651129e77c",
-      "sha_after": "0a651129e77c"
+      "sha_after": "ef6346e7ba22"
     },
     {
       "file": "smart_money",
-      "changed": false,
+      "changed": true,
       "as_of_before": null,
       "as_of_after": null,
       "sha_before": "fac74677f827",
-      "sha_after": "fac74677f827"
+      "sha_after": "1effda461475"
     },
     {
       "file": "stakes_13g",
       "changed": true,
       "as_of_before": "2026-11-25",
-      "as_of_after": "2026-11-25",
-      "sha_before": "6fa4e253daf2",
-      "sha_after": "6e5354d800c3"
+      "as_of_after": "2026-11-27",
+      "sha_before": "6e5354d800c3",
+      "sha_after": "77273e0447ff"
     },
     {
       "file": "ark",
       "changed": true,
-      "as_of_before": "2026-11-25",
-      "as_of_after": "2026-11-27",
-      "sha_before": "e19fa3bdeb3a",
-      "sha_after": "6d560755b00f"
+      "as_of_before": "2026-11-27",
+      "as_of_after": "2026-11-30",
+      "sha_before": "6d560755b00f",
+      "sha_after": "f25c548ade82"
     },
     {
       "file": "theme_etfs",
       "changed": true,
       "as_of_before": "2026-11-25",
-      "as_of_after": "2026-11-25",
-      "sha_before": "c8f2eff1b202",
-      "sha_after": "d448bc8dff63"
+      "as_of_after": "2026-11-27",
+      "sha_before": "d448bc8dff63",
+      "sha_after": "41ccd36024ce"
     },
     {
       "file": "reddit_meta",
@@ -336,10 +336,10 @@
     {
       "file": "reddit_trending",
       "changed": true,
-      "as_of_before": "2026-11-26T10:43:47+00:00",
-      "as_of_after": "2026-11-27T10:37:50+00:00",
-      "sha_before": "f07f604d20a2",
-      "sha_after": "24463a3776e7"
+      "as_of_before": "2026-11-27T10:37:50+00:00",
+      "as_of_after": "2026-11-30T10:36:13+00:00",
+      "sha_before": "24463a3776e7",
+      "sha_after": "5b1e09af1b63"
     },
     {
       "file": "ledger_audit",
@@ -399,11 +399,11 @@
     },
     {
       "file": "stock_universe",
-      "changed": false,
+      "changed": true,
       "as_of_before": "{'us': '2026-06-30', 'cn': '2026-08-03'}",
       "as_of_after": "{'us': '2026-06-30', 'cn': '2026-08-03'}",
       "sha_before": "d7e0eb26cb73",
-      "sha_after": "d7e0eb26cb73"
+      "sha_after": "5437e01533db"
     },
     {
       "file": "executives",
@@ -426,42 +426,42 @@
       "changed": false,
       "as_of_before": "2026-11-17",
       "as_of_after": "2026-11-17",
-      "sha_before": "65604095c246",
-      "sha_after": "65604095c246"
+      "sha_before": "4e8cc687d996",
+      "sha_after": "4e8cc687d996"
     },
     {
       "file": "evidence_matrix",
       "changed": false,
       "as_of_before": "2026-08-05",
       "as_of_after": "2026-08-05",
-      "sha_before": "824cc9507638",
-      "sha_after": "824cc9507638"
+      "sha_before": "975e418b7688",
+      "sha_after": "975e418b7688"
     },
     {
       "file": "lineage_graph",
-      "changed": false,
+      "changed": true,
       "as_of_before": "2026-11-25",
-      "as_of_after": "2026-11-25",
+      "as_of_after": "2026-11-27",
       "sha_before": "760bcc5576a2",
-      "sha_after": "760bcc5576a2"
+      "sha_after": "0719528ea914"
     },
     {
       "file": "data_health",
       "changed": true,
       "as_of_before": null,
       "as_of_after": null,
-      "sha_before": "ed3011c3f9a2",
-      "sha_after": "0db02c7d3569"
+      "sha_before": "0db02c7d3569",
+      "sha_after": "086c0e46994b"
     },
     {
       "file": "api_catalog",
       "changed": true,
       "as_of_before": null,
       "as_of_after": null,
-      "sha_before": "797d7e027b0f",
-      "sha_after": "7c0953317881"
+      "sha_before": "7c0953317881",
+      "sha_after": "2908879058d9"
     }
   ],
   "methodology": "Per-panel committed-transition registry captured by the export wrapper (sha256[:12] + as_of before/after each exporter run). changed=false means byte-identical this run (honest no-op). Display-only view over git history; the audit trail of record is runs/ + the repository itself.",
-  "snapshot_ts": "2026-11-27T11:07:37.733738+00:00"
+  "snapshot_ts": "2026-11-30T11:07:43.934743+00:00"
 }

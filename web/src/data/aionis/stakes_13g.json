@@ -1,16 +1,71 @@
 {
   "status": "ok",
-  "as_of": "2026-11-25",
+  "as_of": "2026-11-27",
   "window": {
-    "start": "2026-07-31",
-    "end": "2026-11-25"
+    "start": "2026-08-03",
+    "end": "2026-11-27"
   },
-  "total": 12513,
+  "total": 12123,
   "by_form": {
-    "SC 13G": 4640,
-    "SC 13G/A": 7873
+    "SC 13G": 4444,
+    "SC 13G/A": 7679
   },
   "filings": [
+    {
+      "filer": "Ophir Asset Management Pty Ltd",
+      "target": "ARTIVION, INC.",
+      "ticker": "AORT",
+      "date": "2026-11-27",
+      "form": "SC 13G",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/784199/0001844640-26-000010-index.htm",
+      "pct_now": 5.1,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "Alpha Wave Ventures GP, Ltd",
+      "target": "Apnimed, Inc.",
+      "ticker": "APMD",
+      "date": "2026-11-27",
+      "form": "SC 13G",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1745648/0000919574-26-008281-index.htm",
+      "pct_now": 16.9,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "Liang Changlin",
+      "target": "Dingdong (Cayman) Ltd",
+      "ticker": "DDL",
+      "date": "2026-11-27",
+      "form": "SC 13G/A",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1854545/0001193125-26-479927-index.htm",
+      "pct_now": 15.4,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "JANE STREET GROUP, LLC",
+      "target": "TERAWULF INC.",
+      "ticker": "WULF",
+      "date": "2026-11-27",
+      "form": "SC 13G",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1083301/0001595888-26-000172-index.htm",
+      "pct_now": 5.9,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "Orca Capital AG",
+      "target": "NewGenIvf Group Ltd",
+      "ticker": "NIVF",
+      "date": "2026-11-27",
+      "form": "SC 13G",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1981662/0001493152-26-054500-index.htm",
+      "pct_now": 9.9,
+      "pct_prev": null,
+      "pct_status": null
+    },
     {
       "filer": "ADA KAYA",
       "target": "Cellyan Biotechnology Co., Ltd",
@@ -4355,63 +4410,8 @@
       "pct_now": 5.51,
       "pct_prev": null,
       "pct_status": null
-    },
-    {
-      "filer": "Commodore Capital LP",
-      "target": "AN2 Therapeutics, Inc.",
-      "ticker": "ANTX",
-      "date": "2026-11-16",
-      "form": "SC 13G/A",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1880438/0001831942-26-000048-index.htm",
-      "pct_now": 9.9,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "Sirenia Capital Management LP",
-      "target": "ANAPTYSBIO, INC",
-      "ticker": "ANAB",
-      "date": "2026-11-16",
-      "form": "SC 13G/A",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1370053/0000919574-26-007951-index.htm",
-      "pct_now": 3.1,
-      "pct_prev": null,
-      "pct_status": "below_5"
-    },
-    {
-      "filer": "Point72 Asset Management, L.P.",
-      "target": "ANGIODYNAMICS INC",
-      "ticker": "ANGO",
-      "date": "2026-11-16",
-      "form": "SC 13G/A",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1275187/0000919574-26-008102-index.htm",
-      "pct_now": 2.3,
-      "pct_prev": null,
-      "pct_status": "below_5"
-    },
-    {
-      "filer": "AQR CAPITAL MANAGEMENT LLC",
-      "target": "B&R Technology Merger Corp.",
-      "ticker": "BRTM",
-      "date": "2026-11-16",
-      "form": "SC 13G",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2131350/0001167557-26-000290-index.htm",
-      "pct_now": 5.01,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
-      "target": "AQR CAPITAL MANAGEMENT LLC",
-      "ticker": null,
-      "date": "2026-11-16",
-      "form": "SC 13G",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1167557/0001167557-26-000291-index.htm",
-      "pct_now": 8.61,
-      "pct_prev": null,
-      "pct_status": null
     }
   ],
   "methodology": "SC 13G passive-stake filing stream \u2014 SEC EDGAR daily crawler index (public domain, 17 U.S.C. \u00a7105), trailing ~120-day window, filed-date point-in-time; a SC 13G/A amendment is a new filing, never a silent overwrite. EFTS full-text search froze on the Schedule 13 family after 2024-12-17 (live-verified: forms=SC 13G returns 0 hits for 2025+ windows), so the daily index is the source. It lists a filing under EVERY covered company, so rows are DEDUPED per accession: the one listed company is the SUBJECT (ticker backfilled OFFLINE from the cached SEC company_tickers snapshot \u2014 a current-snapshot display label, not as-of-filing) and the co-indexed names surface as the FILER; ambiguous or unlisted groups honestly keep every member (placeholder filer / null ticker, counted in data_health.source_health), so the row count can slightly exceed the distinct-accession count. Honest v1 limits, disclosed not papered over: the share count and event date live INSIDE the filing documents and are NOT parsed here. The percent-of-class second stage IS bounded-parsed for the VISIBLE top-150 rows only (EDGAR index.json + primary document, \u22642 polite requests per row; structured cover-page tag first, then the 'Percent of class' label, then the 'X.X% of the ... class' narrative; /A amendments carry pct_prev from 'previous X%'-style sentences only): rows beyond the visible window are NOT parsed, and every extraction miss stays an honest null (counted in data_health.source_health), never a guess or a default. pct_status is DERIVED from parsed values only: exited = an explicit parsed 0, below_5 = a parsed value < 5; a null pct never yields a status. Group filings show the FIRST reporting person's cover-page percentage. Each row links the filing's EDGAR index page, which lists every document and names the reporting person. Counts are FILING counts, not holder counts. Display-only, exploratory, not a research claim; NOT part of any OOS pipeline.",
-  "snapshot_ts": "2026-11-27T11:07:22.034708+00:00"
+  "snapshot_ts": "2026-11-30T11:07:27.460958+00:00"
 }

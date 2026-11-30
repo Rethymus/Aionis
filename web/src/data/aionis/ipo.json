@@ -1,20 +1,20 @@
 {
   "status": "ok",
-  "as_of": "2026-11-25",
+  "as_of": "2026-11-27",
   "window": {
     "start": "2026-04-27",
-    "end": "2026-11-25"
+    "end": "2026-11-27"
   },
-  "issuers": 691,
-  "total": 1633,
+  "issuers": 694,
+  "total": 1640,
   "by_status": {
-    "filed": 1340,
+    "filed": 1347,
     "priced": 293
   },
   "by_form": {
     "424B4": 293,
-    "S-1": 565,
-    "S-1/A": 775
+    "S-1": 571,
+    "S-1/A": 776
   },
   "offer_price_parsed": 65,
   "offer_price_meta": {
@@ -39,6 +39,69 @@
     "target_as_of": "2026-11-23"
   },
   "filings": [
+    {
+      "company": "AUDDIA INC.",
+      "ticker": "AUUD",
+      "filed_date": "2026-11-27",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826009163/0001683168-26-009163-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Stewards, Inc.",
+      "ticker": "SWRD",
+      "filed_date": "2026-11-27",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000370/0001663577-26-000370-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Our Bond, Inc.",
+      "ticker": "OBAI",
+      "filed_date": "2026-11-27",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1756064/000149315226054474/0001493152-26-054474-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "DataMeds AI, Inc.",
+      "ticker": "MEDS",
+      "filed_date": "2026-11-27",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2030763/000149315226054462/0001493152-26-054462-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Elvictor Group, Inc.",
+      "ticker": "ELVG",
+      "filed_date": "2026-11-27",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1741489/000121390026124391/0001213900-26-124391-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Atrium Therapeutics, Inc.",
+      "ticker": "RNA",
+      "filed_date": "2026-11-27",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2093101/000119312526480175/0001193125-26-480175-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Spirit SPAC Europa Acquisition Corp",
+      "ticker": "",
+      "filed_date": "2026-11-27",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2152050/000118518526005651/0001185185-26-005651-index.htm",
+      "offer_price": null
+    },
     {
       "company": "DarkPulse, Inc.",
       "ticker": "DPLS",
@@ -10775,71 +10838,8 @@
       "status": "filed",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1826011/000149315226027350/0001493152-26-027350-index.htm",
       "offer_price": null
-    },
-    {
-      "company": "Alpex Acquisition Corp",
-      "ticker": "",
-      "filed_date": "2026-06-05",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2125551/000121390026065805/0001213900-26-065805-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "JAB Acquisition Corp I",
-      "ticker": "JAB",
-      "filed_date": "2026-06-05",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2128739/000121390026065763/0001213900-26-065763-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "JAB Acquisition Corp I",
-      "ticker": "JAB",
-      "filed_date": "2026-06-05",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2128739/000121390026065480/0001213900-26-065480-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "RMG ML Sports Holdings",
-      "ticker": "",
-      "filed_date": "2026-06-05",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2104879/000121390026065429/0001213900-26-065429-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "ITG, Inc./DE/",
-      "ticker": "ITG",
-      "filed_date": "2026-06-05",
-      "form": "S-1",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2110117/000119312526259828/0001193125-26-259828-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "ERock, Inc.",
-      "ticker": "EROC",
-      "filed_date": "2026-06-05",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2110029/000119312526258942/0001193125-26-258942-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "WhiteHawk Income Corp",
-      "ticker": "WHK",
-      "filed_date": "2026-06-05",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1921603/000119312526258901/0001193125-26-258901-index.htm",
-      "offer_price": null
     }
   ],
   "methodology": "US IPO registration/pricing stream \u2014 SEC EDGAR EFTS whole-market form-level queries (public domain, 17 U.S.C. \u00a7105), fixed ~120-day window, filed-date point-in-time, one row per accession (an S-1/A amendment is a new filing, never a silent overwrite). Status is derived from the immutable form type: S-1 / S-1/A = filed (registration statement on file); 424B4 = priced (the statutory final prospectus under Securities Act Rule 424(b)(4) is filed after pricing \u2014 its appearance marks a priced offering). Offer price is a BOUNDED second-stage extraction, not full coverage: only the newest \u226480 priced (424B4) filings are walked politely (\u22652.1 s spacing, hard request budget disclosed in offer_price_meta.requests), their EDGAR index + primary document fetched, and the cover page regex-parsed with graded confidence \u2014 EXACT (single final printed price \u2192 exported), LOW (draft/range wording near the label \u2192 value withheld, counted, never guessed) and NO-MATCH; every unparsed row stays offer_price=null with its EDGAR index link. Share count, proceeds, and expected listing date are NOT extracted at any tier. Honest scope disclosures: (2) the 424B4 form-level catch includes priced follow-on offerings by already-listed issuers (e.g. S-3 shelf takedowns), not only first-day IPOs \u2014 this panel is the registration/pricing STREAM, not a curated IPO list; (3) no company-level state machine is applied (rows are filing-level). Ticker is parsed from the EDGAR display name where present; pre-symbol S-1 filers carry none (empty, never guessed). Counts are FILING counts, not company counts. Display-only, exploratory, not a research claim; NOT part of any OOS pipeline.",
-  "snapshot_ts": "2026-11-27T11:07:01.373182+00:00"
+  "snapshot_ts": "2026-11-30T11:07:05.870443+00:00"
 }
