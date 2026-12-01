@@ -1,25 +1,25 @@
 {
   "status": "ok",
-  "as_of": "2026-11-27",
+  "as_of": "2026-11-30",
   "window": {
     "start": "2026-04-27",
-    "end": "2026-11-27"
+    "end": "2026-11-30"
   },
-  "issuers": 694,
-  "total": 1640,
+  "issuers": 696,
+  "total": 1648,
   "by_status": {
-    "filed": 1347,
-    "priced": 293
+    "filed": 1354,
+    "priced": 294
   },
   "by_form": {
-    "424B4": 293,
-    "S-1": 571,
-    "S-1/A": 776
+    "424B4": 294,
+    "S-1": 575,
+    "S-1/A": 779
   },
   "offer_price_parsed": 65,
   "offer_price_meta": {
     "target_cap_docs": 80,
-    "priced_filings": 293,
+    "priced_filings": 294,
     "newest_targeted": 80,
     "attempted": 80,
     "fetch_failed": 0,
@@ -29,16 +29,88 @@
       "low": 0,
       "none": 15
     },
-    "coverage_pct_of_priced": 22.2,
+    "coverage_pct_of_priced": 22.1,
     "requests": {
       "task_budget": 170,
-      "cumulative_walk": 303,
+      "cumulative_walk": 305,
       "walk_cap": 156,
-      "last_walk": 0
+      "last_walk": 2
     },
-    "target_as_of": "2026-11-23"
+    "target_as_of": "2026-11-30"
   },
   "filings": [
+    {
+      "company": "Madison Air Solutions Corp",
+      "ticker": "MAIR",
+      "filed_date": "2026-11-30",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2098430/000162828026076277/0001628280-26-076277-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Reformation Inc.",
+      "ticker": "REF",
+      "filed_date": "2026-11-30",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1787117/000162828026076228/0001628280-26-076228-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "AZIO AI HOLDINGS, INC.",
+      "ticker": "AZIO",
+      "filed_date": "2026-11-30",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1563568/000143774926038469/0001437749-26-038469-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Liftoff Mobile, Inc.",
+      "ticker": "LFTO",
+      "filed_date": "2026-11-30",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1850351/000119312526480878/0001193125-26-480878-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Gravity Acquisition Corp.",
+      "ticker": "GVAC",
+      "filed_date": "2026-11-30",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2123380/000118518526005686/0001185185-26-005686-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "GeoVax Labs, Inc.",
+      "ticker": "GOVX",
+      "filed_date": "2026-11-30",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005677/0001185185-26-005677-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Football Manager SPAC Inc.",
+      "ticker": "FBLL",
+      "filed_date": "2026-11-30",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2133939/000110465926132765/0001104659-26-132765-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Uptrend Holdings Ltd",
+      "ticker": "",
+      "filed_date": "2026-11-30",
+      "form": "424B4",
+      "status": "priced",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2046370/000121390026124757/0001213900-26-124757-index.htm",
+      "offer_price": 1.5
+    },
     {
       "company": "AUDDIA INC.",
       "ticker": "AUUD",
@@ -5545,7 +5617,7 @@
       "form": "424B4",
       "status": "priced",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/2132582/000119312526356916/0001193125-26-356916-index.htm",
-      "offer_price": 17.5
+      "offer_price": null
     },
     {
       "company": "Alliance Laundry Holdings Inc.",
@@ -10766,80 +10838,8 @@
       "status": "filed",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1531193/000114036126024359/0001140361-26-024359-index.htm",
       "offer_price": null
-    },
-    {
-      "company": "BlockchAIn Digital Infrastructure, Inc.",
-      "ticker": "AIB",
-      "filed_date": "2026-06-08",
-      "form": "424B4",
-      "status": "priced",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2070542/000121390026065972/0001213900-26-065972-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Nuwellis, Inc.",
-      "ticker": "NUWE",
-      "filed_date": "2026-06-08",
-      "form": "424B4",
-      "status": "priced",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1506492/000114036126024372/0001140361-26-024372-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Grayscale Canton ETF",
-      "ticker": "",
-      "filed_date": "2026-06-05",
-      "form": "S-1",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2138284/000213828426000003/0002138284-26-000003-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Zapata Quantum, Inc.",
-      "ticker": "",
-      "filed_date": "2026-06-05",
-      "form": "S-1",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1843714/000168316826004579/0001683168-26-004579-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "East West Ave Acquisition Corp.",
-      "ticker": "EWAV",
-      "filed_date": "2026-06-05",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2100704/000149315226027546/0001493152-26-027546-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "SharonAI Holdings Inc.",
-      "ticker": "",
-      "filed_date": "2026-06-05",
-      "form": "S-1",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226027509/0001493152-26-027509-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "AEI CapForce II Investment Corp",
-      "ticker": "",
-      "filed_date": "2026-06-05",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1875655/000149315226027440/0001493152-26-027440-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Banzai International, Inc.",
-      "ticker": "",
-      "filed_date": "2026-06-05",
-      "form": "S-1",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1826011/000149315226027350/0001493152-26-027350-index.htm",
-      "offer_price": null
     }
   ],
   "methodology": "US IPO registration/pricing stream \u2014 SEC EDGAR EFTS whole-market form-level queries (public domain, 17 U.S.C. \u00a7105), fixed ~120-day window, filed-date point-in-time, one row per accession (an S-1/A amendment is a new filing, never a silent overwrite). Status is derived from the immutable form type: S-1 / S-1/A = filed (registration statement on file); 424B4 = priced (the statutory final prospectus under Securities Act Rule 424(b)(4) is filed after pricing \u2014 its appearance marks a priced offering). Offer price is a BOUNDED second-stage extraction, not full coverage: only the newest \u226480 priced (424B4) filings are walked politely (\u22652.1 s spacing, hard request budget disclosed in offer_price_meta.requests), their EDGAR index + primary document fetched, and the cover page regex-parsed with graded confidence \u2014 EXACT (single final printed price \u2192 exported), LOW (draft/range wording near the label \u2192 value withheld, counted, never guessed) and NO-MATCH; every unparsed row stays offer_price=null with its EDGAR index link. Share count, proceeds, and expected listing date are NOT extracted at any tier. Honest scope disclosures: (2) the 424B4 form-level catch includes priced follow-on offerings by already-listed issuers (e.g. S-3 shelf takedowns), not only first-day IPOs \u2014 this panel is the registration/pricing STREAM, not a curated IPO list; (3) no company-level state machine is applied (rows are filing-level). Ticker is parsed from the EDGAR display name where present; pre-symbol S-1 filers carry none (empty, never guessed). Counts are FILING counts, not company counts. Display-only, exploratory, not a research claim; NOT part of any OOS pipeline.",
-  "snapshot_ts": "2026-11-30T11:07:05.870443+00:00"
+  "snapshot_ts": "2026-12-01T11:13:29.012405+00:00"
 }

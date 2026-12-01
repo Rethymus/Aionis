@@ -1,13 +1,24 @@
 {
   "status": "ok",
-  "as_of": "2026-11-25",
-  "total": 79,
+  "as_of": "2026-11-30",
+  "total": 80,
   "issuers": 42,
   "window": {
     "start": "2026-05-01",
-    "end": "2026-11-25"
+    "end": "2026-11-30"
   },
   "events": [
+    {
+      "company": "HONEYWELL INTERNATIONAL INC",
+      "ticker": "HON",
+      "filing_date": "2026-11-30",
+      "items": [
+        "5.02",
+        "7.01",
+        "9.01"
+      ],
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/773840/000077384026000146/hon-20261130.htm"
+    },
     {
       "company": "AMERICAN EXPRESS CO",
       "ticker": "AXP",
@@ -801,12 +812,12 @@
   ],
   "by_company": {
     "NIKE, Inc.": 8,
+    "HONEYWELL INTERNATIONAL INC": 4,
     "NVIDIA CORP": 4,
     "Salesforce, Inc.": 4,
     "ADOBE INC.": 3,
     "GENERAL ELECTRIC CO": 3,
     "HOME DEPOT, INC.": 3,
-    "HONEYWELL INTERNATIONAL INC": 3,
     "MICROSOFT CORP": 3,
     "ADVANCED MICRO DEVICES INC": 2,
     "Alphabet Inc.": 2,
@@ -843,6 +854,6 @@
     "VISA INC.": 1,
     "Walmart Inc.": 1
   },
-  "methodology": "SEC Form 8-K Item 5.02 officer/director-change filings \u2014 DERIVED from the committed form8k panel (category 'officer_changes'; public domain, 17 U.S.C. \u00a7105, filed-date PIT). v1 is FILING-STREAM level: one row per 8-K accession with the company, filing date, full item list and EDGAR primary-document link. Person-level extraction (who, which role, appointed vs departed) is DEFERRED: parsing names from 8-K free text is unreliable and an honest omission beats a guessed name \u2014 the same v1 boundary as the /congress PTR panel. Inherits the /events panel's bounded 50-issuer universe and its 2026-05-01..2026-11-25 window. Display-only, exploratory, not a research claim; NOT part of any OOS pipeline.",
-  "snapshot_ts": "2026-11-30T11:07:36.581620+00:00"
+  "methodology": "SEC Form 8-K Item 5.02 officer/director-change filings \u2014 DERIVED from the committed form8k panel (category 'officer_changes'; public domain, 17 U.S.C. \u00a7105, filed-date PIT). v1 is FILING-STREAM level: one row per 8-K accession with the company, filing date, full item list and EDGAR primary-document link. Person-level extraction (who, which role, appointed vs departed) is DEFERRED: parsing names from 8-K free text is unreliable and an honest omission beats a guessed name \u2014 the same v1 boundary as the /congress PTR panel. Inherits the /events panel's bounded 50-issuer universe and its 2026-05-01..2026-11-30 window. Display-only, exploratory, not a research claim; NOT part of any OOS pipeline.",
+  "snapshot_ts": "2026-12-01T11:13:59.053015+00:00"
 }

@@ -1,28 +1,28 @@
 {
   "status": "ok",
-  "as_of": "2026-11-27",
+  "as_of": "2026-11-30",
   "n_filings_target": 150,
   "n_filings_processed": 150,
-  "n_with_persons": 107,
-  "coverage_pct": 71.3,
-  "n_persons_distinct": 597,
+  "n_with_persons": 106,
+  "coverage_pct": 70.7,
+  "n_persons_distinct": 579,
   "by_role": {
-    "ceo": 152,
-    "cfo": 94,
-    "coo": 35,
-    "cto": 7,
-    "chairman": 134,
-    "president": 83,
+    "ceo": 151,
+    "cfo": 98,
+    "coo": 39,
+    "cto": 6,
+    "chairman": 135,
+    "president": 85,
     "vice_president": 63,
     "treasurer": 20,
-    "secretary": 38,
-    "director": 429,
-    "officer": 110
+    "secretary": 41,
+    "director": 418,
+    "officer": 113
   },
   "confidence": {
-    "section_age_rows": 93,
-    "section_name_roles": 14,
-    "unparsed_no_persons": 43,
+    "section_age_rows": 90,
+    "section_name_roles": 16,
+    "unparsed_no_persons": 44,
     "fetch_or_doc_errors": 0
   },
   "boards": [
@@ -97,6 +97,16 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/813298/000119312526462019/dxlg-20261114.htm"
     },
     {
+      "company": "Zedge, Inc.",
+      "ticker": "ZDGE",
+      "issuer_cik": "1667313",
+      "n_persons": 11,
+      "n_directors": 7,
+      "n_officers": 8,
+      "filed_date": "2026-11-30",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1667313/000121390026124748/ea0312460-03.htm"
+    },
+    {
       "company": "FLYEXCLUSIVE INC.",
       "ticker": "",
       "issuer_cik": "1843973",
@@ -107,14 +117,14 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1843973/000119312526465491/flyx-20261117.htm"
     },
     {
-      "company": "THOR INDUSTRIES INC",
-      "ticker": "THO",
-      "issuer_cik": "730263",
-      "n_persons": 11,
-      "n_directors": 6,
-      "n_officers": 7,
-      "filed_date": "2026-11-03",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/730263/000114036126041741/ef20084462_def14a.htm"
+      "company": "NORTHERN TECHNOLOGIES INTERNATIONAL CORP",
+      "ticker": "NTIC",
+      "issuer_cik": "875582",
+      "n_persons": 10,
+      "n_directors": 9,
+      "n_officers": 4,
+      "filed_date": "2026-11-30",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/875582/000117184326007763/ntic20261118_def14a.htm"
     },
     {
       "company": "CIM GROUP, INC.",
@@ -277,24 +287,14 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/2011208/000149315226049950/formdef14a.htm"
     },
     {
-      "company": "Odysight.ai Inc.",
-      "ticker": "ODYS",
-      "issuer_cik": "1577445",
-      "n_persons": 8,
+      "company": "New America Acquisition I Corp.",
+      "ticker": "",
+      "issuer_cik": "2074878",
+      "n_persons": 7,
       "n_directors": 7,
-      "n_officers": 1,
-      "filed_date": "2026-11-03",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1577445/000149315226049789/formdef14a.htm"
-    },
-    {
-      "company": "WINNEBAGO INDUSTRIES INC",
-      "ticker": "WGO",
-      "issuer_cik": "107687",
-      "n_persons": 8,
-      "n_directors": 7,
-      "n_officers": 2,
-      "filed_date": "2026-11-03",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/107687/000114036126041701/ny20077222x2_def14a.htm"
+      "n_officers": 7,
+      "filed_date": "2026-11-30",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2074878/000114036126046100/ny20084532x2_def14a.htm"
     },
     {
       "company": "Paradium.AI, Inc.",
@@ -397,34 +397,14 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/12239/000121390026116888/ea0309773-04.htm"
     },
     {
-      "company": "CIRCLE8 GROUP INC",
-      "ticker": "CIRC",
-      "issuer_cik": "1605888",
-      "n_persons": 7,
-      "n_directors": 7,
-      "n_officers": 5,
-      "filed_date": "2026-11-03",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1605888/000121390026115574/ea0309173-03.htm"
-    },
-    {
-      "company": "Nuvve Holding Corp.",
-      "ticker": "NVVE",
-      "issuer_cik": "1836875",
-      "n_persons": 7,
-      "n_directors": 7,
-      "n_officers": 5,
-      "filed_date": "2026-11-03",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1836875/000121390026115543/ea0310394-01.htm"
-    },
-    {
-      "company": "Blaize Holdings, Inc.",
+      "company": "LightWave Acquisition Corp.",
       "ticker": "",
-      "issuer_cik": "1871638",
-      "n_persons": 7,
-      "n_directors": 7,
-      "n_officers": 3,
-      "filed_date": "2026-11-02",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1871638/000187163826000083/a2026-defproxy.htm"
+      "issuer_cik": "2061379",
+      "n_persons": 6,
+      "n_directors": 6,
+      "n_officers": 5,
+      "filed_date": "2026-11-30",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2061379/000121390026125035/ea0313611-01.htm"
     },
     {
       "company": "Greenlane Holdings, Inc.",
@@ -527,14 +507,44 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1756180/000168316826008273/nocera_def14a.htm"
     },
     {
-      "company": "Starfighters Space, Inc.",
-      "ticker": "FJET",
-      "issuer_cik": "1947016",
-      "n_persons": 6,
+      "company": "Nixxy, Inc.",
+      "ticker": "NIXX",
+      "issuer_cik": "1462223",
+      "n_persons": 5,
+      "n_directors": 5,
+      "n_officers": 2,
+      "filed_date": "2026-11-30",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1462223/000168316826009184/nixxy_def14a.htm"
+    },
+    {
+      "company": "SYNTEC OPTICS HOLDINGS, INC.",
+      "ticker": "",
+      "issuer_cik": "1866816",
+      "n_persons": 5,
+      "n_directors": 5,
+      "n_officers": 2,
+      "filed_date": "2026-11-30",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1866816/000149315226054671/formdef14a.htm"
+    },
+    {
+      "company": "Dragonfly Energy Holdings Corp.",
+      "ticker": "",
+      "issuer_cik": "1847986",
+      "n_persons": 5,
+      "n_directors": 5,
+      "n_officers": 1,
+      "filed_date": "2026-11-30",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1847986/000149315226054664/formdef14a.htm"
+    },
+    {
+      "company": "TruGolf Holdings, Inc.",
+      "ticker": "TRUG",
+      "issuer_cik": "1857086",
+      "n_persons": 5,
       "n_directors": 4,
       "n_officers": 3,
-      "filed_date": "2026-11-03",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1947016/000106299326005719/formdef14a.htm"
+      "filed_date": "2026-11-30",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1857086/000149315226054597/formdef14a.htm"
     },
     {
       "company": "QUANTUM X LABS INC.",
@@ -667,16 +677,6 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1224133/000119312526447292/2026_proxy_statement.htm"
     },
     {
-      "company": "Expion Energy, Inc.",
-      "ticker": "XPON",
-      "issuer_cik": "1894954",
-      "n_persons": 5,
-      "n_directors": 5,
-      "n_officers": 1,
-      "filed_date": "2026-11-02",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1894954/000190359626000416/xpon_14a.htm"
-    },
-    {
       "company": "International Media Acquisition Corp.",
       "ticker": "",
       "issuer_cik": "1846235",
@@ -727,24 +727,24 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1716947/000149315226051410/formdef14a.htm"
     },
     {
-      "company": "IB Acquisition Corp.",
-      "ticker": "",
-      "issuer_cik": "1998781",
-      "n_persons": 4,
-      "n_directors": 3,
-      "n_officers": 2,
-      "filed_date": "2026-11-03",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1998781/000149315226049820/formdef14a.htm"
+      "company": "Data Storage Corp",
+      "ticker": "DTST",
+      "issuer_cik": "1419951",
+      "n_persons": 3,
+      "n_directors": 1,
+      "n_officers": 3,
+      "filed_date": "2026-11-30",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1419951/000173112226001501/e8096_def14a.htm"
     },
     {
-      "company": "INTELLIGENT BIO SOLUTIONS INC.",
-      "ticker": "INBS",
-      "issuer_cik": "1725430",
-      "n_persons": 4,
-      "n_directors": 2,
+      "company": "AIRWA INC.",
+      "ticker": "YYAI",
+      "issuer_cik": "1674440",
+      "n_persons": 3,
+      "n_directors": 3,
       "n_officers": 2,
-      "filed_date": "2026-11-02",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226049613/formdef14a.htm"
+      "filed_date": "2026-11-30",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1674440/000149315226054659/formdef14a.htm"
     },
     {
       "company": "Streamex Corp.",
@@ -867,26 +867,6 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/746210/000143774926034962/twav20261029_def14a.htm"
     },
     {
-      "company": "Microbot Medical Inc.",
-      "ticker": "MBOT",
-      "issuer_cik": "883975",
-      "n_persons": 3,
-      "n_directors": 1,
-      "n_officers": 3,
-      "filed_date": "2026-11-03",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/883975/000149315226049715/formdef14a.htm"
-    },
-    {
-      "company": "XCel Brands, Inc.",
-      "ticker": "XELB",
-      "issuer_cik": "1083220",
-      "n_persons": 3,
-      "n_directors": 3,
-      "n_officers": 0,
-      "filed_date": "2026-11-03",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1083220/000110465926121584/tm2627623d6_def14a.htm"
-    },
-    {
       "company": "TOMI Environmental Solutions, Inc.",
       "ticker": "TOMZ",
       "issuer_cik": "314227",
@@ -965,6 +945,16 @@
       "n_officers": 2,
       "filed_date": "2026-11-04",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1805526/000121390026115933/ea0309455-01.htm"
+    },
+    {
+      "company": "RenX Enterprises Corp.",
+      "ticker": "RENX",
+      "issuer_cik": "1959023",
+      "n_persons": 1,
+      "n_directors": 1,
+      "n_officers": 0,
+      "filed_date": "2026-11-30",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1959023/000121390026125005/ea0310523-02.htm"
     },
     {
       "company": "AUDDIA INC.",
@@ -1099,6 +1089,21 @@
   ],
   "top_persons": [
     {
+      "name": "Donald J. Trump",
+      "roles": [
+        "chairman",
+        "president",
+        "director"
+      ],
+      "n_companies": 3,
+      "n_director_seats": 3,
+      "companies": [
+        "Zedge, Inc.",
+        "Trump Media & Technology Group Corp.",
+        "Dominari Holdings Inc."
+      ]
+    },
+    {
       "name": "Financial Officer",
       "roles": [
         "cfo",
@@ -1115,20 +1120,6 @@
       ]
     },
     {
-      "name": "Pay Ratio",
-      "roles": [
-        "director",
-        "officer"
-      ],
-      "n_companies": 3,
-      "n_director_seats": 2,
-      "companies": [
-        "MICRON TECHNOLOGY INC",
-        "Stitch Fix, Inc.",
-        "THOR INDUSTRIES INC"
-      ]
-    },
-    {
       "name": "David Natan",
       "roles": [
         "ceo",
@@ -1142,19 +1133,6 @@
       "companies": [
         "Sow Good Inc.",
         "Sunshine Biopharma Inc."
-      ]
-    },
-    {
-      "name": "Donald J. Trump",
-      "roles": [
-        "president",
-        "director"
-      ],
-      "n_companies": 2,
-      "n_director_seats": 2,
-      "companies": [
-        "Trump Media & Technology Group Corp.",
-        "Dominari Holdings Inc."
       ]
     },
     {
@@ -1187,6 +1165,79 @@
       ]
     },
     {
+      "name": "Howard S. Jonas",
+      "roles": [
+        "ceo",
+        "chairman",
+        "president",
+        "vice_president",
+        "secretary",
+        "director",
+        "officer"
+      ],
+      "n_companies": 2,
+      "n_director_seats": 2,
+      "companies": [
+        "Zedge, Inc.",
+        "Rafael Holdings, Inc."
+      ]
+    },
+    {
+      "name": "Joyce J. Mason",
+      "roles": [
+        "chairman",
+        "secretary",
+        "director"
+      ],
+      "n_companies": 2,
+      "n_director_seats": 1,
+      "companies": [
+        "Zedge, Inc.",
+        "Rafael Holdings, Inc."
+      ]
+    },
+    {
+      "name": "Kyle Wool",
+      "roles": [
+        "ceo",
+        "chairman",
+        "president",
+        "director"
+      ],
+      "n_companies": 2,
+      "n_director_seats": 2,
+      "companies": [
+        "New America Acquisition I Corp.",
+        "Dominari Holdings Inc."
+      ]
+    },
+    {
+      "name": "Luisa Ingargiola",
+      "roles": [
+        "cfo",
+        "president",
+        "director"
+      ],
+      "n_companies": 2,
+      "n_director_seats": 2,
+      "companies": [
+        "Dragonfly Energy Holdings Corp.",
+        "New America Acquisition I Corp."
+      ]
+    },
+    {
+      "name": "Pay Ratio",
+      "roles": [
+        "director"
+      ],
+      "n_companies": 2,
+      "n_director_seats": 2,
+      "companies": [
+        "MICRON TECHNOLOGY INC",
+        "Stitch Fix, Inc."
+      ]
+    },
+    {
       "name": "Pay Versus Performance",
       "roles": [
         "director"
@@ -1196,6 +1247,37 @@
       "companies": [
         "LINDSAY CORP",
         "MICRON TECHNOLOGY INC"
+      ]
+    },
+    {
+      "name": "Tim S. Ledwick",
+      "roles": [
+        "ceo",
+        "cfo",
+        "coo",
+        "chairman",
+        "president",
+        "vice_president",
+        "director"
+      ],
+      "n_companies": 2,
+      "n_director_seats": 1,
+      "companies": [
+        "New America Acquisition I Corp.",
+        "Dominari Holdings Inc."
+      ]
+    },
+    {
+      "name": "Yi Tsai",
+      "roles": [
+        "cfo",
+        "director"
+      ],
+      "n_companies": 2,
+      "n_director_seats": 1,
+      "companies": [
+        "Zedge, Inc.",
+        "Ainos, Inc."
       ]
     },
     {
@@ -1218,6 +1300,18 @@
       "n_director_seats": 1,
       "companies": [
         "INTUIT INC."
+      ]
+    },
+    {
+      "name": "Al Kapoor",
+      "roles": [
+        "ceo",
+        "chairman"
+      ],
+      "n_companies": 1,
+      "n_director_seats": 1,
+      "companies": [
+        "SYNTEC OPTICS HOLDINGS, INC."
       ]
     },
     {
@@ -1251,6 +1345,17 @@
       "n_director_seats": 1,
       "companies": [
         "Rafael Holdings, Inc."
+      ]
+    },
+    {
+      "name": "Albert A. Manzone",
+      "roles": [
+        "director"
+      ],
+      "n_companies": 1,
+      "n_director_seats": 1,
+      "companies": [
+        "SYNTEC OPTICS HOLDINGS, INC."
       ]
     },
     {
@@ -1312,6 +1417,20 @@
       ]
     },
     {
+      "name": "Allen C. Dickason",
+      "roles": [
+        "cto",
+        "vice_president",
+        "director",
+        "officer"
+      ],
+      "n_companies": 1,
+      "n_director_seats": 1,
+      "companies": [
+        "LightWave Acquisition Corp."
+      ]
+    },
+    {
       "name": "Allen Salmasi",
       "roles": [
         "ceo",
@@ -1357,17 +1476,6 @@
       "n_director_seats": 0,
       "companies": [
         "Apimeds Pharmaceuticals US, Inc."
-      ]
-    },
-    {
-      "name": "Amelia A. Huntington",
-      "roles": [
-        "director"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 1,
-      "companies": [
-        "THOR INDUSTRIES INC"
       ]
     },
     {
@@ -1442,18 +1550,6 @@
       ]
     },
     {
-      "name": "Andrew E. Graves",
-      "roles": [
-        "chairman",
-        "director"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 1,
-      "companies": [
-        "THOR INDUSTRIES INC"
-      ]
-    },
-    {
       "name": "Andrew M. Keller",
       "roles": [
         "director"
@@ -1484,17 +1580,6 @@
       "n_director_seats": 0,
       "companies": [
         "FARADAY FUTURE INTELLIGENT ELECTRIC INC."
-      ]
-    },
-    {
-      "name": "Anthony Cannestra",
-      "roles": [
-        "director"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 1,
-      "companies": [
-        "Blaize Holdings, Inc."
       ]
     },
     {
@@ -1577,18 +1662,6 @@
       ]
     },
     {
-      "name": "Benad Goldwasser",
-      "roles": [
-        "chairman",
-        "director"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 1,
-      "companies": [
-        "Odysight.ai Inc."
-      ]
-    },
-    {
       "name": "Bennett Weintraub",
       "roles": [
         "director"
@@ -1597,6 +1670,17 @@
       "n_director_seats": 1,
       "companies": [
         "Apimeds Pharmaceuticals US, Inc."
+      ]
+    },
+    {
+      "name": "Best Practices",
+      "roles": [
+        "director"
+      ],
+      "n_companies": 1,
+      "n_director_seats": 1,
+      "companies": [
+        "NORTHERN TECHNOLOGIES INTERNATIONAL CORP"
       ]
     },
     {
@@ -1611,98 +1695,23 @@
       ]
     },
     {
-      "name": "Binyomin Posen",
-      "roles": [
-        "ceo",
-        "cfo",
-        "director"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 1,
-      "companies": [
-        "Sow Good Inc."
-      ]
-    },
-    {
-      "name": "Blaize Dinakar Munagala",
-      "roles": [
-        "ceo",
-        "director"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 1,
-      "companies": [
-        "Blaize Holdings, Inc."
-      ]
-    },
-    {
-      "name": "Boris Epshteyn",
-      "roles": [
-        "chairman",
-        "president",
-        "director"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 1,
-      "companies": [
-        "Trump Media & Technology Group Corp."
-      ]
-    },
-    {
-      "name": "Brad Allan Weeks",
-      "roles": [
-        "president"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 0,
-      "companies": [
-        "VIVOS INC"
-      ]
-    },
-    {
-      "name": "Bradford T. Adamczyk",
-      "roles": [
-        "chairman",
-        "director"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 1,
-      "companies": [
-        "APPLIED ENERGETICS, INC."
-      ]
-    },
-    {
-      "name": "Bradford T. Whitmore",
+      "name": "Bini Zhu",
       "roles": [
         "director"
       ],
       "n_companies": 1,
       "n_director_seats": 1,
       "companies": [
-        "SOLESENCE, INC."
-      ]
-    },
-    {
-      "name": "Bradley S. Vizi",
-      "roles": [
-        "cfo",
-        "chairman",
-        "president",
-        "director"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 1,
-      "companies": [
-        "RCM TECHNOLOGIES, INC."
+        "AIRWA INC."
       ]
     }
   ],
   "request_accounting": {
-    "n_http_requests_last_fetch": 6,
+    "n_http_requests_last_fetch": 28,
     "budget_seconds": 2700,
     "budget_hit": false,
-    "fetched_at": "2026-11-30T10:18:38.921649+00:00"
+    "fetched_at": "2026-12-01T10:22:52.266477+00:00"
   },
-  "methodology": "DEF 14A person-level panel (\u8463\u4e8b/\u9ad8\u7ba1\u4eba\u7ea7\u6863\u6848) over the NEWEST 150 proxy filings of the /executives DEF 14A stream \u2014 a bounded lane: each filing's primary document resolved from its EDGAR filing index (<= 2 GETs per filing, idempotent per-accession caches, >= 2.1s spacing, hard 45-minute wall-clock budget; the last fetch spent 6 HTTP requests and did not hit the budget). Parsing is CONSERVATIVE and TIERED: (1) section_age_rows (HIGH) \u2014 the classic 'Name (Age) Title Since' roster row in any spelling, a 2-4 token capitalized name with a standalone age bounded 30-99 and a role word witnessed on the same row, also reconstructed from word-fragmented inline-XBRL layouts by anchor-delimiting the joined stream; (2) section_name_roles (MEDIUM) \u2014 'First M. Last' (middle-initial) + a role word inside a located directors/executives section. Everything else yields persons=[] and parsed=false \u2014 an honest NULL, never a guessed name (\u5b81\u53ef null \u4e0d\u731c\u6d4b); coverage below counts only what was processed (107/150 filings with persons = 71.3%), never an extrapolation. Roles are canonical role WORDS witnessed near the person's row or bio \u2014 they may include past or external-company titles (e.g. a director who is CEO of another firm), displayed as text-witnessed hints not employment records; boards-card director/officer counts are independent sets (a CEO-director counts in both). Distinct-person identity keys on the normalized full name across filings \u2014 same-name merges may join namesakes and hyphenated/apostrophe/initials-first names (JW Roth) are conservatively MISSED, both disclosed. Display-only, exploratory, NOT a research claim.",
-  "snapshot_ts": "2026-11-30T11:07:06.267657+00:00"
+  "methodology": "DEF 14A person-level panel (\u8463\u4e8b/\u9ad8\u7ba1\u4eba\u7ea7\u6863\u6848) over the NEWEST 150 proxy filings of the /executives DEF 14A stream \u2014 a bounded lane: each filing's primary document resolved from its EDGAR filing index (<= 2 GETs per filing, idempotent per-accession caches, >= 2.1s spacing, hard 45-minute wall-clock budget; the last fetch spent 28 HTTP requests and did not hit the budget). Parsing is CONSERVATIVE and TIERED: (1) section_age_rows (HIGH) \u2014 the classic 'Name (Age) Title Since' roster row in any spelling, a 2-4 token capitalized name with a standalone age bounded 30-99 and a role word witnessed on the same row, also reconstructed from word-fragmented inline-XBRL layouts by anchor-delimiting the joined stream; (2) section_name_roles (MEDIUM) \u2014 'First M. Last' (middle-initial) + a role word inside a located directors/executives section. Everything else yields persons=[] and parsed=false \u2014 an honest NULL, never a guessed name (\u5b81\u53ef null \u4e0d\u731c\u6d4b); coverage below counts only what was processed (106/150 filings with persons = 70.7%), never an extrapolation. Roles are canonical role WORDS witnessed near the person's row or bio \u2014 they may include past or external-company titles (e.g. a director who is CEO of another firm), displayed as text-witnessed hints not employment records; boards-card director/officer counts are independent sets (a CEO-director counts in both). Distinct-person identity keys on the normalized full name across filings \u2014 same-name merges may join namesakes and hyphenated/apostrophe/initials-first names (JW Roth) are conservatively MISSED, both disclosed. Display-only, exploratory, NOT a research claim.",
+  "snapshot_ts": "2026-12-01T11:13:29.429638+00:00"
 }
