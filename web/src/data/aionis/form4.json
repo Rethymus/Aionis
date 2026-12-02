@@ -3,6 +3,33 @@
   "methodology": "Form 4 insider transactions (SEC EDGAR EFTS, filed-date PIT, public domain). Non-derivative pure buy (A) / sell (D) only \u2014 exercises and options excluded. Window spans 2016\u2192today (Trump Era). Recent rows link the EDGAR filing-index page (built from the row's accession + reporting-owner CIK \u2014 empty, never guessed, on pre-accession aggregates). Display-only, exploratory, not a research claim. Universe unchanged at 30 issuers from 2025 (pre-2025 yearly aggregates retained verbatim).",
   "recent": [
     {
+      "filer": "Braun Henrique",
+      "ticker": "KO",
+      "date": "2026-11-27",
+      "action": "sell",
+      "shares": 55500,
+      "price": 97.39,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1827313/000002134426000179/0000021344-26-000179-index.htm"
+    },
+    {
+      "filer": "Braun Henrique",
+      "ticker": "KO",
+      "date": "2026-11-27",
+      "action": "sell",
+      "shares": 38387,
+      "price": 97.13,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1827313/000002134426000179/0000021344-26-000179-index.htm"
+    },
+    {
+      "filer": "Kumar Suresh",
+      "ticker": "WMT",
+      "date": "2026-11-27",
+      "action": "sell",
+      "shares": 33268,
+      "price": 131.86,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1781198/000178119826000010/0001781198-26-000010-index.htm"
+    },
+    {
       "filer": "Khan Sabih",
       "ticker": "AAPL",
       "date": "2026-11-27",
@@ -408,31 +435,13 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1936006/000193600626000032/0001936006-26-000032-index.htm"
     },
     {
-      "filer": "Zapolsky David",
+      "filer": "Herrington Douglas J",
       "ticker": "AMZN",
       "date": "2026-11-23",
       "action": "sell",
-      "shares": 370,
-      "price": 253.35,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1557979/000155797926000010/0001557979-26-000010-index.htm"
-    },
-    {
-      "filer": "Olivan Javier",
-      "ticker": "META",
-      "date": "2026-11-23",
-      "action": "sell",
-      "shares": 57,
-      "price": 600.0,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1564475/000095010326018246/0000950103-26-018246-index.htm"
-    },
-    {
-      "filer": "Garman Matthew S",
-      "ticker": "AMZN",
-      "date": "2026-11-23",
-      "action": "sell",
-      "shares": 440,
-      "price": 252.72,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2024813/000202481326000012/0002024813-26-000012-index.htm"
+      "shares": 2000,
+      "price": 254.25,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1936006/000193600626000032/0001936006-26-000032-index.htm"
     },
     {
       "filer": "Campbell Ann Marie",
@@ -444,24 +453,6 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1453970/000035495026000192/0000354950-26-000192-index.htm"
     },
     {
-      "filer": "Olivan Javier",
-      "ticker": "META",
-      "date": "2026-11-23",
-      "action": "sell",
-      "shares": 837,
-      "price": 600.0,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1564475/000095010326018246/0000950103-26-018246-index.htm"
-    },
-    {
-      "filer": "Milum Dwayne M",
-      "ticker": "WMT",
-      "date": "2026-11-23",
-      "action": "sell",
-      "shares": 5808,
-      "price": 129.26,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2110643/000211064326000023/0002110643-26-000023-index.htm"
-    },
-    {
       "filer": "Herrington Douglas J",
       "ticker": "AMZN",
       "date": "2026-11-23",
@@ -469,15 +460,6 @@
       "shares": 120,
       "price": 260.47,
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1936006/000193600626000032/0001936006-26-000032-index.htm"
-    },
-    {
-      "filer": "Olivan Javier",
-      "ticker": "META",
-      "date": "2026-11-23",
-      "action": "sell",
-      "shares": 82,
-      "price": 600.0,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1564475/000095010326018246/0000950103-26-018246-index.htm"
     },
     {
       "filer": "Olivan Javier",
@@ -498,6 +480,24 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1469419/000009341026000206/0000093410-26-000206-index.htm"
     },
     {
+      "filer": "Olivan Javier",
+      "ticker": "META",
+      "date": "2026-11-23",
+      "action": "sell",
+      "shares": 837,
+      "price": 600.0,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1564475/000095010326018246/0000950103-26-018246-index.htm"
+    },
+    {
+      "filer": "Milum Dwayne M",
+      "ticker": "WMT",
+      "date": "2026-11-23",
+      "action": "sell",
+      "shares": 5808,
+      "price": 129.26,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2110643/000211064326000023/0002110643-26-000023-index.htm"
+    },
+    {
       "filer": "Roseborough Teresa Wynn",
       "ticker": "HD",
       "date": "2026-11-23",
@@ -505,6 +505,24 @@
       "shares": 3000,
       "price": 346.68,
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1534511/000035495026000191/0000354950-26-000191-index.htm"
+    },
+    {
+      "filer": "Olivan Javier",
+      "ticker": "META",
+      "date": "2026-11-23",
+      "action": "sell",
+      "shares": 57,
+      "price": 600.0,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1564475/000095010326018246/0000950103-26-018246-index.htm"
+    },
+    {
+      "filer": "Garman Matthew S",
+      "ticker": "AMZN",
+      "date": "2026-11-23",
+      "action": "sell",
+      "shares": 440,
+      "price": 252.72,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2024813/000202481326000012/0002024813-26-000012-index.htm"
     },
     {
       "filer": "Zapolsky David",
@@ -516,6 +534,15 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1557979/000155797926000010/0001557979-26-000010-index.htm"
     },
     {
+      "filer": "Taneja Rajat",
+      "ticker": "V",
+      "date": "2026-11-23",
+      "action": "sell",
+      "shares": 4005,
+      "price": 405.0,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1532601/000140316126000152/0001403161-26-000152-index.htm"
+    },
+    {
       "filer": "Fabara Paul D",
       "ticker": "V",
       "date": "2026-11-23",
@@ -523,33 +550,6 @@
       "shares": 1456,
       "price": 405.0,
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1646987/000140316126000156/0001403161-26-000156-index.htm"
-    },
-    {
-      "filer": "Olsavsky Brian T",
-      "ticker": "AMZN",
-      "date": "2026-11-23",
-      "action": "sell",
-      "shares": 6172,
-      "price": 260.0,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1639902/000163990226000010/0001639902-26-000010-index.htm"
-    },
-    {
-      "filer": "Zapolsky David",
-      "ticker": "AMZN",
-      "date": "2026-11-23",
-      "action": "sell",
-      "shares": 76,
-      "price": 252.33,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1557979/000155797926000010/0001557979-26-000010-index.htm"
-    },
-    {
-      "filer": "Zapolsky David",
-      "ticker": "AMZN",
-      "date": "2026-11-23",
-      "action": "sell",
-      "shares": 147,
-      "price": 260.26,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1557979/000155797926000010/0001557979-26-000010-index.htm"
     },
     {
       "filer": "Reynolds Shelley",
@@ -561,22 +561,49 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1397333/000101872426000058/0001018724-26-000058-index.htm"
     },
     {
-      "filer": "Herrington Douglas J",
+      "filer": "Zapolsky David",
       "ticker": "AMZN",
       "date": "2026-11-23",
       "action": "sell",
-      "shares": 2000,
-      "price": 254.25,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1936006/000193600626000032/0001936006-26-000032-index.htm"
+      "shares": 147,
+      "price": 260.26,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1557979/000155797926000010/0001557979-26-000010-index.htm"
     },
     {
-      "filer": "Taneja Rajat",
-      "ticker": "V",
+      "filer": "Zapolsky David",
+      "ticker": "AMZN",
       "date": "2026-11-23",
       "action": "sell",
-      "shares": 4005,
-      "price": 405.0,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1532601/000140316126000152/0001403161-26-000152-index.htm"
+      "shares": 370,
+      "price": 253.35,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1557979/000155797926000010/0001557979-26-000010-index.htm"
+    },
+    {
+      "filer": "Zapolsky David",
+      "ticker": "AMZN",
+      "date": "2026-11-23",
+      "action": "sell",
+      "shares": 76,
+      "price": 252.33,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1557979/000155797926000010/0001557979-26-000010-index.htm"
+    },
+    {
+      "filer": "Olsavsky Brian T",
+      "ticker": "AMZN",
+      "date": "2026-11-23",
+      "action": "sell",
+      "shares": 6172,
+      "price": 260.0,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1639902/000163990226000010/0001639902-26-000010-index.htm"
+    },
+    {
+      "filer": "Olivan Javier",
+      "ticker": "META",
+      "date": "2026-11-23",
+      "action": "sell",
+      "shares": 82,
+      "price": 600.0,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1564475/000095010326018246/0000950103-26-018246-index.htm"
     },
     {
       "filer": "Furner John R.",
@@ -592,8 +619,8 @@
       "ticker": "WMT",
       "date": "2026-11-20",
       "action": "sell",
-      "shares": 400,
-      "price": 127.49,
+      "shares": 6890,
+      "price": 128.66,
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1696737/000169673726000023/0001696737-26-000023-index.htm"
     },
     {
@@ -601,36 +628,18 @@
       "ticker": "WMT",
       "date": "2026-11-20",
       "action": "sell",
-      "shares": 6890,
-      "price": 128.66,
+      "shares": 400,
+      "price": 127.49,
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1696737/000169673726000023/0001696737-26-000023-index.htm"
     },
     {
-      "filer": "Subaiya Thimaya K.",
-      "ticker": "CSCO",
+      "filer": "Teter Timothy S.",
+      "ticker": "NVDA",
       "date": "2026-11-19",
       "action": "sell",
-      "shares": 3400,
-      "price": 98.03,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2015287/000085887726000200/0000858877-26-000200-index.htm"
-    },
-    {
-      "filer": "Subaiya Thimaya K.",
-      "ticker": "CSCO",
-      "date": "2026-11-19",
-      "action": "sell",
-      "shares": 5000,
-      "price": 97.11,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2015287/000085887726000200/0000858877-26-000200-index.htm"
-    },
-    {
-      "filer": "Subaiya Thimaya K.",
-      "ticker": "CSCO",
-      "date": "2026-11-19",
-      "action": "sell",
-      "shares": 1600,
-      "price": 98.76,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2015287/000085887726000200/0000858877-26-000200-index.htm"
+      "shares": 1160,
+      "price": 150.41,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1696841/000169684126000016/0001696841-26-000016-index.htm"
     },
     {
       "filer": "Teter Timothy S.",
@@ -639,6 +648,15 @@
       "action": "sell",
       "shares": 1434,
       "price": 146.03,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1696841/000169684126000016/0001696841-26-000016-index.htm"
+    },
+    {
+      "filer": "Teter Timothy S.",
+      "ticker": "NVDA",
+      "date": "2026-11-19",
+      "action": "sell",
+      "shares": 2760,
+      "price": 149.35,
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1696841/000169684126000016/0001696841-26-000016-index.htm"
     },
     {
@@ -655,26 +673,17 @@
       "ticker": "NVDA",
       "date": "2026-11-19",
       "action": "sell",
-      "shares": 2760,
-      "price": 149.35,
+      "shares": 4104,
+      "price": 152.7,
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1696841/000169684126000016/0001696841-26-000016-index.htm"
-    },
-    {
-      "filer": "Subaiya Thimaya K.",
-      "ticker": "CSCO",
-      "date": "2026-11-19",
-      "action": "sell",
-      "shares": 2800,
-      "price": 96.03,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2015287/000085887726000200/0000858877-26-000200-index.htm"
     },
     {
       "filer": "Teter Timothy S.",
       "ticker": "NVDA",
       "date": "2026-11-19",
       "action": "sell",
-      "shares": 1160,
-      "price": 150.41,
+      "shares": 4217,
+      "price": 147.24,
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1696841/000169684126000016/0001696841-26-000016-index.htm"
     },
     {
@@ -687,13 +696,13 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1696841/000169684126000016/0001696841-26-000016-index.htm"
     },
     {
-      "filer": "Teter Timothy S.",
-      "ticker": "NVDA",
+      "filer": "Subaiya Thimaya K.",
+      "ticker": "CSCO",
       "date": "2026-11-19",
       "action": "sell",
-      "shares": 4104,
-      "price": 152.7,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1696841/000169684126000016/0001696841-26-000016-index.htm"
+      "shares": 8386,
+      "price": 94.93,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2015287/000085887726000200/0000858877-26-000200-index.htm"
     },
     {
       "filer": "Teter Timothy S.",
@@ -723,6 +732,24 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1696841/000169684126000016/0001696841-26-000016-index.htm"
     },
     {
+      "filer": "Subaiya Thimaya K.",
+      "ticker": "CSCO",
+      "date": "2026-11-19",
+      "action": "sell",
+      "shares": 5000,
+      "price": 97.11,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2015287/000085887726000200/0000858877-26-000200-index.htm"
+    },
+    {
+      "filer": "Subaiya Thimaya K.",
+      "ticker": "CSCO",
+      "date": "2026-11-19",
+      "action": "sell",
+      "shares": 2800,
+      "price": 96.03,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2015287/000085887726000200/0000858877-26-000200-index.htm"
+    },
+    {
       "filer": "Teter Timothy S.",
       "ticker": "NVDA",
       "date": "2026-11-19",
@@ -745,18 +772,18 @@
       "ticker": "CSCO",
       "date": "2026-11-19",
       "action": "sell",
-      "shares": 8386,
-      "price": 94.93,
+      "shares": 1600,
+      "price": 98.76,
       "doc_url": "https://www.sec.gov/Archives/edgar/data/2015287/000085887726000200/0000858877-26-000200-index.htm"
     },
     {
-      "filer": "Teter Timothy S.",
-      "ticker": "NVDA",
+      "filer": "Subaiya Thimaya K.",
+      "ticker": "CSCO",
       "date": "2026-11-19",
       "action": "sell",
-      "shares": 4217,
-      "price": 147.24,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1696841/000169684126000016/0001696841-26-000016-index.htm"
+      "shares": 3400,
+      "price": 98.03,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2015287/000085887726000200/0000858877-26-000200-index.htm"
     },
     {
       "filer": "Nicholas Christopher James",
@@ -858,13 +885,67 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1739092/000095010326017904/0000950103-26-017904-index.htm"
     },
     {
-      "filer": "Bosworth Andrew",
+      "filer": "LI SUSAN J",
       "ticker": "META",
       "date": "2026-11-17",
       "action": "sell",
-      "shares": 7847,
-      "price": 625.0,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1917373/000095010326017900/0000950103-26-017900-index.htm"
+      "shares": 80,
+      "price": 625.96,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1739092/000095010326017904/0000950103-26-017904-index.htm"
+    },
+    {
+      "filer": "Robbins Charles",
+      "ticker": "CSCO",
+      "date": "2026-11-17",
+      "action": "sell",
+      "shares": 300,
+      "price": 96.76,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1559655/000085887726000197/0000858877-26-000197-index.htm"
+    },
+    {
+      "filer": "Robbins Charles",
+      "ticker": "CSCO",
+      "date": "2026-11-17",
+      "action": "sell",
+      "shares": 9600,
+      "price": 95.99,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1559655/000085887726000197/0000858877-26-000197-index.htm"
+    },
+    {
+      "filer": "Robbins Charles",
+      "ticker": "CSCO",
+      "date": "2026-11-17",
+      "action": "sell",
+      "shares": 41633,
+      "price": 94.95,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1559655/000085887726000197/0000858877-26-000197-index.htm"
+    },
+    {
+      "filer": "Robbins Charles",
+      "ticker": "CSCO",
+      "date": "2026-11-17",
+      "action": "sell",
+      "shares": 43173,
+      "price": 94.44,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1559655/000085887726000197/0000858877-26-000197-index.htm"
+    },
+    {
+      "filer": "JOHRI AKHIL",
+      "ticker": "BA",
+      "date": "2026-11-17",
+      "action": "buy",
+      "shares": 3000,
+      "price": 166.69,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1517450/000122520826009059/0001225208-26-009059-index.htm"
+    },
+    {
+      "filer": "ARROYO MANUEL",
+      "ticker": "KO",
+      "date": "2026-11-17",
+      "action": "sell",
+      "shares": 57581,
+      "price": 99.4,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1760310/000002134426000177/0000021344-26-000177-index.htm"
     },
     {
       "filer": "Newstead Jennifer",
@@ -912,30 +993,12 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1739092/000095010326017904/0000950103-26-017904-index.htm"
     },
     {
-      "filer": "ARROYO MANUEL",
-      "ticker": "KO",
-      "date": "2026-11-17",
-      "action": "sell",
-      "shares": 57581,
-      "price": 99.4,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1760310/000002134426000177/0000021344-26-000177-index.htm"
-    },
-    {
-      "filer": "JOHRI AKHIL",
-      "ticker": "BA",
-      "date": "2026-11-17",
-      "action": "buy",
-      "shares": 3000,
-      "price": 166.69,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1517450/000122520826009059/0001225208-26-009059-index.htm"
-    },
-    {
       "filer": "LI SUSAN J",
       "ticker": "META",
       "date": "2026-11-17",
       "action": "sell",
-      "shares": 80,
-      "price": 625.96,
+      "shares": 280,
+      "price": 625.3,
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1739092/000095010326017904/0000950103-26-017904-index.htm"
     },
     {
@@ -948,15 +1011,6 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/2105423/000095010326017902/0000950103-26-017902-index.htm"
     },
     {
-      "filer": "LI SUSAN J",
-      "ticker": "META",
-      "date": "2026-11-17",
-      "action": "sell",
-      "shares": 280,
-      "price": 625.3,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1739092/000095010326017904/0000950103-26-017904-index.htm"
-    },
-    {
       "filer": "Hahn Ava",
       "ticker": "AMD",
       "date": "2026-11-17",
@@ -966,103 +1020,31 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1267376/000000248826000215/0000002488-26-000215-index.htm"
     },
     {
-      "filer": "Robbins Charles",
-      "ticker": "CSCO",
+      "filer": "Bosworth Andrew",
+      "ticker": "META",
       "date": "2026-11-17",
+      "action": "sell",
+      "shares": 7847,
+      "price": 625.0,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1917373/000095010326017900/0000950103-26-017900-index.htm"
+    },
+    {
+      "filer": "Patterson Mark",
+      "ticker": "CSCO",
+      "date": "2026-11-16",
       "action": "sell",
       "shares": 300,
-      "price": 96.76,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1559655/000085887726000197/0000858877-26-000197-index.htm"
+      "price": 96.1,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2080779/000085887726000193/0000858877-26-000193-index.htm"
     },
     {
-      "filer": "Robbins Charles",
-      "ticker": "CSCO",
-      "date": "2026-11-17",
-      "action": "sell",
-      "shares": 43173,
-      "price": 94.44,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1559655/000085887726000197/0000858877-26-000197-index.htm"
-    },
-    {
-      "filer": "Robbins Charles",
-      "ticker": "CSCO",
-      "date": "2026-11-17",
-      "action": "sell",
-      "shares": 9600,
-      "price": 95.99,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1559655/000085887726000197/0000858877-26-000197-index.htm"
-    },
-    {
-      "filer": "Robbins Charles",
-      "ticker": "CSCO",
-      "date": "2026-11-17",
-      "action": "sell",
-      "shares": 41633,
-      "price": 94.95,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1559655/000085887726000197/0000858877-26-000197-index.htm"
-    },
-    {
-      "filer": "LEVINSON ARTHUR D",
-      "ticker": "AAPL",
-      "date": "2026-11-16",
-      "action": "sell",
-      "shares": 36792,
-      "price": 352.26,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1214128/000114036126044773/0001140361-26-044773-index.htm"
-    },
-    {
-      "filer": "Herrington Douglas J",
-      "ticker": "AMZN",
-      "date": "2026-11-16",
-      "action": "sell",
-      "shares": 981,
-      "price": 259.62,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1936006/000193600626000030/0001936006-26-000030-index.htm"
-    },
-    {
-      "filer": "Herrington Douglas J",
-      "ticker": "AMZN",
-      "date": "2026-11-16",
-      "action": "sell",
-      "shares": 680,
-      "price": 260.79,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1936006/000193600626000030/0001936006-26-000030-index.htm"
-    },
-    {
-      "filer": "Norrod Forrest Eugene",
-      "ticker": "AMD",
-      "date": "2026-11-16",
-      "action": "sell",
-      "shares": 80,
-      "price": 508.2,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1622864/000000248826000211/0000002488-26-000211-index.htm"
-    },
-    {
-      "filer": "LEVINSON ARTHUR D",
-      "ticker": "AAPL",
-      "date": "2026-11-16",
-      "action": "sell",
-      "shares": 53208,
-      "price": 353.43,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1214128/000114036126044773/0001140361-26-044773-index.htm"
-    },
-    {
-      "filer": "Robbins Charles",
+      "filer": "Stahlkopf Deborah L",
       "ticker": "CSCO",
       "date": "2026-11-16",
       "action": "sell",
-      "shares": 15400,
-      "price": 95.35,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1559655/000085887726000197/0000858877-26-000197-index.htm"
-    },
-    {
-      "filer": "Herrington Douglas J",
-      "ticker": "AMZN",
-      "date": "2026-11-16",
-      "action": "sell",
-      "shares": 1720,
-      "price": 261.73,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1936006/000193600626000030/0001936006-26-000030-index.htm"
+      "shares": 12000,
+      "price": 95.43,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1873299/000085887726000194/0000858877-26-000194-index.htm"
     },
     {
       "filer": "Douglas Monica Howard",
@@ -1083,6 +1065,15 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1804234/000002134426000175/0000021344-26-000175-index.htm"
     },
     {
+      "filer": "Stahlkopf Deborah L",
+      "ticker": "CSCO",
+      "date": "2026-11-16",
+      "action": "sell",
+      "shares": 70745,
+      "price": 94.49,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1873299/000085887726000194/0000858877-26-000194-index.htm"
+    },
+    {
       "filer": "Robbins Charles",
       "ticker": "CSCO",
       "date": "2026-11-16",
@@ -1092,13 +1083,13 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1559655/000085887726000197/0000858877-26-000197-index.htm"
     },
     {
-      "filer": "Norrod Forrest Eugene",
-      "ticker": "AMD",
+      "filer": "Robbins Charles",
+      "ticker": "CSCO",
       "date": "2026-11-16",
       "action": "sell",
-      "shares": 5974,
-      "price": 507.0,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1622864/000000248826000211/0000002488-26-000211-index.htm"
+      "shares": 15400,
+      "price": 95.35,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1559655/000085887726000197/0000858877-26-000197-index.htm"
     },
     {
       "filer": "Robbins Charles",
@@ -1110,6 +1101,105 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1559655/000085887726000197/0000858877-26-000197-index.htm"
     },
     {
+      "filer": "Olivan Javier",
+      "ticker": "META",
+      "date": "2026-11-16",
+      "action": "sell",
+      "shares": 939,
+      "price": 640.39,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1564475/000095010326017696/0000950103-26-017696-index.htm"
+    },
+    {
+      "filer": "LEVINSON ARTHUR D",
+      "ticker": "AAPL",
+      "date": "2026-11-16",
+      "action": "sell",
+      "shares": 36792,
+      "price": 352.26,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1214128/000114036126044773/0001140361-26-044773-index.htm"
+    },
+    {
+      "filer": "Patterson Mark",
+      "ticker": "CSCO",
+      "date": "2026-11-16",
+      "action": "sell",
+      "shares": 4400,
+      "price": 95.44,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2080779/000085887726000193/0000858877-26-000193-index.htm"
+    },
+    {
+      "filer": "Patterson Mark",
+      "ticker": "CSCO",
+      "date": "2026-11-16",
+      "action": "sell",
+      "shares": 26062,
+      "price": 94.49,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2080779/000085887726000193/0000858877-26-000193-index.htm"
+    },
+    {
+      "filer": "Patel Jeetendra I",
+      "ticker": "CSCO",
+      "date": "2026-11-16",
+      "action": "sell",
+      "shares": 400,
+      "price": 96.08,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1779016/000085887726000192/0000858877-26-000192-index.htm"
+    },
+    {
+      "filer": "Herrington Douglas J",
+      "ticker": "AMZN",
+      "date": "2026-11-16",
+      "action": "sell",
+      "shares": 1720,
+      "price": 261.73,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1936006/000193600626000030/0001936006-26-000030-index.htm"
+    },
+    {
+      "filer": "Herrington Douglas J",
+      "ticker": "AMZN",
+      "date": "2026-11-16",
+      "action": "sell",
+      "shares": 680,
+      "price": 260.79,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1936006/000193600626000030/0001936006-26-000030-index.htm"
+    },
+    {
+      "filer": "Herrington Douglas J",
+      "ticker": "AMZN",
+      "date": "2026-11-16",
+      "action": "sell",
+      "shares": 981,
+      "price": 259.62,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1936006/000193600626000030/0001936006-26-000030-index.htm"
+    },
+    {
+      "filer": "LEVINSON ARTHUR D",
+      "ticker": "AAPL",
+      "date": "2026-11-16",
+      "action": "sell",
+      "shares": 53208,
+      "price": 353.43,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1214128/000114036126044773/0001140361-26-044773-index.htm"
+    },
+    {
+      "filer": "Norrod Forrest Eugene",
+      "ticker": "AMD",
+      "date": "2026-11-16",
+      "action": "sell",
+      "shares": 80,
+      "price": 508.2,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1622864/000000248826000211/0000002488-26-000211-index.htm"
+    },
+    {
+      "filer": "Olivan Javier",
+      "ticker": "META",
+      "date": "2026-11-16",
+      "action": "sell",
+      "shares": 57,
+      "price": 640.39,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1564475/000095010326017696/0000950103-26-017696-index.htm"
+    },
+    {
       "filer": "Norrod Forrest Eugene",
       "ticker": "AMD",
       "date": "2026-11-16",
@@ -1119,13 +1209,13 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1622864/000000248826000211/0000002488-26-000211-index.htm"
     },
     {
-      "filer": "Patel Jeetendra I",
-      "ticker": "CSCO",
+      "filer": "Norrod Forrest Eugene",
+      "ticker": "AMD",
       "date": "2026-11-16",
       "action": "sell",
-      "shares": 55168,
-      "price": 94.5,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1779016/000085887726000192/0000858877-26-000192-index.htm"
+      "shares": 5974,
+      "price": 507.0,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1622864/000000248826000211/0000002488-26-000211-index.htm"
     },
     {
       "filer": "Norrod Forrest Eugene",
@@ -1144,60 +1234,6 @@
       "shares": 239,
       "price": 504.41,
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1622864/000000248826000211/0000002488-26-000211-index.htm"
-    },
-    {
-      "filer": "Patel Jeetendra I",
-      "ticker": "CSCO",
-      "date": "2026-11-16",
-      "action": "sell",
-      "shares": 400,
-      "price": 96.08,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1779016/000085887726000192/0000858877-26-000192-index.htm"
-    },
-    {
-      "filer": "Patterson Mark",
-      "ticker": "CSCO",
-      "date": "2026-11-16",
-      "action": "sell",
-      "shares": 26062,
-      "price": 94.49,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2080779/000085887726000193/0000858877-26-000193-index.htm"
-    },
-    {
-      "filer": "Patterson Mark",
-      "ticker": "CSCO",
-      "date": "2026-11-16",
-      "action": "sell",
-      "shares": 4400,
-      "price": 95.44,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2080779/000085887726000193/0000858877-26-000193-index.htm"
-    },
-    {
-      "filer": "Patterson Mark",
-      "ticker": "CSCO",
-      "date": "2026-11-16",
-      "action": "sell",
-      "shares": 300,
-      "price": 96.1,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2080779/000085887726000193/0000858877-26-000193-index.htm"
-    },
-    {
-      "filer": "Stahlkopf Deborah L",
-      "ticker": "CSCO",
-      "date": "2026-11-16",
-      "action": "sell",
-      "shares": 70745,
-      "price": 94.49,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1873299/000085887726000194/0000858877-26-000194-index.htm"
-    },
-    {
-      "filer": "Stahlkopf Deborah L",
-      "ticker": "CSCO",
-      "date": "2026-11-16",
-      "action": "sell",
-      "shares": 12000,
-      "price": 95.43,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1873299/000085887726000194/0000858877-26-000194-index.htm"
     },
     {
       "filer": "Stahlkopf Deborah L",
@@ -1227,6 +1263,15 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1595737/000085887726000191/0000858877-26-000191-index.htm"
     },
     {
+      "filer": "Patel Jeetendra I",
+      "ticker": "CSCO",
+      "date": "2026-11-16",
+      "action": "sell",
+      "shares": 8900,
+      "price": 95.45,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1779016/000085887726000192/0000858877-26-000192-index.htm"
+    },
+    {
       "filer": "Tuszik Oliver",
       "ticker": "CSCO",
       "date": "2026-11-16",
@@ -1245,24 +1290,6 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/2066411/000085887726000195/0000858877-26-000195-index.htm"
     },
     {
-      "filer": "Olivan Javier",
-      "ticker": "META",
-      "date": "2026-11-16",
-      "action": "sell",
-      "shares": 939,
-      "price": 640.39,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1564475/000095010326017696/0000950103-26-017696-index.htm"
-    },
-    {
-      "filer": "Olivan Javier",
-      "ticker": "META",
-      "date": "2026-11-16",
-      "action": "sell",
-      "shares": 57,
-      "price": 640.39,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1564475/000095010326017696/0000950103-26-017696-index.htm"
-    },
-    {
       "filer": "Herrington Douglas J",
       "ticker": "AMZN",
       "date": "2026-11-16",
@@ -1270,15 +1297,6 @@
       "shares": 360,
       "price": 262.51,
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1936006/000193600626000030/0001936006-26-000030-index.htm"
-    },
-    {
-      "filer": "Olivan Javier",
-      "ticker": "META",
-      "date": "2026-11-16",
-      "action": "sell",
-      "shares": 408,
-      "price": 640.39,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1564475/000095010326017696/0000950103-26-017696-index.htm"
     },
     {
       "filer": "Norrod Forrest Eugene",
@@ -1290,13 +1308,13 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1622864/000000248826000211/0000002488-26-000211-index.htm"
     },
     {
-      "filer": "Patel Jeetendra I",
-      "ticker": "CSCO",
+      "filer": "Olivan Javier",
+      "ticker": "META",
       "date": "2026-11-16",
       "action": "sell",
-      "shares": 8900,
-      "price": 95.45,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1779016/000085887726000192/0000858877-26-000192-index.htm"
+      "shares": 408,
+      "price": 640.39,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1564475/000095010326017696/0000950103-26-017696-index.htm"
     },
     {
       "filer": "Olivan Javier",
@@ -1308,12 +1326,21 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1564475/000095010326017696/0000950103-26-017696-index.htm"
     },
     {
+      "filer": "Patel Jeetendra I",
+      "ticker": "CSCO",
+      "date": "2026-11-16",
+      "action": "sell",
+      "shares": 55168,
+      "price": 94.5,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1779016/000085887726000192/0000858877-26-000192-index.htm"
+    },
+    {
       "filer": "Su Lisa T",
       "ticker": "AMD",
       "date": "2026-11-16",
       "action": "sell",
-      "shares": 4216,
-      "price": 509.28,
+      "shares": 3749,
+      "price": 505.21,
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1405109/000000248826000213/0000002488-26-000213-index.htm"
     },
     {
@@ -1330,26 +1357,8 @@
       "ticker": "AMD",
       "date": "2026-11-16",
       "action": "sell",
-      "shares": 240,
-      "price": 516.14,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1405109/000000248826000213/0000002488-26-000213-index.htm"
-    },
-    {
-      "filer": "Su Lisa T",
-      "ticker": "AMD",
-      "date": "2026-11-16",
-      "action": "sell",
       "shares": 31761,
       "price": 503.41,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1405109/000000248826000213/0000002488-26-000213-index.htm"
-    },
-    {
-      "filer": "Su Lisa T",
-      "ticker": "AMD",
-      "date": "2026-11-16",
-      "action": "sell",
-      "shares": 80,
-      "price": 525.94,
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1405109/000000248826000213/0000002488-26-000213-index.htm"
     },
     {
@@ -1429,6 +1438,15 @@
       "ticker": "AMD",
       "date": "2026-11-16",
       "action": "sell",
+      "shares": 240,
+      "price": 516.14,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1405109/000000248826000213/0000002488-26-000213-index.htm"
+    },
+    {
+      "filer": "Su Lisa T",
+      "ticker": "AMD",
+      "date": "2026-11-16",
+      "action": "sell",
       "shares": 642,
       "price": 514.2,
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1405109/000000248826000213/0000002488-26-000213-index.htm"
@@ -1474,6 +1492,15 @@
       "ticker": "AMD",
       "date": "2026-11-16",
       "action": "sell",
+      "shares": 4216,
+      "price": 509.28,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1405109/000000248826000213/0000002488-26-000213-index.htm"
+    },
+    {
+      "filer": "Su Lisa T",
+      "ticker": "AMD",
+      "date": "2026-11-16",
+      "action": "sell",
       "shares": 4902,
       "price": 508.29,
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1405109/000000248826000213/0000002488-26-000213-index.htm"
@@ -1501,8 +1528,8 @@
       "ticker": "AMD",
       "date": "2026-11-16",
       "action": "sell",
-      "shares": 3749,
-      "price": 505.21,
+      "shares": 3201,
+      "price": 504.28,
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1405109/000000248826000213/0000002488-26-000213-index.htm"
     },
     {
@@ -1510,8 +1537,8 @@
       "ticker": "AMD",
       "date": "2026-11-16",
       "action": "sell",
-      "shares": 3201,
-      "price": 504.28,
+      "shares": 80,
+      "price": 525.94,
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1405109/000000248826000213/0000002488-26-000213-index.htm"
     },
     {
@@ -1542,24 +1569,6 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/2134647/000008042426000275/0000080424-26-000275-index.htm"
     },
     {
-      "filer": "O'Sullivan Michael J.",
-      "ticker": "BRK-B",
-      "date": "2026-11-12",
-      "action": "buy",
-      "shares": 54,
-      "price": 593.75,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1713777/000119312526463989/0001193125-26-463989-index.htm"
-    },
-    {
-      "filer": "O'Sullivan Michael J.",
-      "ticker": "BRK-B",
-      "date": "2026-11-12",
-      "action": "buy",
-      "shares": 367,
-      "price": 594.4,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1713777/000119312526463989/0001193125-26-463989-index.htm"
-    },
-    {
       "filer": "Forminard Elizabeth",
       "ticker": "JNJ",
       "date": "2026-11-12",
@@ -1587,6 +1596,24 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1198046/000119312526463983/0001193125-26-463983-index.htm"
     },
     {
+      "filer": "O'Sullivan Michael J.",
+      "ticker": "BRK-B",
+      "date": "2026-11-12",
+      "action": "buy",
+      "shares": 54,
+      "price": 593.75,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1713777/000119312526463989/0001193125-26-463989-index.htm"
+    },
+    {
+      "filer": "O'Sullivan Michael J.",
+      "ticker": "BRK-B",
+      "date": "2026-11-12",
+      "action": "buy",
+      "shares": 367,
+      "price": 594.4,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1713777/000119312526463989/0001193125-26-463989-index.htm"
+    },
+    {
       "filer": "Booth Thomas Ryder",
       "ticker": "CVX",
       "date": "2026-11-11",
@@ -1603,24 +1630,6 @@
       "shares": 9000,
       "price": 564.88,
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1418351/000000248826000193/0000002488-26-000193-index.htm"
-    },
-    {
-      "filer": "Newstead Jennifer",
-      "ticker": "AAPL",
-      "date": "2026-11-10",
-      "action": "sell",
-      "shares": 2399,
-      "price": 351.36,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1780525/000114036126043484/0001140361-26-043484-index.htm"
-    },
-    {
-      "filer": "Fabara Paul D",
-      "ticker": "V",
-      "date": "2026-11-10",
-      "action": "sell",
-      "shares": 3401,
-      "price": 423.09,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1646987/000140316126000140/0001403161-26-000140-index.htm"
     },
     {
       "filer": "NELSON MARK A",
@@ -1641,6 +1650,15 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1729591/000009341026000202/0000093410-26-000202-index.htm"
     },
     {
+      "filer": "Fabara Paul D",
+      "ticker": "V",
+      "date": "2026-11-10",
+      "action": "sell",
+      "shares": 3401,
+      "price": 423.09,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1646987/000140316126000140/0001403161-26-000140-index.htm"
+    },
+    {
       "filer": "Numoto Takeshi",
       "ticker": "MSFT",
       "date": "2026-11-10",
@@ -1650,13 +1668,22 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1899931/000078901926000234/0000789019-26-000234-index.htm"
     },
     {
-      "filer": "Hood Amy",
-      "ticker": "MSFT",
+      "filer": "Newstead Jennifer",
+      "ticker": "AAPL",
+      "date": "2026-11-10",
+      "action": "sell",
+      "shares": 2399,
+      "price": 351.36,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1780525/000114036126043484/0001140361-26-043484-index.htm"
+    },
+    {
+      "filer": "Raymond David Christopher",
+      "ticker": "BA",
       "date": "2026-11-09",
       "action": "sell",
-      "shares": 1393,
-      "price": 544.95,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1576843/000078901926000232/0000789019-26-000232-index.htm"
+      "shares": 2994,
+      "price": 174.91,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2005679/000122520826008886/0001225208-26-008886-index.htm"
     },
     {
       "filer": "ROTTENBERG JULIE B",
@@ -1668,6 +1695,15 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1887192/000140316126000138/0001403161-26-000138-index.htm"
     },
     {
+      "filer": "Olivan Javier",
+      "ticker": "META",
+      "date": "2026-11-09",
+      "action": "sell",
+      "shares": 408,
+      "price": 631.03,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1564475/000095010326017398/0000950103-26-017398-index.htm"
+    },
+    {
       "filer": "Peters Gregory K",
       "ticker": "NFLX",
       "date": "2026-11-09",
@@ -1675,6 +1711,24 @@
       "shares": 27312,
       "price": 63.62,
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1583109/000158310926000006/0001583109-26-000006-index.htm"
+    },
+    {
+      "filer": "Olivan Javier",
+      "ticker": "META",
+      "date": "2026-11-09",
+      "action": "sell",
+      "shares": 82,
+      "price": 631.03,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1564475/000095010326017398/0000950103-26-017398-index.htm"
+    },
+    {
+      "filer": "Hood Amy",
+      "ticker": "MSFT",
+      "date": "2026-11-09",
+      "action": "sell",
+      "shares": 1393,
+      "price": 544.95,
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1576843/000078901926000232/0000789019-26-000232-index.htm"
     },
     {
       "filer": "Hood Amy",
@@ -1690,18 +1744,9 @@
       "ticker": "META",
       "date": "2026-11-09",
       "action": "sell",
-      "shares": 408,
+      "shares": 57,
       "price": 631.03,
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1564475/000095010326017398/0000950103-26-017398-index.htm"
-    },
-    {
-      "filer": "Raymond David Christopher",
-      "ticker": "BA",
-      "date": "2026-11-09",
-      "action": "sell",
-      "shares": 2994,
-      "price": 174.91,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2005679/000122520826008886/0001225208-26-008886-index.htm"
     },
     {
       "filer": "Olivan Javier",
@@ -1713,31 +1758,13 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1564475/000095010326017398/0000950103-26-017398-index.htm"
     },
     {
-      "filer": "Olivan Javier",
-      "ticker": "META",
-      "date": "2026-11-09",
-      "action": "sell",
-      "shares": 57,
-      "price": 631.03,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1564475/000095010326017398/0000950103-26-017398-index.htm"
-    },
-    {
-      "filer": "Olivan Javier",
-      "ticker": "META",
-      "date": "2026-11-09",
-      "action": "sell",
-      "shares": 82,
-      "price": 631.03,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1564475/000095010326017398/0000950103-26-017398-index.htm"
-    },
-    {
-      "filer": "Santos de Azevedo Juliana Monteiro",
+      "filer": "Schulten Andre",
       "ticker": "PG",
       "date": "2026-11-05",
       "action": "sell",
-      "shares": 5370,
+      "shares": 30677,
       "price": 169.0,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2132273/000008042426000272/0000080424-26-000272-index.htm"
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1844763/000008042426000273/0000080424-26-000273-index.htm"
     },
     {
       "filer": "QUAN NANCY",
@@ -1749,22 +1776,13 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1760346/000002134426000171/0000021344-26-000171-index.htm"
     },
     {
-      "filer": "Schulten Andre",
+      "filer": "Santos de Azevedo Juliana Monteiro",
       "ticker": "PG",
       "date": "2026-11-05",
       "action": "sell",
-      "shares": 30677,
+      "shares": 5370,
       "price": 169.0,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1844763/000008042426000273/0000080424-26-000273-index.htm"
-    },
-    {
-      "filer": "HYMAN DAVID A",
-      "ticker": "NFLX",
-      "date": "2026-11-04",
-      "action": "sell",
-      "shares": 5727,
-      "price": 64.55,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1507747/000106528026000312/0001065280-26-000312-index.htm"
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2132273/000008042426000272/0000080424-26-000272-index.htm"
     },
     {
       "filer": "Neumann Spencer Adam",
@@ -1783,29 +1801,11 @@
       "shares": 27312,
       "price": 66.2,
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1393838/000106528026000322/0001065280-26-000322-index.htm"
-    },
-    {
-      "filer": "Schulten Andre",
-      "ticker": "PG",
-      "date": "2026-11-04",
-      "action": "sell",
-      "shares": 33624,
-      "price": 165.0,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1844763/000008042426000271/0000080424-26-000271-index.htm"
-    },
-    {
-      "filer": "Taneja Rajat",
-      "ticker": "V",
-      "date": "2026-11-04",
-      "action": "sell",
-      "shares": 19783,
-      "price": 427.36,
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1532601/000140316126000136/0001403161-26-000136-index.htm"
     }
   ],
   "buys": 85,
-  "sells": 2403,
-  "n_filers": 223,
+  "sells": 2406,
+  "n_filers": 224,
   "top_insiders": [
     {
       "filer": "Olivan Javier",
@@ -1848,7 +1848,7 @@
       "count": 50
     }
   ],
-  "window": "2013-03..2026-11 (2488 txns; 30 issuers current)",
+  "window": "2013-03..2026-11 (2491 txns; 30 issuers current)",
   "n_issuers": 30,
   "yearly": [
     {
@@ -1919,8 +1919,8 @@
     {
       "year": 2026,
       "buys": 73,
-      "sells": 1985
+      "sells": 1988
     }
   ],
-  "snapshot_ts": "2026-12-01T11:13:28.629658+00:00"
+  "snapshot_ts": "2026-12-02T11:17:29.715530+00:00"
 }

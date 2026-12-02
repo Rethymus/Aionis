@@ -1,14 +1,14 @@
 {
  "status": "ok",
- "as_of": "2026-11-30",
+ "as_of": "2026-12-01",
  "source_panels": [
   "form13f",
   "def14a_persons",
   "stakes_13g",
   "smart_money"
  ],
- "n_nodes": 143,
- "n_edges": 820,
+ "n_nodes": 145,
+ "n_edges": 832,
  "nodes": [
   {
    "id": "i:0000807249",
@@ -795,22 +795,6 @@
    }
   },
   {
-   "id": "p:ALFREDO LUCHINI",
-   "type": "person",
-   "label": "Alfredo Luchini",
-   "zh_label": null,
-   "lanes": [
-    "def14a"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 1,
-    "co_target": 0
-   }
-  },
-  {
    "id": "p:ALICIA K. HARRISON",
    "type": "person",
    "label": "Alicia K. Harrison",
@@ -846,22 +830,6 @@
    "id": "p:ALLISON SURETTE",
    "type": "person",
    "label": "Allison Surette",
-   "zh_label": null,
-   "lanes": [
-    "def14a"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 1,
-    "co_target": 0
-   }
-  },
-  {
-   "id": "p:ALYKHAN MADHAVJI",
-   "type": "person",
-   "label": "Alykhan Madhavji",
    "zh_label": null,
    "lanes": [
     "def14a"
@@ -1003,6 +971,22 @@
    }
   },
   {
+   "id": "p:BARRY D. PRESSMAN",
+   "type": "person",
+   "label": "Barry D. Pressman",
+   "zh_label": null,
+   "lanes": [
+    "def14a"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 1,
+    "co_target": 0
+   }
+  },
+  {
    "id": "p:BENNETT WEINTRAUB",
    "type": "person",
    "label": "Bennett Weintraub",
@@ -1019,9 +1003,41 @@
    }
   },
   {
-   "id": "p:BILL SORNSIN",
+   "id": "p:BINYOMIN POSEN",
    "type": "person",
-   "label": "Bill Sornsin",
+   "label": "Binyomin Posen",
+   "zh_label": null,
+   "lanes": [
+    "def14a"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 1,
+    "co_target": 0
+   }
+  },
+  {
+   "id": "p:BORIS EPSHTEYN",
+   "type": "person",
+   "label": "Boris Epshteyn",
+   "zh_label": null,
+   "lanes": [
+    "def14a"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 1,
+    "co_target": 0
+   }
+  },
+  {
+   "id": "p:BRAD ALLAN WEEKS",
+   "type": "person",
+   "label": "Brad Allan Weeks",
    "zh_label": null,
    "lanes": [
     "def14a"
@@ -1046,7 +1062,7 @@
    "manager_routable": false,
    "degree": {
     "co_hold": 0,
-    "co_board": 2,
+    "co_board": 3,
     "co_target": 0
    }
   },
@@ -1062,7 +1078,7 @@
    "manager_routable": false,
    "degree": {
     "co_hold": 0,
-    "co_board": 5,
+    "co_board": 6,
     "co_target": 0
    }
   },
@@ -1070,22 +1086,6 @@
    "id": "p:EXECUTIVE OFFICER",
    "type": "person",
    "label": "Executive Officer",
-   "zh_label": null,
-   "lanes": [
-    "def14a"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 1,
-    "co_target": 0
-   }
-  },
-  {
-   "id": "p:FREDERIC W. COOK",
-   "type": "person",
-   "label": "Frederic W. Cook",
    "zh_label": null,
    "lanes": [
     "def14a"
@@ -1163,38 +1163,6 @@
    }
   },
   {
-   "id": "p:PAY RATIO",
-   "type": "person",
-   "label": "Pay Ratio",
-   "zh_label": null,
-   "lanes": [
-    "def14a"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 1,
-    "co_target": 0
-   }
-  },
-  {
-   "id": "p:PAY VERSUS PERFORMANCE",
-   "type": "person",
-   "label": "Pay Versus Performance",
-   "zh_label": null,
-   "lanes": [
-    "def14a"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 1,
-    "co_target": 0
-   }
-  },
-  {
    "id": "p:TIM S. LEDWICK",
    "type": "person",
    "label": "Tim S. Ledwick",
@@ -1239,7 +1207,7 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 7
+    "co_target": 6
    }
   },
   {
@@ -1435,6 +1403,22 @@
    }
   },
   {
+   "id": "s:BLACK HAWK MANAGEMENT LLC",
+   "type": "staker",
+   "label": "Black Hawk Management LLC",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 3
+   }
+  },
+  {
    "id": "s:BLACKBARN CAPITAL PARTNERS LP",
    "type": "staker",
    "label": "BlackBarn Capital Partners LP",
@@ -1454,22 +1438,6 @@
    "id": "s:BONITA BIOTECH (HK) LTD",
    "type": "staker",
    "label": "Bonita Biotech (HK) Ltd",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 1
-   }
-  },
-  {
-   "id": "s:BROOKFIELD INFRASTRUCTURE PARTNERS INC.",
-   "type": "staker",
-   "label": "Brookfield Infrastructure Partners Inc.",
    "zh_label": null,
    "lanes": [
     "13dg"
@@ -1531,6 +1499,22 @@
    }
   },
   {
+   "id": "s:CHIAM BRYNNER ZET HAN",
+   "type": "staker",
+   "label": "Chiam Brynner Zet Han",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 2
+   }
+  },
+  {
    "id": "s:CITADEL SECURITIES GP LLC",
    "type": "staker",
    "label": "Citadel Securities GP LLC",
@@ -1559,29 +1543,13 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 6
+    "co_target": 7
    }
   },
   {
    "id": "s:D. E. SHAW & CO, L.P.",
    "type": "staker",
    "label": "D. E. SHAW & CO, L.P.",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 1
-   }
-  },
-  {
-   "id": "s:DAVIDSON KEMPNER CAPITAL MANAGEMENT LP",
-   "type": "staker",
-   "label": "DAVIDSON KEMPNER CAPITAL MANAGEMENT LP",
    "zh_label": null,
    "lanes": [
     "13dg"
@@ -1607,7 +1575,23 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 6
+    "co_target": 7
+   }
+  },
+  {
+   "id": "s:FDB I",
+   "type": "staker",
+   "label": "FDB I",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 2
    }
   },
   {
@@ -1623,7 +1607,7 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 2
+    "co_target": 3
    }
   },
   {
@@ -1639,7 +1623,7 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 6
+    "co_target": 7
    }
   },
   {
@@ -1655,7 +1639,23 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 6
+    "co_target": 7
+   }
+  },
+  {
+   "id": "s:GLAZER CAPITAL, LLC",
+   "type": "staker",
+   "label": "GLAZER CAPITAL, LLC",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 2
    }
   },
   {
@@ -1691,6 +1691,22 @@
    }
   },
   {
+   "id": "s:HEINRICH MICHAEL",
+   "type": "staker",
+   "label": "Heinrich Michael",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 1
+   }
+  },
+  {
    "id": "s:HOSSEINION WARREN",
    "type": "staker",
    "label": "Hosseinion Warren",
@@ -1703,13 +1719,29 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 2
+    "co_target": 3
    }
   },
   {
    "id": "s:HRT FINANCIAL LP",
    "type": "staker",
    "label": "HRT FINANCIAL LP",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 1
+   }
+  },
+  {
+   "id": "s:JACOBSE JUSTIN",
+   "type": "staker",
+   "label": "Jacobse Justin",
    "zh_label": null,
    "lanes": [
     "13dg"
@@ -1771,6 +1803,22 @@
    }
   },
   {
+   "id": "s:LEAGUE JINN SARL",
+   "type": "staker",
+   "label": "League Jinn Sarl",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 1
+   }
+  },
+  {
    "id": "s:LEWIS MICHAEL V",
    "type": "staker",
    "label": "Lewis Michael V",
@@ -1815,7 +1863,7 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 2
+    "co_target": 3
    }
   },
   {
@@ -1838,38 +1886,6 @@
    "id": "s:LYTTON LAURENCE W",
    "type": "staker",
    "label": "LYTTON LAURENCE W",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 1
-   }
-  },
-  {
-   "id": "s:MAGNOLIA CAPITAL FUND, LP",
-   "type": "staker",
-   "label": "MAGNOLIA CAPITAL FUND, LP",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 1
-   }
-  },
-  {
-   "id": "s:MASSACHUSETTS INSTITUTE OF TECHNOLOGY",
-   "type": "staker",
-   "label": "MASSACHUSETTS INSTITUTE OF TECHNOLOGY",
    "zh_label": null,
    "lanes": [
     "13dg"
@@ -1943,29 +1959,13 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 6
+    "co_target": 7
    }
   },
   {
    "id": "s:NOVO HOLDINGS A/S",
    "type": "staker",
    "label": "Novo Holdings A/S",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 1
-   }
-  },
-  {
-   "id": "s:OA3, LLC",
-   "type": "staker",
-   "label": "OA3, LLC",
    "zh_label": null,
    "lanes": [
     "13dg"
@@ -1991,7 +1991,7 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 7
+    "co_target": 8
    }
   },
   {
@@ -2027,9 +2027,25 @@
    }
   },
   {
-   "id": "s:PT DANANTARA ENERGY INTERNATIONAL",
+   "id": "s:PIVOTAL BIOVENTURE PARTNERS FUND I, L.P.",
    "type": "staker",
-   "label": "PT Danantara Energy International",
+   "label": "Pivotal bioVenture Partners Fund I, L.P.",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 7
+   }
+  },
+  {
+   "id": "s:PROSPERO HOLDING LTD",
+   "type": "staker",
+   "label": "Prospero Holding Ltd",
    "zh_label": null,
    "lanes": [
     "13dg"
@@ -2043,9 +2059,25 @@
    }
   },
   {
-   "id": "s:PT TUNAS HARAPAN PERKASA",
+   "id": "s:REIS-FARIA DANIEL",
    "type": "staker",
-   "label": "PT Tunas Harapan Perkasa",
+   "label": "Reis-Faria Daniel",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 1
+   }
+  },
+  {
+   "id": "s:REVEL MICHEL",
+   "type": "staker",
+   "label": "Revel Michel",
    "zh_label": null,
    "lanes": [
     "13dg"
@@ -2135,7 +2167,7 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 6
+    "co_target": 7
    }
   },
   {
@@ -2379,19 +2411,6 @@
    "truncated": false
   },
   {
-   "a": "p:ALFREDO LUCHINI",
-   "b": "p:FREDERIC W. COOK",
-   "type": "co_board",
-   "w": 1,
-   "shared": [
-    {
-     "company": "UNITED NATURAL FOODS INC",
-     "tk": "UNFI"
-    }
-   ],
-   "truncated": false
-  },
-  {
    "a": "p:ALICIA K. HARRISON",
    "b": "p:AVRAHAM SHEMESH",
    "type": "co_board",
@@ -2413,19 +2432,6 @@
     {
      "company": "DESTINATION XL GROUP, INC.",
      "tk": "DXLG"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "p:ALYKHAN MADHAVJI",
-   "b": "p:BILL SORNSIN",
-   "type": "co_board",
-   "w": 1,
-   "shared": [
-    {
-     "company": "RTB Digital, Inc.",
-     "tk": "RTB"
     }
    ],
    "truncated": false
@@ -2490,6 +2496,45 @@
    "shared": [
     {
      "company": "Sunshine Biopharma Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:BARRY D. PRESSMAN",
+   "b": "p:BRAD ALLAN WEEKS",
+   "type": "co_board",
+   "w": 1,
+   "shared": [
+    {
+     "company": "VIVOS INC",
+     "tk": "RDGL"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:BINYOMIN POSEN",
+   "b": "p:DAVID NATAN",
+   "type": "co_board",
+   "w": 1,
+   "shared": [
+    {
+     "company": "Sow Good Inc.",
+     "tk": "SOWG"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:BORIS EPSHTEYN",
+   "b": "p:DONALD J. TRUMP",
+   "type": "co_board",
+   "w": 1,
+   "shared": [
+    {
+     "company": "Trump Media & Technology Group Corp.",
      "tk": null
     }
    ],
@@ -2642,19 +2687,6 @@
     {
      "company": "New America Acquisition I Corp.",
      "tk": null
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "p:PAY RATIO",
-   "b": "p:PAY VERSUS PERFORMANCE",
-   "type": "co_board",
-   "w": 1,
-   "shared": [
-    {
-     "company": "MICRON TECHNOLOGY INC",
-     "tk": "MU"
     }
    ],
    "truncated": false
@@ -23275,20 +23307,6 @@
   },
   {
    "a": "s:(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
-   "b": "s:BROOKFIELD INFRASTRUCTURE PARTNERS INC.",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "BROOKFIELD Corp /ON/",
-     "tk": "BN",
-     "forms": "SC 13D|SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
    "b": "s:LOGOS GLOBAL MANAGEMENT LP",
    "type": "co_target",
    "w": 1,
@@ -23540,6 +23558,48 @@
    "truncated": false
   },
   {
+   "a": "s:BLACK HAWK MANAGEMENT LLC",
+   "b": "s:FENG LUO",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "Vesicor Therapeutics Holdings, Inc.",
+     "tk": "BKHA",
+     "forms": "SC 13D|SC 13D/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:BLACK HAWK MANAGEMENT LLC",
+   "b": "s:HOSSEINION WARREN",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "Vesicor Therapeutics Holdings, Inc.",
+     "tk": "BKHA",
+     "forms": "SC 13D|SC 13D/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:BLACK HAWK MANAGEMENT LLC",
+   "b": "s:LUQMAN ELISA V",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "Vesicor Therapeutics Holdings, Inc.",
+     "tk": "BKHA",
+     "forms": "SC 13D|SC 13D/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
    "a": "s:BLACKBARN CAPITAL PARTNERS LP",
    "b": "s:WAGNER THOMAS",
    "type": "co_target",
@@ -23563,6 +23623,34 @@
      "target": "Aclaris Therapeutics, Inc.",
      "tk": "ACRS",
      "forms": "SC 13G"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:CHIAM BRYNNER ZET HAN",
+   "b": "s:FDB I",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "ARC Group Securities Acquisition I",
+     "tk": "FJDI",
+     "forms": "SC 13D"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:CHIAM BRYNNER ZET HAN",
+   "b": "s:GLAZER CAPITAL, LLC",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "ARC Group Securities Acquisition I",
+     "tk": "FJDI",
+     "forms": "SC 13D|SC 13G/A"
     }
    ],
    "truncated": false
@@ -23653,6 +23741,20 @@
   },
   {
    "a": "s:COUNTOURIOTIS ATHENA",
+   "b": "s:PIVOTAL BIOVENTURE PARTNERS FUND I, L.P.",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "Avenzo Therapeutics, Inc.",
+     "tk": "RLYB",
+     "forms": "SC 13D|SC 13D/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:COUNTOURIOTIS ATHENA",
    "b": "s:SR ONE CAPITAL MANAGEMENT, LLC",
    "type": "co_target",
    "w": 1,
@@ -23675,20 +23777,6 @@
      "target": "AGIOS PHARMACEUTICALS, INC.",
      "tk": "AGIO",
      "forms": "SC 13G/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:DAVIDSON KEMPNER CAPITAL MANAGEMENT LP",
-   "b": "s:OA3, LLC",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Momentus Inc.",
-     "tk": "MNTS",
-     "forms": "SC 13D|SC 13G"
     }
    ],
    "truncated": false
@@ -23751,6 +23839,20 @@
   },
   {
    "a": "s:DEEP TRACK CAPITAL, LP",
+   "b": "s:PIVOTAL BIOVENTURE PARTNERS FUND I, L.P.",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "Avenzo Therapeutics, Inc.",
+     "tk": "RLYB",
+     "forms": "SC 13D/A|SC 13G"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:DEEP TRACK CAPITAL, LP",
    "b": "s:SR ONE CAPITAL MANAGEMENT, LLC",
    "type": "co_target",
    "w": 1,
@@ -23759,6 +23861,20 @@
      "target": "Avenzo Therapeutics, Inc.",
      "tk": "RLYB",
      "forms": "SC 13D|SC 13G"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:FDB I",
+   "b": "s:GLAZER CAPITAL, LLC",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "ARC Group Securities Acquisition I",
+     "tk": "FJDI",
+     "forms": "SC 13D|SC 13G/A"
     }
    ],
    "truncated": false
@@ -23835,6 +23951,20 @@
   },
   {
    "a": "s:FMR LLC",
+   "b": "s:PIVOTAL BIOVENTURE PARTNERS FUND I, L.P.",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "Avenzo Therapeutics, Inc.",
+     "tk": "RLYB",
+     "forms": "SC 13D/A|SC 13G/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:FMR LLC",
    "b": "s:SR ONE CAPITAL MANAGEMENT, LLC",
    "type": "co_target",
    "w": 1,
@@ -23877,6 +24007,20 @@
   },
   {
    "a": "s:FORESITE CAPITAL FUND V, L.P.",
+   "b": "s:PIVOTAL BIOVENTURE PARTNERS FUND I, L.P.",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "Avenzo Therapeutics, Inc.",
+     "tk": "RLYB",
+     "forms": "SC 13D/A|SC 13G"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:FORESITE CAPITAL FUND V, L.P.",
    "b": "s:SR ONE CAPITAL MANAGEMENT, LLC",
    "type": "co_target",
    "w": 1,
@@ -23904,6 +24048,20 @@
    "truncated": false
   },
   {
+   "a": "s:HEINRICH MICHAEL",
+   "b": "s:REIS-FARIA DANIEL",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "ZeroStack Corp.",
+     "tk": "ZSTK",
+     "forms": "SC 13D/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
    "a": "s:HOSSEINION WARREN",
    "b": "s:LUQMAN ELISA V",
    "type": "co_target",
@@ -23913,6 +24071,20 @@
      "target": "Vesicor Therapeutics Holdings, Inc.",
      "tk": "BKHA",
      "forms": "SC 13D"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:JACOBSE JUSTIN",
+   "b": "s:PROSPERO HOLDING LTD",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "Lion Group Holding Ltd",
+     "tk": "LGHL",
+     "forms": "SC 13D|SC 13G"
     }
    ],
    "truncated": false
@@ -23941,6 +24113,20 @@
      "target": "1RT Acquisition Corp.",
      "tk": "ONCH",
      "forms": "SC 13G|SC 13G/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:LEAGUE JINN SARL",
+   "b": "s:REVEL MICHEL",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "NewcelX Ltd.",
+     "tk": "NCEL",
+     "forms": "SC 13D/A"
     }
    ],
    "truncated": false
@@ -23983,20 +24169,6 @@
      "target": "Insight Molecular Diagnostics Inc.",
      "tk": "IMDX",
      "forms": "SC 13G|SC 13G/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:MAGNOLIA CAPITAL FUND, LP",
-   "b": "s:MASSACHUSETTS INSTITUTE OF TECHNOLOGY",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "BOSTON OMAHA Corp",
-     "tk": "BOC",
-     "forms": "SC 13D/A|SC 13G/A"
     }
    ],
    "truncated": false
@@ -24045,6 +24217,20 @@
   },
   {
    "a": "s:NEA 18 VENTURE GROWTH EQUITY, L.P.",
+   "b": "s:PIVOTAL BIOVENTURE PARTNERS FUND I, L.P.",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "Avenzo Therapeutics, Inc.",
+     "tk": "RLYB",
+     "forms": "SC 13D/A|SC 13G"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:NEA 18 VENTURE GROWTH EQUITY, L.P.",
    "b": "s:SR ONE CAPITAL MANAGEMENT, LLC",
    "type": "co_target",
    "w": 1,
@@ -24053,6 +24239,20 @@
      "target": "Avenzo Therapeutics, Inc.",
      "tk": "RLYB",
      "forms": "SC 13D|SC 13G"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:ORBIMED ADVISORS LLC",
+   "b": "s:PIVOTAL BIOVENTURE PARTNERS FUND I, L.P.",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "Avenzo Therapeutics, Inc.",
+     "tk": "RLYB",
+     "forms": "SC 13D|SC 13D/A"
     }
    ],
    "truncated": false
@@ -24100,15 +24300,15 @@
    "truncated": false
   },
   {
-   "a": "s:PT DANANTARA ENERGY INTERNATIONAL",
-   "b": "s:PT TUNAS HARAPAN PERKASA",
+   "a": "s:PIVOTAL BIOVENTURE PARTNERS FUND I, L.P.",
+   "b": "s:SR ONE CAPITAL MANAGEMENT, LLC",
    "type": "co_target",
    "w": 1,
    "shared": [
     {
-     "target": "HighPeak Energy, Inc.",
-     "tk": "HPK",
-     "forms": "SC 13D"
+     "target": "Avenzo Therapeutics, Inc.",
+     "tk": "RLYB",
+     "forms": "SC 13D|SC 13D/A"
     }
    ],
    "truncated": false
@@ -24242,20 +24442,6 @@
    "stock_routable": false
   },
   {
-   "tk": "BN",
-   "name": "BROOKFIELD Corp /ON/",
-   "in": [
-    "13f",
-    "13dg"
-   ],
-   "counts": {
-    "managers": 2,
-    "persons": 0,
-    "stakers": 2
-   },
-   "stock_routable": false
-  },
-  {
    "tk": "BTDR",
    "name": "Bitdeer Technologies Group",
    "in": [
@@ -24368,6 +24554,20 @@
    "stock_routable": true
   },
   {
+   "tk": "KNTK",
+   "name": "Kinetik Holdings Inc.",
+   "in": [
+    "13f",
+    "13dg"
+   ],
+   "counts": {
+    "managers": 1,
+    "persons": 0,
+    "stakers": 1
+   },
+   "stock_routable": false
+  },
+  {
    "tk": "LQDA",
    "name": "Liquidia Corp",
    "in": [
@@ -24390,7 +24590,7 @@
    ],
    "counts": {
     "managers": 13,
-    "persons": 2,
+    "persons": 1,
     "stakers": 0
    },
    "stock_routable": true
@@ -24419,6 +24619,20 @@
    "counts": {
     "managers": 1,
     "persons": 0,
+    "stakers": 1
+   },
+   "stock_routable": false
+  },
+  {
+   "tk": "RCMT",
+   "name": "RCM TECHNOLOGIES, INC.",
+   "in": [
+    "def14a",
+    "13dg"
+   ],
+   "counts": {
+    "managers": 0,
+    "persons": 1,
     "stakers": 1
    },
    "stock_routable": false
@@ -24466,34 +24680,6 @@
    "stock_routable": false
   },
   {
-   "tk": "TRMB",
-   "name": "TRIMBLE INC.",
-   "in": [
-    "13f",
-    "13dg"
-   ],
-   "counts": {
-    "managers": 1,
-    "persons": 0,
-    "stakers": 1
-   },
-   "stock_routable": true
-  },
-  {
-   "tk": "TRON",
-   "name": "Tron Inc.",
-   "in": [
-    "def14a",
-    "13dg"
-   ],
-   "counts": {
-    "managers": 0,
-    "persons": 1,
-    "stakers": 1
-   },
-   "stock_routable": false
-  },
-  {
    "tk": "TXG",
    "name": "10x Genomics, Inc.",
    "in": [
@@ -24503,20 +24689,6 @@
    "counts": {
     "managers": 1,
     "persons": 0,
-    "stakers": 1
-   },
-   "stock_routable": false
-  },
-  {
-   "tk": "UNFI",
-   "name": "UNITED NATURAL FOODS INC",
-   "in": [
-    "def14a",
-    "13dg"
-   ],
-   "counts": {
-    "managers": 0,
-    "persons": 2,
     "stakers": 1
    },
    "stock_routable": false
@@ -24621,18 +24793,18 @@
   }
  ],
  "components": {
-  "n": 37,
+  "n": 36,
   "largest": 43
  },
  "windows": {
   "form13f_quarter": "2026-06-30",
   "stakes_visible_dates": {
    "start": "2026-11-16",
-   "end": "2026-11-30"
+   "end": "2026-12-01"
   },
   "smart_money_visible_dates": {
    "start": "2026-11-23",
-   "end": "2026-11-30"
+   "end": "2026-12-01"
   }
  },
  "coverage": {
@@ -24642,7 +24814,7 @@
    "isolated_managers": 0
   },
   "def14a": {
-   "basis": "top_persons export: 50 most-seated of 579 upstream persons; 106/150 filings with persons (70.7%)",
+   "basis": "top_persons export: 50 most-seated of 523 upstream persons; 101/150 filings with persons (67.3%)",
    "same_name_merges_possible": true
   },
   "13dg": {
@@ -24651,5 +24823,5 @@
   }
  },
  "methodology": "Force-camp relationship graph DERIVED at export time from four COMMITTED panels (form13f x def14a_persons x stakes_13g union smart_money) \u2014 zero new fetches, display-only. Edges are pairwise projections over as-filed disclosure facts: co_hold = two curated managers' VISIBLE BOOKS (latest quarter, up to 50 positions each; the full books are larger) share a position key (ticker, else CUSIP); co_board = two proxy-statement top persons seat the same company (exact company-name match resolves the ticker); co_target = two different filers INDEPENDENTLY SEPARATELY FILED stakes converging on the same target issuer within the visible SC 13D/13G windows. Identity rule: a window filer merges into an institution node ONLY when its trimmed-uppercase name equals a curated manager's name exactly \u2014 no fuzzy matching, no name list. The three overlaps are factual coincidences of separate filings: joint filings stay verbatim (members NOT DECOMPOSED), no COORDINATION is implied and no consortium claim is made. Weights are integer counts of shared items (lists capped at 8, truncated flag set beyond). Coverage is bounded by construction \u2014 see the coverage.basis strings (visible books, a 50-person proxy export over the newest filings, latest filing windows only). A restatement of public SEC EDGAR disclosures only: NO PRICES, NO RETURNS, no performance claims; never part of any OOS pipeline.",
- "snapshot_ts": "2026-12-01T11:14:05.548106+00:00"
+ "snapshot_ts": "2026-12-02T11:18:06.479338+00:00"
 }

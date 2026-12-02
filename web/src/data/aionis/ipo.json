@@ -1,20 +1,20 @@
 {
   "status": "ok",
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "window": {
     "start": "2026-04-27",
-    "end": "2026-11-30"
+    "end": "2026-12-01"
   },
-  "issuers": 696,
-  "total": 1648,
+  "issuers": 697,
+  "total": 1654,
   "by_status": {
-    "filed": 1354,
+    "filed": 1360,
     "priced": 294
   },
   "by_form": {
     "424B4": 294,
-    "S-1": 575,
-    "S-1/A": 779
+    "S-1": 577,
+    "S-1/A": 783
   },
   "offer_price_parsed": 65,
   "offer_price_meta": {
@@ -34,11 +34,65 @@
       "task_budget": 170,
       "cumulative_walk": 305,
       "walk_cap": 156,
-      "last_walk": 2
+      "last_walk": 0
     },
     "target_as_of": "2026-11-30"
   },
   "filings": [
+    {
+      "company": "Aimei Health Technology II Co., Ltd.",
+      "ticker": "AHJK",
+      "filed_date": "2026-12-01",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2045931/000192998026000613/0001929980-26-000613-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Our Bond, Inc.",
+      "ticker": "OBAI",
+      "filed_date": "2026-12-01",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1756064/000149315226054864/0001493152-26-054864-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "NON INVASIVE MONITORING SYSTEMS INC /FL/",
+      "ticker": "NIMU",
+      "filed_date": "2026-12-01",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/720762/000149315226054723/0001493152-26-054723-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "BIO KEY INTERNATIONAL INC",
+      "ticker": "BKYI",
+      "filed_date": "2026-12-01",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1019034/000143774926038585/0001437749-26-038585-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Guerrilla RF, Inc.",
+      "ticker": "GUER",
+      "filed_date": "2026-12-01",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1832487/000143774926038575/0001437749-26-038575-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Conexeu Sciences Inc.",
+      "ticker": "CNXU",
+      "filed_date": "2026-12-01",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2066836/000106299326006358/0001062993-26-006358-index.htm",
+      "offer_price": null
+    },
     {
       "company": "Madison Air Solutions Corp",
       "ticker": "MAIR",
@@ -10784,62 +10838,8 @@
       "status": "filed",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1713210/000149315226027669/0001493152-26-027669-index.htm",
       "offer_price": null
-    },
-    {
-      "company": "HCW Biologics Inc.",
-      "ticker": "HCWB",
-      "filed_date": "2026-06-08",
-      "form": "S-1",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1828673/000149315226027656/0001493152-26-027656-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "AParadise II Acquisition Corp.",
-      "ticker": "APBD",
-      "filed_date": "2026-06-08",
-      "form": "S-1",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2114463/000121390026066301/0001213900-26-066301-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Spring Valley Acquisition Corp. V",
-      "ticker": "",
-      "filed_date": "2026-06-08",
-      "form": "S-1",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2138170/000121390026065988/0001213900-26-065988-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Research Alliance Corp IV",
-      "ticker": "RACD",
-      "filed_date": "2026-06-08",
-      "form": "S-1",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2137777/000119312526262052/0001193125-26-262052-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Cartesian Growth Corp IV",
-      "ticker": "",
-      "filed_date": "2026-06-08",
-      "form": "S-1",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2126043/000118518526002415/0001185185-26-002415-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "First Carolina Financial Services, Inc.",
-      "ticker": "FCBM",
-      "filed_date": "2026-06-08",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1531193/000114036126024359/0001140361-26-024359-index.htm",
-      "offer_price": null
     }
   ],
   "methodology": "US IPO registration/pricing stream \u2014 SEC EDGAR EFTS whole-market form-level queries (public domain, 17 U.S.C. \u00a7105), fixed ~120-day window, filed-date point-in-time, one row per accession (an S-1/A amendment is a new filing, never a silent overwrite). Status is derived from the immutable form type: S-1 / S-1/A = filed (registration statement on file); 424B4 = priced (the statutory final prospectus under Securities Act Rule 424(b)(4) is filed after pricing \u2014 its appearance marks a priced offering). Offer price is a BOUNDED second-stage extraction, not full coverage: only the newest \u226480 priced (424B4) filings are walked politely (\u22652.1 s spacing, hard request budget disclosed in offer_price_meta.requests), their EDGAR index + primary document fetched, and the cover page regex-parsed with graded confidence \u2014 EXACT (single final printed price \u2192 exported), LOW (draft/range wording near the label \u2192 value withheld, counted, never guessed) and NO-MATCH; every unparsed row stays offer_price=null with its EDGAR index link. Share count, proceeds, and expected listing date are NOT extracted at any tier. Honest scope disclosures: (2) the 424B4 form-level catch includes priced follow-on offerings by already-listed issuers (e.g. S-3 shelf takedowns), not only first-day IPOs \u2014 this panel is the registration/pricing STREAM, not a curated IPO list; (3) no company-level state machine is applied (rows are filing-level). Ticker is parsed from the EDGAR display name where present; pre-symbol S-1 filers carry none (empty, never guessed). Counts are FILING counts, not company counts. Display-only, exploratory, not a research claim; NOT part of any OOS pipeline.",
-  "snapshot_ts": "2026-12-01T11:13:29.012405+00:00"
+  "snapshot_ts": "2026-12-02T11:17:30.097489+00:00"
 }
