@@ -1,28 +1,28 @@
 {
   "status": "ok",
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "n_filings_target": 150,
   "n_filings_processed": 150,
-  "n_with_persons": 101,
-  "coverage_pct": 67.3,
-  "n_persons_distinct": 523,
+  "n_with_persons": 104,
+  "coverage_pct": 69.3,
+  "n_persons_distinct": 539,
   "by_role": {
-    "ceo": 133,
-    "cfo": 91,
+    "ceo": 139,
+    "cfo": 92,
     "coo": 35,
     "cto": 7,
-    "chairman": 129,
-    "president": 79,
+    "chairman": 133,
+    "president": 80,
     "vice_president": 63,
     "treasurer": 19,
     "secretary": 35,
-    "director": 386,
+    "director": 401,
     "officer": 100
   },
   "confidence": {
-    "section_age_rows": 83,
+    "section_age_rows": 86,
     "section_name_roles": 18,
-    "unparsed_no_persons": 49,
+    "unparsed_no_persons": 46,
     "fetch_or_doc_errors": 0
   },
   "boards": [
@@ -347,6 +347,16 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/12239/000121390026116888/ea0309773-04.htm"
     },
     {
+      "company": "MUSTANG BIO, INC.",
+      "ticker": "MBIO",
+      "issuer_cik": "1680048",
+      "n_persons": 6,
+      "n_directors": 6,
+      "n_officers": 1,
+      "filed_date": "2026-12-02",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1680048/000110465926133768/tmb-20261221xdef14a.htm"
+    },
+    {
       "company": "LightWave Acquisition Corp.",
       "ticker": "",
       "issuer_cik": "2061379",
@@ -445,6 +455,26 @@
       "n_officers": 5,
       "filed_date": "2026-11-09",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1449349/000149315226050741/formdef14a.htm"
+    },
+    {
+      "company": "Daedalus Special Acquisition Corp.",
+      "ticker": "",
+      "issuer_cik": "2082149",
+      "n_persons": 5,
+      "n_directors": 5,
+      "n_officers": 3,
+      "filed_date": "2026-12-02",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2082149/000121390026125612/ea0313818-01.htm"
+    },
+    {
+      "company": "Nuburu, Inc.",
+      "ticker": "",
+      "issuer_cik": "1814215",
+      "n_persons": 5,
+      "n_directors": 5,
+      "n_officers": 3,
+      "filed_date": "2026-12-02",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1814215/000114036126046679/edge20085950x1_def14a.htm"
     },
     {
       "company": "Nixxy, Inc.",
@@ -1203,6 +1233,17 @@
       ]
     },
     {
+      "name": "Adam J. Chill",
+      "roles": [
+        "director"
+      ],
+      "n_companies": 1,
+      "n_director_seats": 1,
+      "companies": [
+        "MUSTANG BIO, INC."
+      ]
+    },
+    {
       "name": "Adam S. Levin",
       "roles": [
         "director"
@@ -1293,6 +1334,19 @@
       "n_director_seats": 1,
       "companies": [
         "SYNTEC OPTICS HOLDINGS, INC."
+      ]
+    },
+    {
+      "name": "Alessandro Zamboni",
+      "roles": [
+        "ceo",
+        "chairman",
+        "director"
+      ],
+      "n_companies": 1,
+      "n_director_seats": 1,
+      "companies": [
+        "Nuburu, Inc."
       ]
     },
     {
@@ -1563,6 +1617,18 @@
       ]
     },
     {
+      "name": "Bernard M. Baruch College",
+      "roles": [
+        "president",
+        "director"
+      ],
+      "n_companies": 1,
+      "n_director_seats": 1,
+      "companies": [
+        "MUSTANG BIO, INC."
+      ]
+    },
+    {
       "name": "Best Practices",
       "roles": [
         "director"
@@ -1620,51 +1686,14 @@
       "companies": [
         "VIVOS INC"
       ]
-    },
-    {
-      "name": "Bradford T. Adamczyk",
-      "roles": [
-        "chairman",
-        "director"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 1,
-      "companies": [
-        "APPLIED ENERGETICS, INC."
-      ]
-    },
-    {
-      "name": "Bradford T. Whitmore",
-      "roles": [
-        "director"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 1,
-      "companies": [
-        "SOLESENCE, INC."
-      ]
-    },
-    {
-      "name": "Bradley S. Vizi",
-      "roles": [
-        "cfo",
-        "chairman",
-        "president",
-        "director"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 1,
-      "companies": [
-        "RCM TECHNOLOGIES, INC."
-      ]
     }
   ],
   "request_accounting": {
-    "n_http_requests_last_fetch": 22,
+    "n_http_requests_last_fetch": 6,
     "budget_seconds": 2700,
     "budget_hit": false,
-    "fetched_at": "2026-12-02T10:22:49.979310+00:00"
+    "fetched_at": "2026-12-03T10:23:28.694365+00:00"
   },
-  "methodology": "DEF 14A person-level panel (\u8463\u4e8b/\u9ad8\u7ba1\u4eba\u7ea7\u6863\u6848) over the NEWEST 150 proxy filings of the /executives DEF 14A stream \u2014 a bounded lane: each filing's primary document resolved from its EDGAR filing index (<= 2 GETs per filing, idempotent per-accession caches, >= 2.1s spacing, hard 45-minute wall-clock budget; the last fetch spent 22 HTTP requests and did not hit the budget). Parsing is CONSERVATIVE and TIERED: (1) section_age_rows (HIGH) \u2014 the classic 'Name (Age) Title Since' roster row in any spelling, a 2-4 token capitalized name with a standalone age bounded 30-99 and a role word witnessed on the same row, also reconstructed from word-fragmented inline-XBRL layouts by anchor-delimiting the joined stream; (2) section_name_roles (MEDIUM) \u2014 'First M. Last' (middle-initial) + a role word inside a located directors/executives section. Everything else yields persons=[] and parsed=false \u2014 an honest NULL, never a guessed name (\u5b81\u53ef null \u4e0d\u731c\u6d4b); coverage below counts only what was processed (101/150 filings with persons = 67.3%), never an extrapolation. Roles are canonical role WORDS witnessed near the person's row or bio \u2014 they may include past or external-company titles (e.g. a director who is CEO of another firm), displayed as text-witnessed hints not employment records; boards-card director/officer counts are independent sets (a CEO-director counts in both). Distinct-person identity keys on the normalized full name across filings \u2014 same-name merges may join namesakes and hyphenated/apostrophe/initials-first names (JW Roth) are conservatively MISSED, both disclosed. Display-only, exploratory, NOT a research claim.",
-  "snapshot_ts": "2026-12-02T11:17:30.493382+00:00"
+  "methodology": "DEF 14A person-level panel (\u8463\u4e8b/\u9ad8\u7ba1\u4eba\u7ea7\u6863\u6848) over the NEWEST 150 proxy filings of the /executives DEF 14A stream \u2014 a bounded lane: each filing's primary document resolved from its EDGAR filing index (<= 2 GETs per filing, idempotent per-accession caches, >= 2.1s spacing, hard 45-minute wall-clock budget; the last fetch spent 6 HTTP requests and did not hit the budget). Parsing is CONSERVATIVE and TIERED: (1) section_age_rows (HIGH) \u2014 the classic 'Name (Age) Title Since' roster row in any spelling, a 2-4 token capitalized name with a standalone age bounded 30-99 and a role word witnessed on the same row, also reconstructed from word-fragmented inline-XBRL layouts by anchor-delimiting the joined stream; (2) section_name_roles (MEDIUM) \u2014 'First M. Last' (middle-initial) + a role word inside a located directors/executives section. Everything else yields persons=[] and parsed=false \u2014 an honest NULL, never a guessed name (\u5b81\u53ef null \u4e0d\u731c\u6d4b); coverage below counts only what was processed (104/150 filings with persons = 69.3%), never an extrapolation. Roles are canonical role WORDS witnessed near the person's row or bio \u2014 they may include past or external-company titles (e.g. a director who is CEO of another firm), displayed as text-witnessed hints not employment records; boards-card director/officer counts are independent sets (a CEO-director counts in both). Distinct-person identity keys on the normalized full name across filings \u2014 same-name merges may join namesakes and hyphenated/apostrophe/initials-first names (JW Roth) are conservatively MISSED, both disclosed. Display-only, exploratory, NOT a research claim.",
+  "snapshot_ts": "2026-12-03T11:26:15.954726+00:00"
 }

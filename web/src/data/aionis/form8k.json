@@ -1,12 +1,12 @@
 {
   "status": "ok",
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "window": {
     "start": "2026-05-01",
-    "end": "2026-12-01"
+    "end": "2026-12-02"
   },
   "issuers": 50,
-  "total": 355,
+  "total": 357,
   "unclassified": 12,
   "by_category": {
     "agreement_termination": 2,
@@ -19,14 +19,38 @@
     "merger_completion": 1,
     "officer_changes": 81,
     "other": 4,
-    "other_events": 55,
+    "other_events": 56,
     "reg_fd": 30,
-    "results": 108,
+    "results": 109,
     "security_terms": 4,
     "unclassified": 12,
     "vote_results": 26
   },
   "events": [
+    {
+      "ticker": "CRM",
+      "company": "Salesforce, Inc.",
+      "filing_date": "2026-12-02",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "category": "results",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-20261202.htm"
+    },
+    {
+      "ticker": "DE",
+      "company": "DEERE & CO",
+      "filing_date": "2026-12-02",
+      "form": "8-K",
+      "items": [
+        "8.01",
+        "9.01"
+      ],
+      "category": "other_events",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926133683/de-20261202x8k.htm"
+    },
     {
       "ticker": "JNJ",
       "company": "JOHNSON & JOHNSON",
@@ -4278,5 +4302,5 @@
     }
   ],
   "methodology": "SEC Form 8-K current reports \u2014 the legally mandated material-event disclosure (public domain, 17 U.S.C. \u00a7105), due within 4 business days of the event. Panel streams a bounded 50 large-cap issuer set (5 mega-cap seed + v2 20 + v3 25 across financials, payments, healthcare, staples, energy, industrials, tech/comm \u2014 breadth expansions 2026-08-22; still bounded, NOT full market; XOM carries both its pre-succession CIK and the 2026-07-01 8-K12B successor entity) since 2026-05-01; each row links the EDGAR primary document. Items are regex-extracted from the primary doc (nbsp/thin-space entities normalized) and mapped to ONE category by a rare-material-first precedence (delisting > merger completion > control change > non-reliance > officer changes > ... > exhibits); the full item list is preserved per row. Documents whose items cannot be extracted are counted as unclassified \u2014 never guessed. Filing-date point-in-time; 8-K/A amendments are new accessions (immutable). Display-only, not a research claim; NOT part of any OOS pipeline.",
-  "snapshot_ts": "2026-12-02T11:17:29.826190+00:00"
+  "snapshot_ts": "2026-12-03T11:26:15.015273+00:00"
 }
