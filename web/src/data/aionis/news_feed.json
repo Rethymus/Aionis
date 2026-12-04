@@ -1,19 +1,15 @@
 {
   "status": "ok",
-  "as_of": "2026-12-01T06:30:00Z",
+  "as_of": "2026-12-04T06:30:00Z",
   "window": {
-    "start": "2026-11-03",
-    "end": "2026-12-01"
+    "start": "2026-11-04",
+    "end": "2026-12-04"
   },
   "query": "(\"stock market\" OR \"S&P 500\" OR \"Federal Reserve\") sourcelang:eng | sourcelang:zho domainis:wallstreetcn.com",
-  "total": 1285,
-  "n_sources": 450,
-  "n_zho": 62,
+  "total": 1502,
+  "n_sources": 508,
+  "n_zho": 98,
   "by_day": [
-    {
-      "date": "2026-11-03",
-      "count": 34
-    },
     {
       "date": "2026-11-04",
       "count": 8
@@ -71,8 +67,12 @@
       "count": 200
     },
     {
+      "date": "2026-11-28",
+      "count": 15
+    },
+    {
       "date": "2026-11-29",
-      "count": 54
+      "count": 55
     },
     {
       "date": "2026-11-30",
@@ -80,1361 +80,1373 @@
     },
     {
       "date": "2026-12-01",
-      "count": 56
+      "count": 74
+    },
+    {
+      "date": "2026-12-02",
+      "count": 50
+    },
+    {
+      "date": "2026-12-03",
+      "count": 77
+    },
+    {
+      "date": "2026-12-04",
+      "count": 90
     }
   ],
   "items": [
     {
-      "seendate": "2026-12-01T06:30:00Z",
-      "title": "investingLive Asia - Pacific session wrap : Stocks find a spring in their step to start December",
-      "url": "https://investinglive.com/news/investinglive-asia-pacific-session-wrap-stocks-find-a-spring-in-their-step-to-start-december/",
-      "domain": "investinglive.com",
+      "seendate": "2026-12-04T06:30:00Z",
+      "title": "RBI MPC Meeting 2026 Live Updates : Repo Rate Decision , Inflation Outlook , GDP Forecast And Key Announcements By Governor Sanjay Malhotra",
+      "url": "https://www.jagranjosh.com/general-knowledge/rbi-mpc-meeting-2026-live-updates-repo-rate-decision-inflation-outlook-gdp-forecast-and-key-announcements-by-governor-sanjay-malhotra-1820014439-1",
+      "domain": "jagranjosh.com",
       "language": "English",
       "lang": "eng",
-      "sourcecountry": ""
+      "sourcecountry": "India"
     },
     {
-      "seendate": "2026-12-01T06:30:00Z",
-      "title": "Amid Market Volatility , Kamet Capital Deploys Index - Based Put - Writing Strategy",
-      "url": "http://www.iraqsun.com/news/279476437/amid-market-volatility-kamet-capital-deploys-index-based-put-writing-strategy",
+      "seendate": "2026-12-04T06:30:00Z",
+      "title": "Dangote eyes world largest refinery after record Africa IPO",
+      "url": "http://www.mexicostar.com/news/279477915/dangote-eyes-world-s-largest-refinery-after-record-africa-ipo",
+      "domain": "mexicostar.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Mexico"
+    },
+    {
+      "seendate": "2026-12-04T06:30:00Z",
+      "title": "Gold falls along with stocks after crypto - driven haven rally",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-falls-along-stocks-after-crypto-driven-haven-rally",
+      "domain": "businesstimes.com.sg",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Singapore"
+    },
+    {
+      "seendate": "2026-12-04T06:30:00Z",
+      "title": "Bitcoin hits two - year low over AI encryption fears \u2013 Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/04/bitcoin-hits-two-year-low-over-ai-encryption-fears/",
+      "domain": "ghanamma.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Ghana"
+    },
+    {
+      "seendate": "2026-12-04T06:30:00Z",
+      "title": "Jensen Huang Faces Senate Grilling Over Chinese Affairs and Chip Smuggling , ETTelecom",
+      "url": "https://telecom.economictimes.indiatimes.com/news/devices/jensen-huang-faces-bruising-questions-over-affairs-chip-smuggling-at-contentious-senate-hearing/136437966",
+      "domain": "telecom.economictimes.indiatimes.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "India"
+    },
+    {
+      "seendate": "2026-12-04T06:30:00Z",
+      "title": "Nvidia chief pummelled in Senate questioning over affairs , China",
+      "url": "https://www.ecr.co.za/news/news/nvidia-chief-pummelled-in-senate-questioning-over-affa/",
+      "domain": "ecr.co.za",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "South Africa"
+    },
+    {
+      "seendate": "2026-12-04T06:30:00Z",
+      "title": "Gold , silver prices fall ! US jobs data to decide bullion next big move",
+      "url": "https://www.businesstoday.in/markets/story/gold-silver-prices-fall-us-jobs-data-to-decide-bullions-next-big-move-571185-2026-12-04",
+      "domain": "businesstoday.in",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "India"
+    },
+    {
+      "seendate": "2026-12-04T06:30:00Z",
+      "title": "Warren Buffett Was Worth Billions but Still Ate McDonald Breakfast - How Much Would His Usual Order Cost Today ?",
+      "url": "http://www.iraqsun.com/news/279482970/warren-buffett-was-worth-billions-but-still-ate-mcdonald-breakfast-how-much-would-his-usual-order-cost-today",
       "domain": "iraqsun.com",
       "language": "English",
       "lang": "eng",
       "sourcecountry": "Iraq"
     },
     {
-      "seendate": "2026-12-01T06:30:00Z",
-      "title": "Asian shares trade mixed after technology stocks led gains on Wall Street",
-      "url": "https://www.union-bulletin.com/news/world/asian-shares-trade-mixed-after-technology-stocks-led-gains-on-wall-street/article_dd9d307e-91f0-546b-bea5-73a2aa76875e.html",
-      "domain": "union-bulletin.com",
+      "seendate": "2026-12-04T06:30:00Z",
+      "title": "$365 trillion debt",
+      "url": "https://tribune.com.pk/story/2643775/365-trillion-debt",
+      "domain": "tribune.com.pk",
       "language": "English",
       "lang": "eng",
-      "sourcecountry": "United States"
+      "sourcecountry": "Pakistan"
     },
     {
-      "seendate": "2026-12-01T06:30:00Z",
-      "title": "Asian shares trade mixed after technology stocks led gains on Wall Street",
-      "url": "https://www.stcatharinesstandard.ca/business/asian-shares-trade-mixed-after-technology-stocks-led-gains-on-wall-street/article_c9828389-2c60-51a4-bdfa-3d078873dccd.html",
-      "domain": "stcatharinesstandard.ca",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Canada"
-    },
-    {
-      "seendate": "2026-12-01T06:30:00Z",
-      "title": "Wall Street posts third straight monthly loss as doubts over AI boom deepen",
-      "url": "http://www.iraqsun.com/news/279476341/wall-street-posts-third-straight-monthly-loss-as-doubts-over-ai-boom-deepen",
-      "domain": "iraqsun.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Iraq"
-    },
-    {
-      "seendate": "2026-12-01T04:30:00Z",
-      "title": "VanEck Semiconductor ETF Just Had Its Worst Month of 2026 . Here Why I See It as the Best Buying Opportunity of the Year .",
-      "url": "https://www.aol.com/articles/vaneck-semiconductor-etf-just-had-031102000.html",
-      "domain": "aol.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-01T04:30:00Z",
-      "title": "China State Council Issues Rare Lunch - Break Notice on State Intervention in Stock Market",
-      "url": "https://www.theepochtimes.com/china/chinas-state-council-issues-rare-lunch-break-notice-on-state-intervention-in-stock-market-6131158",
-      "domain": "theepochtimes.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-01T04:30:00Z",
-      "title": "Fed Meeting December 2026 : What to Expect From the Decision",
-      "url": "https://gaininggreen.com/article/fed-meeting-december-2026-what-to-expect",
-      "domain": "gaininggreen.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-01T04:30:00Z",
-      "title": "Asia factory activity expands , outlook clouded by AI uncertainty",
-      "url": "https://www.aol.com/articles/asias-factory-activity-expands-outlook-031109000.html",
-      "domain": "aol.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-01T04:30:00Z",
-      "title": "Bursa retreats on swift profit - taking after higher opening",
-      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/01/bursa-retreats-on-swift-profit-taking-after-higher-opening",
-      "domain": "freemalaysiatoday.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Malaysia"
-    },
-    {
-      "seendate": "2026-12-01T04:30:00Z",
-      "title": "Amid Market Volatility , Kamet Capital Deploys Index - Based Put - Writing Strategy",
-      "url": "http://www.vietnamtribune.com/news/279476152/amid-market-volatility-kamet-capital-deploys-index-based-put-writing-strategy",
-      "domain": "vietnamtribune.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Vietnam"
-    },
-    {
-      "seendate": "2026-12-01T04:30:00Z",
-      "title": "Folgers , Dunkin  coffee maker delivers long - awaited news to shoppers",
-      "url": "https://www.aol.com/articles/folgers-dunkin-coffee-maker-delivers-003300000.html",
-      "domain": "aol.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-01T04:30:00Z",
-      "title": "UBS spots golden buying opportunity in an energy stock down 50 %",
-      "url": "https://www.aol.com/articles/ubs-spots-golden-buying-opportunity-233700000.html",
-      "domain": "aol.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-01T04:30:00Z",
-      "title": "In Starling report , Bowman takes expansive view of VCS power",
-      "url": "https://www.americanbanker.com/news/in-starling-report-bowman-takes-expansive-view-of-vcs-power",
-      "domain": "americanbanker.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-01T04:30:00Z",
-      "title": "Equity markets retreat after recent rally ; IT shares drag in early trades",
-      "url": "https://ianslive.in/equity-markets-retreat-after-rally-it-shares-drag-in-early-trades--20261201093713",
-      "domain": "ianslive.in",
+      "seendate": "2026-12-04T06:15:00Z",
+      "title": "Anthropic to join Nasdaq 100 , paving way for passive fund buying",
+      "url": "https://www.thehindubusinessline.com/info-tech/anthropic-to-join-nasdaq-100-paving-way-for-passive-fund-buying/article71775774.ece",
+      "domain": "thehindubusinessline.com",
       "language": "English",
       "lang": "eng",
       "sourcecountry": "India"
     },
     {
-      "seendate": "2026-12-01T03:30:00Z",
-      "title": "Why Is Bitcoin Dropping ? November 24 % Sell - Off",
-      "url": "https://www.newsbtc.com/bitcoin-news/why-is-bitcoin-dropping-november-etf-outflows/",
-      "domain": "newsbtc.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-01T03:30:00Z",
-      "title": "Anthropic delays the training of its latest AI model over safety concerns",
-      "url": "https://www.lowellsun.com/2026/11/30/anthropic-ai-model/",
-      "domain": "lowellsun.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-01T03:30:00Z",
-      "title": "Asian stocks rise on AI trade , bonds hold losses",
-      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/asian-stocks-rise-ai-trade-bonds-hold-losses",
-      "domain": "businesstimes.com.sg",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Singapore"
-    },
-    {
-      "seendate": "2026-12-01T03:30:00Z",
-      "title": "Corporate America Is Raking In Billions In Trump Tariff Refunds",
-      "url": "http://www.zerohedge.com/personal-finance/corporate-america-raking-billions-trump-tariff-refunds",
-      "domain": "zerohedge.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-01T03:30:00Z",
-      "title": "Gold holds drop as rate hike bets offset equity - driven recovery",
-      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-holds-drop-rate-hike-bets-offset-equity-driven-recovery",
-      "domain": "businesstimes.com.sg",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Singapore"
-    },
-    {
-      "seendate": "2026-12-01T03:30:00Z",
-      "title": "Anthropic delays the training of its latest AI model over safety concerns",
-      "url": "https://www.fortmorgantimes.com/2026/11/30/anthropic-ai-model/",
-      "domain": "fortmorgantimes.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-01T03:30:00Z",
-      "title": "Indian shares to open muted after November rally ; strong GDP growth supports sentiment",
-      "url": "https://www.livemint.com/market/stock-market-news/indian-shares-to-open-muted-after-november-rally-strong-gdp-growth-supports-sentiment-11796093478615.html",
-      "domain": "livemint.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "India"
-    },
-    {
-      "seendate": "2026-12-01T03:30:00Z",
-      "title": "Global Central Banks Hike Interest Rates Amid High Energy Prices",
-      "url": "https://oilprice.com/Energy/Oil-Prices/Global-Central-Banks-Hike-Interest-Rates-Amid-High-Energy-Prices.html",
-      "domain": "oilprice.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-01T03:30:00Z",
-      "title": "Stock recommendations for 1 December from MarketSmith India",
-      "url": "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-1-december-from-marketsmith-india-11796058355304.html",
-      "domain": "livemint.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "India"
-    },
-    {
-      "seendate": "2026-12-01T03:30:00Z",
-      "title": "Raja Venkatraman recommends three stocks for 1 December",
-      "url": "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-1-december-11796085339440.html",
-      "domain": "livemint.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "India"
-    },
-    {
-      "seendate": "2026-12-01T03:30:00Z",
-      "title": "Divis Lab , ICICI Bk , Oberoi Realty shares : Top 3 stocks to buy on 1 Dec ; check expected returns , stop loss , target price",
-      "url": "https://www.livemint.com/market/stock-market-news/divis-lab-icici-bk-oberoi-realty-shares-top-3-stocks-to-buy-on-1-dec-check-expected-returns-stop-loss-target-price-11796086488835.html",
-      "domain": "livemint.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "India"
-    },
-    {
-      "seendate": "2026-12-01T03:30:00Z",
-      "title": "Indian Shares Seen Little Changed At Open",
-      "url": "https://www.finanzen.ch/nachrichten/aktien/indian-shares-seen-little-changed-at-open-1036811064",
-      "domain": "finanzen.ch",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Switzerland"
-    },
-    {
-      "seendate": "2026-12-01T02:30:00Z",
-      "title": "Anthropic delays the training of its latest AI model over safety concerns",
-      "url": "https://www.kitv.com/news/business/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/article_a490ccd3-fc02-5c16-ac76-d7a0fd1303a2.html",
-      "domain": "kitv.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-01T02:30:00Z",
-      "title": "Ringgit opens flat amid hawkish Fed expectations",
-      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/01/ringgit-opens-flat-amid-hawkish-fed-expectations",
-      "domain": "freemalaysiatoday.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Malaysia"
-    },
-    {
-      "seendate": "2026-12-01T02:30:00Z",
-      "title": "Anthropic is pausing the release of advanced AI models to improve safety",
-      "url": "https://www.kitv.com/news/business/anthropic-is-pausing-the-release-of-advanced-ai-models-to-improve-safety/article_53c4559c-bdb7-5e16-ac31-23abc861768e.html",
-      "domain": "kitv.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-01T02:30:00Z",
-      "title": "Does a Personal Loan Actually Save Money on Credit Card Debt ?",
-      "url": "https://www.oswegocountynewsnow.com/sponsored/does-a-personal-loan-actually-save-money-on-credit-card-debt/article_379e3fed-b3dc-4dcf-80da-3f84c27e618f.html",
-      "domain": "oswegocountynewsnow.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-01T02:30:00Z",
-      "title": "Anthropic delays the training of its latest AI model over safety concerns",
-      "url": "https://www.wsls.com/business/2026/11/30/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/",
-      "domain": "wsls.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-01T02:30:00Z",
-      "title": "Low valuations open up stock market opportunities for 2027",
-      "url": "https://vir.com.vn/low-valuations-open-up-stock-market-opportunities-for-2027-166268.html",
-      "domain": "vir.com.vn",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Vietnam"
-    },
-    {
-      "seendate": "2026-12-01T02:30:00Z",
-      "title": "Report : Californians should be wary of AI - driven market boom",
-      "url": "https://www.djournal.com/news/national/report-californians-should-be-wary-of-ai-driven-market-boom/article_bd16d672-d1bd-5e31-b819-59b832cebb22.html",
-      "domain": "djournal.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-01T02:30:00Z",
-      "title": "S & P Dow Jones Indices Says It Will Remove Some Indonesian Firms from Indexes",
-      "url": "https://english.kontan.co.id/news/sp-dow-jones-indices-says-it-will-remove-some-indonesian-firms-from-indexes",
-      "domain": "english.kontan.co.id",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Indonesia"
-    },
-    {
-      "seendate": "2026-12-01T02:30:00Z",
-      "title": "Anthropic delays AI model over safety concerns",
-      "url": "https://www.wgauradio.com/news/business/anthropic-delays/W32VT6MS4Q4N5KGBC2WH5M3KAE/",
-      "domain": "wgauradio.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-01T01:30:00Z",
-      "title": "Visa Inc . ( V ) is Officially the # 8 Stock Among Hedge Funds",
-      "url": "https://www.insidermonkey.com/news/visa-inc-v-is-officially-the-8-stock-among-hedge-funds-1872163/",
-      "domain": "insidermonkey.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-01T01:30:00Z",
-      "title": "Focus on inflation , or the AI boom ? Fed  good family fight  could turn ugly",
-      "url": "https://www.smh.com.au/business/markets/focus-on-inflation-or-the-ai-boom-fed-s-good-family-fight-could-turn-ugly-20261201-p61in3.html",
-      "domain": "smh.com.au",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Australia"
-    },
-    {
-      "seendate": "2026-12-01T01:30:00Z",
-      "title": "Lam Research Corporation ( LRCX ) is Officially the # 27 Stock Among Hedge Funds",
-      "url": "https://www.insidermonkey.com/news/lam-research-corporation-lrcx-is-officially-the-27-stock-among-hedge-funds-1871954/",
-      "domain": "insidermonkey.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-01T01:30:00Z",
-      "title": "How Nvidia became a trillion - dollar AI giant",
-      "url": "http://www.bgnes.com/economy/how-nvidia-became-a-trillion-dollar-ai-giant",
-      "domain": "bgnes.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Bulgaria"
-    },
-    {
-      "seendate": "2026-12-01T01:30:00Z",
-      "title": "Berkshire Hathaway Inc . ( BRK - B ) is Officially the # 16 Stock Among Hedge Funds",
-      "url": "https://www.insidermonkey.com/news/berkshire-hathaway-inc-brk-b-is-officially-the-16-stock-among-hedge-funds-1872155/",
-      "domain": "insidermonkey.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-01T01:30:00Z",
-      "title": "Social Security 2027 Cost - of - Living Adjustment ( COLA ) Is the Biggest Since 2023 . Here Why Many Retirees Still Wont Benefit From It .",
-      "url": "https://www.fool.com/retirement/2026/11/30/social-securitys-2027-cost-of-living-adjustment-co/",
+      "seendate": "2026-12-04T06:15:00Z",
+      "title": "With the World Biggest Tech Stocks Down as Much as 57 %, Here What the Most Popular Market Indicators Are Signaling",
+      "url": "https://www.fool.com/investing/2026/12/03/with-the-world-s-biggest-tech-stocks-down-as-much-as-57-here-s-what-the-most-popular-market-indicators-are-signaling/",
       "domain": "fool.com",
       "language": "English",
       "lang": "eng",
       "sourcecountry": "United States"
     },
     {
-      "seendate": "2026-12-01T01:30:00Z",
-      "title": "UnitedHealth Group Incorporated ( UNH ) is Officially the # 22 Stock Among Hedge Funds",
-      "url": "https://www.insidermonkey.com/news/unitedhealth-group-incorporated-unh-is-officially-the-22-stock-among-hedge-funds-1871959/",
-      "domain": "insidermonkey.com",
+      "seendate": "2026-12-04T06:15:00Z",
+      "title": "Trump says Fed chair praises US economy but may push for higher interest rates",
+      "url": "https://aa.com.tr/en/economy/trump-says-fed-chair-praises-us-economy-but-may-push-for-higher-interest-rates/4147273",
+      "domain": "aa.com.tr",
       "language": "English",
       "lang": "eng",
-      "sourcecountry": "United States"
+      "sourcecountry": "Turkey"
     },
     {
-      "seendate": "2026-12-01T01:30:00Z",
-      "title": "Micron Technology ( MU ) is Officially the # 10 Stock Among Hedge Funds",
-      "url": "https://www.insidermonkey.com/news/micron-technology-mu-is-officially-the-10-stock-among-hedge-funds-1872161/",
-      "domain": "insidermonkey.com",
+      "seendate": "2026-12-04T06:15:00Z",
+      "title": "US stocks close mixed as Nasdaq rises , Dow slips ahead of jobs report",
+      "url": "https://aa.com.tr/en/economy/us-stocks-close-mixed-as-nasdaq-rises-dow-slips-ahead-of-jobs-report/4147304",
+      "domain": "aa.com.tr",
       "language": "English",
       "lang": "eng",
-      "sourcecountry": "United States"
+      "sourcecountry": "Turkey"
     },
     {
-      "seendate": "2026-12-01T01:30:00Z",
-      "title": "Thermo Fisher Scientific Inc . ( TMO ) is Officially the # 24 Stock Among Hedge Funds",
-      "url": "https://www.insidermonkey.com/news/thermo-fisher-scientific-inc-tmo-is-officially-the-24-stock-among-hedge-funds-1871957/",
-      "domain": "insidermonkey.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-01T01:30:00Z",
-      "title": "Eli Lilly and Company ( LLY ) is Officially the # 17 Stock Among Hedge Funds",
-      "url": "https://www.insidermonkey.com/news/eli-lilly-and-company-lly-is-officially-the-17-stock-among-hedge-funds-1872154/",
-      "domain": "insidermonkey.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-01T01:30:00Z",
-      "title": "Wall Street climbs in positive start to week , Nasdaq 350 gains",
-      "url": "http://www.newyorktelegraph.com/news/279475542/wall-street-climbs-in-positive-start-to-week-nasdaq-350-gains",
-      "domain": "newyorktelegraph.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-01T01:30:00Z",
-      "title": "Merck ( MRK ) is Officially the # 30 Stock Among Hedge Funds",
-      "url": "https://www.insidermonkey.com/news/merck-mrk-is-officially-the-30-stock-among-hedge-funds-1871951/",
-      "domain": "insidermonkey.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-01T01:30:00Z",
-      "title": "Space Exploration Technologies ( SPCX ) is Officially the # 18 Stock Among Hedge Funds",
-      "url": "https://www.insidermonkey.com/news/space-exploration-technologies-spcx-is-officially-the-18-stock-among-hedge-funds-1872153/",
-      "domain": "insidermonkey.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-01T01:30:00Z",
-      "title": "AI Leadership May Give Way as S & P 500 Recovery Broadens",
-      "url": "https://econotimes.com/AI-Leadership-May-Give-Way-as-S-P-500-Recovery-Broadens-1781939",
-      "domain": "econotimes.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-01T01:30:00Z",
-      "title": "Anthropic delays the training of its latest AI model over safety concerns",
-      "url": "https://www.mcall.com/2026/11/30/anthropic-ai-model/",
-      "domain": "mcall.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-01T01:30:00Z",
-      "title": "Mastercard Incorporated ( MA ) is Officially the # 9 Stock Among Hedge Funds",
-      "url": "https://www.insidermonkey.com/news/mastercard-incorporated-ma-is-officially-the-9-stock-among-hedge-funds-1872162/",
-      "domain": "insidermonkey.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-01T00:30:00Z",
-      "title": "Wall Street climbs in positive start to week , Nasdaq 350 gains",
-      "url": "http://www.argentinastar.com/news/279475542/wall-street-climbs-in-positive-start-to-week-nasdaq-350-gains",
-      "domain": "argentinastar.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Argentina"
-    },
-    {
-      "seendate": "2026-12-01T00:30:00Z",
-      "title": "Utilities Down on Cyclical Bias - Utilities Roundup",
-      "url": "https://www.morningstar.com/news/dow-jones/202611308741/utilities-down-on-cyclical-bias-utilities-roundup",
-      "domain": "morningstar.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "China"
-    },
-    {
-      "seendate": "2026-12-01T00:30:00Z",
-      "title": "Anthropic delays the training of its latest AI model over safety concerns",
-      "url": "https://www.canoncitydailyrecord.com/2026/11/30/anthropic-ai-model/",
-      "domain": "canoncitydailyrecord.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-01T00:30:00Z",
-      "title": "Wall Street climbs in positive start to week , Nasdaq 350 gains",
-      "url": "http://www.bangladeshsun.com/news/279475542/wall-street-climbs-in-positive-start-to-week-nasdaq-350-gains",
-      "domain": "bangladeshsun.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Bangladesh"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Dell Urges Activation Of Unclaimed Trump Accounts",
-      "url": "https://1190kex.iheart.com/content/2026-11-30-dell-urges-activation-of-unclaimed-trump-accounts/",
-      "domain": "1190kex.iheart.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Dell Urges Activation Of Unclaimed Trump Accounts",
-      "url": "https://powertalk1360.iheart.com/content/2026-11-30-dell-urges-activation-of-unclaimed-trump-accounts/",
-      "domain": "powertalk1360.iheart.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Wall Street climbs in positive start to week , Nasdaq 350 gains",
-      "url": "http://www.iranherald.com/news/279475542/wall-street-climbs-in-positive-start-to-week-nasdaq-350-gains",
-      "domain": "iranherald.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Iran"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Stock Market Today , Nov . 30 : AI Stocks Rebound , but S & P 500 and Nasdaq Post Worst November Since 2008",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Dell Urges Activation Of Unclaimed Trump Accounts",
-      "url": "https://newsradio967.iheart.com/content/2026-11-30-dell-urges-activation-of-unclaimed-trump-accounts/",
-      "domain": "newsradio967.iheart.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Michael Dell says over 90 % of parents havent claimed Trump Accounts",
-      "url": "https://www.wyff4.com/article/michael-dell-90-percent-parents-trump-accounts-unclaimed/74567636",
-      "domain": "wyff4.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Tag : house _ financial _ services _ committee",
-      "url": "https://newsroomamerica.com/tag/house_financial_services_committee",
-      "domain": "newsroomamerica.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Alibaba vs . Home Depot : Which Consumer Stock Is a Better Buy for 2027 ?",
-      "url": "https://www.fool.com/coverage/better-buy/2026/11/30/alibaba-vs-home-depot-which-consumer-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Wall Street climbs in positive start to week , Nasdaq 350 gains",
-      "url": "http://www.northkoreatimes.com/news/279475542/wall-street-climbs-in-positive-start-to-week-nasdaq-350-gains",
-      "domain": "northkoreatimes.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "North Korea"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "U . S . stocks in demand Monday , Dow Jones adds 49 points",
-      "url": "http://www.calcuttanews.net/news/279475542/u-s-stocks-in-demand-monday-dow-jones-adds-49-points",
-      "domain": "calcuttanews.net",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "India"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Megaport Shares End Negative Month With A Bounce : Here Why",
-      "url": "https://thebull.com.au/news/megaport-shares-end-negative-month-with-a-bounce-heres-why/",
-      "domain": "thebull.com.au",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Australia"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Wall Street climbs in positive start to week , Nasdaq 350 gains",
-      "url": "http://www.floridastatesman.com/news/279475542/wall-street-climbs-in-positive-start-to-week-nasdaq-350-gains",
-      "domain": "floridastatesman.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Stock Market Today , Nov . 30 : Strategy Bitcoin Bet Faces New Risks as MSCI Removal Threatens $2 . 8 Billion in Stock Outflows",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-strategy-s-bitcoin-bet-faces-new-risks-as-msci-removal-threatens-usd2-8-billion-in-stock-outflows/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "I Used to Panic When Markets Dropped . Here the 1 Mindset Shift That Changed My Outlook .",
-      "url": "https://www.fool.com/investing/2026/11/30/i-used-to-panic-when-markets-dropped-heres-the-1-mindset-shift-that-changed-my-outlook/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Walmart , Best Buy Drop on Cyber Monday",
-      "url": "https://www.newser.com/story/400844/anthropic-jumps-159-as-ai-firms-claw-back-losses.html",
-      "domain": "newser.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Dell Urges Activation Of Unclaimed Trump Accounts",
-      "url": "https://650keni.iheart.com/content/2026-11-30-dell-urges-activation-of-unclaimed-trump-accounts/",
-      "domain": "650keni.iheart.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Should You Buy Rocket Lab Stock Before the End of 2026 ?",
-      "url": "https://www.fool.com/investing/2026/11/30/should-you-buy-rocket-lab-stock-before-the-end-of-2026/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Buying Stocks Is Easy . Knowing When to Hold or Sell Is Where Investors Struggle",
-      "url": "https://www.savingadvice.com/articles/2026/11/30/10774708_buying-stocks-is-easy-knowing-when-to-hold-or-sell-is-where-investors-struggle.html",
-      "domain": "savingadvice.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Michael Dell urges parents to act as 90 % of 25M Trump Accounts sit unclaimed :  We can do better",
-      "url": "https://www.fox5atlanta.com/news/michael-dell-parents-trump-accounts-unclaimed",
-      "domain": "fox5atlanta.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Tag : supervision _ and _ regulation",
-      "url": "https://newsroomamerica.com/tag/supervision_and_regulation",
-      "domain": "newsroomamerica.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Cyber Monday sales to top $15 billion in US despite inflation woes , buoyed by new gadgets",
-      "url": "https://1065thebuzz.com/2026/11/30/cyber-monday-online-spend-set-to-hit-over-15-billion-adobe-analytics-forecasts/",
-      "domain": "1065thebuzz.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Tag : testimony",
-      "url": "https://newsroomamerica.com/tag/testimony",
-      "domain": "newsroomamerica.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Dell Urges Activation Of Unclaimed Trump Accounts",
-      "url": "https://khvhradio.iheart.com/content/2026-11-30-dell-urges-activation-of-unclaimed-trump-accounts/",
-      "domain": "khvhradio.iheart.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Wall Street climbs in positive start to week , Nasdaq 350 gains",
-      "url": "http://www.taiwansun.com/news/279475542/wall-street-climbs-in-positive-start-to-week-nasdaq-350-gains",
-      "domain": "taiwansun.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "China"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "If Youd Invested $10 , 000 in VOO in 2010 , Here Exactly How Much Youd Have Today",
-      "url": "https://www.fool.com/investing/2026/11/30/if-you-d-invested-usd10-000-in-voo-in-2010-here-s-exactly-how-much-you-d-have-today/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "NioCorp Developments Strengthens Executive Team in Preparation for Full - Scale Construction and Operations",
-      "url": "https://www.juniorminingnetwork.com/junior-miner-news/press-releases/391-nasdaq/nb/215666-niocorp-strengthens-executive-team-in-preparation-for-full-scale-construction-and-operations.html",
-      "domain": "juniorminingnetwork.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Canada"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Ranking the Best  Magnificent Seven  Stocks to Buy for 2027 . Here My No . 7 Pick .",
-      "url": "https://www.fool.com/investing/2026/11/30/ranking-the-best-magnificent-seven-stocks-to-buy-for-2027-here-s-my-no-7-pick/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Wall Street ends up , led by rebounding Alphabet , other AI stocks",
-      "url": "https://www.channelnewsasia.com/world/wall-street-ends-up-led-rebounding-alphabet-other-ai-stocks-6593946",
-      "domain": "channelnewsasia.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Best Crypto to Buy in December 2026",
-      "url": "https://247wallst.com/investing/cryptocurrency/2026/11/30/best-crypto-to-buy-in-december-2026/",
-      "domain": "247wallst.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Fed Vice Chair Bowman to Testify on Supervision and Regulation Before House Financial Services Committee",
-      "url": "https://newsroomamerica.com/a/AG5XHG4AWnztAFh7c0opEpyRbdx/federal_reserve_vice_chair_for_supervision_bowman_gives_testimony_on_supervision_and_regulation_before_the_u_s_house_financial_services_committee_in_washington_d_c.html",
-      "domain": "newsroomamerica.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Grid Metals Closes C$6 . 35 Million Private Placement",
-      "url": "https://www.juniorminingnetwork.com/junior-miner-news/press-releases/1181-tsx-venture/grdm/215661-grid-metals-closes-c-6-35-million-private-placement.html",
-      "domain": "juniorminingnetwork.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Canada"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Stock Market Today , Nov . 30 : Alphabet Jumps 7 . 35 % as Investors Rotate Back Into AI - Linked Mega - Caps",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-alphabet-jumps-7-35-as-investors-rotate-back-into-ai-linked-mega-caps/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "17 Bills Worth More Than Face Value Hiding in Your Wallet Right Now \u2013 Spot Them Easily",
-      "url": "https://www.savingadvice.com/articles/2026/11/30/1018389_bills-in-your-wallet-worth-more-than-face-value.html",
-      "domain": "savingadvice.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "US stocks closed higher , with Communication Services leading and Staples lagging",
-      "url": "https://247wallst.com/cards/us-stocks-closed-higher-with-communication-services-leading-and-staples-lagging-spy-market-explainer-01m8q7x18e6s8ghtbtn91rwfc0",
-      "domain": "247wallst.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Maas Group Shares Hit Lowest Level In Years : What Happened ?",
-      "url": "https://thebull.com.au/news/maas-group-shares-hit-lowest-level-in-years-what-happened/",
-      "domain": "thebull.com.au",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Australia"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Dell Urges Activation Of Unclaimed Trump Accounts",
-      "url": "https://kogo.iheart.com/content/2026-11-30-dell-urges-activation-of-unclaimed-trump-accounts/",
-      "domain": "kogo.iheart.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Wall Street climbs in positive start to week , Nasdaq 350 gains",
-      "url": "http://www.indiagazette.com/news/279475542/wall-street-climbs-in-positive-start-to-week-nasdaq-350-gains",
-      "domain": "indiagazette.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "India"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Cyber Monday sales to top $15 billion in US despite inflation woes , buoyed by new gadgets",
-      "url": "https://wxerfm.com/2026/11/30/cyber-monday-online-spend-set-to-hit-over-15-billion-adobe-analytics-forecasts/",
-      "domain": "wxerfm.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Wall Street climbs in positive start to week , Nasdaq 350 gains",
-      "url": "http://www.nepalnational.com/news/279475542/wall-street-climbs-in-positive-start-to-week-nasdaq-350-gains",
-      "domain": "nepalnational.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Nepal"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Not Nvidia . Not Alphabet . This Is the Artificial Intelligence ( AI ) Stock Most Exposed to Anthropic Success .",
-      "url": "https://www.fool.com/investing/2026/11/30/not-nvidia-not-alphabet-this-is-the-artificial-intelligence-ai-stock-most-exposed-to-anthropics-success/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Dell Urges Activation Of Unclaimed Trump Accounts | News Radio 1400 WRAK",
-      "url": "https://wrak.iheart.com/content/2026-11-30-dell-urges-activation-of-unclaimed-trump-accounts/",
-      "domain": "wrak.iheart.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Anthropic delays the training of its latest AI model over safety concerns",
-      "url": "http://www.leadertelegram.com/news/nation-world/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/article_e62368b6-cf24-5327-9f14-2f51c425bb67.html",
-      "domain": "leadertelegram.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Codan Shares Jump on Third Guidance Upgrade : The Details",
-      "url": "https://thebull.com.au/news/codan-shares-jump-on-third-guidance-upgrade-the-details/",
-      "domain": "thebull.com.au",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Australia"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Exclusive | Carl Icahn firm gives CEO 86 % pay raise on Black Friday amid losses",
-      "url": "https://nypost.com/2026/11/30/business/carl-icahns-firm-gives-ceo-86-pay-raise-on-black-friday-amid-losses/",
-      "domain": "nypost.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Stock Market Today , Nov . 30 : Iren Jumps 9 . 4 % on Sector - Wide AI Infrastructure Bid and Rising Compute Rental Rates",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-iren-jumps-9-4-on-sector-wide-ai-infrastructure-bid-and-rising-compute-rental-rates/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Wall Street ends up , led by rebounding Alphabet , other AI stocks",
-      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/wall-street-ends-led-rebounding-alphabet-other-ai-stocks",
-      "domain": "businesstimes.com.sg",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Singapore"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Dell Urges Activation Of Unclaimed Trump Accounts",
-      "url": "https://1430kasi.iheart.com/content/2026-11-30-dell-urges-activation-of-unclaimed-trump-accounts/",
-      "domain": "1430kasi.iheart.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Tuas Shares Pull Back on Update , Remain Firmly Off Lows",
-      "url": "https://thebull.com.au/news/tuas-shares-pull-back-on-update-remain-firmly-off-lows/",
-      "domain": "thebull.com.au",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Australia"
-    },
-    {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Anthropic delays the training of its latest AI model over safety concerns \u2013 Winnipeg Free Press",
-      "url": "https://www.winnipegfreepress.com/arts-and-life/life/sci-tech/2026/11/30/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns",
+      "seendate": "2026-12-04T06:15:00Z",
+      "title": "Asian shares fall after US stocks zigzag , while bitcoin tumbles past a 2 - year low \u2013 Winnipeg Free Press",
+      "url": "https://www.winnipegfreepress.com/business/2026/12/04/asian-shares-fall-after-us-stocks-zigzag-while-bitcoin-tumbles-past-a-2-year-low",
       "domain": "winnipegfreepress.com",
       "language": "English",
       "lang": "eng",
       "sourcecountry": "Canada"
     },
     {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "More gains for tech stocks send Wall Street to its first 2 - day winning streak in 3 weeks",
-      "url": "http://www.goskagit.com/news/world/more-gains-for-tech-stocks-send-wall-street-to-its-first-2-day-winning-streak/article_1f3ccd86-8152-5795-bfb2-c3c9543d27c6.html",
-      "domain": "goskagit.com",
+      "seendate": "2026-12-04T06:15:00Z",
+      "title": "This 1 Projection Could Be Why Micron Is the Best - Performing S & P 500 Stock of 2027",
+      "url": "https://www.fool.com/investing/2026/12/04/this-1-projection-could-be-why-micron-is-the-best-performing-s-and-p-500-stock-of-2027/",
+      "domain": "fool.com",
       "language": "English",
       "lang": "eng",
       "sourcecountry": "United States"
     },
     {
-      "seendate": "2026-11-30T22:30:00Z",
-      "title": "Lindian Resources Shares Find Support , Goldman Initiates At Buy",
-      "url": "https://thebull.com.au/news/lindian-resources-shares-find-support-goldman-initiates-at-buy/",
-      "domain": "thebull.com.au",
+      "seendate": "2026-12-04T06:15:00Z",
+      "title": "Australian Shares End Higher ; Woolworths Slips After Data Breach , Court Ruling",
+      "url": "https://cedarnews.net/newstasks/1233643/australian-shares-end-higher-woolworths-slips-data/",
+      "domain": "cedarnews.net",
       "language": "English",
       "lang": "eng",
-      "sourcecountry": "Australia"
+      "sourcecountry": "Lebanon"
     },
     {
-      "seendate": "2026-11-30T21:45:00Z",
-      "title": "Dell Urges Activation Of Unclaimed Trump Accounts",
-      "url": "https://95wxtk.iheart.com/content/2026-11-30-dell-urges-activation-of-unclaimed-trump-accounts/",
-      "domain": "95wxtk.iheart.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T21:45:00Z",
-      "title": "Banks Helping Businesses Insulate Against Market Volatility",
-      "url": "https://sdbj.com/finance/banks/banks-helping-businesses-insulate-against-market-volatility/",
-      "domain": "sdbj.com",
+      "seendate": "2026-12-04T06:15:00Z",
+      "title": "Prediction : Ripple ( XRP ) Will Spike in 2027 for 1 Reason",
+      "url": "https://www.fool.com/investing/2026/12/03/prediction-ripple-xrp-will-spike-in-2027-for-1-reason/",
+      "domain": "fool.com",
       "language": "English",
       "lang": "eng",
       "sourcecountry": "United States"
     },
     {
-      "seendate": "2026-11-30T21:45:00Z",
-      "title": "Demand for chip stocks lead U . S . markets higher Monday",
-      "url": "http://www.bignewsnetwork.com/news/279475542/demand-for-chip-stocks-lead-us-markets-higher-monday",
-      "domain": "bignewsnetwork.com",
+      "seendate": "2026-12-04T06:15:00Z",
+      "title": "Receipt of Nasdaq Notification Regarding Minimum Bid Price Deficiency \u2013 IT Business Net",
+      "url": "https://itbusinessnet.com/2026/12/receipt-of-nasdaq-notification-regarding-minimum-bid-price-deficiency/",
+      "domain": "itbusinessnet.com",
       "language": "English",
       "lang": "eng",
       "sourcecountry": "United States"
     },
     {
-      "seendate": "2026-11-30T21:45:00Z",
-      "title": "Anthropic pausing the release of advanced AI models to improve safety",
-      "url": "https://www.wmur.com/article/anthropic-pausing-advanced-ai-models-release-safety/74566355",
-      "domain": "wmur.com",
+      "seendate": "2026-12-04T06:15:00Z",
+      "title": "Korean won advances to 2 - year high , defying dollar strength",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/04/korean-won-advances-to-2-year-high-defying-dollar-strength",
+      "domain": "freemalaysiatoday.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Malaysia"
+    },
+    {
+      "seendate": "2026-12-04T06:15:00Z",
+      "title": "Billionaire Stanley Druckenmiller Sold Every Alphabet Share , Added 43 % More Amazon , and Bought Another Trillion - Dollar AI Giant",
+      "url": "https://www.fool.com/investing/2026/12/03/billionaire-stanley-druckenmiller-sold-every-alphabet-share-added-43-more-amazon-and-bought-another-trillion-dollar-ai-giant/",
+      "domain": "fool.com",
       "language": "English",
       "lang": "eng",
       "sourcecountry": "United States"
     },
     {
-      "seendate": "2026-11-30T21:45:00Z",
-      "title": "Dell Urges Activation Of Unclaimed Trump Accounts",
-      "url": "https://newsradio710.iheart.com/content/2026-11-30-dell-urges-activation-of-unclaimed-trump-accounts/",
-      "domain": "newsradio710.iheart.com",
+      "seendate": "2026-12-04T06:15:00Z",
+      "title": "Veritas Finance IPO to open on Dec 9 ; price band fixed at \u20b9333 - 351",
+      "url": "https://www.thehindubusinessline.com/markets/stock-markets/veritas-finance-ipo-to-open-on-dec-9-price-band-fixed-at-333-351/article71775816.ece",
+      "domain": "thehindubusinessline.com",
       "language": "English",
       "lang": "eng",
-      "sourcecountry": "United States"
+      "sourcecountry": "India"
     },
     {
-      "seendate": "2026-11-30T21:45:00Z",
-      "title": "NioCorp Strengthens Executive Team in Preparation for Full - Scale Construction and Operations",
-      "url": "http://www.pittsburghstar.com/news/279475800/niocorp-strengthens-executive-team-in-preparation-for-full-scale-construction-and-operations",
-      "domain": "pittsburghstar.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T21:45:00Z",
-      "title": "Wall Street climbs in positive start to week , Nasdaq 350 gains",
-      "url": "http://www.pittsburghstar.com/news/279475542/wall-street-climbs-in-positive-start-to-week-nasdaq-350-gains",
-      "domain": "pittsburghstar.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T21:45:00Z",
-      "title": "Wall Street climbs in positive start to week , Nasdaq 350 gains",
-      "url": "http://www.parisguardian.com/news/279475542/wall-street-climbs-in-positive-start-to-week-nasdaq-350-gains",
-      "domain": "parisguardian.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "France"
-    },
-    {
-      "seendate": "2026-11-30T21:45:00Z",
-      "title": "VICI Properties Inc . Closes on Previously Announced Lease Agreement With Highfield Related to Century Mile and Century Downs in Alberta , Canada",
-      "url": "https://www.elliotlakestandard.ca/press-releases/business-wire/vici-properties-inc-closes-on-previously-announced-lease-agreement-with-highfield-related-to-century-mile-and-century-downs-in-alberta-canada/",
-      "domain": "elliotlakestandard.ca",
+      "seendate": "2026-12-04T06:15:00Z",
+      "title": "Asian shares fall after US stocks zigzag , while bitcoin tumbles past a 2 - year low",
+      "url": "https://www.niagarafallsreview.ca/business/asian-shares-fall-after-us-stocks-zigzag-while-bitcoin-tumbles-past-a-2-year-low/article_7f32f1d8-140c-54a3-baf7-af977ca69fa2.html",
+      "domain": "niagarafallsreview.ca",
       "language": "English",
       "lang": "eng",
       "sourcecountry": "Canada"
     },
     {
-      "seendate": "2026-11-30T21:45:00Z",
-      "title": "This Is the Simplest ETF Strategy for Building a $1 Million Portfolio Without Picking a Single Individual Stock",
-      "url": "https://www.aol.com/articles/simplest-etf-strategy-building-1-203502000.html",
-      "domain": "aol.com",
+      "seendate": "2026-12-04T06:15:00Z",
+      "title": "Gold holds gains as AI - driven crypto rout revives haven demand",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-holds-gains-as-ai-driven-crypto-rout-revives-haven-demand/article71775756.ece",
+      "domain": "thehindubusinessline.com",
       "language": "English",
       "lang": "eng",
-      "sourcecountry": "United States"
+      "sourcecountry": "India"
     },
     {
-      "seendate": "2026-11-30T21:45:00Z",
-      "title": "NioCorp Developments Ltd .: NioCorp Strengthens Executive Team in Preparation for Full - Scale Construction and Operations",
-      "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70265108-niocorp-developments-ltd-niocorp-strengthens-executive-team-in-preparation-for-full-scale-construction-and-operations-200.htm",
-      "domain": "finanznachrichten.de",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Germany"
-    },
-    {
-      "seendate": "2026-11-30T21:45:00Z",
-      "title": "Wall Street climbs in positive start to week , Nasdaq 350 gains",
-      "url": "http://www.brazilsun.com/news/279475542/wall-street-climbs-in-positive-start-to-week-nasdaq-350-gains",
-      "domain": "brazilsun.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Brazil"
-    },
-    {
-      "seendate": "2026-11-30T21:45:00Z",
-      "title": "Tech Stocks Kept Regaining Ground . The Broader Market Climbed .",
-      "url": "https://www.ibtimes.com/us-stocks-tech-rally-anthropic-ai-safety-plan-3810329",
-      "domain": "ibtimes.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T21:45:00Z",
-      "title": "Who can hold Nvidia CEO Jensen Huang accountable following reinstatement ?",
-      "url": "http://www.jpost.com/business-and-innovation/article-916661",
-      "domain": "jpost.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Israel"
-    },
-    {
-      "seendate": "2026-11-30T21:45:00Z",
-      "title": "Lycos Energy Inc .: Lycos Energy Inc . Announces Increased and Committed Credit Facility",
-      "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70265111-lycos-energy-inc-lycos-energy-inc-announces-increased-and-committed-credit-facility-296.htm",
-      "domain": "finanznachrichten.de",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Germany"
-    },
-    {
-      "seendate": "2026-11-30T21:45:00Z",
-      "title": "Wall Street tech stocks suffer worst November in 18 years",
-      "url": "https://www.aol.com/articles/wall-street-tech-stocks-suffer-204247000.html",
-      "domain": "aol.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T21:45:00Z",
-      "title": "Lycos Energy Inc . Announces Increased and Committed Credit Facility",
-      "url": "https://www.elliotlakestandard.ca/press-releases/newsfile/lycos-energy-inc-announces-increased-and-committed-credit-facility/",
-      "domain": "elliotlakestandard.ca",
+      "seendate": "2026-12-04T06:15:00Z",
+      "title": "The year in review : Influential people who have died in 2026 \u2013 Winnipeg Free Press",
+      "url": "https://www.winnipegfreepress.com/arts-and-life/entertainment/2026/12/04/the-year-in-review-influential-people-who-have-died-in-2026-10",
+      "domain": "winnipegfreepress.com",
       "language": "English",
       "lang": "eng",
       "sourcecountry": "Canada"
     },
     {
-      "seendate": "2026-11-30T21:45:00Z",
-      "title": "Dell Urges Activation Of Unclaimed Trump Accounts",
-      "url": "https://wflanews.iheart.com/content/2026-11-30-dell-urges-activation-of-unclaimed-trump-accounts/",
-      "domain": "wflanews.iheart.com",
+      "seendate": "2026-12-04T06:15:00Z",
+      "title": "The Fall From Grace of Jensen Huang",
+      "url": "https://www.bankinfosecurity.com/fall-from-grace-jensen-huang-a-33602",
+      "domain": "bankinfosecurity.com",
       "language": "English",
       "lang": "eng",
       "sourcecountry": "United States"
     },
     {
-      "seendate": "2026-11-30T21:45:00Z",
-      "title": "Coca - Cola Is a Great Dividend Stock , but Has It Gotten Too Expensive ?",
-      "url": "https://www.aol.com/articles/coca-cola-great-dividend-stock-211402000.html",
+      "seendate": "2026-12-04T06:15:00Z",
+      "title": "European Shares Seen Tad Higher At Open Ahead Of US Jobs Data",
+      "url": "https://www.rttnews.com/3720447/european-shares-seen-tad-higher-at-open-ahead-of-us-jobs-data.aspx",
+      "domain": "rttnews.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T06:15:00Z",
+      "title": "Want to Get Better at Buying Stocks ? Learn What an Income Statement Can Hide .",
+      "url": "https://www.fool.com/investing/2026/12/04/want-to-get-better-at-buying-stocks-learn-what-an-income-statement-can-hide/",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T05:30:00Z",
+      "title": "PennyMac : 3 Key Takeaways for Long - Term Investors",
+      "url": "https://www.fool.com/earnings/takeaways/2026/12/03/pennymac-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T05:30:00Z",
+      "title": "Trump urges lower interest rates ahead of Fed meeting , says Federal Reserve Chair Warsh praised US economy during call",
+      "url": "http://www.cincinnatisun.com/news/279482645/trump-urges-lower-interest-rates-ahead-of-fed-meeting-says-federal-reserve-chair-warsh-praised-us-economy-during-call",
+      "domain": "cincinnatisun.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T05:30:00Z",
+      "title": "SK Hynix , Samsung Electronics gain over 4 %; Asian stocks rise as Korea rallies , Bitcoin sinks",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/sk-hynix-samsung-electronics-gain-over-4-asian-stocks-rise-korea-rallies-bitcoin-sinks",
+      "domain": "businesstimes.com.sg",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Singapore"
+    },
+    {
+      "seendate": "2026-12-04T04:30:00Z",
+      "title": "Top stocks to buy today : Stock market recommendations for December 4 , 2026 ; check list",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/top-stock-recommendations-for-december-04-2026-aurobindo-pharma-max-healthcare-institute-motilal-oswal-financial-services-stocks-to-buy-today/articleshow/136439801.cms",
+      "domain": "timesofindia.indiatimes.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "India"
+    },
+    {
+      "seendate": "2026-12-04T04:30:00Z",
+      "title": "Friday jobs report is expected to show a labor market that back to slow growth",
+      "url": "https://finance.yahoo.com/economy/article/fridays-jobs-report-is-expected-to-show-a-labor-market-thats-back-to-slow-growth-201632101.html",
+      "domain": "finance.yahoo.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T04:30:00Z",
+      "title": "Trump urges lower interest rates ahead of Fed meeting , says Federal Reserve Chair Warsh praised US economy during call",
+      "url": "http://www.birminghamstar.com/news/279482645/trump-urges-lower-interest-rates-ahead-of-fed-meeting-says-federal-reserve-chair-warsh-praised-us-economy-during-call",
+      "domain": "birminghamstar.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T04:30:00Z",
+      "title": "Stocks fall as Bitcoin rout spurs flight from risk : Markets wrap",
+      "url": "https://www.thehindubusinessline.com/markets/stocks-fall-as-bitcoin-rout-spurs-flight-from-risk-markets-wrap/article71775753.ece",
+      "domain": "thehindubusinessline.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "India"
+    },
+    {
+      "seendate": "2026-12-04T04:30:00Z",
+      "title": "\u9500\u552e\u589e\u957f11 %\uff0c \u7ef4\u5bc6\u5374\u51b3\u5b9a\u5173\u6389\u66fe\u5bc4\u4e88\u539a\u671b\u7684Adore Me",
+      "url": "https://wallstreetcn.com/articles/3787346",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-04T04:30:00Z",
+      "title": "\u9ad8\u76db\u4ea4\u6613\u53f0 \uff1a \u9ec4\u91d1\u770b\u8dcc\u671f\u6743\u5341\u5e74\u6765\u9996\u6b21\u8d35\u8fc7\u770b\u6da8 \uff0c \u8fd9\u8f6e\u6da8\u7684\u662f\u7a7a\u5934\u56de\u8865",
+      "url": "https://wallstreetcn.com/articles/3787339",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-04T04:30:00Z",
+      "title": "\u4e03\u5929\u53cd\u5f3920 %\uff01 \u97e9\u80a1\u8fdb\u5165\u6280\u672f\u6027\u725b\u5e02 - \u534e\u5c14\u8857\u89c1\u95fb",
+      "url": "https://wallstreetcn.com/articles/3787336",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-04T04:30:00Z",
+      "title": "\u7279\u65af\u62c9\u80a1\u4e1c\u5927\u4f1a \uff1a \u4eceFSD\u5165\u534e \u3001 \u673a\u5668\u4eba\u5230\u65e0\u4eba\u51fa\u79df\u8f66 \uff0c \u9a6c\u65af\u514b\u8bf4\u4e86\u4e00\u5207 \uff0c \u53ea\u6709SpaceX\u9664\u5916",
+      "url": "https://wallstreetcn.com/articles/3787335",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-04T04:30:00Z",
+      "title": "\u8425\u6536\u589e\u957f\u5931\u901f \uff01 OpenAI 11\u6708\u5e74\u5316\u6536\u5165500\u4ebf\u7f8e\u5143 \uff0c \u6bd4\u9884\u671f\u5c1120 %",
+      "url": "https://wallstreetcn.com/articles/3787342",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-04T04:30:00Z",
+      "title": "\u5fb7\u94f6  \u7b97\u547d \uff1a AI  \u89c1\u9876\u4e4b\u65e5  \u662f  2028\u5e745\u67081\u65e5 \uff01",
+      "url": "https://wallstreetcn.com/articles/3787341",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-04T04:30:00Z",
+      "title": "\u8fd9\u4e00\u6b21 \uff0c \u5e01\u5708\u4e3a\u4f55  \u8fd9\u4e48\u614c \uff1f 1 / 3\u7684\u6bd4\u7279\u5e01\u5b58\u50a8\u5728  \u5df2\u516c\u5f00\u5730\u5740",
+      "url": "https://wallstreetcn.com/articles/3787337",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-04T04:30:00Z",
+      "title": "\u5168\u7403\u80a1\u5e02\u96c6\u4f53\u8df3\u6c34 \uff0c \u7eb3\u6307\u671f\u8d27\u8dcc2 %\uff0c \u97e9\u56fd\u80a1\u5e02\u7531\u6da83 % \u8f6c\u8dcc \uff0c \u8f6f\u94f6\u56de\u5410\u65e5\u518515 % \u6da8\u5e45",
+      "url": "https://wallstreetcn.com/articles/3787343",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-04T03:30:00Z",
+      "title": "Meta Stock Could Post Only Its 3rd Full - Year Loss as a Public Company . History Says What Came Next .",
+      "url": "https://www.aol.com/articles/meta-stock-could-post-only-021302000.html",
       "domain": "aol.com",
       "language": "English",
       "lang": "eng",
       "sourcecountry": "United States"
     },
     {
-      "seendate": "2026-11-30T21:45:00Z",
-      "title": "Cyber Monday sales top $15 billion despite increasing US inflation",
-      "url": "http://www.jpost.com/business-and-innovation/article-916664",
-      "domain": "jpost.com",
+      "seendate": "2026-12-04T03:30:00Z",
+      "title": "Today richest people are painfully stupid and weird",
+      "url": "https://www.alternet.org/alternet-exclusives/why-are-tech-billionaires-so-weird/",
+      "domain": "alternet.org",
       "language": "English",
       "lang": "eng",
-      "sourcecountry": "Israel"
+      "sourcecountry": "United States"
     },
     {
-      "seendate": "2026-11-30T21:45:00Z",
-      "title": "Wall Street climbs in positive start to week , Nasdaq 350 gains",
-      "url": "http://www.europesun.com/news/279475542/wall-street-climbs-in-positive-start-to-week-nasdaq-350-gains",
+      "seendate": "2026-12-04T03:30:00Z",
+      "title": "Dollar heads for sixth weekly gain as bets on Fed tightening grow",
+      "url": "https://www.aol.com/articles/dollar-heads-sixth-weekly-gain-021529000.html",
+      "domain": "aol.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T03:30:00Z",
+      "title": "Trump urges lower interest rates ahead of Fed meeting , says Federal Reserve Chair Warsh praised US economy during call",
+      "url": "http://www.africaleader.com/news/279482645/trump-urges-lower-interest-rates-ahead-of-fed-meeting-says-federal-reserve-chair-warsh-praised-us-economy-during-call",
+      "domain": "africaleader.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "South Africa"
+    },
+    {
+      "seendate": "2026-12-04T03:30:00Z",
+      "title": "10 Stocks Having a Terrible Time on Wall Street",
+      "url": "https://www.insidermonkey.com/news/10-stocks-having-a-terrible-time-on-wall-street-1874019/",
+      "domain": "insidermonkey.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T03:30:00Z",
+      "title": "Trump urges lower interest rates ahead of Fed meeting , says Federal Reserve Chair Warsh praised US economy during call",
+      "url": "http://www.sierraleonetimes.com/news/279482645/trump-urges-lower-interest-rates-ahead-of-fed-meeting-says-federal-reserve-chair-warsh-praised-us-economy-during-call",
+      "domain": "sierraleonetimes.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Sierra Leone"
+    },
+    {
+      "seendate": "2026-12-04T03:30:00Z",
+      "title": "Dangote eyes world largest refinery after record Africa IPO",
+      "url": "http://www.africaleader.com/news/279477915/dangote-eyes-world-s-largest-refinery-after-record-africa-ipo",
+      "domain": "africaleader.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "South Africa"
+    },
+    {
+      "seendate": "2026-12-04T03:30:00Z",
+      "title": "We were sold a lie : Trump gamble hit Trump country the hardest in 2026",
+      "url": "https://www.alternet.org/trump-tariffs-2678614085/",
+      "domain": "alternet.org",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T03:30:00Z",
+      "title": "Failure of Trump admin intelligence the tiniest tip of a very large iceberg",
+      "url": "https://www.alternet.org/alternet-exclusives/trump-fbi-cia-intel/",
+      "domain": "alternet.org",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T03:30:00Z",
+      "title": "Asian shares rise on tech rally , bitcoin extends fall on encryption fear",
+      "url": "https://www.aol.com/articles/asian-shares-rise-tech-rally-021848000.html",
+      "domain": "aol.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T03:30:00Z",
+      "title": "Number of billionaires hits record high , banking giant says",
+      "url": "https://www.aol.com/articles/number-billionaires-hits-record-high-015200000.html",
+      "domain": "aol.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T03:30:00Z",
+      "title": "Roundup : U . S . private sector adds 76 , 000 jobs in Nov .- Xinhua",
+      "url": "https://english.news.cn/northamerica/20261204/cd8d7d411ffb4a8b961e404d1cf7c877/c.html",
+      "domain": "english.news.cn",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": ""
+    },
+    {
+      "seendate": "2026-12-04T03:30:00Z",
+      "title": "Dangote eyes world largest refinery after record Africa IPO",
+      "url": "http://www.europesun.com/news/279477915/dangote-eyes-world-s-largest-refinery-after-record-africa-ipo",
       "domain": "europesun.com",
       "language": "English",
       "lang": "eng",
       "sourcecountry": "Russia"
     },
     {
-      "seendate": "2026-11-30T21:45:00Z",
-      "title": "Cosmos Health Regains Compliance with Nasdaq Minimum Bid Price Requirement",
-      "url": "http://www.pittsburghstar.com/news/279475471/cosmos-health-regains-compliance-with-nasdaq-minimum-bid-price-requirement",
-      "domain": "pittsburghstar.com",
+      "seendate": "2026-12-04T03:30:00Z",
+      "title": "Roundup : U . S . private sector adds 76 , 000 jobs in Nov .- Xinhua",
+      "url": "https://english.news.cn/20261204/3ec9067db2964a5ba74da998c2bb4aca/c.html",
+      "domain": "english.news.cn",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": ""
+    },
+    {
+      "seendate": "2026-12-04T03:30:00Z",
+      "title": "Dangote eyes world largest refinery after record Africa IPO",
+      "url": "http://www.austinglobe.com/news/279477915/dangote-eyes-world-s-largest-refinery-after-record-africa-ipo",
+      "domain": "austinglobe.com",
       "language": "English",
       "lang": "eng",
       "sourcecountry": "United States"
     },
     {
-      "seendate": "2026-11-30T21:45:00Z",
-      "title": "Over 90 % of Trump Accounts he helped fund are unclaimed | News",
-      "url": "https://www.winknews.com/news/michael-dell-says-over-90-of-trump-accounts-he-helped-fund-are-unclaimed-heres-how/article_4dcdfc38-6747-49af-aeef-9ec89281b24c.html",
-      "domain": "winknews.com",
+      "seendate": "2026-12-04T03:30:00Z",
+      "title": "When China makes everything",
+      "url": "https://www.hindustantimes.com/world-news/when-china-makes-everything-101796352640776.html",
+      "domain": "hindustantimes.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "India"
+    },
+    {
+      "seendate": "2026-12-04T03:30:00Z",
+      "title": "Trump urges lower interest rates ahead of Fed meeting , says Federal Reserve Chair Warsh praised US economy during call",
+      "url": "http://www.austinglobe.com/news/279482645/trump-urges-lower-interest-rates-ahead-of-fed-meeting-says-federal-reserve-chair-warsh-praised-us-economy-during-call",
+      "domain": "austinglobe.com",
       "language": "English",
       "lang": "eng",
       "sourcecountry": "United States"
     },
     {
-      "seendate": "2026-11-30T21:45:00Z",
-      "title": "Wall Street climbs in positive start to week , Nasdaq 350 gains",
-      "url": "http://www.haitisun.com/news/279475542/wall-street-climbs-in-positive-start-to-week-nasdaq-350-gains",
-      "domain": "haitisun.com",
+      "seendate": "2026-12-04T03:30:00Z",
+      "title": "Dangote eyes world largest refinery after record Africa IPO",
+      "url": "http://www.sierraleonetimes.com/news/279477915/dangote-eyes-world-s-largest-refinery-after-record-africa-ipo",
+      "domain": "sierraleonetimes.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Sierra Leone"
+    },
+    {
+      "seendate": "2026-12-04T03:30:00Z",
+      "title": "Tech industry analysts and experts left unimpressed by Nvidia CEO Jensen Huang testimony to Senate committee \u2013 Sentinel and Enterprise",
+      "url": "https://www.sentinelandenterprise.com/2026/12/03/ai-embattled-nvidia-ceo-jensen-huang-senate/",
+      "domain": "sentinelandenterprise.com",
       "language": "English",
       "lang": "eng",
       "sourcecountry": "United States"
     },
     {
-      "seendate": "2026-11-30T21:45:00Z",
-      "title": "Stock market outlook : The correction is over , and the  next leg of the bull market is beginning",
-      "url": "https://fortune.com/2026/11/30/stock-market-outlook-correction-bottom-next-phase-bull-market-fed-rate-hikes-ai-shares/",
-      "domain": "fortune.com",
+      "seendate": "2026-12-04T03:30:00Z",
+      "title": "10 Oversold Dividend Stocks To Buy for 2027",
+      "url": "https://www.insidermonkey.com/news/10-oversold-dividend-stocks-to-buy-for-2027-1870389/",
+      "domain": "insidermonkey.com",
       "language": "English",
       "lang": "eng",
       "sourcecountry": "United States"
     },
     {
-      "seendate": "2026-11-30T21:45:00Z",
-      "title": "Anthropic pausing the release of advanced AI models to improve safety",
-      "url": "https://www.wlwt.com/article/anthropic-pausing-advanced-ai-models-release-safety/74566355",
-      "domain": "wlwt.com",
+      "seendate": "2026-12-04T03:30:00Z",
+      "title": "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
+      "url": "https://www.sentinelandenterprise.com/2026/12/03/federal-reserve-warsh-trump/",
+      "domain": "sentinelandenterprise.com",
       "language": "English",
       "lang": "eng",
       "sourcecountry": "United States"
     },
     {
-      "seendate": "2026-11-30T21:45:00Z",
-      "title": "Dell Urges Activation Of Unclaimed Trump Accounts | News Radio 1450 WILM",
-      "url": "https://wilm.iheart.com/content/2026-11-30-dell-urges-activation-of-unclaimed-trump-accounts/",
-      "domain": "wilm.iheart.com",
+      "seendate": "2026-12-04T02:30:00Z",
+      "title": "FBM KLCI stages mild rebound in early trade but stays below 1 , 600",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/04/fbm-klci-stages-mild-rebound-in-early-trade-but-stays-below-1600",
+      "domain": "thestar.com.my",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Malaysia"
+    },
+    {
+      "seendate": "2026-12-04T02:30:00Z",
+      "title": "Cattle futures rebound after Wednesday limit - down drop - CME",
+      "url": "https://www.thecattlesite.com/news/cattle-futures-rebound-after-wednesdays-limit-down-drop-cme",
+      "domain": "thecattlesite.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "seendate": "2026-12-04T02:30:00Z",
+      "title": "Jensen Huang faces bruising questions over affairs , chip smuggling at contentious Senate hearing",
+      "url": "https://www.wwaytv3.com/jensen-huang-faces-bruising-questions-over-affairs-chip-smuggling-at-contentious-senate-hearing/",
+      "domain": "wwaytv3.com",
       "language": "English",
       "lang": "eng",
       "sourcecountry": "United States"
     },
     {
-      "seendate": "2026-11-30T21:45:00Z",
-      "title": "Dell Urges Activation Of Unclaimed Trump Accounts | NewsRadio WKCY",
-      "url": "https://newsradiowkcy.iheart.com/content/2026-11-30-dell-urges-activation-of-unclaimed-trump-accounts/",
-      "domain": "newsradiowkcy.iheart.com",
+      "seendate": "2026-12-04T02:30:00Z",
+      "title": "All the news that fit to print | Sedalia Democrat",
+      "url": "https://sedaliademocrat.com/2026/12/03/all-the-news-thats-fit-to-print/",
+      "domain": "sedaliademocrat.com",
       "language": "English",
       "lang": "eng",
       "sourcecountry": "United States"
     },
     {
-      "seendate": "2026-11-30T21:45:00Z",
-      "title": "Ron Paul : The Chained CPI Con - OpEd - Eurasia Review",
-      "url": "https://www.eurasiareview.com/30112026-ron-paul-the-chained-cpi-con-oped/",
-      "domain": "eurasiareview.com",
+      "seendate": "2026-12-04T02:30:00Z",
+      "title": "Trump urges lower interest rates ahead of Fed meeting , says Federal Reserve Chair Warsh praised US economy during call",
+      "url": "http://www.arabherald.com/news/279482645/trump-urges-lower-interest-rates-ahead-of-fed-meeting-says-federal-reserve-chair-warsh-praised-us-economy-during-call",
+      "domain": "arabherald.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Syria"
+    },
+    {
+      "seendate": "2026-12-04T02:30:00Z",
+      "title": "Democratic , not autocratic , systems help identify problems .",
+      "url": "https://www.postandcourier.com/opinion/commentary/xi-trump-democratic-autocratic/article_3d2f845e-b7a2-4c49-a205-54d12ec294c0.html",
+      "domain": "postandcourier.com",
       "language": "English",
       "lang": "eng",
       "sourcecountry": "United States"
     },
     {
-      "seendate": "2026-11-30T21:30:00Z",
-      "title": "More gains for tech stocks send Wall Street to its first 2 - day winning streak in 3 weeks",
-      "url": "http://www.rockymounttelegram.com/news/world/more-gains-for-tech-stocks-send-wall-street-to-its-first-2-day-winning-streak/article_3fc81d48-89c2-5be5-ab20-3d60256048df.html",
-      "domain": "rockymounttelegram.com",
+      "seendate": "2026-12-04T02:30:00Z",
+      "title": "Jensen Huang Doubles Down on Claim That Megaspeed Was Clean",
+      "url": "https://www.breitbart.com/tech/2026/12/03/nvidia-ceo-jensen-huang-doubles-down-on-claim-that-megaspeed-was-clean-citing-site-visits/",
+      "domain": "breitbart.com",
       "language": "English",
       "lang": "eng",
       "sourcecountry": "United States"
     },
     {
-      "seendate": "2026-11-30T21:30:00Z",
-      "title": "Dell Urges Activation Of Unclaimed Trump Accounts",
-      "url": "https://943wsc.iheart.com/content/2026-11-30-dell-urges-activation-of-unclaimed-trump-accounts/",
-      "domain": "943wsc.iheart.com",
+      "seendate": "2026-12-04T02:30:00Z",
+      "title": "Ringgit opens higher vs major currencies , almost flat against US dollar",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/04/ringgit-opens-higher-vs-major-currencies-almost-flat-against-us-dollar",
+      "domain": "thestar.com.my",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Malaysia"
+    },
+    {
+      "seendate": "2026-12-04T02:30:00Z",
+      "title": "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
+      "url": "https://www.dailypress.com/2026/12/03/federal-reserve-warsh-trump/",
+      "domain": "dailypress.com",
       "language": "English",
       "lang": "eng",
       "sourcecountry": "United States"
     },
     {
-      "seendate": "2026-11-30T21:30:00Z",
-      "title": "Dell Urges Activation Of Unclaimed Trump Accounts | PowerTalk 1460 AM & 101 . 1 FM",
-      "url": "https://powertalk1460.iheart.com/content/2026-11-30-dell-urges-activation-of-unclaimed-trump-accounts/",
-      "domain": "powertalk1460.iheart.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T21:30:00Z",
-      "title": "Black Friday spending climbs nearly 6 % with a focus on tech products",
-      "url": "https://www.kimt.com/news/black-friday-spending-climbs-nearly-6-with-a-focus-on-tech-products/article_6e256817-ae01-51da-a74e-026c53186b6b.html",
-      "domain": "kimt.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T21:30:00Z",
-      "title": "PYMNTS | Warren and Van Hollen Press SEC to Drop Crypto Exemptions",
-      "url": "https://www.pymnts.com/cryptocurrency/2026/senators-elizabeth-warren-chris-van-hollen-press-sec-drop-crypto-exemptions/",
-      "domain": "pymnts.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T21:30:00Z",
-      "title": "Cyber Monday sales to top $15 billion in US despite inflation woes , buoyed by new gadgets",
-      "url": "https://www.mix1069.com/2026/11/30/cyber-monday-online-spend-set-to-hit-over-15-billion-adobe-analytics-forecasts/",
-      "domain": "mix1069.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T21:30:00Z",
-      "title": "Asian markets advance following last week rally on Wall Street",
-      "url": "http://www.sitkasentinel.com/stories/asian-markets-advance-following-last-weeks-rally-on-wall-street,189722",
-      "domain": "sitkasentinel.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-11-30T21:30:00Z",
-      "title": "Travelers Is Up More Than 35 % This Year , and $1 , 000 From Five Years Ago Is Worth More Than $2 , 500",
-      "url": "https://247wallst.com/investing/2026/11/30/travelers-is-up-more-than-35-this-year-and-1000-from-five-years-ago-is-worth-more-than-2500/",
+      "seendate": "2026-12-04T02:30:00Z",
+      "title": "Dave Ramsey Just Told a 24 - Year - Old With $250 , 000 Saved to  Relax , Super Nerd  and Showed Him This $33 Million Number . Here Is What It Is Worth in Today Dollars",
+      "url": "https://247wallst.com/investing/2026/12/03/dave-ramsey-just-told-a-24-year-old-with-250000-saved-to-relax-super-nerd-and-showed-him-this-33-million-number-here-is-what-it-is-worth-in-todays-dollars/",
       "domain": "247wallst.com",
       "language": "English",
       "lang": "eng",
       "sourcecountry": "United States"
     },
     {
-      "seendate": "2026-11-30T21:30:00Z",
-      "title": "US market rises as Alphabet leads AI stock rebound , S & P 500 gains for second day",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-market-rises-as-alphabet-leads-ai-stock-rebound-sp-500-gains-for-second-day/articleshow/136307461.cms",
+      "seendate": "2026-12-04T02:30:00Z",
+      "title": "Texas Sen . John Cornyn Endorses Mass Migration in Exit Speech",
+      "url": "https://www.breitbart.com/politics/2026/12/03/tdefeated-texas-sen-john-cornyn-endorses-mass-migration-in-exit-speech/",
+      "domain": "breitbart.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T02:30:00Z",
+      "title": "Tech industry analysts and experts left unimpressed by Nvidia CEO Jensen Huang testimony to Senate committee \u2013 Mainline Media News",
+      "url": "https://www.mainlinemedianews.com/2026/12/03/ai-embattled-nvidia-ceo-jensen-huang-senate/",
+      "domain": "mainlinemedianews.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T02:30:00Z",
+      "title": "Tech industry analysts and experts left unimpressed by Nvidia CEO Jensen Huang testimony to Senate committee \u2013 Daily Press",
+      "url": "https://www.dailypress.com/2026/12/03/ai-embattled-nvidia-ceo-jensen-huang-senate/",
+      "domain": "dailypress.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T02:30:00Z",
+      "title": "Global Market Today : Asian stocks rise as Korea rallies , Bitcoin sinks",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-to-track-us-chip-rally-bitcoin-sinks/articleshow/136437109.cms",
       "domain": "economictimes.indiatimes.com",
       "language": "English",
       "lang": "eng",
       "sourcecountry": "India"
     },
     {
-      "seendate": "2026-11-30T21:30:00Z",
-      "title": "Cyber Monday sales to top $15 billion in US despite inflation woes , buoyed by new gadgets",
-      "url": "https://www.933thedrive.com/2026/11/30/cyber-monday-online-spend-set-to-hit-over-15-billion-adobe-analytics-forecasts/",
+      "seendate": "2026-12-04T02:30:00Z",
+      "title": "Wall Street swings as Nvidia slides , bitcoin tumbles",
+      "url": "https://thebusinessjournal.com/wall-street-nvidia-bitcoin-decline/",
+      "domain": "thebusinessjournal.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T02:30:00Z",
+      "title": "\ud83c\udfa5Nvidia CEO divulges shocking details about his affair and chip sales to China",
+      "url": "https://salinapost.com/posts/2f56ede2-c1a6-42a8-adfc-815050a36c01",
+      "domain": "salinapost.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T02:30:00Z",
+      "title": "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
+      "url": "https://www.mainlinemedianews.com/2026/12/03/federal-reserve-warsh-trump/",
+      "domain": "mainlinemedianews.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T02:30:00Z",
+      "title": "Warren Buffett leaves behind $150 billion fortune and a legacy built on long - term investing",
+      "url": "https://economictimes.indiatimes.com/news/international/world-news/warren-buffett-leaves-behind-150-billion-fortune-and-a-legacy-built-on-long-term-investing/articleshow/136437225.cms",
+      "domain": "economictimes.indiatimes.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "India"
+    },
+    {
+      "seendate": "2026-12-04T02:30:00Z",
+      "title": "Nvidia CEO faces ridicule , rebuke over affair scandal",
+      "url": "https://www.rte.ie/news/world/2026/1204/1601660-nvidia-jensen-huang/",
+      "domain": "rte.ie",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Ireland"
+    },
+    {
+      "seendate": "2026-12-04T02:30:00Z",
+      "title": "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
+      "url": "https://www.clickondetroit.com/news/politics/2026/12/03/trump-says-federal-reserve-chair-warsh-reached-out-to-praise-economic-growth/",
+      "domain": "clickondetroit.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T02:30:00Z",
+      "title": "Trump urges lower interest rates ahead of Fed meeting , says Federal Reserve Chair Warsh praised US economy during call",
+      "url": "http://www.nigeriasun.com/news/279482645/trump-urges-lower-interest-rates-ahead-of-fed-meeting-says-federal-reserve-chair-warsh-praised-us-economy-during-call",
+      "domain": "nigeriasun.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Nigeria"
+    },
+    {
+      "seendate": "2026-12-04T01:30:00Z",
+      "title": "South Korea Kospi set to enter bull market",
+      "url": "https://www.cnbc.com/2026/12/04/south-korea-kospi-bull-market-.html",
+      "domain": "cnbc.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T01:30:00Z",
+      "title": "Jensen Huang faces bruising questions over affairs , chip smuggling at contentious Senate hearing",
+      "url": "https://www.abc12.com/news/national/jensen-huang-faces-bruising-questions-over-affairs-chip-smuggling-at-contentious-senate-hearing/article_b826bea9-5acc-511e-8186-4f331eaf947e.html",
+      "domain": "abc12.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T01:30:00Z",
+      "title": "Tech industry analysts and experts left unimpressed by Nvidia CEO Jensen Huang testimony to Senate committee \u2013 Wilkes - Barre Citizen Voice",
+      "url": "https://www.citizensvoice.com/2026/12/03/ai-embattled-nvidia-ceo-jensen-huang-senate/",
+      "domain": "citizensvoice.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T01:30:00Z",
+      "title": "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
+      "url": "https://www.citizensvoice.com/2026/12/03/federal-reserve-warsh-trump/",
+      "domain": "citizensvoice.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T01:30:00Z",
+      "title": "Solid jobs report could clinch Fed interest rate hike",
+      "url": "https://www.nbcnews.com/business/economy/november-jobs-report-preview-rcna612640",
+      "domain": "nbcnews.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T01:30:00Z",
+      "title": "A stock market that never sleeps : Wall Street gears up for 23 - hour US trading",
+      "url": "https://www.thehindubusinessline.com/markets/no-bedtime-for-wall-street-us-stocks-gear-up-for-23-hour-trading/article71775639.ece",
+      "domain": "thehindubusinessline.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "India"
+    },
+    {
+      "seendate": "2026-12-03T23:30:00Z",
+      "title": "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
+      "url": "https://www.orovillemr.com/2026/12/03/federal-reserve-warsh-trump/",
+      "domain": "orovillemr.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T23:30:00Z",
+      "title": "Jensen Huang faces bruising questions over affairs , chip smuggling at contentious Senate hearing",
+      "url": "https://www.komu.com/news/nationworld/jensen-huang-faces-bruising-questions-over-affairs-chip-smuggling-at-contentious-senate-hearing/article_93d41444-cac4-5709-b8f1-b11f40a348e8.html",
+      "domain": "komu.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T23:30:00Z",
+      "title": "Mortgage Rates Are Stable This Week , but Could Head Higher",
+      "url": "https://www.bransontrilakesnews.com/news/national/article_e3d6ad40-b02a-5531-a830-fc6e53923f84.html",
+      "domain": "bransontrilakesnews.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T23:30:00Z",
+      "title": "\u7279\u65af\u62c9\u80a1\u4e1c\u652f\u6301\u9a6c\u65af\u514b\u85aa\u916c \uff0c \u8463\u4e8b\u4f1a\u4e3b\u5e2d\u83b7\u8fde\u4efb \u3001 \u79f0\u4e0d\u80fd\u4fdd\u8bc1\u4e0eSpaceX\u8fbe\u6210\u5408\u5e76",
+      "url": "https://wallstreetcn.com/articles/3787323",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-03T23:30:00Z",
+      "title": "\u9ec4\u4ec1\u52cb\u56fd\u4f1a\u542c\u8bc1\u79f0\u4e0d\u77e5SEC\u8c03\u67e5\u7ec6\u8282 \uff0c \u5426\u8ba4\u767d\u5bab\u627f\u8bfa  \u4fdd\u62a4  \u82f1\u4f1f\u8fbe",
+      "url": "https://wallstreetcn.com/articles/3787318",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-03T22:30:00Z",
+      "title": "If you lived in these Boulder apartments , you may be eligible for a settlement",
+      "url": "https://www.timescall.com/2026/12/03/boulder-apartment-buildings-rent-settlements/",
+      "domain": "timescall.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T22:30:00Z",
+      "title": "Cboe Global Markets Reports Trading Volume for November 2026",
+      "url": "https://www.prnewswire.com/news-releases/cboe-global-markets-reports-trading-volume-for-november-2026-302957379.html",
+      "domain": "prnewswire.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T22:30:00Z",
+      "title": "Stock Market Today , Dec . 3 : IonQ Jumps on U . S . Agency Push for Faster Post - Quantum Encryption Upgrades",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-ionq-jumps-on-u-s-agency-push-for-faster-post-quantum-encryption-upgrades/?source=iedfolrf0000001",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T22:30:00Z",
+      "title": "Tilly : 3 Key Takeaways for Long - Term Investors",
+      "url": "https://www.fool.com/earnings/takeaways/2026/12/03/tillys-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T22:30:00Z",
+      "title": "Jensen Huang faces bruising questions over affairs , chip smuggling at contentious Senate hearing",
+      "url": "http://www.hngnews.com/nation_world/jensen-huang-faces-bruising-questions-over-affairs-chip-smuggling-at-contentious-senate-hearing/article_25b6ce1b-1783-53d5-8bb7-da5543520516.html",
+      "domain": "hngnews.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T22:30:00Z",
+      "title": "Stock Market Today , Dec . 3 : Cybersecurity Stocks Soar as Nvidia Faces Congress and the Dow Slips",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/?source=iedfolrf0000001",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T22:30:00Z",
+      "title": "AP News Summary at 5 : 01 p . m . EST",
+      "url": "http://www.hngnews.com/nation_world/ap-news-summary-at-5-01-p-m-est/article_a6100c84-45cb-5909-94c3-c2a51dc2e6e3.html",
+      "domain": "hngnews.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T22:30:00Z",
+      "title": "Is Nvidia Stock a Buy Right Now ? | The Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/03/is-nvidia-stock-a-buy-right-now/?source=iedfolrf0000001",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T21:30:00Z",
+      "title": "Royal Bank ( RY ) Q4 2026 Earnings Call Transcript",
+      "url": "https://www.aol.com/articles/royal-bank-ry-q4-2026-204311000.html",
+      "domain": "aol.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T21:30:00Z",
+      "title": "Here the Average Social Security Benefit by Age From 62 to 80",
+      "url": "https://www.fool.com/retirement/social-security/2026/12/03/heres-the-average-social-security-benefit-by-age-from-62-to-80/?source=iedfolrf0000001",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T21:30:00Z",
+      "title": "Netskope : 3 Key Takeaways for Long - Term Investors",
+      "url": "https://www.fool.com/earnings/takeaways/2026/12/03/netskope-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T21:30:00Z",
+      "title": "Copart : 3 Key Takeaways for Long - Term Investors",
+      "url": "https://www.fool.com/earnings/takeaways/2026/12/03/copart-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T21:30:00Z",
+      "title": "U . S . Stocks Close Narrowly Mixed Following Choppy Trading Day",
+      "url": "https://www.rttnews.com/3720364/u-s-stocks-close-narrowly-mixed-following-choppy-trading-day.aspx",
+      "domain": "rttnews.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T21:30:00Z",
+      "title": "Trump says Fed chair praises US economy but may push for higher interest rates",
+      "url": "https://aa.com.tr/en/americas/trump-says-fed-chair-praises-us-economy-but-may-push-for-higher-interest-rates/4147273",
+      "domain": "aa.com.tr",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Turkey"
+    },
+    {
+      "seendate": "2026-12-03T21:30:00Z",
+      "title": "These IBD 50 Components Are Shaking Off Weakness And Are Stocks To Watch",
+      "url": "https://www.investors.com/stock-lists/ibd-50/stocks-to-watch-frontdoor-eton-pharma-life-time-group/",
+      "domain": "investors.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T21:30:00Z",
+      "title": "Bitcoin falls sharply , while US stocks swing in the wake of Nvidia moves",
+      "url": "https://www.wccbcharlotte.com/2026/12/03/bitcoin-falls-sharply-while-us-stocks-swing-in-the-wake-of-nvidias-moves/",
+      "domain": "wccbcharlotte.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T21:30:00Z",
+      "title": "Trump says US\u00a0should lower interest rates , spoke with Fed Chair\u00a0Warsh",
+      "url": "https://www.933thedrive.com/2026/12/03/trump-says-us-should-lower-interest-rates-spoke-with-fed-chair-warsh/",
       "domain": "933thedrive.com",
       "language": "English",
       "lang": "eng",
       "sourcecountry": "United States"
     },
     {
-      "seendate": "2026-11-30T11:30:00Z",
-      "title": "European stock market open : Dip buyers keep the good times rolling , look to end November on a high",
-      "url": "https://investinglive.com/stocks/european-stock-market-open-dip-buyers-keep-the-good-times-rolling-look-to-end-november-on-a-high/",
-      "domain": "investinglive.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": ""
-    },
-    {
-      "seendate": "2026-11-30T11:30:00Z",
-      "title": "Forget the Nvidia / Jensen Huang Saga : The Bond Market Has Been Sounding a Warning About the AI Trade for Months",
-      "url": "https://www.aol.com/articles/forget-nvidia-jensen-huang-saga-092602000.html",
+      "seendate": "2026-12-03T21:30:00Z",
+      "title": "Market Sell - Off : 2 Consumer Tech Giants Trading Below 20 Times Forward Earnings",
+      "url": "https://www.aol.com/articles/market-sell-off-2-consumer-205002000.html",
       "domain": "aol.com",
       "language": "English",
       "lang": "eng",
       "sourcecountry": "United States"
     },
     {
-      "seendate": "2026-11-30T11:30:00Z",
-      "title": "Fed Rise Bets Hit 95 % as Gold Jumps 2 . 4 % | Global Economy , Nov 30",
-      "url": "https://www.riotimesonline.com/global-economy-briefing-november-30-2026/",
-      "domain": "riotimesonline.com",
+      "seendate": "2026-12-03T21:30:00Z",
+      "title": "Warren Buffett powerful lessons will continue on",
+      "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/04/2003868842",
+      "domain": "taipeitimes.com",
       "language": "English",
       "lang": "eng",
-      "sourcecountry": "Brazil"
+      "sourcecountry": "Taiwan"
     },
     {
-      "seendate": "2026-11-30T11:30:00Z",
-      "title": "Wall Street Says the Stock Market Return Will Crush the Long - Term Average in the Next Year",
-      "url": "https://www.aol.com/articles/wall-street-says-stock-markets-103202000.html",
+      "seendate": "2026-12-03T21:30:00Z",
+      "title": "This Is the Net Worth of the Typical American in Their 20s . It May Surprise You",
+      "url": "https://www.aol.com/articles/net-worth-typical-american-20s-205218000.html",
       "domain": "aol.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T21:30:00Z",
+      "title": "Altria vs . Philip Morris : Which Dividend Is Better ?",
+      "url": "https://www.fool.com/investing/2026/12/03/altria-vs-philip-morris-which-dividend-is-better/?source=iedfolrf0000001",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T21:30:00Z",
+      "title": "ICI : Money Market Fund Assets Hit Record $8 Trillion",
+      "url": "https://www.prnewswire.com/news-releases/ici-money-market-fund-assets-hit-record-8-trillion-302957343.html",
+      "domain": "prnewswire.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T21:30:00Z",
+      "title": "Enel Chile : 3 Key Takeaways for Long - Term Investors",
+      "url": "https://www.fool.com/earnings/takeaways/2026/12/03/enel-chile-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T21:30:00Z",
+      "title": "You sold out your country : Read blistering exchanges from Nvidia CEO hearing",
+      "url": "https://www.koaa.com/politics/congress/you-sold-out-your-country-read-blistering-exchanges-from-nvidia-ceos-hearing",
+      "domain": "koaa.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T21:30:00Z",
+      "title": "Alphabet : Stock to Avoid or Once - in - a - Decade Buying Opportunity ?",
+      "url": "https://www.fool.com/investing/2026/12/03/alphabet-stock-to-avoid-or-once-in-a-decade-buying-opportunity/?source=iedfolrf0000001",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T21:30:00Z",
+      "title": "The average US 30 - year mortgage rate holds steady at 7 . 21 %",
+      "url": "https://www.broomfieldenterprise.com/2026/12/03/mortgage-rates-dec-3/",
+      "domain": "broomfieldenterprise.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T21:30:00Z",
+      "title": "The Fed Meets Dec . 8 - 9 . Here the 1 Thing Long - Term Investors Should Ignore .",
+      "url": "https://www.aol.com/articles/fed-meets-dec-8-9-203815000.html",
+      "domain": "aol.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T21:30:00Z",
+      "title": "Why Netskope Stock Is Rocketing Higher Today",
+      "url": "https://www.aol.com/articles/why-netskope-stock-rocketing-higher-203915000.html",
+      "domain": "aol.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T21:30:00Z",
+      "title": "Spies , sex and AI : Nvidia boss fronts Senate probe",
+      "url": "https://www.singletonargus.com.au/story/9403039/spies-sex-and-ai-nvidia-boss-fronts-senate-probe/",
+      "domain": "singletonargus.com.au",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Australia"
+    },
+    {
+      "seendate": "2026-12-03T21:30:00Z",
+      "title": "Is Anthropic a Millionaire - Maker Stock at These Valuations ?",
+      "url": "https://www.fool.com/investing/2026/12/03/is-anthropic-a-millionaire-maker-stock-at-these-valuations/?source=iedfolrf0000001",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T21:30:00Z",
+      "title": "Every Dollar She Has Is in CDs . Here What a 71 - Year - Old $750 , 000 Will Pay a Month in Dividend ETFs Instead",
+      "url": "https://www.aol.com/articles/every-dollar-she-cds-71-205852000.html",
+      "domain": "aol.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T21:30:00Z",
+      "title": "Medtronic announces cash dividend for third quarter of fiscal year 2027",
+      "url": "https://www.prnewswire.com/news-releases/medtronic-announces-cash-dividend-for-third-quarter-of-fiscal-year-2027-302957269.html",
+      "domain": "prnewswire.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T21:30:00Z",
+      "title": "Land End : 3 Key Takeaways for Long - Term Investors",
+      "url": "https://www.fool.com/earnings/takeaways/2026/12/03/lands-end-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T21:30:00Z",
+      "title": "Bitcoin Crashes After U . S . Government and Tech Companies Issue Urgent Encryption Warning . Here What Crypto Investors Need to Know .",
+      "url": "https://www.fool.com/investing/2026/12/03/bitcoin-crashes-after-u-s-government-and-tech-companies-issue-urgent-encryption-warning-here-s-what-crypto-investors-need-to-know/?source=iedfolrf0000001",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T21:30:00Z",
+      "title": "The average US 30 - year mortgage rate holds steady at 7 . 21 %",
+      "url": "https://www.thetimes-tribune.com/2026/12/03/mortgage-rates-dec-3/",
+      "domain": "thetimes-tribune.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T21:30:00Z",
+      "title": "Spies , sex and AI : Nvidia boss fronts Senate probe",
+      "url": "https://www.theadvocate.com.au/story/9403039/spies-sex-and-ai-nvidia-boss-fronts-senate-probe/",
+      "domain": "theadvocate.com.au",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Australia"
+    },
+    {
+      "seendate": "2026-12-03T21:30:00Z",
+      "title": "The 2027 Social Security COLA Is Just 6 Weeks Away . Here What You Need to Know About It",
+      "url": "https://www.fool.com/retirement/2026/12/03/the-2027-social-security-cola-is-just-6-weeks-away-here-s-what-you-need-to-know-about-it/?source=iedfolrf0000001",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T21:30:00Z",
+      "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+      "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+      "domain": "cnbc.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T21:30:00Z",
+      "title": "Every Dollar She Has Is in CDs . Here What a 71 - Year - Old $750 , 000 Will Pay a Month in Dividend ETFs Instead",
+      "url": "https://247wallst.com/personal-finance/2026/12/03/every-dollar-she-has-is-in-cds-heres-what-a-71-year-olds-750000-will-pay-a-month-in-dividend-etfs-instead/",
+      "domain": "247wallst.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T21:30:00Z",
+      "title": "PR News | MLB Commissioner Manfred Strikes Out - Thu ., Dec . 3 , 2026",
+      "url": "https://www.odwyerpr.com/story/public/25711/2026-12-03/mlb-commissioner-manfred-strikes-out.html",
+      "domain": "odwyerpr.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T21:30:00Z",
+      "title": "Looking for Stability in 2027 ? The Best S & P 500 Dividend Growth Stock to Put Your Mind at Ease",
+      "url": "https://www.aol.com/articles/looking-stability-2027-best-p-205822000.html",
+      "domain": "aol.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T21:30:00Z",
+      "title": "These IBD 50 Components Are Shaking Off Weakness And Are Stocks To Watch",
+      "url": "https://www.investors.com:443/stock-lists/ibd-50/stocks-to-watch-frontdoor-eton-pharma-life-time-group/",
+      "domain": "investors.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T21:30:00Z",
+      "title": "SpaceX and Tesla Are Both Betting Big on This $100 Billion Business",
+      "url": "https://www.fool.com/investing/2026/12/03/spacex-and-tesla-are-both-betting-big-on-this-usd100-billion-business/?source=iedfolrf0000001",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T03:30:00Z",
+      "title": "For Warren Buffett , 55th and Farnam Street was home sweet home",
+      "url": "https://www.chicoer.com/2026/12/02/warren-buffett-home/",
+      "domain": "chicoer.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T03:30:00Z",
+      "title": "UAE Business : Four Warren Buffett lessons investors cant afford to forget",
+      "url": "https://www.gdnonline.com:443/Details/1414756/Four-Warren-Buffett-lessons-investors-can%E2%80%99t-afford-to-forget",
+      "domain": "gdnonline.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T03:30:00Z",
+      "title": "What happens to Berkshire Hathaway after Warren Buffett death ?",
+      "url": "https://www.straitstimes.com/world/united-states/warren-buffetts-death-isnt-expected-to-lead-to-big-changes-at-berkshire-hathaway-right-away",
+      "domain": "straitstimes.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Singapore"
+    },
+    {
+      "seendate": "2026-12-03T03:30:00Z",
+      "title": "For Warren Buffett , 55th and Farnam Street was home sweet home",
+      "url": "https://www.advocate-news.com/2026/12/02/warren-buffett-home/",
+      "domain": "advocate-news.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T02:30:00Z",
+      "title": "For Warren Buffett , 55th and Farnam Street was home sweet home",
+      "url": "https://www.wral.com/news/ap/229f4-for-warren-buffett-55th-and-farnam-street-was-home-sweet-home/",
+      "domain": "wral.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T02:30:00Z",
+      "title": "Nada Miami asks : who gets to work here ?",
+      "url": "https://www.theartnewspaper.com/2026/12/02/nada-miami-asks-who-gets-to-work-here",
+      "domain": "theartnewspaper.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T02:30:00Z",
+      "title": "Americans gave $4 . 4B on GivingTuesday as participation rose for the annual day of nonprofit support",
+      "url": "https://www.wral.com/news/ap/2a374-americans-gave-4-4b-on-givingtuesday-as-participation-rose-for-the-annual-day-of-nonprofit-support/",
+      "domain": "wral.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T02:30:00Z",
+      "title": "Buzzing stocks : Jio Platforms , Accenture venture , Happiest Minds merger , NTPC deal ; 12 stocks to watch",
+      "url": "https://www.thehindubusinessline.com/markets/buzzing-stocks-bse-happiest-minds-spicejet-kpi-green-shakti-pumps-among-12-stocks-in-focus/article71771709.ece",
+      "domain": "thehindubusinessline.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "India"
+    },
+    {
+      "seendate": "2026-12-03T02:30:00Z",
+      "title": "Asian Market Rebound Battles Into Sixth Day as Nvidia and Fed Loom Large",
+      "url": "https://english.kontan.co.id/news/asian-market-rebound-battles-into-sixth-day-as-nvidia-and-fed-loom-large",
+      "domain": "english.kontan.co.id",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Indonesia"
+    },
+    {
+      "seendate": "2026-12-03T02:30:00Z",
+      "title": "Analysis : The cost of defending the Rupiah - Academia",
+      "url": "http://www.thejakartapost.com/opinion/2026/12/03/analysis-the-cost-of-defending-the-rupiah",
+      "domain": "thejakartapost.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Indonesia"
+    },
+    {
+      "seendate": "2026-12-03T02:30:00Z",
+      "title": "5 On Your Side : Why do 90 % of Trump accounts remain unclaimed ?",
+      "url": "https://www.wral.com/consumer/5onyourside/unclaimed-investment-accounts-trump-530a-savings-money-december-2026/",
+      "domain": "wral.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-03T02:30:00Z",
+      "title": "For Warren Buffett , 55th and Farnam Street was home sweet home",
+      "url": "https://www.citizensvoice.com/2026/12/02/warren-buffett-home/",
+      "domain": "citizensvoice.com",
       "language": "English",
       "lang": "eng",
       "sourcecountry": "United States"
     }
   ],
   "methodology": "GDELT Doc 2.0 artlist \u2014 a machine index of worldwide news. TWO bounded requests per refresh (one per LANGUAGE LANE, the two fixed queries above, <=200 records each, >=15s host spacing; GDELT open data: URL/title/date/domain are facts, article copyright stays with the publishers), sort=datedesc (machine ordering, not editorial). The Chinese lane is domain-anchored on wallstreetcn.com (\u534e\u5c14\u8857\u89c1\u95fb \u2014 a \u8d22\u8054\u793e-style 7\u00d724 financial newswire): \u8d22\u8054\u793e itself has ZERO GDELT crawl coverage and CJK phrase queries are rejected by the API ('phrase too short'), so a domain seed is the only proven form (probe evidence in docs/data-intake-gdelt-news-feed.md). lang = the ingest-resolved lane (API language field first, request provenance fallback; never guessed from title bytes). seendate is GDELT's first-seen UTC stamp (15-min resolution) \u2014 the display freshness anchor. Rows are metadata + outbound links only: no article text is stored, summarized or fabricated; missing source fields are shown empty, never guessed. Dedup key = exact URL WITHIN a lane; the two languages are different articles and are never collapsed across lanes. Coverage = whatever GDELT's crawl saw; gaps are gaps. The payload caps the item list at 150 newest while by_day/total cover the full trailing 30-day cache window. Display-only, not a research claim; NOT part of any OOS pipeline.",
-  "snapshot_ts": "2026-12-03T11:26:15.173798+00:00"
+  "snapshot_ts": "2026-12-04T11:18:05.465249+00:00"
 }

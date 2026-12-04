@@ -1,28 +1,28 @@
 {
   "status": "ok",
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "n_filings_target": 150,
   "n_filings_processed": 150,
-  "n_with_persons": 104,
-  "coverage_pct": 69.3,
-  "n_persons_distinct": 539,
+  "n_with_persons": 105,
+  "coverage_pct": 70.0,
+  "n_persons_distinct": 544,
   "by_role": {
-    "ceo": 139,
-    "cfo": 92,
+    "ceo": 140,
+    "cfo": 93,
     "coo": 35,
     "cto": 7,
-    "chairman": 133,
+    "chairman": 134,
     "president": 80,
     "vice_president": 63,
     "treasurer": 19,
     "secretary": 35,
-    "director": 401,
+    "director": 406,
     "officer": 100
   },
   "confidence": {
-    "section_age_rows": 86,
+    "section_age_rows": 87,
     "section_name_roles": 18,
-    "unparsed_no_persons": 46,
+    "unparsed_no_persons": 45,
     "fetch_or_doc_errors": 0
   },
   "boards": [
@@ -455,6 +455,16 @@
       "n_officers": 5,
       "filed_date": "2026-11-09",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1449349/000149315226050741/formdef14a.htm"
+    },
+    {
+      "company": "UY Scuti Acquisition Corp.",
+      "ticker": "",
+      "issuer_cik": "2036973",
+      "n_persons": 5,
+      "n_directors": 5,
+      "n_officers": 2,
+      "filed_date": "2026-12-03",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2036973/000118518526005755/uysacdef14a113026.htm"
     },
     {
       "company": "Daedalus Special Acquisition Corp.",
@@ -1689,11 +1699,11 @@
     }
   ],
   "request_accounting": {
-    "n_http_requests_last_fetch": 6,
+    "n_http_requests_last_fetch": 4,
     "budget_seconds": 2700,
     "budget_hit": false,
-    "fetched_at": "2026-12-03T10:23:28.694365+00:00"
+    "fetched_at": "2026-12-04T10:22:13.006857+00:00"
   },
-  "methodology": "DEF 14A person-level panel (\u8463\u4e8b/\u9ad8\u7ba1\u4eba\u7ea7\u6863\u6848) over the NEWEST 150 proxy filings of the /executives DEF 14A stream \u2014 a bounded lane: each filing's primary document resolved from its EDGAR filing index (<= 2 GETs per filing, idempotent per-accession caches, >= 2.1s spacing, hard 45-minute wall-clock budget; the last fetch spent 6 HTTP requests and did not hit the budget). Parsing is CONSERVATIVE and TIERED: (1) section_age_rows (HIGH) \u2014 the classic 'Name (Age) Title Since' roster row in any spelling, a 2-4 token capitalized name with a standalone age bounded 30-99 and a role word witnessed on the same row, also reconstructed from word-fragmented inline-XBRL layouts by anchor-delimiting the joined stream; (2) section_name_roles (MEDIUM) \u2014 'First M. Last' (middle-initial) + a role word inside a located directors/executives section. Everything else yields persons=[] and parsed=false \u2014 an honest NULL, never a guessed name (\u5b81\u53ef null \u4e0d\u731c\u6d4b); coverage below counts only what was processed (104/150 filings with persons = 69.3%), never an extrapolation. Roles are canonical role WORDS witnessed near the person's row or bio \u2014 they may include past or external-company titles (e.g. a director who is CEO of another firm), displayed as text-witnessed hints not employment records; boards-card director/officer counts are independent sets (a CEO-director counts in both). Distinct-person identity keys on the normalized full name across filings \u2014 same-name merges may join namesakes and hyphenated/apostrophe/initials-first names (JW Roth) are conservatively MISSED, both disclosed. Display-only, exploratory, NOT a research claim.",
-  "snapshot_ts": "2026-12-03T11:26:15.954726+00:00"
+  "methodology": "DEF 14A person-level panel (\u8463\u4e8b/\u9ad8\u7ba1\u4eba\u7ea7\u6863\u6848) over the NEWEST 150 proxy filings of the /executives DEF 14A stream \u2014 a bounded lane: each filing's primary document resolved from its EDGAR filing index (<= 2 GETs per filing, idempotent per-accession caches, >= 2.1s spacing, hard 45-minute wall-clock budget; the last fetch spent 4 HTTP requests and did not hit the budget). Parsing is CONSERVATIVE and TIERED: (1) section_age_rows (HIGH) \u2014 the classic 'Name (Age) Title Since' roster row in any spelling, a 2-4 token capitalized name with a standalone age bounded 30-99 and a role word witnessed on the same row, also reconstructed from word-fragmented inline-XBRL layouts by anchor-delimiting the joined stream; (2) section_name_roles (MEDIUM) \u2014 'First M. Last' (middle-initial) + a role word inside a located directors/executives section. Everything else yields persons=[] and parsed=false \u2014 an honest NULL, never a guessed name (\u5b81\u53ef null \u4e0d\u731c\u6d4b); coverage below counts only what was processed (105/150 filings with persons = 70.0%), never an extrapolation. Roles are canonical role WORDS witnessed near the person's row or bio \u2014 they may include past or external-company titles (e.g. a director who is CEO of another firm), displayed as text-witnessed hints not employment records; boards-card director/officer counts are independent sets (a CEO-director counts in both). Distinct-person identity keys on the normalized full name across filings \u2014 same-name merges may join namesakes and hyphenated/apostrophe/initials-first names (JW Roth) are conservatively MISSED, both disclosed. Display-only, exploratory, NOT a research claim.",
+  "snapshot_ts": "2026-12-04T11:18:06.087736+00:00"
 }
