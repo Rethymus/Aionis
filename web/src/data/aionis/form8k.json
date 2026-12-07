@@ -1,12 +1,12 @@
 {
   "status": "ok",
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "window": {
     "start": "2026-05-01",
-    "end": "2026-12-03"
+    "end": "2026-12-04"
   },
   "issuers": 50,
-  "total": 358,
+  "total": 362,
   "unclassified": 12,
   "by_category": {
     "agreement_termination": 2,
@@ -17,16 +17,62 @@
     "financial_obligation": 7,
     "major_agreement": 8,
     "merger_completion": 1,
-    "officer_changes": 82,
+    "officer_changes": 84,
     "other": 4,
-    "other_events": 56,
+    "other_events": 57,
     "reg_fd": 30,
     "results": 109,
     "security_terms": 4,
     "unclassified": 12,
-    "vote_results": 26
+    "vote_results": 27
   },
   "events": [
+    {
+      "ticker": "AMZN",
+      "company": "AMAZON COM INC",
+      "filing_date": "2026-12-04",
+      "form": "8-K",
+      "items": [
+        "8.01",
+        "9.01"
+      ],
+      "category": "other_events",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm"
+    },
+    {
+      "ticker": "MRK",
+      "company": "Merck & Co., Inc.",
+      "filing_date": "2026-12-04",
+      "form": "8-K",
+      "items": [
+        "5.02"
+      ],
+      "category": "officer_changes",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000257/mrk-20261201.htm"
+    },
+    {
+      "ticker": "TSLA",
+      "company": "Tesla, Inc.",
+      "filing_date": "2026-12-04",
+      "form": "8-K",
+      "items": [
+        "5.07"
+      ],
+      "category": "vote_results",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077324/tsla-20261203.htm"
+    },
+    {
+      "ticker": "GD",
+      "company": "GENERAL DYNAMICS CORP",
+      "filing_date": "2026-12-04",
+      "form": "8-K/A",
+      "items": [
+        "5.02",
+        "9.01"
+      ],
+      "category": "officer_changes",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/40533/000119312526488476/d167878d8ka.htm"
+    },
     {
       "ticker": "AXP",
       "company": "AMERICAN EXPRESS CO",
@@ -4315,5 +4361,5 @@
     }
   ],
   "methodology": "SEC Form 8-K current reports \u2014 the legally mandated material-event disclosure (public domain, 17 U.S.C. \u00a7105), due within 4 business days of the event. Panel streams a bounded 50 large-cap issuer set (5 mega-cap seed + v2 20 + v3 25 across financials, payments, healthcare, staples, energy, industrials, tech/comm \u2014 breadth expansions 2026-08-22; still bounded, NOT full market; XOM carries both its pre-succession CIK and the 2026-07-01 8-K12B successor entity) since 2026-05-01; each row links the EDGAR primary document. Items are regex-extracted from the primary doc (nbsp/thin-space entities normalized) and mapped to ONE category by a rare-material-first precedence (delisting > merger completion > control change > non-reliance > officer changes > ... > exhibits); the full item list is preserved per row. Documents whose items cannot be extracted are counted as unclassified \u2014 never guessed. Filing-date point-in-time; 8-K/A amendments are new accessions (immutable). Display-only, not a research claim; NOT part of any OOS pipeline.",
-  "snapshot_ts": "2026-12-04T11:18:05.336722+00:00"
+  "snapshot_ts": "2026-12-07T11:12:24.309123+00:00"
 }

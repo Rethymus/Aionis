@@ -3,79 +3,79 @@
   "methodology": "CFTC Commitments of Traders (COT) \u2014 net non-commercial (speculator) positioning (Long - Short contracts) per key futures market, with a trailing 52-week crowding z-score. z>0 = net-long more crowded than usual; z<0 = net-short crowded. Free, no-API, US-gov public domain, weekly (filed Friday, archived and NOT revised). Coverage starts 2016 (Trump Era). Display-only, not a research claim.",
   "markets": [
     {
-      "name": "Japanese Yen",
-      "net": 139718,
-      "z": 2.06,
-      "long": 272624,
-      "short": 132906
-    },
-    {
       "name": "VIX",
-      "net": -33674,
-      "z": 1.45,
-      "long": 106317,
-      "short": 139991
+      "net": -27583,
+      "z": 1.66,
+      "long": 94078,
+      "short": 121661
     },
     {
-      "name": "Russell 2000",
-      "net": 3045,
-      "z": 1.05,
-      "long": 119236,
-      "short": 116191
+      "name": "Japanese Yen",
+      "net": 90615,
+      "z": 1.43,
+      "long": 230603,
+      "short": 139988
     },
     {
       "name": "S&P 500",
-      "net": -52246,
-      "z": 0.99,
-      "long": 290984,
-      "short": 343230
+      "net": -41410,
+      "z": 1.15,
+      "long": 284238,
+      "short": 325648
     },
     {
       "name": "Nasdaq 100",
-      "net": 24436,
-      "z": 0.48,
-      "long": 79903,
-      "short": 55467
+      "net": 22961,
+      "z": 0.44,
+      "long": 77538,
+      "short": 54577
+    },
+    {
+      "name": "Russell 2000",
+      "net": -17681,
+      "z": 0.24,
+      "long": 107864,
+      "short": 125545
     },
     {
       "name": "WTI Crude",
-      "net": -18355,
-      "z": -0.58,
-      "long": 67884,
-      "short": 86239
-    },
-    {
-      "name": "Gold",
-      "net": 157349,
-      "z": -1.17,
-      "long": 202707,
-      "short": 45358
+      "net": -12838,
+      "z": -0.42,
+      "long": 65560,
+      "short": 78398
     },
     {
       "name": "Euro FX",
-      "net": -122904,
-      "z": -1.43,
-      "long": 233159,
-      "short": 356063
+      "net": -95094,
+      "z": -1.1,
+      "long": 237157,
+      "short": 332251
+    },
+    {
+      "name": "Gold",
+      "net": 151238,
+      "z": -1.32,
+      "long": 205002,
+      "short": 53764
     },
     {
       "name": "Silver",
-      "net": 15839,
-      "z": -1.85,
-      "long": 35059,
-      "short": 19220
+      "net": 14527,
+      "z": -2.09,
+      "long": 35221,
+      "short": 20694
     },
     {
       "name": "Copper",
-      "net": 9607,
-      "z": -3.0,
-      "long": 66808,
-      "short": 57201
+      "net": 8199,
+      "z": -2.79,
+      "long": 63659,
+      "short": 55460
     }
   ],
   "composite": {
-    "mean_z": -0.2,
-    "crowding": 1.41,
+    "mean_z": -0.28,
+    "crowding": 1.26,
     "n": 10
   },
   "composite_series": [
@@ -2202,8 +2202,12 @@
     {
       "date": "2026-11-24",
       "z": -0.2
+    },
+    {
+      "date": "2026-12-01",
+      "z": -0.28
     }
   ],
-  "latest_date": "2026-11-24",
-  "snapshot_ts": "2026-12-04T11:18:05.077780+00:00"
+  "latest_date": "2026-12-01",
+  "snapshot_ts": "2026-12-07T11:12:24.041625+00:00"
 }

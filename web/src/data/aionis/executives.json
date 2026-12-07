@@ -1,13 +1,32 @@
 {
   "status": "ok",
-  "as_of": "2026-12-03",
-  "total": 82,
+  "as_of": "2026-12-04",
+  "total": 84,
   "issuers": 42,
   "window": {
     "start": "2026-05-01",
-    "end": "2026-12-03"
+    "end": "2026-12-04"
   },
   "events": [
+    {
+      "company": "Merck & Co., Inc.",
+      "ticker": "MRK",
+      "filing_date": "2026-12-04",
+      "items": [
+        "5.02"
+      ],
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000257/mrk-20261201.htm"
+    },
+    {
+      "company": "GENERAL DYNAMICS CORP",
+      "ticker": "GD",
+      "filing_date": "2026-12-04",
+      "items": [
+        "5.02",
+        "9.01"
+      ],
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/40533/000119312526488476/d167878d8ka.htm"
+    },
     {
       "company": "AMERICAN EXPRESS CO",
       "ticker": "AXP",
@@ -836,9 +855,11 @@
     "HONEYWELL INTERNATIONAL INC": 4,
     "NVIDIA CORP": 4,
     "Salesforce, Inc.": 4,
+    "GENERAL DYNAMICS CORP": 3,
     "GENERAL ELECTRIC CO": 3,
     "HOME DEPOT, INC.": 3,
     "MICROSOFT CORP": 3,
+    "Merck & Co., Inc.": 3,
     "ADVANCED MICRO DEVICES INC": 2,
     "AMERICAN EXPRESS CO": 2,
     "Alphabet Inc.": 2,
@@ -847,12 +868,10 @@
     "COCA COLA CO": 2,
     "COSTCO WHOLESALE CORP /NEW": 2,
     "DEERE & CO": 2,
-    "GENERAL DYNAMICS CORP": 2,
     "INTERNATIONAL BUSINESS MACHINES CORP": 2,
     "JPMORGAN CHASE & CO": 2,
     "MICRON TECHNOLOGY INC": 2,
     "Mastercard Inc": 2,
-    "Merck & Co., Inc.": 2,
     "PFIZER INC": 2,
     "AMAZON COM INC": 1,
     "Apple Inc.": 1,
@@ -874,6 +893,6 @@
     "VISA INC.": 1,
     "Walmart Inc.": 1
   },
-  "methodology": "SEC Form 8-K Item 5.02 officer/director-change filings \u2014 DERIVED from the committed form8k panel (category 'officer_changes'; public domain, 17 U.S.C. \u00a7105, filed-date PIT). v1 is FILING-STREAM level: one row per 8-K accession with the company, filing date, full item list and EDGAR primary-document link. Person-level extraction (who, which role, appointed vs departed) is DEFERRED: parsing names from 8-K free text is unreliable and an honest omission beats a guessed name \u2014 the same v1 boundary as the /congress PTR panel. Inherits the /events panel's bounded 50-issuer universe and its 2026-05-01..2026-12-03 window. Display-only, exploratory, not a research claim; NOT part of any OOS pipeline.",
-  "snapshot_ts": "2026-12-04T11:18:35.718139+00:00"
+  "methodology": "SEC Form 8-K Item 5.02 officer/director-change filings \u2014 DERIVED from the committed form8k panel (category 'officer_changes'; public domain, 17 U.S.C. \u00a7105, filed-date PIT). v1 is FILING-STREAM level: one row per 8-K accession with the company, filing date, full item list and EDGAR primary-document link. Person-level extraction (who, which role, appointed vs departed) is DEFERRED: parsing names from 8-K free text is unreliable and an honest omission beats a guessed name \u2014 the same v1 boundary as the /congress PTR panel. Inherits the /events panel's bounded 50-issuer universe and its 2026-05-01..2026-12-04 window. Display-only, exploratory, not a research claim; NOT part of any OOS pipeline.",
+  "snapshot_ts": "2026-12-07T11:12:53.079469+00:00"
 }

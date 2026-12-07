@@ -1,27 +1,15 @@
 {
   "status": "ok",
-  "as_of": "2026-12-04T06:30:00Z",
+  "as_of": "2026-12-06T16:00:00Z",
   "window": {
-    "start": "2026-11-04",
-    "end": "2026-12-04"
+    "start": "2026-11-08",
+    "end": "2026-12-06"
   },
   "query": "(\"stock market\" OR \"S&P 500\" OR \"Federal Reserve\") sourcelang:eng | sourcelang:zho domainis:wallstreetcn.com",
-  "total": 1502,
-  "n_sources": 508,
-  "n_zho": 98,
+  "total": 1532,
+  "n_sources": 517,
+  "n_zho": 79,
   "by_day": [
-    {
-      "date": "2026-11-04",
-      "count": 8
-    },
-    {
-      "date": "2026-11-05",
-      "count": 3
-    },
-    {
-      "date": "2026-11-06",
-      "count": 17
-    },
     {
       "date": "2026-11-08",
       "count": 2
@@ -92,10 +80,540 @@
     },
     {
       "date": "2026-12-04",
-      "count": 90
+      "count": 117
+    },
+    {
+      "date": "2026-12-05",
+      "count": 10
+    },
+    {
+      "date": "2026-12-06",
+      "count": 21
     }
   ],
   "items": [
+    {
+      "seendate": "2026-12-06T16:00:00Z",
+      "title": "Prediction : 2 Stocks That Will Be Worth More Than Nvidia 10 Years From Now",
+      "url": "https://www.fool.com/investing/2026/12/06/predict-stocks-worth-more-than-nvidia-10-years-from-now/",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-06T16:00:00Z",
+      "title": "This Cybersecurity Stock Just Topped Wall Street Expectations , and It Still Much Cheaper Than CrowdStrike and Palo Alto Networks",
+      "url": "https://www.fool.com/investing/2026/12/06/this-cybersecurity-stock-topped-wall-street-s-expectations-cheaper-crowdstrike-palo-alto-networks/",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-06T16:00:00Z",
+      "title": "President Donald Trump Pledged Not to Touch Social Security , but Ended Up Delivering a Double Whammy to America Top Retirement Program",
+      "url": "https://www.fool.com/retirement/2026/12/06/donald-trump-pledged-not-touch-social-security-ended-up-delivering-double-whammy-to-top-retirement-program/",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-06T16:00:00Z",
+      "title": "Statistically , President Donald Trump Tariffs Are Failing the U . S . Economy and Stock Market",
+      "url": "https://www.fool.com/investing/2026/12/06/statistically-president-donald-trump-tariffs-are-failing-the-us-economy-and-stock-market/",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-06T16:00:00Z",
+      "title": "This Hydrogen Stock Cut Its Cash Burn by More Than Half in 1 Quarter . Here How Long Its Cash Lasts .",
+      "url": "https://www.fool.com/investing/2026/12/06/this-hydrogen-stock-cut-its-cash-burn-by-more-than-half-in-one-quarter-heres-how-long-its-cash-lasts/",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-06T16:00:00Z",
+      "title": "Where Could MercadoLibre Stock Be in 5 Years ? Start With the Money It Lends .",
+      "url": "https://www.fool.com/investing/2026/12/06/where-could-mercadolibre-stock-be-in-5-years-start-with-the-money-it-lends/",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-06T16:00:00Z",
+      "title": "3 Popular AI Stocks to Sell Before They Fall Up to 94 % in 2027 , According to Wall Street",
+      "url": "https://www.fool.com/investing/2026/12/06/3-popular-ai-stocks-to-sell-before-they-fall-up-to-94-in-2027-according-to-wall-street/",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-06T16:00:00Z",
+      "title": "Market Sell - Off : 2 AI Memory Stocks to Buy Hand Over Fist",
+      "url": "https://www.fool.com/investing/2026/12/06/market-sell-off-2-ai-memory-stocks-to-buy-hand-over-fist/",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-06T16:00:00Z",
+      "title": "Broadcom Pairs Fast AI Growth With a Dividend That Keeps Growing",
+      "url": "https://www.fool.com/investing/2026/12/06/broadcom-pairs-fast-ai-growth-with-a-dividend-that-keeps-growing/",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-06T16:00:00Z",
+      "title": "The Best 3 Healthcare Stocks to Buy for 2027",
+      "url": "https://www.fool.com/investing/2026/12/06/the-best-3-healthcare-stocks-to-buy-for-2027/",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-06T16:00:00Z",
+      "title": "Nvidia Q - 10 Report Is Late . Here What You Need to Know .",
+      "url": "https://www.fool.com/investing/2026/12/06/nvidia-s-q-10-report-is-late-here-s-what-you-need-to-know/",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-06T16:00:00Z",
+      "title": "Top Morgan Stanley Strategist Says : Buy U . S . Stocks Now . Should You Be Bullish ?",
+      "url": "https://www.fool.com/investing/2026/12/06/top-morgan-stanley-strategist-says-buy-u-s-stocks-now-should-you-be-bullish/",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-06T07:30:00Z",
+      "title": "U . S . unexpectedly sheds jobs in November - Xinhua",
+      "url": "https://english.news.cn/20261206/e00701d3ec3b4228a32ed613affa1c4b/c.html",
+      "domain": "english.news.cn",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": ""
+    },
+    {
+      "seendate": "2026-12-06T04:15:00Z",
+      "title": "Rate hike respite on the cards as economic risks remain",
+      "url": "https://www.hardenexpress.com.au/story/9403906/rate-hike-respite-on-the-cards-as-economic-risks-remain/",
+      "domain": "hardenexpress.com.au",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Australia"
+    },
+    {
+      "seendate": "2026-12-06T04:15:00Z",
+      "title": "Wordle Answer Today , Dec . 6 , 2026 : Hints , Tips and the Solution for Sunday Puzzle No . 1996 to Save a Streak",
+      "url": "https://www.ibtimes.com.au/wordle-answer-december-6-2026-rally-1879852",
+      "domain": "ibtimes.com.au",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Australia"
+    },
+    {
+      "seendate": "2026-12-06T04:15:00Z",
+      "title": "JXG perturbed by negative and  misrepresenting  social media posts | Print Edition",
+      "url": "https://www.sundaytimes.lk/261206/business-times/jxg-perturbed-by-negative-and-misrepresenting-social-media-posts-665698.html",
+      "domain": "sundaytimes.lk",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Sri Lanka"
+    },
+    {
+      "seendate": "2026-12-06T04:15:00Z",
+      "title": "Rate hike respite on the cards as economic risks remain",
+      "url": "https://www.juneesoutherncross.com.au/story/9403906/rate-hike-respite-on-the-cards-as-economic-risks-remain/",
+      "domain": "juneesoutherncross.com.au",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Australia"
+    },
+    {
+      "seendate": "2026-12-06T04:15:00Z",
+      "title": "Rate hike respite on the cards as economic risks remain",
+      "url": "https://www.standard.net.au/story/9403906/rate-hike-respite-on-the-cards-as-economic-risks-remain/",
+      "domain": "standard.net.au",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Australia"
+    },
+    {
+      "seendate": "2026-12-06T04:15:00Z",
+      "title": "Rate hike respite on the cards as economic risks remain",
+      "url": "https://www.bunburymail.com.au/story/9403906/rate-hike-respite-on-the-cards-as-economic-risks-remain/",
+      "domain": "bunburymail.com.au",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Australia"
+    },
+    {
+      "seendate": "2026-12-06T04:15:00Z",
+      "title": "Will Bitcoin Bounce Back Next Week ? Fed Rate Decision , ETF Outflows and Quantum Fears Hold the Key After Crash",
+      "url": "https://www.ibtimes.com.au/bitcoin-price-outlook-fed-etf-outflows-quantum-fears-1879857",
+      "domain": "ibtimes.com.au",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Australia"
+    },
+    {
+      "seendate": "2026-12-06T04:15:00Z",
+      "title": "Bill Gates Just Warned AI Will Erase Jobs . His Foundation Sold Its Last Microsoft Share , and Garbage Trucks Now Pay Him and the Foundation About $1 Million a Day",
+      "url": "https://247wallst.com/investing/2026/12/05/bill-gates-just-warned-ai-will-erase-jobs-his-foundation-sold-its-last-microsoft-share-and-garbage-trucks-now-pay-him-and-the-foundation-about-1-million-a-day/",
+      "domain": "247wallst.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-05T21:30:00Z",
+      "title": "India hikes rates sharply as inflation risks mount",
+      "url": "https://www.thedailystar.net/business/global-economy/news/india-hikes-rates-sharply-inflation-risks-mount-4353621",
+      "domain": "thedailystar.net",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Bangladesh"
+    },
+    {
+      "seendate": "2026-12-05T21:30:00Z",
+      "title": "Asking young people the right , not wrong questions",
+      "url": "https://www.hometownsource.com/county_news_review/news/education/asking-young-people-the-right-not-wrong-questions/article_b8b290e9-9d76-4a06-ba9f-025d2c4527c8.html",
+      "domain": "hometownsource.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-05T21:30:00Z",
+      "title": "What $5 , 000 Invested in Enterprise Products Partners Pays You in Dividends Every Year",
+      "url": "https://www.aol.com/articles/5-000-invested-enterprise-products-202002000.html",
+      "domain": "aol.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-05T21:30:00Z",
+      "title": "At 64 With $900 , 000 in a 401 ( k ), Shell Drain $100 , 000 to Buy I Bonds . Treasury Will Sell Her Only $10 , 000 a Year , and the IRS Will Tax All $100 , 000",
+      "url": "https://www.aol.com/articles/64-900-000-401-k-200329000.html",
+      "domain": "aol.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-05T21:30:00Z",
+      "title": "J . M . Smucker Has Raised Its Dividend for 30 Consecutive Years . Here Why Id Buy It Before the 31st .",
+      "url": "https://www.aol.com/articles/j-m-smucker-raised-dividend-200502000.html",
+      "domain": "aol.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-05T21:15:00Z",
+      "title": "Elon Musk SpaceX Just Gave Bloom Energy Investors 4 . 3 Billion Reasons to Be Optimistic",
+      "url": "https://www.fool.com/investing/2026/12/05/elon-musk-spacex-just-gave-bloom-energy-investors-4-3-billion-reasons-to-be-optimistic/",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-05T12:30:00Z",
+      "title": "Eyes turn to Fed rate decision after surprise US job losses",
+      "url": "https://aa.com.tr/en/economy/eyes-turn-to-fed-rate-decision-after-surprise-us-job-losses/4148756",
+      "domain": "aa.com.tr",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Turkey"
+    },
+    {
+      "seendate": "2026-12-05T12:30:00Z",
+      "title": "Beyond Nvidia , Democrats set their sights on preventing AI worst harms \u2013 Butler Eagle",
+      "url": "https://www.butlereagle.com/20261205/beyond-nvidia-democrats-set-their-sights-on-preventing-ais-worst-harms/",
+      "domain": "butlereagle.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-05T12:30:00Z",
+      "title": "",
+      "url": "https://247wallst.com/activity-cards/api/feed/more?limit=12&pitches=1&cursor=1796435700000:01M91YY0PXK4N826AJT9XZ7Z7N",
+      "domain": "247wallst.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-05T12:30:00Z",
+      "title": "U . S . loses 6 , 000 jobs but unemployment falls as retirements , immigration crackdown reshape job marke \u2013 Butler Eagle",
+      "url": "https://www.butlereagle.com/20261205/u-s-loses-6000-jobs-but-unemployment-falls-as-retirements-immigration-crackdown-reshape-job-marke/",
+      "domain": "butlereagle.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T11:00:00Z",
+      "title": "Could Buying SpaceX Stock for Your Kids Today Set Them Up for Life ?",
+      "url": "https://www.aol.com/articles/could-buying-spacex-stock-kids-085002000.html",
+      "domain": "aol.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T11:00:00Z",
+      "title": "Fed interest rate outlook set to test US stock market rebound",
+      "url": "https://www.aol.com/articles/fed-interest-rate-outlook-set-100149000.html",
+      "domain": "aol.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T11:00:00Z",
+      "title": "President Trump Investment Team Buys 2 Ultra - Popular Artificial Intelligence ( AI ) Stocks",
+      "url": "https://www.fool.com/investing/2026/12/04/president-trump-team-buys-2-popular-ai-stocks/",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T11:00:00Z",
+      "title": "Warren Buffett Successor , Greg Abel , Has 27 % of Berkshire Hathaway $359 Billion Portfolio Invested in 3 Stocks Yielding at Least 41 % Annually",
+      "url": "https://www.fool.com/investing/2026/12/04/warren-buffett-successor-greg-abel-27-berkshire-hathaway-359-billion-portfolio-3-stocks-yielding-41-annually/",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T11:00:00Z",
+      "title": "Alibaba Stock Is Still Near a 52 - Week Low . Here Why Id Buy Before the End of This Year .",
+      "url": "https://www.fool.com/investing/2026/12/04/alibaba-stock-is-still-near-a-52-week-low-here-s-why-i-d-buy-before-the-end-of-this-year/",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T11:00:00Z",
+      "title": "Gold retreats over 2 % as tech sell - off erases crypto - driven haven gains",
+      "url": "https://aa.com.tr/en/economy/gold-retreats-over-2-as-tech-sell-off-erases-crypto-driven-haven-gains/4147367",
+      "domain": "aa.com.tr",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Turkey"
+    },
+    {
+      "seendate": "2026-12-04T11:00:00Z",
+      "title": "Schwab Dividend ETF Is Up About 30 % in 2026 . History Says What Followed Its Other Best Years .",
+      "url": "https://www.fool.com/investing/2026/12/04/schwab-s-dividend-etf-is-up-about-30-in-2026-history-says-what-followed-its-other-best-years/",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T11:00:00Z",
+      "title": "Crypto Selloff Deepens as AI Profitability Concerns Rattle Investors",
+      "url": "https://www.arabtimesonline.com/news/crypto-selloff-deepens-as-ai-profitability-concerns-rattle-investors/",
+      "domain": "arabtimesonline.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Kuwait"
+    },
+    {
+      "seendate": "2026-12-04T11:00:00Z",
+      "title": "Europe STOXX 600 muted ahead of US jobs data ; AI growth doubts hit tech",
+      "url": "https://www.aol.com/articles/european-shares-slip-tech-weakness-081030000.html",
+      "domain": "aol.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T11:00:00Z",
+      "title": "1 Stat That Makes Apple Hard to Ignore This December",
+      "url": "https://www.aol.com/articles/1-stat-makes-apple-hard-100502000.html",
+      "domain": "aol.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T11:00:00Z",
+      "title": "Warren Buffett $377 Billion Warning to Wall Street Looms Larger Than Ever After His Passing",
+      "url": "https://www.aol.com/articles/warren-buffetts-377-billion-warning-092602000.html",
+      "domain": "aol.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T11:00:00Z",
+      "title": "QuantumScape Still Has No Revenue . Here the 1 Milestone Id Watch in 2027 .",
+      "url": "https://www.fool.com/investing/2026/12/04/quantumscape-still-has-no-revenue-heres-the-1-milestone-id-watch-in-2027/",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T11:00:00Z",
+      "title": "Schwab Dividend ETF Is Up About 30 % in 2026 . History Says What Followed Its Other Best Years .",
+      "url": "https://www.aol.com/articles/schwabs-dividend-etf-30-2026-085802000.html",
+      "domain": "aol.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T11:00:00Z",
+      "title": "OECD lifts global growth forecasts as economy weathers energy shock",
+      "url": "https://www.aol.com/articles/oecd-lifts-global-growth-forecasts-100521000.html",
+      "domain": "aol.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T11:00:00Z",
+      "title": "If I Were in My 30s , Id Buy This 1 ETF Warren Buffett Recommended and Hold It for 30 Years",
+      "url": "https://www.fool.com/investing/2026/12/04/if-i-were-in-my-30s-id-buy-this-1-etf-warren-buffett-recommended-and-hold-it-for-30-years/",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T11:00:00Z",
+      "title": "1 Stat That Makes Apple Hard to Ignore This December",
+      "url": "https://www.fool.com/investing/2026/12/04/1-stat-that-makes-apple-hard-to-ignore-this-december/",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T11:00:00Z",
+      "title": "Asking young people the right , not wrong questions",
+      "url": "http://www.messagemedia.co/townnews/hydrography/asking-young-people-the-right-not-wrong-questions/article_83a86b87-8004-4e4d-9ad3-a8927b5f3674.html",
+      "domain": "messagemedia.co",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T11:00:00Z",
+      "title": "Globacap Limited Enters Liquidation | Crowdfund Insider",
+      "url": "https://www.crowdfundinsider.com/2026/12/327185-globacap-limited-enters-liquidation/",
+      "domain": "crowdfundinsider.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "seendate": "2026-12-04T11:00:00Z",
+      "title": "Global markets plunge due to new crypto security fears , AI profitability concerns",
+      "url": "https://aa.com.tr/en/economy/global-markets-plunge-due-to-new-crypto-security-fears-ai-profitability-concerns/4147428",
+      "domain": "aa.com.tr",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Turkey"
+    },
+    {
+      "seendate": "2026-12-04T11:00:00Z",
+      "title": "With Jensen Huang Back , Should You Buy Nvidia Before 2027 ?",
+      "url": "https://www.fool.com/investing/2026/12/04/with-jensen-huang-back-should-you-buy-nvidia-before-2027/",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T11:00:00Z",
+      "title": "Silver ETFs tumble over 4 % as strong dollar , AI concerns weigh on precious metals",
+      "url": "https://www.businesstoday.in/markets/stocks/story/silver-etfs-tumble-over-as-strong-dollar-ai-concerns-weigh-on-precious-metals-571337-2026-12-04",
+      "domain": "businesstoday.in",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "India"
+    },
+    {
+      "seendate": "2026-12-04T11:00:00Z",
+      "title": "Is Palantir Still a Millionaire - Maker Stock ?",
+      "url": "https://www.fool.com/investing/2026/12/04/is-palantir-still-a-millionaire-maker-stock/",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T11:00:00Z",
+      "title": "Warren Buffett Made His First Investment in 1942 While  Bad News Arrived Daily . He Says $114 . 75 in an S & P 500 Index Fund Would Have Grown to $606 , 811 .",
+      "url": "https://www.fool.com/investing/2026/12/04/warren-buffett-made-his-first-investment-in-1942-while-bad-news-arrived-daily-he-says-11475-in-an-sp-500-index-fund-would-have-grown-to-606811/",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T11:00:00Z",
+      "title": "National Bank of Canada reports its Fourth Quarter and 2026 Annual Results and raises its quarterly dividend by 11 cents to $1 . 43 per share",
+      "url": "https://www.cantechletter.com/newswires/national-bank-of-canada-reports-its-fourth-quarter-and-2026-annual-results-and-raises-its-quarterly-dividend-by-11-cents-to-1-43-per-share/",
+      "domain": "cantechletter.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Canada"
+    },
+    {
+      "seendate": "2026-12-04T11:00:00Z",
+      "title": "Starbucks Stock Yields 2 . 3 %. Here How Much $10 , 000 Invested Pays in 2027 , Even Without Another Raise .",
+      "url": "https://www.fool.com/investing/2026/12/04/starbucks-yields-23-heres-how-much-10000-invested-pays-2027/",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T11:00:00Z",
+      "title": "1 Top Cryptocurrency to Buy Before January 2027",
+      "url": "https://www.fool.com/investing/2026/12/04/1-top-cryptocurrency-to-buy-before-january-2027/",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-04T11:00:00Z",
+      "title": "At Least 50 % Below Where It Should Be : Futurum CEO Sees Nvidia Stock Soaring Past $300 if It Can Leave China Chaos Behind",
+      "url": "https://www.aol.com/articles/least-50-below-where-futurum-094124000.html",
+      "domain": "aol.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
     {
       "seendate": "2026-12-04T06:30:00Z",
       "title": "RBI MPC Meeting 2026 Live Updates : Repo Rate Decision , Inflation Outlook , GDP Forecast And Key Announcements By Governor Sanjay Malhotra",
@@ -923,530 +1441,8 @@
       "language": "English",
       "lang": "eng",
       "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T23:30:00Z",
-      "title": "Mortgage Rates Are Stable This Week , but Could Head Higher",
-      "url": "https://www.bransontrilakesnews.com/news/national/article_e3d6ad40-b02a-5531-a830-fc6e53923f84.html",
-      "domain": "bransontrilakesnews.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T23:30:00Z",
-      "title": "\u7279\u65af\u62c9\u80a1\u4e1c\u652f\u6301\u9a6c\u65af\u514b\u85aa\u916c \uff0c \u8463\u4e8b\u4f1a\u4e3b\u5e2d\u83b7\u8fde\u4efb \u3001 \u79f0\u4e0d\u80fd\u4fdd\u8bc1\u4e0eSpaceX\u8fbe\u6210\u5408\u5e76",
-      "url": "https://wallstreetcn.com/articles/3787323",
-      "domain": "wallstreetcn.com",
-      "language": "Chinese",
-      "lang": "zho",
-      "sourcecountry": "China"
-    },
-    {
-      "seendate": "2026-12-03T23:30:00Z",
-      "title": "\u9ec4\u4ec1\u52cb\u56fd\u4f1a\u542c\u8bc1\u79f0\u4e0d\u77e5SEC\u8c03\u67e5\u7ec6\u8282 \uff0c \u5426\u8ba4\u767d\u5bab\u627f\u8bfa  \u4fdd\u62a4  \u82f1\u4f1f\u8fbe",
-      "url": "https://wallstreetcn.com/articles/3787318",
-      "domain": "wallstreetcn.com",
-      "language": "Chinese",
-      "lang": "zho",
-      "sourcecountry": "China"
-    },
-    {
-      "seendate": "2026-12-03T22:30:00Z",
-      "title": "If you lived in these Boulder apartments , you may be eligible for a settlement",
-      "url": "https://www.timescall.com/2026/12/03/boulder-apartment-buildings-rent-settlements/",
-      "domain": "timescall.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T22:30:00Z",
-      "title": "Cboe Global Markets Reports Trading Volume for November 2026",
-      "url": "https://www.prnewswire.com/news-releases/cboe-global-markets-reports-trading-volume-for-november-2026-302957379.html",
-      "domain": "prnewswire.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T22:30:00Z",
-      "title": "Stock Market Today , Dec . 3 : IonQ Jumps on U . S . Agency Push for Faster Post - Quantum Encryption Upgrades",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-ionq-jumps-on-u-s-agency-push-for-faster-post-quantum-encryption-upgrades/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T22:30:00Z",
-      "title": "Tilly : 3 Key Takeaways for Long - Term Investors",
-      "url": "https://www.fool.com/earnings/takeaways/2026/12/03/tillys-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T22:30:00Z",
-      "title": "Jensen Huang faces bruising questions over affairs , chip smuggling at contentious Senate hearing",
-      "url": "http://www.hngnews.com/nation_world/jensen-huang-faces-bruising-questions-over-affairs-chip-smuggling-at-contentious-senate-hearing/article_25b6ce1b-1783-53d5-8bb7-da5543520516.html",
-      "domain": "hngnews.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T22:30:00Z",
-      "title": "Stock Market Today , Dec . 3 : Cybersecurity Stocks Soar as Nvidia Faces Congress and the Dow Slips",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T22:30:00Z",
-      "title": "AP News Summary at 5 : 01 p . m . EST",
-      "url": "http://www.hngnews.com/nation_world/ap-news-summary-at-5-01-p-m-est/article_a6100c84-45cb-5909-94c3-c2a51dc2e6e3.html",
-      "domain": "hngnews.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T22:30:00Z",
-      "title": "Is Nvidia Stock a Buy Right Now ? | The Motley Fool",
-      "url": "https://www.fool.com/investing/2026/12/03/is-nvidia-stock-a-buy-right-now/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T21:30:00Z",
-      "title": "Royal Bank ( RY ) Q4 2026 Earnings Call Transcript",
-      "url": "https://www.aol.com/articles/royal-bank-ry-q4-2026-204311000.html",
-      "domain": "aol.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T21:30:00Z",
-      "title": "Here the Average Social Security Benefit by Age From 62 to 80",
-      "url": "https://www.fool.com/retirement/social-security/2026/12/03/heres-the-average-social-security-benefit-by-age-from-62-to-80/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T21:30:00Z",
-      "title": "Netskope : 3 Key Takeaways for Long - Term Investors",
-      "url": "https://www.fool.com/earnings/takeaways/2026/12/03/netskope-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T21:30:00Z",
-      "title": "Copart : 3 Key Takeaways for Long - Term Investors",
-      "url": "https://www.fool.com/earnings/takeaways/2026/12/03/copart-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T21:30:00Z",
-      "title": "U . S . Stocks Close Narrowly Mixed Following Choppy Trading Day",
-      "url": "https://www.rttnews.com/3720364/u-s-stocks-close-narrowly-mixed-following-choppy-trading-day.aspx",
-      "domain": "rttnews.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T21:30:00Z",
-      "title": "Trump says Fed chair praises US economy but may push for higher interest rates",
-      "url": "https://aa.com.tr/en/americas/trump-says-fed-chair-praises-us-economy-but-may-push-for-higher-interest-rates/4147273",
-      "domain": "aa.com.tr",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Turkey"
-    },
-    {
-      "seendate": "2026-12-03T21:30:00Z",
-      "title": "These IBD 50 Components Are Shaking Off Weakness And Are Stocks To Watch",
-      "url": "https://www.investors.com/stock-lists/ibd-50/stocks-to-watch-frontdoor-eton-pharma-life-time-group/",
-      "domain": "investors.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T21:30:00Z",
-      "title": "Bitcoin falls sharply , while US stocks swing in the wake of Nvidia moves",
-      "url": "https://www.wccbcharlotte.com/2026/12/03/bitcoin-falls-sharply-while-us-stocks-swing-in-the-wake-of-nvidias-moves/",
-      "domain": "wccbcharlotte.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T21:30:00Z",
-      "title": "Trump says US\u00a0should lower interest rates , spoke with Fed Chair\u00a0Warsh",
-      "url": "https://www.933thedrive.com/2026/12/03/trump-says-us-should-lower-interest-rates-spoke-with-fed-chair-warsh/",
-      "domain": "933thedrive.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T21:30:00Z",
-      "title": "Market Sell - Off : 2 Consumer Tech Giants Trading Below 20 Times Forward Earnings",
-      "url": "https://www.aol.com/articles/market-sell-off-2-consumer-205002000.html",
-      "domain": "aol.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T21:30:00Z",
-      "title": "Warren Buffett powerful lessons will continue on",
-      "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/04/2003868842",
-      "domain": "taipeitimes.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Taiwan"
-    },
-    {
-      "seendate": "2026-12-03T21:30:00Z",
-      "title": "This Is the Net Worth of the Typical American in Their 20s . It May Surprise You",
-      "url": "https://www.aol.com/articles/net-worth-typical-american-20s-205218000.html",
-      "domain": "aol.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T21:30:00Z",
-      "title": "Altria vs . Philip Morris : Which Dividend Is Better ?",
-      "url": "https://www.fool.com/investing/2026/12/03/altria-vs-philip-morris-which-dividend-is-better/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T21:30:00Z",
-      "title": "ICI : Money Market Fund Assets Hit Record $8 Trillion",
-      "url": "https://www.prnewswire.com/news-releases/ici-money-market-fund-assets-hit-record-8-trillion-302957343.html",
-      "domain": "prnewswire.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T21:30:00Z",
-      "title": "Enel Chile : 3 Key Takeaways for Long - Term Investors",
-      "url": "https://www.fool.com/earnings/takeaways/2026/12/03/enel-chile-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T21:30:00Z",
-      "title": "You sold out your country : Read blistering exchanges from Nvidia CEO hearing",
-      "url": "https://www.koaa.com/politics/congress/you-sold-out-your-country-read-blistering-exchanges-from-nvidia-ceos-hearing",
-      "domain": "koaa.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T21:30:00Z",
-      "title": "Alphabet : Stock to Avoid or Once - in - a - Decade Buying Opportunity ?",
-      "url": "https://www.fool.com/investing/2026/12/03/alphabet-stock-to-avoid-or-once-in-a-decade-buying-opportunity/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T21:30:00Z",
-      "title": "The average US 30 - year mortgage rate holds steady at 7 . 21 %",
-      "url": "https://www.broomfieldenterprise.com/2026/12/03/mortgage-rates-dec-3/",
-      "domain": "broomfieldenterprise.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T21:30:00Z",
-      "title": "The Fed Meets Dec . 8 - 9 . Here the 1 Thing Long - Term Investors Should Ignore .",
-      "url": "https://www.aol.com/articles/fed-meets-dec-8-9-203815000.html",
-      "domain": "aol.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T21:30:00Z",
-      "title": "Why Netskope Stock Is Rocketing Higher Today",
-      "url": "https://www.aol.com/articles/why-netskope-stock-rocketing-higher-203915000.html",
-      "domain": "aol.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T21:30:00Z",
-      "title": "Spies , sex and AI : Nvidia boss fronts Senate probe",
-      "url": "https://www.singletonargus.com.au/story/9403039/spies-sex-and-ai-nvidia-boss-fronts-senate-probe/",
-      "domain": "singletonargus.com.au",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Australia"
-    },
-    {
-      "seendate": "2026-12-03T21:30:00Z",
-      "title": "Is Anthropic a Millionaire - Maker Stock at These Valuations ?",
-      "url": "https://www.fool.com/investing/2026/12/03/is-anthropic-a-millionaire-maker-stock-at-these-valuations/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T21:30:00Z",
-      "title": "Every Dollar She Has Is in CDs . Here What a 71 - Year - Old $750 , 000 Will Pay a Month in Dividend ETFs Instead",
-      "url": "https://www.aol.com/articles/every-dollar-she-cds-71-205852000.html",
-      "domain": "aol.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T21:30:00Z",
-      "title": "Medtronic announces cash dividend for third quarter of fiscal year 2027",
-      "url": "https://www.prnewswire.com/news-releases/medtronic-announces-cash-dividend-for-third-quarter-of-fiscal-year-2027-302957269.html",
-      "domain": "prnewswire.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T21:30:00Z",
-      "title": "Land End : 3 Key Takeaways for Long - Term Investors",
-      "url": "https://www.fool.com/earnings/takeaways/2026/12/03/lands-end-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T21:30:00Z",
-      "title": "Bitcoin Crashes After U . S . Government and Tech Companies Issue Urgent Encryption Warning . Here What Crypto Investors Need to Know .",
-      "url": "https://www.fool.com/investing/2026/12/03/bitcoin-crashes-after-u-s-government-and-tech-companies-issue-urgent-encryption-warning-here-s-what-crypto-investors-need-to-know/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T21:30:00Z",
-      "title": "The average US 30 - year mortgage rate holds steady at 7 . 21 %",
-      "url": "https://www.thetimes-tribune.com/2026/12/03/mortgage-rates-dec-3/",
-      "domain": "thetimes-tribune.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T21:30:00Z",
-      "title": "Spies , sex and AI : Nvidia boss fronts Senate probe",
-      "url": "https://www.theadvocate.com.au/story/9403039/spies-sex-and-ai-nvidia-boss-fronts-senate-probe/",
-      "domain": "theadvocate.com.au",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Australia"
-    },
-    {
-      "seendate": "2026-12-03T21:30:00Z",
-      "title": "The 2027 Social Security COLA Is Just 6 Weeks Away . Here What You Need to Know About It",
-      "url": "https://www.fool.com/retirement/2026/12/03/the-2027-social-security-cola-is-just-6-weeks-away-here-s-what-you-need-to-know-about-it/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T21:30:00Z",
-      "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
-      "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-      "domain": "cnbc.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T21:30:00Z",
-      "title": "Every Dollar She Has Is in CDs . Here What a 71 - Year - Old $750 , 000 Will Pay a Month in Dividend ETFs Instead",
-      "url": "https://247wallst.com/personal-finance/2026/12/03/every-dollar-she-has-is-in-cds-heres-what-a-71-year-olds-750000-will-pay-a-month-in-dividend-etfs-instead/",
-      "domain": "247wallst.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T21:30:00Z",
-      "title": "PR News | MLB Commissioner Manfred Strikes Out - Thu ., Dec . 3 , 2026",
-      "url": "https://www.odwyerpr.com/story/public/25711/2026-12-03/mlb-commissioner-manfred-strikes-out.html",
-      "domain": "odwyerpr.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T21:30:00Z",
-      "title": "Looking for Stability in 2027 ? The Best S & P 500 Dividend Growth Stock to Put Your Mind at Ease",
-      "url": "https://www.aol.com/articles/looking-stability-2027-best-p-205822000.html",
-      "domain": "aol.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T21:30:00Z",
-      "title": "These IBD 50 Components Are Shaking Off Weakness And Are Stocks To Watch",
-      "url": "https://www.investors.com:443/stock-lists/ibd-50/stocks-to-watch-frontdoor-eton-pharma-life-time-group/",
-      "domain": "investors.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T21:30:00Z",
-      "title": "SpaceX and Tesla Are Both Betting Big on This $100 Billion Business",
-      "url": "https://www.fool.com/investing/2026/12/03/spacex-and-tesla-are-both-betting-big-on-this-usd100-billion-business/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T03:30:00Z",
-      "title": "For Warren Buffett , 55th and Farnam Street was home sweet home",
-      "url": "https://www.chicoer.com/2026/12/02/warren-buffett-home/",
-      "domain": "chicoer.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T03:30:00Z",
-      "title": "UAE Business : Four Warren Buffett lessons investors cant afford to forget",
-      "url": "https://www.gdnonline.com:443/Details/1414756/Four-Warren-Buffett-lessons-investors-can%E2%80%99t-afford-to-forget",
-      "domain": "gdnonline.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T03:30:00Z",
-      "title": "What happens to Berkshire Hathaway after Warren Buffett death ?",
-      "url": "https://www.straitstimes.com/world/united-states/warren-buffetts-death-isnt-expected-to-lead-to-big-changes-at-berkshire-hathaway-right-away",
-      "domain": "straitstimes.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Singapore"
-    },
-    {
-      "seendate": "2026-12-03T03:30:00Z",
-      "title": "For Warren Buffett , 55th and Farnam Street was home sweet home",
-      "url": "https://www.advocate-news.com/2026/12/02/warren-buffett-home/",
-      "domain": "advocate-news.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T02:30:00Z",
-      "title": "For Warren Buffett , 55th and Farnam Street was home sweet home",
-      "url": "https://www.wral.com/news/ap/229f4-for-warren-buffett-55th-and-farnam-street-was-home-sweet-home/",
-      "domain": "wral.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T02:30:00Z",
-      "title": "Nada Miami asks : who gets to work here ?",
-      "url": "https://www.theartnewspaper.com/2026/12/02/nada-miami-asks-who-gets-to-work-here",
-      "domain": "theartnewspaper.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T02:30:00Z",
-      "title": "Americans gave $4 . 4B on GivingTuesday as participation rose for the annual day of nonprofit support",
-      "url": "https://www.wral.com/news/ap/2a374-americans-gave-4-4b-on-givingtuesday-as-participation-rose-for-the-annual-day-of-nonprofit-support/",
-      "domain": "wral.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T02:30:00Z",
-      "title": "Buzzing stocks : Jio Platforms , Accenture venture , Happiest Minds merger , NTPC deal ; 12 stocks to watch",
-      "url": "https://www.thehindubusinessline.com/markets/buzzing-stocks-bse-happiest-minds-spicejet-kpi-green-shakti-pumps-among-12-stocks-in-focus/article71771709.ece",
-      "domain": "thehindubusinessline.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "India"
-    },
-    {
-      "seendate": "2026-12-03T02:30:00Z",
-      "title": "Asian Market Rebound Battles Into Sixth Day as Nvidia and Fed Loom Large",
-      "url": "https://english.kontan.co.id/news/asian-market-rebound-battles-into-sixth-day-as-nvidia-and-fed-loom-large",
-      "domain": "english.kontan.co.id",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Indonesia"
-    },
-    {
-      "seendate": "2026-12-03T02:30:00Z",
-      "title": "Analysis : The cost of defending the Rupiah - Academia",
-      "url": "http://www.thejakartapost.com/opinion/2026/12/03/analysis-the-cost-of-defending-the-rupiah",
-      "domain": "thejakartapost.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Indonesia"
-    },
-    {
-      "seendate": "2026-12-03T02:30:00Z",
-      "title": "5 On Your Side : Why do 90 % of Trump accounts remain unclaimed ?",
-      "url": "https://www.wral.com/consumer/5onyourside/unclaimed-investment-accounts-trump-530a-savings-money-december-2026/",
-      "domain": "wral.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-03T02:30:00Z",
-      "title": "For Warren Buffett , 55th and Farnam Street was home sweet home",
-      "url": "https://www.citizensvoice.com/2026/12/02/warren-buffett-home/",
-      "domain": "citizensvoice.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
     }
   ],
   "methodology": "GDELT Doc 2.0 artlist \u2014 a machine index of worldwide news. TWO bounded requests per refresh (one per LANGUAGE LANE, the two fixed queries above, <=200 records each, >=15s host spacing; GDELT open data: URL/title/date/domain are facts, article copyright stays with the publishers), sort=datedesc (machine ordering, not editorial). The Chinese lane is domain-anchored on wallstreetcn.com (\u534e\u5c14\u8857\u89c1\u95fb \u2014 a \u8d22\u8054\u793e-style 7\u00d724 financial newswire): \u8d22\u8054\u793e itself has ZERO GDELT crawl coverage and CJK phrase queries are rejected by the API ('phrase too short'), so a domain seed is the only proven form (probe evidence in docs/data-intake-gdelt-news-feed.md). lang = the ingest-resolved lane (API language field first, request provenance fallback; never guessed from title bytes). seendate is GDELT's first-seen UTC stamp (15-min resolution) \u2014 the display freshness anchor. Rows are metadata + outbound links only: no article text is stored, summarized or fabricated; missing source fields are shown empty, never guessed. Dedup key = exact URL WITHIN a lane; the two languages are different articles and are never collapsed across lanes. Coverage = whatever GDELT's crawl saw; gaps are gaps. The payload caps the item list at 150 newest while by_day/total cover the full trailing 30-day cache window. Display-only, not a research claim; NOT part of any OOS pipeline.",
-  "snapshot_ts": "2026-12-04T11:18:05.465249+00:00"
+  "snapshot_ts": "2026-12-07T11:12:24.448338+00:00"
 }
