@@ -1,44 +1,134 @@
 {
   "status": "ok",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-07",
   "window": {
     "start": "2026-04-27",
-    "end": "2026-12-04"
+    "end": "2026-12-07"
   },
-  "issuers": 704,
-  "total": 1679,
+  "issuers": 705,
+  "total": 1689,
   "by_status": {
-    "filed": 1379,
-    "priced": 300
+    "filed": 1386,
+    "priced": 303
   },
   "by_form": {
-    "424B4": 300,
-    "S-1": 589,
-    "S-1/A": 790
+    "424B4": 303,
+    "S-1": 593,
+    "S-1/A": 793
   },
-  "offer_price_parsed": 69,
+  "offer_price_parsed": 67,
   "offer_price_meta": {
     "target_cap_docs": 80,
-    "priced_filings": 300,
+    "priced_filings": 303,
     "newest_targeted": 80,
     "attempted": 80,
     "fetch_failed": 0,
     "fetch_errors": {},
     "confidence": {
-      "exact": 69,
+      "exact": 67,
       "low": 0,
-      "none": 11
+      "none": 13
     },
-    "coverage_pct_of_priced": 23.0,
+    "coverage_pct_of_priced": 22.1,
     "requests": {
       "task_budget": 170,
-      "cumulative_walk": 317,
+      "cumulative_walk": 323,
       "walk_cap": 156,
-      "last_walk": 4
+      "last_walk": 6
     },
-    "target_as_of": "2026-12-04"
+    "target_as_of": "2026-12-07"
   },
   "filings": [
+    {
+      "company": "Cashlin",
+      "ticker": "",
+      "filed_date": "2026-12-07",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2155673/000168316826009332/0001683168-26-009332-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Soluna Holdings, Inc",
+      "ticker": "",
+      "filed_date": "2026-12-07",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/64463/000149315226055705/0001493152-26-055705-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Change Agents Corporation.",
+      "ticker": "CHGA",
+      "filed_date": "2026-12-07",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1630212/000121390026127362/0001213900-26-127362-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "ContextLogic Holdings Inc.",
+      "ticker": "LOGC",
+      "filed_date": "2026-12-07",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2064307/000119312526489684/0001193125-26-489684-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "SOLV Energy, Inc.",
+      "ticker": "MWH",
+      "filed_date": "2026-12-07",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2065636/000119312526488937/0001193125-26-488937-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Arxis, Inc.",
+      "ticker": "ARXS",
+      "filed_date": "2026-12-07",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2093536/000119312526488910/0001193125-26-488910-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Kartoon Studios Acquisition Corp",
+      "ticker": "KACQ",
+      "filed_date": "2026-12-07",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2160422/000110465926135046/0001104659-26-135046-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Our Bond, Inc.",
+      "ticker": "OBAI",
+      "filed_date": "2026-12-07",
+      "form": "424B4",
+      "status": "priced",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1756064/000149315226055572/0001493152-26-055572-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Our Bond, Inc.",
+      "ticker": "OBAI",
+      "filed_date": "2026-12-07",
+      "form": "424B4",
+      "status": "priced",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1756064/000149315226055569/0001493152-26-055569-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "GeoVax Labs, Inc.",
+      "ticker": "GOVX",
+      "filed_date": "2026-12-07",
+      "form": "424B4",
+      "status": "priced",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005817/0001185185-26-005817-index.htm",
+      "offer_price": 3.408
+    },
     {
       "company": "Quantinuum Inc.",
       "ticker": "QNT",
@@ -5455,7 +5545,7 @@
       "form": "424B4",
       "status": "priced",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/2133239/000192998026000507/0001929980-26-000507-index.htm",
-      "offer_price": 10.0
+      "offer_price": null
     },
     {
       "company": "JATT III Acquisition Corp",
@@ -5464,7 +5554,7 @@
       "form": "424B4",
       "status": "priced",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/2145659/000121390026093949/0001213900-26-093949-index.htm",
-      "offer_price": 10.0
+      "offer_price": null
     },
     {
       "company": "Sadot Group Inc.",
@@ -5617,7 +5707,7 @@
       "form": "424B4",
       "status": "priced",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1958713/000121390026092917/0001213900-26-092917-index.htm",
-      "offer_price": 4.6
+      "offer_price": null
     },
     {
       "company": "Aveanna Healthcare Holdings, Inc.",
@@ -10748,98 +10838,8 @@
       "status": "filed",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/811222/000168316826004763/0001683168-26-004763-index.htm",
       "offer_price": null
-    },
-    {
-      "company": "ENTRATA, INC.",
-      "ticker": "ENT",
-      "filed_date": "2026-06-11",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2028464/000162828026042574/0001628280-26-042574-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "FingerMotion, Inc.",
-      "ticker": "FNGR",
-      "filed_date": "2026-06-11",
-      "form": "S-1",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1602409/000152013826000232/0001520138-26-000232-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Viking Acquisition Corp. II",
-      "ticker": "",
-      "filed_date": "2026-06-11",
-      "form": "S-1",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2139246/000121390026067909/0001213900-26-067909-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "urban-gro, Inc.",
-      "ticker": "UGRO",
-      "filed_date": "2026-06-11",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1706524/000121390026067900/0001213900-26-067900-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Kardigan, Inc.",
-      "ticker": "KARD",
-      "filed_date": "2026-06-11",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526266629/0001193125-26-266629-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Forbright, Inc.",
-      "ticker": "FRBT",
-      "filed_date": "2026-06-11",
-      "form": "424B4",
-      "status": "priced",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1925062/000162828026042580/0001628280-26-042580-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "RMG ML Sports Holdings",
-      "ticker": "",
-      "filed_date": "2026-06-11",
-      "form": "424B4",
-      "status": "priced",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2104879/000121390026067558/0001213900-26-067558-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "OFA Group",
-      "ticker": "OFAL",
-      "filed_date": "2026-06-10",
-      "form": "S-1",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2036307/000149315226028000/0001493152-26-028000-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "QumulusAI, Inc.",
-      "ticker": "QMLS",
-      "filed_date": "2026-06-10",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2084026/000143774926020200/0001437749-26-020200-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "iShares Bitcoin Premium Income ETF",
-      "ticker": "",
-      "filed_date": "2026-06-10",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2089969/000143774926020066/0001437749-26-020066-index.htm",
-      "offer_price": null
     }
   ],
   "methodology": "US IPO registration/pricing stream \u2014 SEC EDGAR EFTS whole-market form-level queries (public domain, 17 U.S.C. \u00a7105), fixed ~120-day window, filed-date point-in-time, one row per accession (an S-1/A amendment is a new filing, never a silent overwrite). Status is derived from the immutable form type: S-1 / S-1/A = filed (registration statement on file); 424B4 = priced (the statutory final prospectus under Securities Act Rule 424(b)(4) is filed after pricing \u2014 its appearance marks a priced offering). Offer price is a BOUNDED second-stage extraction, not full coverage: only the newest \u226480 priced (424B4) filings are walked politely (\u22652.1 s spacing, hard request budget disclosed in offer_price_meta.requests), their EDGAR index + primary document fetched, and the cover page regex-parsed with graded confidence \u2014 EXACT (single final printed price \u2192 exported), LOW (draft/range wording near the label \u2192 value withheld, counted, never guessed) and NO-MATCH; every unparsed row stays offer_price=null with its EDGAR index link. Share count, proceeds, and expected listing date are NOT extracted at any tier. Honest scope disclosures: (2) the 424B4 form-level catch includes priced follow-on offerings by already-listed issuers (e.g. S-3 shelf takedowns), not only first-day IPOs \u2014 this panel is the registration/pricing STREAM, not a curated IPO list; (3) no company-level state machine is applied (rows are filing-level). Ticker is parsed from the EDGAR display name where present; pre-symbol S-1 filers carry none (empty, never guessed). Counts are FILING counts, not company counts. Display-only, exploratory, not a research claim; NOT part of any OOS pipeline.",
-  "snapshot_ts": "2026-12-07T11:12:24.642605+00:00"
+  "snapshot_ts": "2026-12-08T11:05:12.245018+00:00"
 }

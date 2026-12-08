@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-07",
   "n_funds": 10,
   "n_funds_expected": 10,
   "funds": [
@@ -78,69 +78,69 @@
       "ticker": "ICLN",
       "issuer": "iShares (BlackRock)",
       "fund": "iShares Global Clean Energy ETF",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-07",
       "n_positions": 102,
-      "skipped_rows": 28,
+      "skipped_rows": 34,
       "top": [
+        {
+          "ticker": "IBE",
+          "company": "IBERDROLA",
+          "weight_pct": 7.64,
+          "market_value": 134695286.87
+        },
         {
           "ticker": "NXT",
           "company": "NEXTPOWER INC",
-          "weight_pct": 7.58,
-          "market_value": 137897736.87
+          "weight_pct": 7.53,
+          "market_value": 132685239.87
         },
         {
           "ticker": "FSLR",
           "company": "FIRST SOLAR",
-          "weight_pct": 7.46,
-          "market_value": 135587021.22
-        },
-        {
-          "ticker": "IBE",
-          "company": "IBERDROLA",
-          "weight_pct": 7.42,
-          "market_value": 134882641.49
-        },
-        {
-          "ticker": "BE",
-          "company": "BLOOM ENERGY CLASS A",
-          "weight_pct": 6.64,
-          "market_value": 120782148.48
+          "weight_pct": 7.5,
+          "market_value": 132190134.58
         },
         {
           "ticker": "600900",
           "company": "CHINA YANGTZE POWER LTD A",
-          "weight_pct": 6.17,
-          "market_value": 112144513.82
+          "weight_pct": 6.31,
+          "market_value": 111162686.68
+        },
+        {
+          "ticker": "BE",
+          "company": "BLOOM ENERGY CLASS A",
+          "weight_pct": 6.16,
+          "market_value": 108522864.66
         },
         {
           "ticker": "AXIA3",
           "company": "AXIA ENERGIA SA",
-          "weight_pct": 4.08,
-          "market_value": 74169707.17
-        },
-        {
-          "ticker": "VWS",
-          "company": "VESTAS WIND SYSTEMS",
-          "weight_pct": 3.21,
-          "market_value": 58375014.87
+          "weight_pct": 4.18,
+          "market_value": 73643003.25
         },
         {
           "ticker": "ORA",
           "company": "ORMAT TECH INC",
-          "weight_pct": 3.19,
-          "market_value": 58074357.6
+          "weight_pct": 3.2,
+          "market_value": 56478399.3
         },
         {
           "ticker": "9502",
           "company": "CHUBU ELECTRIC POWER INC",
-          "weight_pct": 2.87,
-          "market_value": 52237393.71
+          "weight_pct": 2.93,
+          "market_value": 51597518.01
         },
         {
-          "ticker": "ENLT",
-          "company": "ENLIGHT RENEWABLE ENERGY",
-          "weight_pct": 2.49,
-          "market_value": 45213607.37
+          "ticker": "VWS",
+          "company": "VESTAS WIND SYSTEMS",
+          "weight_pct": 2.68,
+          "market_value": 47274497.75
+        },
+        {
+          "ticker": "EDP",
+          "company": "EDP ENERGIAS DE PORTUGAL",
+          "weight_pct": 2.54,
+          "market_value": 44723477.06
         }
       ]
     },
@@ -148,69 +148,69 @@
       "ticker": "ARTY",
       "issuer": "iShares (BlackRock)",
       "fund": "iShares Future AI & Tech ETF",
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-07",
       "n_positions": 50,
       "skipped_rows": 22,
       "top": [
         {
           "ticker": "AMD",
           "company": "ADVANCED MICRO DEVICES",
-          "weight_pct": 5.24,
-          "market_value": 175514212.44
+          "weight_pct": 5.15,
+          "market_value": 166657524.4
         },
         {
           "ticker": "AVGO",
           "company": "BROADCOM INC",
-          "weight_pct": 4.95,
-          "market_value": 165826778.88
+          "weight_pct": 5.0,
+          "market_value": 162061719.98
         },
         {
           "ticker": "2330",
           "company": "TAIWAN SEMICONDUCTOR MANUFACTURING",
-          "weight_pct": 4.89,
-          "market_value": 163978214.83
-        },
-        {
-          "ticker": "MU",
-          "company": "MICRON TECHNOLOGY",
-          "weight_pct": 3.97,
-          "market_value": 133178516.52
+          "weight_pct": 4.8,
+          "market_value": 155565593.03
         },
         {
           "ticker": "3443",
           "company": "GLOBAL UNICHIP",
           "weight_pct": 3.89,
-          "market_value": 130527382.75
+          "market_value": 125919818.11
+        },
+        {
+          "ticker": "MU",
+          "company": "MICRON TECHNOLOGY",
+          "weight_pct": 3.84,
+          "market_value": 124210562.28
+        },
+        {
+          "ticker": "IBM",
+          "company": "INTERNATIONAL BUSINESS MACHINES CO",
+          "weight_pct": 3.75,
+          "market_value": 121574548.08
         },
         {
           "ticker": "MRVL",
           "company": "MARVELL TECHNOLOGY",
           "weight_pct": 3.75,
-          "market_value": 125700663.88
-        },
-        {
-          "ticker": "IBM",
-          "company": "INTERNATIONAL BUSINESS MACHINES CO",
-          "weight_pct": 3.66,
-          "market_value": 122721905.61
-        },
-        {
-          "ticker": "ORCL",
-          "company": "ORACLE",
-          "weight_pct": 3.56,
-          "market_value": 119440155.52
+          "market_value": 121397830.28
         },
         {
           "ticker": "035420",
           "company": "NAVER",
-          "weight_pct": 3.49,
-          "market_value": 116855143.04
+          "weight_pct": 3.61,
+          "market_value": 116887379.61
+        },
+        {
+          "ticker": "ORCL",
+          "company": "ORACLE",
+          "weight_pct": 3.59,
+          "market_value": 116108764.8
         },
         {
           "ticker": "NVDA",
           "company": "NVIDIA",
-          "weight_pct": 3.45,
-          "market_value": 115565155.02
+          "weight_pct": 3.36,
+          "market_value": 108954771.54
         }
       ]
     },
@@ -218,69 +218,69 @@
       "ticker": "BAI",
       "issuer": "iShares (BlackRock)",
       "fund": "iShares A.I. Innovation and Tech Active ETF",
-      "as_of": "2026-12-04",
-      "n_positions": 63,
-      "skipped_rows": 8,
+      "as_of": "2026-12-07",
+      "n_positions": 64,
+      "skipped_rows": 9,
       "top": [
         {
           "ticker": "ANT",
           "company": "ANTHROPIC CLASS A",
-          "weight_pct": 6.31,
-          "market_value": 741504078.0
+          "weight_pct": 6.1,
+          "market_value": 678921177.12
         },
         {
           "ticker": "AVGO",
           "company": "BROADCOM INC",
-          "weight_pct": 5.67,
-          "market_value": 665422071.76
+          "weight_pct": 5.93,
+          "market_value": 660539967.86
         },
         {
           "ticker": "AMD",
           "company": "ADVANCED MICRO DEVICES",
-          "weight_pct": 5.61,
-          "market_value": 659101554.66
-        },
-        {
-          "ticker": "MU",
-          "company": "MICRON TECHNOLOGY",
-          "weight_pct": 5.09,
-          "market_value": 597586324.92
+          "weight_pct": 5.51,
+          "market_value": 613444672.75
         },
         {
           "ticker": "TSM",
           "company": "TAIWAN SEMICONDUCTOR MANUFACTURING",
           "weight_pct": 5.06,
-          "market_value": 594747346.05
+          "market_value": 563988216.0
+        },
+        {
+          "ticker": "MU",
+          "company": "MICRON TECHNOLOGY",
+          "weight_pct": 4.91,
+          "market_value": 547061103.84
         },
         {
           "ticker": "SPCX",
           "company": "SPACE EXPLORATION TECHNOLOGIES COR",
-          "weight_pct": 3.88,
-          "market_value": 455453773.46
+          "weight_pct": 3.96,
+          "market_value": 441107226.8
         },
         {
           "ticker": "SNOW",
           "company": "SNOWFLAKE",
-          "weight_pct": 3.28,
-          "market_value": 384769362.45
+          "weight_pct": 3.32,
+          "market_value": 369772721.23
         },
         {
           "ticker": "AMZN",
           "company": "AMAZON.COM INC",
-          "weight_pct": 2.84,
-          "market_value": 333158535.36
-        },
-        {
-          "ticker": "CRWD",
-          "company": "CROWDSTRIKE HOLDINGS CLASS A",
-          "weight_pct": 2.84,
-          "market_value": 333196568.8
+          "weight_pct": 3.05,
+          "market_value": 340031846.0
         },
         {
           "ticker": "ANET",
           "company": "ARISTA NETWORKS",
-          "weight_pct": 2.82,
-          "market_value": 331009251.6
+          "weight_pct": 2.93,
+          "market_value": 326523138.4
+        },
+        {
+          "ticker": "MSFT",
+          "company": "MICROSOFT",
+          "weight_pct": 2.91,
+          "market_value": 323583500.52
         }
       ]
     },
@@ -724,7 +724,7 @@
         "BAI",
         "BAI"
       ],
-      "max_weight_pct": 0.38
+      "max_weight_pct": 0.4
     },
     {
       "ticker": "NVDA",
@@ -837,16 +837,6 @@
       "max_weight_pct": 10.26
     },
     {
-      "ticker": "BE",
-      "company": "BLOOM ENERGY CLASS A",
-      "funds": [
-        "ICLN",
-        "ARTY",
-        "BAI"
-      ],
-      "max_weight_pct": 6.64
-    },
-    {
       "ticker": "INTC",
       "company": "INTEL CORPORATION",
       "funds": [
@@ -855,6 +845,16 @@
         "AIQ"
       ],
       "max_weight_pct": 6.41
+    },
+    {
+      "ticker": "BE",
+      "company": "BLOOM ENERGY CLASS A",
+      "funds": [
+        "ICLN",
+        "ARTY",
+        "BAI"
+      ],
+      "max_weight_pct": 6.16
     },
     {
       "ticker": "ZS",
@@ -904,7 +904,7 @@
         "BAI",
         "AIQ"
       ],
-      "max_weight_pct": 3.88
+      "max_weight_pct": 3.96
     },
     {
       "ticker": "IBM",
@@ -914,7 +914,7 @@
         "AIQ",
         "CLOU"
       ],
-      "max_weight_pct": 3.66
+      "max_weight_pct": 3.75
     },
     {
       "ticker": "ORCL",
@@ -924,9 +924,9 @@
         "AIQ",
         "CLOU"
       ],
-      "max_weight_pct": 3.56
+      "max_weight_pct": 3.59
     }
   ],
   "methodology": "Thematic ETF daily holdings from the issuers' own official files \u2014 iShares/BlackRock latest-holdings.csv endpoints and Global X (Mirae Asset) dated full-holdings CSVs linked from each fund page (free, public, published every business day; all endpoint URLs verified live 2026-08-23 by downloading each file \u2014 Global X's date-in-filename links are re-extracted from the fund page's own HTML on every fetch, so a rename surfaces as an honest per-fund failure, never a silent gap). Rows: official weight/market value as published; iShares rows are kept for the Equity asset class only (futures/cash/FX legs skipped and counted), Global X rows with no ticker (cash/FX bookkeeping) are skipped and counted. Top-10 per fund by weight; the resonance table lists tickers held by 2+ of these theme ETFs across issuers. Candidates without a reachable free official file were honestly dropped (Amplify BLOK, Invesco, VanEck, First Trust, SPDR-XLS; see docs/data-intake-etf-holdings.md). Neither issuer keeps a CSV history \u2014 the dated local snapshots are the only time series. Display-only, exploratory; no prices, no returns, no performance claim; NOT part of any research or OOS pipeline.",
-  "snapshot_ts": "2026-12-07T11:12:44.851308+00:00"
+  "snapshot_ts": "2026-12-08T11:05:33.104987+00:00"
 }
