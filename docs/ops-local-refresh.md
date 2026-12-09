@@ -306,12 +306,12 @@ not-run」。格式（轮次叙事 bullet 末尾、缩进三行子条目）：
 不宣称认知架构（「内部世界模型」叙事不采用）：
 
 - **判别层（确定性规则引擎，快、零 LLM）**：`--weekly` 看门狗、`--propose` 提案
-  引擎（`scripts/monthly_review.py:1744(propose)` argparse help：zero LLM, zero network）、
+  引擎（`scripts/monthly_review.py:1772(propose)` argparse help：zero LLM, zero network）、
   Fast Path `--triage` 分诊、夜报包组装——规则表判别红牌/信号；引擎不归类者交
-  人工归类（`monthly_review.py:895`）。
+  人工归类（`monthly_review.py:923`）。
 - **生成层（月末 LLM 会话，慢、唯一生成面）**：月末复盘/教训撰写/Watchdog 有界
-  问题作答（`WATCHDOG_BOUNDED_QUESTION`，`monthly_review.py:1459`）；预算仍为
-  单场 23:35 LLM 会话（`monthly_review.py:1280` Budget 注）——分层**不新增**
+  问题作答（`WATCHDOG_BOUNDED_QUESTION`，`monthly_review.py:1487`）；预算仍为
+  单场 23:35 LLM 会话（`monthly_review.py:1308` Budget 注）——分层**不新增**
   会话/进程/依赖。
 - **不引入外部判别 API**：判别层只由本地确定性代码构成；接入 Jev API /
   typesafe-sdk 违 provider 红线（LLM pool = GLM/SiliconFlow/ModelScope ONLY，
@@ -337,7 +337,7 @@ not-run」。格式（轮次叙事 bullet 末尾、缩进三行子条目）：
   strict json_schema 服务端强制——只保证返回可解析 JSON，字段结构靠
   system/prompt 描述约束（官方 Schema 示例亦以客户端 jsonschema 校验兜底）——
   故 `parse_bounded_answer` 的 format-miss 诚实降级兜底
-  （`scripts/monthly_review.py:1468-1491(def parse_bounded_answer, return)`：不可解析/越界均降级为诚实标记、
+  （`scripts/monthly_review.py:1496-1519(def parse_bounded_answer, return)`：不可解析/越界均降级为诚实标记、
   原文留档）**必须保留**，不因官方模式存在而移除。输出为单行 {answer,p}，
   约十 token 量级，落在既有月末单场 23:35 会话预算内；本注记零新增依赖、
   零新增调用面，仅描述既有 bounded question 子任务。
@@ -356,15 +356,15 @@ not-run」。格式（轮次叙事 bullet 末尾、缩进三行子条目）：
 
 | 调用面 | 构成与锚 | token 面 |
 |---|---|---|
-| 唯一 LLM 面 | 月末单场 23:35 会话：复盘/教训撰写/bounded question 作答（`monthly_review.py:1280` Budget 注） | 运维全部 token 消耗所在 |
-| 零 LLM 确定性面 | `--propose`（`monthly_review.py:1744(propose)`：zero LLM, zero network）、`--triage`/`classify_run_row`（`ops_local_refresh.py:558-576` 纯规则分诊）、`--weekly` 看门狗、夜报包组装 | 恒零——「降 token」伪命题 |
-| 可下探面（选择类子任务，三选） | bounded question 枚举化（`monthly_review.py:1459` + `monthly_review.py:1468(parse_bounded_answer)` 解析兜底）；lessons `event:` 四操作定档（`monthly_review.py:1494` lesson_seeds 播种，写入方定档）；propose 卡 S/M/L 定档复核（`monthly_review.py:862-967`） | 唯一真实下探面——均在月末单场会话内，枚举/定档化不新增会话 |
+| 唯一 LLM 面 | 月末单场 23:35 会话：复盘/教训撰写/bounded question 作答（`monthly_review.py:1308` Budget 注） | 运维全部 token 消耗所在 |
+| 零 LLM 确定性面 | `--propose`（`monthly_review.py:1772(propose)`：zero LLM, zero network）、`--triage`/`classify_run_row`（`ops_local_refresh.py:558-576` 纯规则分诊）、`--weekly` 看门狗、夜报包组装 | 恒零——「降 token」伪命题 |
+| 可下探面（选择类子任务，三选） | bounded question 枚举化（`monthly_review.py:1487` + `monthly_review.py:1496(parse_bounded_answer)` 解析兜底）；lessons `event:` 四操作定档（`monthly_review.py:1522` lesson_seeds 播种，写入方定档）；propose 卡 S/M/L 定档复核（`monthly_review.py:890-995`） | 唯一真实下探面——均在月末单场会话内，枚举/定档化不新增会话 |
 
 **OTel GenAI 语义命名锚注记（外向调研条目 2，2026-11-12 append；纯文档、
 零依赖零服务零新进程）**：OpenTelemetry GenAI 语义约定属性与仓库既有记录
 同构——`gen_ai.evaluation.{name, score.value, score.label}` ↔ bounded
 question 的 `{answer, p}` 判断记录（读侧锚：`scripts/monthly_review.py`
-reconcile_predictions `monthly_review.py:1023(reconcile_predictions)`——name≈claim、score.value≈p、
+reconcile_predictions `monthly_review.py:1051(reconcile_predictions)`——name≈claim、score.value≈p、
 score.label≈answer/带位）；`gen_ai.usage.{input_tokens, output_tokens}` ↔
 `src/aionis/extraction/llm_client.py:122-134` 的 prompt_tokens/
 completion_tokens 记账。将来**运维面** LLM 记账文件（夜报/月末会话侧）按
@@ -378,11 +378,11 @@ completion_tokens 记账。将来**运维面** LLM 记账文件（夜报/月末�
 调研已经 GitHub API 核实）。本注记不装包、不接线、不加进程，仅钉命名锚。
 
 **跨月累积 p 呈现护栏注记（p-trajectory-presentation，2026-11-13 append；纯文档、
-零依赖零服务零新进程）**：`reconcile_predictions`（`scripts/monthly_review.py:1023-1097(def reconcile_predictions, return)`，
+零依赖零服务零新进程）**：`reconcile_predictions`（`scripts/monthly_review.py:1051-1125(def reconcile_predictions, return)`，
 def/return 实测）现仅**单月**呈现——judgments/facts 分账 + p>0.6 高带挂固定呈现标签
-「仅自动进入对账候选呈现，无任何自动处置」（`monthly_review.py:1051(band)` 实测原文）；全仓
-`prediction_records` 唯一消费点=stats 计数（`monthly_review.py:806`，scripts/src/
-tests/dashboard 四域 grep 实测），输出经 `proposal_reconciliation`（`monthly_review.py:783(proposal_reconciliation)`，只读扫
+「仅自动进入对账候选呈现，无任何自动处置」（`monthly_review.py:1079(band)` 实测原文）；全仓
+`prediction_records` 唯一消费点=stats 计数（`monthly_review.py:834`，scripts/src/
+tests/dashboard 四域 grep 实测），输出经 `proposal_reconciliation`（`monthly_review.py:811(proposal_reconciliation)`，只读扫
 当月 backlog）进 `--weekly` 面按日落盘——**现无跨月累积 p 呈现面，逐条 p 亦无跨月
 聚合持久化**。将来若做跨月累积 p 轨迹呈现，护栏三条钉死：
 ①**只记录不决策**——呈现层只读历史记录，零阈值/自适应/再打分逻辑；n=1 月度样本
@@ -448,7 +448,7 @@ reports/audits/2026-11-13-iterate-round-6.md）落地后的首跑注意事项四
   （billing playbook 节）——首跑勿当新缺陷处置；判结构健康看 §4 invariants
   OK。
 - **格式陷阱（tmp 预演首跑实测触发，非预设）**：`event:` 行必须自身是 bullet
-  列表项（`- event: ADD`；EVENT_OP_RE `monthly_review.py:1292` 要求 `[-*]`
+  列表项（`- event: ADD`；EVENT_OP_RE `monthly_review.py:1320` 要求 `[-*]`
   前缀，entry 以 event 行起头、计划文本与 `evidence:` 作附着行
   :1276-1289）——--lessons 渲染的写回契约行未写明 bullet 语法，裸写缩进形
   `  event: ADD` 会被 exit 3 契约门拒。首块组织按 bullet 语法。
@@ -732,8 +732,8 @@ backup field) correctly failed while the rest passed.
 | 级 | 定义 | 状态 | 判据/互锁 |
 |---|---|---|---|
 | **L0 呈现** | 确定性信息呈现：夜报包、`--status`、`--doctor`、runbook 注记。零动作 | 在位 | 无（纯只读） |
-| **L1 自动候选** | 引擎只建议、人裁决：`--propose` 七卡（`run_propose` `monthly_review.py:1204(run_propose)`、零 LLM 零网络声明 `scripts/monthly_review.py:1687(zero LLM, zero network)`；引擎对 backlog/tasks 只读——节奏表 `ops-local-refresh.md:230(propose)`「绝不自动写」）+ `--triage` 三分类分诊（`classify_run_row` `ops_local_refresh.py:558-576` 纯规则，三桶常量 `ops_local_refresh.py:542-544(TRIAGE)` = platform-failure / infra-transient / code-defect） | **现状（在位）** | 只读 + 人工采纳门 |
-| **L2 校准达标后·可逆运维决策自动执行** | 合格面三件：软败重试升级（`--status` retry_soft 先例）/ 分诊带动作（triage 结论→预设处置映射，处置集封闭枚举）/ propose 自动派发候选（`render_card` `monthly_review.py:990(render_card)` 的 disposition 行 `monthly_review.py:1017(disposition)` → `scripts/orchestrate_dispatch.py` 派发路径；仍不写 backlog/tasks 本体） | **未启用（先入册后启用）** | 三互锁（下）+ 量化门槛（下）+ 业主扳键 |
+| **L1 自动候选** | 引擎只建议、人裁决：`--propose` 七卡（`run_propose` `monthly_review.py:1232(run_propose)`、零 LLM 零网络声明 `scripts/monthly_review.py:1715(zero LLM, zero network)`；引擎对 backlog/tasks 只读——节奏表 `ops-local-refresh.md:230(propose)`「绝不自动写」）+ `--triage` 三分类分诊（`classify_run_row` `ops_local_refresh.py:558-576` 纯规则，三桶常量 `ops_local_refresh.py:542-544(TRIAGE)` = platform-failure / infra-transient / code-defect） | **现状（在位）** | 只读 + 人工采纳门 |
+| **L2 校准达标后·可逆运维决策自动执行** | 合格面三件：软败重试升级（`--status` retry_soft 先例）/ 分诊带动作（triage 结论→预设处置映射，处置集封闭枚举）/ propose 自动派发候选（`render_card` `monthly_review.py:1018(render_card)` 的 disposition 行 `monthly_review.py:1045(disposition)` → `scripts/orchestrate_dispatch.py` 派发路径；仍不写 backlog/tasks 本体） | **未启用（先入册后启用）** | 三互锁（下）+ 量化门槛（下）+ 业主扳键 |
 | **L3 业主定义** | 待定义 | 未定义 | 待业主区（`state/current.md`） |
 
 ### 永不合格面（无论校准几级达标，永不自动执行）
@@ -765,11 +765,11 @@ X/N/Y/M 数值待首月基线数据后由业主入册——当前 resolved 对�
 
 ### 晋级门槛 gate 数学定义（iterate 轮 11；promotion-gate-function——只算不启用）
 
-可计算函数 `promotion_gate_assessment(records, thresholds)`（`scripts/monthly_review.py:2330(promotion_gate_assessment)`；纯函数零 LLM 零新依赖——statsmodels `proportion_confint` 已 pinned，沿 `calibration_bucket_summary` 先例）：输入 resolved records（`_collect_prediction_records` 四字段形）+ X/N/Y/M 四参数（**数值留待业主定标——函数只收参数、不内嵌魔数；未定标轴→理由行而非布尔**）；输出三态 **met / not-met / not-enough-data** + 逐项理由行。**只算不启用，钥匙在业主（上表 e 项语义不变）；与 OOS 判定零关系——gate 数学仅运维面晋级自检，不触碰任何研究面判定**（常量 `scripts/monthly_review.py:2305(GATE_SCOPE_NOTE)`）。
+可计算函数 `promotion_gate_assessment(records, thresholds)`（`scripts/monthly_review.py:2358(promotion_gate_assessment)`；纯函数零 LLM 零新依赖——statsmodels `proportion_confint` 已 pinned，沿 `calibration_bucket_summary` 先例）：输入 resolved records（`_collect_prediction_records` 四字段形）+ X/N/Y/M 四参数（**数值留待业主定标——函数只收参数、不内嵌魔数；未定标轴→理由行而非布尔**）；输出三态 **met / not-met / not-enough-data** + 逐项理由行。**只算不启用，钥匙在业主（上表 e 项语义不变）；与 OOS 判定零关系——gate 数学仅运维面晋级自检，不触碰任何研究面判定**（常量 `scripts/monthly_review.py:2333(GATE_SCOPE_NOTE)`）。
 
 - **X 轴（技能分）**：BSS = 1 − BS/BS_base，其中 BS = mean((p−y)²)、**base = 无条件 base-rate（climatology）预测器「永远输出 p̄」**（p̄=历史命中率；BS_base = mean((p̄−y)²) = p̄(1−p̄)）——X 判据由「汇总 mean Brier < X」数学化为「**BSS > X_min**」（优于 base-rate 基线），非裸 Brier。数学正身：arXiv:2611.14465（BSS 权重语义=比 base rate 有信息量/better-than-chance）。背景锚：arXiv:2610.38211 RainCheck（BSS 相对 climatology 带 95% CI 的报告口径；其 temporal 跌破 climatology=反泄漏立场第三方同构实证）。**边界**：BS_base=0（p̄ 退化为 0 或 1——全部 y 同值或单行）→ BSS 无定义 → 诚实理由行，不造假分。
 - **N 轴（学够了没有）**：累计 resolved 行数 n ≥ N_min；不足 → not-enough-data 理由行（同构『学够了没有』）。
-- **Y 轴（CI 收窄）**：各已入桶（p≥0.5 固定五桶、n≥1，**空桶不判**）Wilson 95% CI **上界** < Y_max（wilson 法保守侧；全命中桶上界恒为 1.0——「CI 收窄到可用」的设计本意）。**anytime 注记行**：月度连续重复查询需 anytime 校正（arXiv:2610.28979 只借原则）；当前每月 1 点，AsympCS 类渐近校正不成立——局限如实注记，不照搬渐近实现（常量 `ANYTIME_MONITORING_NOTE` `monthly_review.py:2302(ANYTIME_MONITORING_NOTE)`）。
+- **Y 轴（CI 收窄）**：各已入桶（p≥0.5 固定五桶、n≥1，**空桶不判**）Wilson 95% CI **上界** < Y_max（wilson 法保守侧；全命中桶上界恒为 1.0——「CI 收窄到可用」的设计本意）。**anytime 注记行**：月度连续重复查询需 anytime 校正（arXiv:2610.28979 只借原则）；当前每月 1 点，AsympCS 类渐近校正不成立——局限如实注记，不照搬渐近实现（常量 `ANYTIME_MONITORING_NOTE` `monthly_review.py:2330(ANYTIME_MONITORING_NOTE)`）。
 - **M 轴（连够了没有）**：按 due 月分组、月度 BSS > X_min 的**连续月数** streak ≥ M_min；月度基线退化月（月内 p̄∈{0,1}→月度 BSS 无定义）不计入 streak。
 - 三态判定序：任一轴 undetermined（未定标或数学不可判）或 not-enough-data（N/M 不足）→ **not-enough-data**；四轴全定标且数据充分、任一可算轴客观失败 → **not-met**；全过 → **met**。当前真实态（2026-11 基线月、resolved=0）= **not-enough-data**——首月唯一真实可达分支。
 - tests 六钉 `tests/test_monthly_review.py:991-1087`：met 全过 / not-met（Wilson 上界失败）/ N、M 不足 / 退化基线 BSS 无定义 / 未定标理由行+无桶可判 / 真实账本当前态断言；synthetic 夹具经真函数实测锁定（BSS=0.119、最宽 Wilson 上界 0.9433）。
@@ -794,9 +794,9 @@ X/N/Y/M 数值待首月基线数据后由业主入册——当前 resolved 对�
 | 5 | reconciliation（--weekly 面）+ calibration_summary（--lessons 面） | 每周五/月末 | 零 | `05-weekly-reconcile.md` + `06-monthly-report.md` |
 | 6 | `--append-lessons-from` 写回（insight 沉淀 rides 此通道） | 每月末 | 会话内（草稿撰写） | handoff lessons 块（append-only） |
 
-**--month 语义坑（default_month=上月，`monthly_review.py:81-88`）**：复盘 /
+**--month 语义坑（default_month=上月，`monthly_review.py:109-116`）**：复盘 /
 --lessons / --append-lessons-from 的缺省月=**上一个月**（原设计「新每月 6 日回望
-上月」）；而 `--propose` 缺省=**当前月**（月末载体语义，`monthly_review.py:1806-1808`
+上月」）；而 `--propose` 缺省=**当前月**（月末载体语义，`monthly_review.py:1834-1836`
 注释钉死）。故 11-30 当天跑步 2 取月报与步 6 写回**必须显式 `--month 2026-11`**
 （缺省会拿到 2026-10、写错月份块）；步 1 propose 无需 --month。
 
@@ -807,12 +807,12 @@ uv run python scripts/monthly_review.py --propose \
   --out reports/monthend/2026-11/01-propose-cards.md
 ```
 
-- **命令语义**：确定性信号×规则表→提案卡（`run_propose` `monthly_review.py:1204`；
-  头部「零 LLM、零网络」声明 `scripts/monthly_review.py:1246(LLM, --propose)`；引擎对 backlog/tasks **只读**）。
+- **命令语义**：确定性信号×规则表→提案卡（`run_propose` `monthly_review.py:1232`；
+  头部「零 LLM、零网络」声明 `scripts/monthly_review.py:1274(LLM, --propose)`；引擎对 backlog/tasks **只读**）。
 - **预期输出**：提案卡 N 张（2026-11-13 基线七卡）+ 刷新指令 0..n 条；每张含
   `prediction:` 行（p=「待月末会话填写 0..1」——引擎绝不代填，`render_card`
-  `monthly_review.py:1001-1008(prediction)`、`monthly_review.py:1000(p_txt)`）
-  与 `disposition:` 三去向行（`monthly_review.py:1017-1019(disposition)`：
+  `monthly_review.py:1029-1036(prediction)`、`monthly_review.py:1028(p_txt)`）
+  与 `disposition:` 三去向行（`monthly_review.py:1045-1047(disposition)`：
   accept→tasks/active/ · defer 留
   候选区 · reject→tasks/rejected/）。exit 恒 0。
 - **检查点**：零提案=合法态非失败（无信号或全在册）；去重刷新指令仅人工执行；
@@ -831,32 +831,32 @@ uv run python scripts/monthly_review.py --month 2026-11 --lessons \
 ```
 
 - **命令语义**：月报 + §5 Reflexion seeds（`lesson_seeds`
-  `monthly_review.py:1494(lesson_seeds)`：缺席晚/
+  `monthly_review.py:1522(lesson_seeds)`：缺席晚/
   persistent/spin + watchdog bounded question
-  `monthly_review.py:1459(WATCHDOG_BOUNDED_QUESTION)` + 校准事实[环1a 注入] +
+  `monthly_review.py:1487(WATCHDOG_BOUNDED_QUESTION)` + 校准事实[环1a 注入] +
   insight 钩子）+ §6 Active lessons 聚合（`render_reflexion_section`
-  `monthly_review.py:1581(render_reflexion_section)`）。
+  `monthly_review.py:1609(render_reflexion_section)`）。
   正常 exit 0（有 SUMMARY 晚且零采集异常；异常 exit 1 如实，不当缺陷掩埋）。
 - **会话动作三件**（全部在**单场**月末会话内——23:35 班次承载，零新增会话）：
   1. **粘贴**：步 1 新卡人工粘贴 `state/backlog.md` 候选区（刷新指令按提示人工
      更新时间戳），并**逐卡填 p**（0..1 口头置信度——judgments 面，引擎永不
      代填；p>0.6 高带=仅自动进入对账候选呈现，无任何自动处置，
-     `monthly_review.py:1051-1052(band)`）。
+     `monthly_review.py:1079-1080(band)`）。
      **对账行形（解析契约）**：入册的 prediction 行须用紧凑契约形
      `- 甲（prediction: 断言（p=0.8）due=2026-11）`——解析器
-     `_collect_prediction_records` `monthly_review.py:1084-1085(prediction)`
+     `_collect_prediction_records` `monthly_review.py:1112-1113(prediction)`
      要求行内**连串 `（p=` 子串**，
      卡面展示形 `（judgments: p=…` 不含该子串（flywheel-rehearsal 演练实测
      发现，2026-11-13 勘正），粘贴时须落契约形；outcome 行随后
      `  - outcome: y=0|1 (YYYY-MM-DD)`。
-   2. **bounded answer**：对 WATCHDOG_BOUNDED_QUESTION（`monthly_review.py:1459(WATCHDOG_BOUNDED_QUESTION)`
+   2. **bounded answer**：对 WATCHDOG_BOUNDED_QUESTION（`monthly_review.py:1487(WATCHDOG_BOUNDED_QUESTION)`
       固定选项 A=原地
      打转 / B=偏离值班目标 / C=正常）**只回单行 JSON**
      `{"answer": "A"|"B"|"C", "p": 0到1}`（约十 token 量级；answer 只回选项
      标签，不得自由文本）。
   3. **lessons 草稿**：写 `reports/monthend/2026-11/03-lessons-draft.md`——
      计划形「下次 X 触发时做 Y」+ `- event: ADD|UPDATE|DELETE|NONE`（**必须
-     bullet 语法**：EVENT_OP_RE `monthly_review.py:1292(EVENT_OP_RE)` 要求
+     bullet 语法**：EVENT_OP_RE `monthly_review.py:1320(EVENT_OP_RE)` 要求
      `[-*]` 前缀——tmp 预演首跑实测陷阱，
      见本文件 `ops-local-refresh.md:447-451(event)` 注记——原 421 行系旧值，
      现值以词面定位）+ `evidence:` 路径引用；bounded answer 行写进草稿
@@ -878,16 +878,16 @@ uv run python scripts/monthly_review.py \
   --out reports/monthend/2026-11/04-verify-bounded.md
 ```
 
-- **命令语义**：`run_verify_bounded` `monthly_review.py:1684(run_verify_bounded)`
+- **命令语义**：`run_verify_bounded` `monthly_review.py:1712(run_verify_bounded)`
   ——逐行扫含 `{"answer","p"}` 双键
   字面的行（与 WATCHDOG 契约同形），经 `parse_bounded_answer`
-  `monthly_review.py:1468(parse_bounded_answer)` 判四态：
+  `monthly_review.py:1496(parse_bounded_answer)` 判四态：
   ok / format-miss（raw 原文留档，未虚构）/ p-not-numeric / p-out-of-range。
 - **预期输出**：本月草稿 1 行 answer→`L{n}: **ok** —— answer=… p=…（口头
   置信度，仅记录轨迹）`，exit 0。**首月预检变体**（对「上月块摘录」跑，
-  `monthly_review.py:1766-1774(verify-bounded)`
+  `monthly_review.py:1794-1802(verify-bounded)`
   帮助文本示例）：11-30 无上月块→零候选行→`none yet` + exit 0
-  不误报（`monthly_review.py:1716-1719(none)` 设计语义）。
+  不误报（`monthly_review.py:1744-1747(none)` 设计语义）。
 - **检查点**：任一失败行=exit 1；有界重试一次，仍红→按 AGENTS.md 升级
   （2 轮失败封顶，不无限迭代）。
 - **失败处置**：format-miss→按单行 JSON 契约改写该行重跑；p 越界→改 p∈[0,1]。
@@ -898,19 +898,19 @@ uv run python scripts/monthly_review.py \
 - **动作**（2026-12 月末会话内，人工裁决）：对 backlog 中 due=2026-11 的
   `prediction:` 条目，在同一条目追加一行 `→ outcome: y=0|1 (YYYY-MM-DD)`——
   解析契约 `outcome:\s*y=([01])\s*\((\d{4}-\d{2}-\d{2})\)`
-  （`_collect_prediction_records` `monthly_review.py:1094(outcome)`）；
+  （`_collect_prediction_records` `monthly_review.py:1122(outcome)`）；
   记法在提案卡面即印（`render_card`
-  `monthly_review.py:1004(outcome)`「对账记法=该条目追加 → outcome: y=0|1
+  `monthly_review.py:1032(outcome)`「对账记法=该条目追加 → outcome: y=0|1
   (YYYY-MM-DD)」）。
 - **gate 时间纪律**（四检查点①，FinBench arXiv:2607.16229 同构——报告口径
   明示 gate 时间，time-gated 评测与月末 outcome 对账同构）：y 按**due 月月末
   可得事实**裁定，outcome 行必须带**实际记录日期**——hindsight 不入 y（不用
   事后知识回改早月判断）；due 已过未记=pending 如实分列（对账呈现「due 已过」
-  标记，`monthly_review.py:1058-1062(overdue)` 一带），不虚构 y。
+  标记，`monthly_review.py:1086-1090(overdue)` 一带），不虚构 y。
 - **检查点**：改前后 `grep -c "prediction:" state/backlog.md` /
   `grep -c "outcome:"` 计数对账（本节入册日基线 0/0）。
 - **失败处置**：outcome 行不进解析（缺日期/缺 `y=` 前缀/写错条目层级→该条
-  停留 pending）→对照 `monthly_review.py:1094(outcome)` 契约修正格式即可，
+  停留 pending）→对照 `monthly_review.py:1122(outcome)` 契约修正格式即可，
   零工具介入。
 
 ### 步 5 —— reconciliation + calibration_summary（两个既有呈现面）
@@ -925,17 +925,17 @@ uv run python scripts/monthly_review.py --month 2026-12 --lessons \
 ```
 
 - **命令语义**：面一 `proposal_reconciliation`
-  `monthly_review.py:783(proposal_reconciliation)`（run_weekly 内调
-  `monthly_review.py:643(proposal_reconciliation)`）内调
-  `reconcile_predictions` `monthly_review.py:1023(reconcile_predictions)`/
-  `monthly_review.py:806(reconcile_predictions)`——逐条 resolved（(p−y)²+方向命中）/
+  `monthly_review.py:811(proposal_reconciliation)`（run_weekly 内调
+  `monthly_review.py:671(proposal_reconciliation)`）内调
+  `reconcile_predictions` `monthly_review.py:1051(reconcile_predictions)`/
+  `monthly_review.py:834(reconcile_predictions)`——逐条 resolved（(p−y)²+方向命中）/
   pending（due 已过如实标记）/未填 p 分列，judgments/facts 分账；面二
-  `calibration_bucket_summary` `monthly_review.py:1141(calibration_bucket_summary)`
+  `calibration_bucket_summary` `monthly_review.py:1169(calibration_bucket_summary)`
   ——五桶 [0.5,0.6)/…/[0.9,1.0] n/命中/
   命中率 + Wilson 95% CI + **每桶 p 原值计数**（反聚集）+ 汇总 mean Brier
   （与逐条 (p−y)² 同口径）；p<0.5/p 未填/pending/越界分列不计桶。
 - **逾期 outcome 独立统计区（iterate 轮 12 `overdue-outcome-watch`；
-  `overdue_outcome_records` `monthly_review.py:1100(overdue_outcome_records)`）**：面一 §4 findings
+  `overdue_outcome_records` `monthly_review.py:1128(overdue_outcome_records)`）**：面一 §4 findings
   尾部新增**独立统计块**——汇总行「N 张预测卡 due 已过仍未记 outcome」+
   逐卡清单行（claim+due+p），逾期卡不再淹在逐行 findings 流里。语义：
   todo_or_die（backlog 延伸索引㉘）=到期显式爆发**呈报不阻断**+严格时间门
@@ -950,7 +950,7 @@ uv run python scripts/monthly_review.py --month 2026-12 --lessons \
   呈单值堆积（如 `0.9×N`），系 small-llm-calibration（GitHub license=MIT
   已核）实证的 verbalized p 聚集 85-95% 高带=崩塌警讯——**记录进 lessons
   （事实呈现），禁据此调 p 或定阈值**（`CALIBRATION_FEEDBACK_NOTE`
-  `monthly_review.py:1550(CALIBRATION_FEEDBACK_NOTE)`
+  `monthly_review.py:1578(CALIBRATION_FEEDBACK_NOTE)`
   固定禁令字面：阈值与处置语义只在代码侧规则门，NEVER in any LLM prompt）。
 - **失败处置**：--weekly exit 1 含对账发现行（pending due 已过=设计内的人工
   理由项，非通道失败）——逐条给人裁决；桶表空=零 resolved 如实，非缺陷。
@@ -963,12 +963,12 @@ uv run python scripts/monthly_review.py \
   --month 2026-11
 ```
 
-- **命令语义**：`append_lessons` `monthly_review.py:1394(append_lessons)`
+- **命令语义**：`append_lessons` `monthly_review.py:1422(append_lessons)`
   ——append-only 写入 `state/handoff.md`
   本月 `monthly-reflexion-lessons` 块（一簿一月；旧块字节永不回改，
   UPDATE/DELETE 为 supersedes/voids 引用式标记——与 ledger 新行不覆盖同构）。
 - **insight 沉淀（环2，rides 此通道）**：有 resolved 对账行的月末，会话按
-  `INSIGHT_HINT` `monthly_review.py:1562(INSIGHT_HINT)` 从 resolved 行 +
+  `INSIGHT_HINT` `monthly_review.py:1590(INSIGHT_HINT)` 从 resolved 行 +
   active lessons 蒸馏 **0-2 条** IF-THEN
   policy 片段写入草稿（片段禁含「自动调 p」指令）。**0-2 条上限的第三方依据**
   =ERL arXiv:2603.24639（LEARN 每次只抽**少量精炼规则**入 prompt——少而精，
@@ -978,7 +978,7 @@ uv run python scripts/monthly_review.py \
   frontier-citation-anchors ⑳）**：回放非免费——反哺行（校准事实入 lessons，
   步 5 检查点②）占上一 bullet 的 0-2 条额度中 1 条，注入须显式预算、不超限倾倒。
 - **重点反哺行同桶去重契约（iterate 轮 12 `feedback-dedup-contract`，
-  `feedback_dedup_verdict` `monthly_review.py:1933(feedback_dedup_verdict)`；零 LLM 零嵌入确定性实现）**
+  `feedback_dedup_verdict` `monthly_review.py:1961(feedback_dedup_verdict)`；零 LLM 零嵌入确定性实现）**
   ——月报 §5 重点反哺行渲染前，对 §6 active_lessons 各条做**同桶区间 key
   预检**，规则表：
 
@@ -1036,7 +1036,7 @@ uv run python scripts/monthly_review.py \
 
 - **前科**：2026-09-10/11 GBK 控制台乱码致当晚通道事故（`reports/audits/
   2026-09-28-interim-coverage-ledger.md:15-16` 在册「GBK era / UTF-8 patch
-  fixed mid-evening」）；`monthly_review.py:1778-1781` 已修 stdout
+  fixed mid-evening」）；`monthly_review.py:1806-1809` 已修 stdout
   （`sys.stdout.reconfigure(encoding="utf-8", errors="replace")`——legacy
   GBK 控制台下保 CJK 完整）。
 - **剧本规矩**：即便 stdout 已修，终端显示仍随 codepage 漂——**全链六步一律带

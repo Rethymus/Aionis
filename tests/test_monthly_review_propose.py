@@ -529,3 +529,17 @@ def test_gate_bridge_summary_presentational_only_exit_code_unchanged(
     assert "gate=not-enough-data［Argo: Inconclusive≈not-enough-data］" in last
     assert "分析产出证据、晋升单独消费" in last
     assert "门绿≠实践健康" in last
+
+
+def test_wilson_interval_matches_statsmodels_proportion_confint() -> None:
+    """Pure-math Wilson 95% CI in calibration_bucket_summary must agree with
+    statsmodels.stats.proportion.proportion_confint(..., method='wilson') to
+    < 1e-12 across small, medium, and low-rate buckets."""
+    from statsmodels.stats.proportion import proportion_confint
+
+    for hits, n in ((3, 120), (25, 100), (1, 5)):
+        lo, hi = mr.wilson_interval(hits, n)
+        ref_lo, ref_hi = proportion_confint(hits, n, method="wilson")
+        assert abs(lo - ref_lo) < 1e-12, (hits, n, lo, ref_lo)
+        assert abs(hi - ref_hi) < 1e-12, (hits, n, hi, ref_hi)
+

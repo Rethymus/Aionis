@@ -75,6 +75,34 @@ SUMMARY_MARKER_RE = re.compile(r"^\[[^\]]+\]\s+SUMMARY\s")
 CI_PUBLISH_KEY = "Publish site (gh-pages)"
 CI_TESTS_KEY = "Tests"
 
+# Wilson 95% score interval, pure math (z = 1 - alpha/2 standard normal
+# quantile at alpha=0.05). Bit-for-bit identical intent to statsmodels
+# proportion_confint(..., method="wilson") — pinned by the cross-check test in
+# tests/test_monthly_review_propose.py at three (hits, n) points, max |diff|
+# < 1e-12 — but without the ~2.8s statsmodels import on the hot path.
+_WILSON_Z = 1.959963984540054
+
+
+def wilson_interval(hits: int, n: int) -> tuple[float, float]:
+    """Wilson score 95% CI for a binomial proportion (pure ``math``).
+
+    Same estimator statsmodels' ``proportion_confint(k, n, method="wilson")``
+    returns: lo, hi = (phat + z^2/2n ∓ z*sqrt(phat(1-phat)/n + z^2/4n^2))
+    / (1 + z^2/n). The CI of an all-hit or all-miss bucket is asymmetric by
+    construction — that asymmetry IS the honest small-n signal.
+    """
+    import math
+
+    phat = hits / n
+    z = _WILSON_Z
+    z2 = z * z
+    denom = 1.0 + z2 / n
+    center = (phat + z2 / (2.0 * n)) / denom
+    half = (z / denom) * math.sqrt(
+        phat * (1.0 - phat) / n + z2 / (4.0 * n * n)
+    )
+    return center - half, center + half
+
 
 # ------------------------------------------------------------------ collection
 
@@ -1152,9 +1180,9 @@ def calibration_bucket_summary(records: list[dict]) -> list[str]:
     bucketed. The summary mean Brier averages the same per-row (p-y)^2 the
     reconciliation scores (judgments/facts split intact — the engine never
     recalibrates p). Zero scored rows -> a single honest baseline line, no
-    empty table."""
-    from statsmodels.stats.proportion import proportion_confint
-
+    empty table. Wilson CI via the pure-math ``wilson_interval`` (cross-checked
+    against statsmodels proportion_confint to <1e-12; keeps this hot-path
+    summary free of the ~2.8s statsmodels import)."""
     resolved = [r for r in records
                 if r["p"] is not None and r["y"] is not None]
     if not resolved:
@@ -1178,7 +1206,7 @@ def calibration_bucket_summary(records: list[dict]) -> list[str]:
         if not rows:
             continue
         hits = sum(1 for r in rows if r["y"] == 1)
-        ci_lo, ci_hi = proportion_confint(hits, len(rows), method="wilson")
+        ci_lo, ci_hi = wilson_interval(hits, len(rows))
         p_counts: dict[float, int] = {}
         for r in rows:
             p_counts[r["p"]] = p_counts.get(r["p"], 0) + 1
