@@ -55,10 +55,12 @@ export function ClaimBrowserView({ claim }: { claim: ClaimKey }) {
         {/* shared-zero-line CI bar */}
         <div className="relative mt-3 h-5">
           <div className="absolute inset-y-0 w-px bg-border" style={{ left: `${pct(0)}%` }} />
-          <div
-            className="absolute top-1/2 h-[6px] -translate-y-1/2 rounded-sm bg-primary/45"
-            style={{ left: `${pct(c.ci_lo!)}%`, width: `${pct(c.ci_hi!) - pct(c.ci_lo!)}%` }}
-          />
+          {c.ci_lo !== null && c.ci_hi !== null && (
+            <div
+              className="absolute top-1/2 h-[6px] -translate-y-1/2 rounded-sm bg-primary/45"
+              style={{ left: `${pct(c.ci_lo)}%`, width: `${pct(c.ci_hi) - pct(c.ci_lo)}%` }}
+            />
+          )}
           {estimate !== undefined && (
             <div
               className="absolute top-1/2 size-[10px] -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-primary bg-background"
