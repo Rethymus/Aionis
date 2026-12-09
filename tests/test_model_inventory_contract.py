@@ -231,7 +231,11 @@ def _run_export(
 ) -> dict:
     _build_tree(tmp_path, ledger=ledger, holds=holds)
     monkeypatch.chdir(tmp_path)
+    # 2026-12-10 monolith split wave-2: the exporter moved to
+    # export/panels_model.py and reads its OWN module global — patch that
+    # binding; the facade attr is kept in sync for the re-export surface.
     monkeypatch.setattr(et, "WEB", tmp_path / "web" / "src" / "data" / "aionis")
+    monkeypatch.setattr("export.panels_model.WEB", tmp_path / "web" / "src" / "data" / "aionis")
     et.export_model_inventory()
     return json.loads(
         (tmp_path / "web" / "src" / "data" / "aionis" / "model_inventory.json")
@@ -366,6 +370,7 @@ def test_wrong_directory_sig_raises(tmp_path, monkeypatch) -> None:
     tampered.write_text(json.dumps(meta), encoding="utf-8")
     monkeypatch.chdir(tmp_path)
     monkeypatch.setattr(et, "WEB", tmp_path / "web" / "src" / "data" / "aionis")
+    monkeypatch.setattr("export.panels_model.WEB", tmp_path / "web" / "src" / "data" / "aionis")
     with pytest.raises(ValueError, match="wrong/corrupted run directory"):
         et.export_model_inventory()
 
@@ -388,6 +393,7 @@ def test_absent_sources_skip_via_safe_export(tmp_path, monkeypatch, capsys) -> N
         encoding="utf-8",
     )
     monkeypatch.setattr(et, "WEB", tmp_path / "web" / "src" / "data" / "aionis")
+    monkeypatch.setattr("export.panels_model.WEB", tmp_path / "web" / "src" / "data" / "aionis")
     monkeypatch.chdir(tmp_path)
     with pytest.raises(FileNotFoundError):
         et.export_model_inventory()
@@ -408,6 +414,7 @@ def test_output_is_lf_bytes(tmp_path, monkeypatch) -> None:
     _build_tree(tmp_path)
     monkeypatch.chdir(tmp_path)
     monkeypatch.setattr(et, "WEB", tmp_path / "web" / "src" / "data" / "aionis")
+    monkeypatch.setattr("export.panels_model.WEB", tmp_path / "web" / "src" / "data" / "aionis")
     et.export_model_inventory()
     raw = (
         (tmp_path / "web" / "src" / "data" / "aionis" / "model_inventory.json")

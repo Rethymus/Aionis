@@ -327,10 +327,17 @@ def test_picks_retains_committed_when_calibration_degenerate(
     web = tmp_path / "web"
     web.mkdir()
     (web / "picks.json").write_text(json.dumps([{"ticker": "KEPT"}]))
+    # 2026-12-10 monolith split wave-2: export_picks moved to export/panels_picks.py
+    # and reads its OWN module global — patch that binding; the facade attr is
+    # kept in sync for the split's re-export surface.
     monkeypatch.setattr(etd, "WEB", web)
+    monkeypatch.setattr("export.panels_picks.WEB", web)
     monkeypatch.setattr(pd, "read_parquet", lambda *_a, **_k: _fake_oos_df())
     monkeypatch.setattr(
         etd, "_load_ticker_metadata", lambda: pd.DataFrame()
+    )
+    monkeypatch.setattr(
+        "export.panels_picks._load_ticker_metadata", lambda: pd.DataFrame()
     )
     monkeypatch.setattr(
         score_calibration,
@@ -358,7 +365,11 @@ def test_model_health_retains_committed_when_degenerate(
     (web / "model_health.json").write_text(
         json.dumps({"status": "ok", "regions": {"us": {"psi": 0.1}}})
     )
+    # 2026-12-10 monolith split wave-2: export_model_health moved to
+    # export/panels_picks.py and reads its OWN module global — patch that
+    # binding; the facade attr is kept in sync for the re-export surface.
     monkeypatch.setattr(etd, "WEB", web)
+    monkeypatch.setattr("export.panels_picks.WEB", web)
     monkeypatch.setattr(pd, "read_parquet", lambda *_a, **_k: _fake_oos_df())
     monkeypatch.setattr(
         model_drift, "drift_summary", lambda *_a, **_k: {"psi": {}}
@@ -382,7 +393,11 @@ def test_calibration_reliability_retains_committed_when_degenerate(
     (web / "calibration_reliability.json").write_text(
         json.dumps({"status": "ok", "regions": {"us": {"ece": 0.03}}})
     )
+    # 2026-12-10 monolith split wave-2: export_calibration_reliability moved to
+    # export/panels_picks.py and reads its OWN module global — patch that
+    # binding; the facade attr is kept in sync for the re-export surface.
     monkeypatch.setattr(etd, "WEB", web)
+    monkeypatch.setattr("export.panels_picks.WEB", web)
     monkeypatch.setattr(pd, "read_parquet", lambda *_a, **_k: _fake_oos_df())
     monkeypatch.setattr(
         score_calibration,
@@ -441,10 +456,17 @@ def test_sector_breakdown_retains_committed_when_meta_absent(
             {"status": "ok", "all_sectors": [{"sector": "S1"}], "n_sectors": 1}
         )
     )
+    # 2026-12-10 monolith split wave-2: export_sector_breakdown moved to
+    # export/panels_picks.py and reads its OWN module globals — patch those
+    # bindings; the facade attrs are kept in sync for the re-export surface.
     monkeypatch.setattr(etd, "WEB", web)
+    monkeypatch.setattr("export.panels_picks.WEB", web)
     monkeypatch.setattr(pd, "read_parquet", lambda *_a, **_k: _fake_oos_df())
     monkeypatch.setattr(
         etd, "_load_ticker_metadata", lambda: pd.DataFrame()
+    )
+    monkeypatch.setattr(
+        "export.panels_picks._load_ticker_metadata", lambda: pd.DataFrame()
     )
 
     etd.export_sector_breakdown()
@@ -523,8 +545,13 @@ def test_macro_drivers_retains_committed_when_cache_set_partial(
             ],
         }))
     # alfred_DFF.json deliberately absent → fedfunds/real_rate unrecoverable
+    # 2026-12-10 monolith split wave-2: export_macro_drivers moved to
+    # export/panels_market.py and reads its OWN module globals — patch those
+    # bindings; the facade attrs are kept in sync for the re-export surface.
     monkeypatch.setattr(etd, "WEB", web)
+    monkeypatch.setattr("export.panels_market.WEB", web)
     monkeypatch.setattr(etd, "_MACRO_CACHE", cache)
+    monkeypatch.setattr("export.panels_market._MACRO_CACHE", cache)
 
     etd.export_macro_drivers()
 
@@ -574,7 +601,11 @@ def test_form4_retain_merge_keeps_pre_window_years(tmp_path, monkeypatch):
     (web / "form4.json").write_text(json.dumps(_committed_form4(web)))
     _fake_form4_parquet(tmp_path / "data" / "cache" / "form4_aggregate.parquet")
     monkeypatch.chdir(tmp_path)
+    # 2026-12-10 monolith split wave-2: export_form4 moved to export/panels_picks.py
+    # and reads its OWN module global — patch that binding; the facade attr is
+    # kept in sync for the split's re-export surface.
     monkeypatch.setattr(etd, "WEB", web)
+    monkeypatch.setattr("export.panels_picks.WEB", web)
 
     etd.export_form4()
 
@@ -605,7 +636,11 @@ def test_form4_fresh_write_without_committed(tmp_path, monkeypatch):
     web.mkdir(parents=True)
     _fake_form4_parquet(tmp_path / "data" / "cache" / "form4_aggregate.parquet")
     monkeypatch.chdir(tmp_path)
+    # 2026-12-10 monolith split wave-2: export_form4 moved to export/panels_picks.py
+    # and reads its OWN module global — patch that binding; the facade attr is
+    # kept in sync for the split's re-export surface.
     monkeypatch.setattr(etd, "WEB", web)
+    monkeypatch.setattr("export.panels_picks.WEB", web)
 
     etd.export_form4()
 

@@ -109,7 +109,11 @@ def _run_export(tmp_path, monkeypatch, rows: list[dict]) -> dict:
     web = tmp_path / "web"
     web.mkdir(exist_ok=True)
     monkeypatch.chdir(tmp_path)
+    # 2026-12-10 monolith split wave-2: the exporter moved to
+    # export/panels_model.py and reads its OWN module global — patch that
+    # binding; the facade attr is kept in sync for the re-export surface.
     monkeypatch.setattr(et, "WEB", web)
+    monkeypatch.setattr("export.panels_model.WEB", web)
     et.export_horizon_robustness()
     return json.loads((web / "horizon_robustness.json").read_text(encoding="utf-8"))
 
@@ -289,7 +293,11 @@ def test_horizon_robustness_regenerates_from_tracked_ledger(
     committed = json.loads(PANEL.read_text(encoding="utf-8"))
     web = tmp_path / "web"
     web.mkdir()
+    # 2026-12-10 monolith split wave-2: export_horizon_robustness moved to
+    # export/panels_model.py — patch that binding too (facade attr kept
+    # in sync for the re-export surface).
     monkeypatch.setattr(et, "WEB", web)  # cwd stays at repo root → real ledger
+    monkeypatch.setattr("export.panels_model.WEB", web)
     et.export_horizon_robustness()
     fresh = json.loads((web / "horizon_robustness.json").read_text(encoding="utf-8"))
     committed.pop("snapshot_ts", None)

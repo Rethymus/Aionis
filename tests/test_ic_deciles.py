@@ -61,6 +61,12 @@ def _wire(tmp_path: Path, scores: pd.DataFrame, panel: pd.DataFrame | None,
         panels["cn"] = panel_path  # same panel serves both regions in fixtures
     monkeypatch.setattr(et, "_DECILE_PANELS", panels)
     monkeypatch.setattr(et, "WEB", tmp_path)
+    # 2026-12-10 monolith split wave-2: export_ic_deciles moved to
+    # export/panels_model.py and reads its OWN module globals — patch
+    # those bindings; the facade attrs are kept in sync for re-export.
+    monkeypatch.setattr("export.panels_model._DECILE_SCORES", scores_path)
+    monkeypatch.setattr("export.panels_model._DECILE_PANELS", panels)
+    monkeypatch.setattr("export.panels_model.WEB", tmp_path)
     return tmp_path
 
 
@@ -144,6 +150,9 @@ def test_decile_missing_region_panel_is_honest_absence(tmp_path, monkeypatch) ->
     _wire(tmp_path, scores, panel, monkeypatch)
     # drop the CN mapping: the fresh-checkout state for the CN panel
     monkeypatch.setattr(et, "_DECILE_PANELS", {"us": tmp_path / "panel.parquet"})
+    monkeypatch.setattr(
+        "export.panels_model._DECILE_PANELS", {"us": tmp_path / "panel.parquet"}
+    )
 
     et.export_ic_deciles()
     rows = json.loads((tmp_path / "ic_deciles.json").read_text(encoding="utf-8"))
@@ -219,6 +228,9 @@ def test_decile_snapshot_grid_uses_value_rule_not_positional_guard(
     monkeypatch.setattr(et, "_DECILE_SCORES", scores_path)
     monkeypatch.setattr(et, "_DECILE_PANELS", {"cn": panel_path})
     monkeypatch.setattr(et, "WEB", tmp_path)
+    monkeypatch.setattr("export.panels_model._DECILE_SCORES", scores_path)
+    monkeypatch.setattr("export.panels_model._DECILE_PANELS", {"cn": panel_path})
+    monkeypatch.setattr("export.panels_model.WEB", tmp_path)
 
     et.export_ic_deciles()
     r = json.loads((tmp_path / "ic_deciles.json").read_text(encoding="utf-8"))[0]
@@ -244,6 +256,10 @@ def test_decile_committed_panel_matches_fresh_render(tmp_path, monkeypatch) -> N
         Path("web/src/data/aionis/ic_deciles.json").read_text(encoding="utf-8")
     )
     monkeypatch.setattr(et, "WEB", tmp_path)
+    # 2026-12-10 monolith split wave-2: export_ic_deciles moved to
+    # export/panels_model.py — patch that binding too (facade attr kept
+    # in sync for the re-export surface).
+    monkeypatch.setattr("export.panels_model.WEB", tmp_path)
     et.export_ic_deciles()
     fresh = json.loads((tmp_path / "ic_deciles.json").read_text(encoding="utf-8"))
     assert committed == fresh, "ic_deciles drifted from a fresh render"

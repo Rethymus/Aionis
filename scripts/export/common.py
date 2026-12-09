@@ -158,3 +158,53 @@ def _dh_read(fname: str):
         return json.loads((WEB / fname).read_text(encoding="utf-8"))
     except (FileNotFoundError, json.JSONDecodeError):
         return None
+
+
+# Ledger scan helpers sunk here at wave-2 step 5 (design 1.4 B-cluster
+# members with 5 cross-cluster consumers: metrics/picks B, ledger_audit D,
+# model_card/model_inventory E, horizon_robustness F, headline G-partial;
+# same sink-to-shared-kernel precedent as _dh_read, design 3 step 1).
+def _read_ledger_rows() -> list[tuple[int, dict]]:
+    """Read runs/ledger.jsonl into (row_number, dict) pairs (READ-ONLY).
+
+    Shared by the metrics + provenance + audit exports so the hero number's
+    display source is the SAME ledger scan in every consumer — a single edit
+    to the ledger propagates to all surfaces atomically, eliminating the
+    "metrics.json desyncs from the ledger" structural gap. Returns [] if the
+    ledger is absent (fresh CI checkout).
+    """
+    ledger_path = Path("runs/ledger.jsonl")
+    if not ledger_path.exists():
+        return []
+    rows: list[tuple[int, dict]] = []
+    for i, line in enumerate(ledger_path.read_text(encoding="utf-8").splitlines(), start=1):
+        line = line.strip()
+        if not line:
+            continue
+        try:
+            rows.append((i, json.loads(line)))
+        except json.JSONDecodeError:
+            continue
+    return rows
+
+
+def _find_climax_row() -> tuple[int, dict] | None:
+    """Find the confirmatory climax row (the headline claim's source).
+
+    The ledger has multiple ``confirmatory:first`` rows (Phase B/C/D/E1 each
+    have one for their own estimand), but only ONE is the headline Track C
+    climax that carries the gated estimand: it has BOTH a nested
+    ``combined_ic.mean`` dict (the rank-IC series result) AND a ``jt_gate``
+    (the Jennison-Turnbull equivalence gate). The earlier-phase confirmatory
+    rows lack both (different, non-gated estimands). Requiring both is an
+    unfakeable discriminator — it cannot accidentally pick a Phase B row. We
+    still scan (no hardcoded row number) so the function survives ledger
+    growth. This is the single source of truth shared by export_metrics and
+    export_headline_provenance.
+    """
+    for i, d in _read_ledger_rows():
+        if d.get("event") == "confirmatory:first":
+            cic = d.get("combined_ic")
+            if isinstance(cic, dict) and "mean" in cic and "jt_gate" in d:
+                return (i, d)
+    return None

@@ -204,7 +204,11 @@ def _build_tree(
 
 def _run_export(tmp_path, monkeypatch, **kwargs) -> dict:
     monkeypatch.chdir(tmp_path)
+    # 2026-12-10 monolith split wave-2: the exporter moved to
+    # export/panels_model.py and reads its OWN module global — patch that
+    # binding; the facade attr is kept in sync for the re-export surface.
     monkeypatch.setattr(et, "WEB", tmp_path / "web" / "src" / "data" / "aionis")
+    monkeypatch.setattr("export.panels_model.WEB", tmp_path / "web" / "src" / "data" / "aionis")
     et.export_model_card(**kwargs)
     out = tmp_path / "web" / "src" / "data" / "aionis" / "model_card.json"
     return json.loads(out.read_text(encoding="utf-8"))
@@ -325,6 +329,7 @@ def test_wrong_directory_sig_raises(tmp_path, monkeypatch) -> None:
     _build_tree(tmp_path, meta_sig=GHOST_SIG)
     monkeypatch.chdir(tmp_path)
     monkeypatch.setattr(et, "WEB", tmp_path / "web" / "src" / "data" / "aionis")
+    monkeypatch.setattr("export.panels_model.WEB", tmp_path / "web" / "src" / "data" / "aionis")
     with pytest.raises(ValueError, match="wrong/corrupted run directory"):
         et.export_model_card()
 
@@ -335,6 +340,7 @@ def test_uv_lock_drift_raises_and_disclosed_path(tmp_path, monkeypatch) -> None:
     _build_tree(tmp_path, uv_lock=tampered)
     monkeypatch.chdir(tmp_path)
     monkeypatch.setattr(et, "WEB", tmp_path / "web" / "src" / "data" / "aionis")
+    monkeypatch.setattr("export.panels_model.WEB", tmp_path / "web" / "src" / "data" / "aionis")
     with pytest.raises(ValueError, match="uv.lock"):
         et.export_model_card()
 
@@ -351,6 +357,7 @@ def test_missing_sources_skip(tmp_path, monkeypatch, capsys) -> None:
     _build_tree(tmp_path, with_results_dir=False)
     monkeypatch.chdir(tmp_path)
     monkeypatch.setattr(et, "WEB", tmp_path / "web" / "src" / "data" / "aionis")
+    monkeypatch.setattr("export.panels_model.WEB", tmp_path / "web" / "src" / "data" / "aionis")
     with pytest.raises(FileNotFoundError):
         et.export_model_card()
     assert et._safe_export("model_card", et.export_model_card) is None
@@ -369,6 +376,9 @@ def test_missing_sources_skip(tmp_path, monkeypatch, capsys) -> None:
         _build_tree(tmp2, **case)
         monkeypatch.chdir(tmp2)
         monkeypatch.setattr(et, "WEB", tmp2 / "web" / "src" / "data" / "aionis")
+        monkeypatch.setattr(
+            "export.panels_model.WEB", tmp2 / "web" / "src" / "data" / "aionis"
+        )
         with pytest.raises(FileNotFoundError):
             et.export_model_card()
 
@@ -391,6 +401,7 @@ def test_output_is_lf_bytes(tmp_path, monkeypatch) -> None:
     _build_tree(tmp_path)
     monkeypatch.chdir(tmp_path)
     monkeypatch.setattr(et, "WEB", tmp_path / "web" / "src" / "data" / "aionis")
+    monkeypatch.setattr("export.panels_model.WEB", tmp_path / "web" / "src" / "data" / "aionis")
     et.export_model_card()
     raw = (tmp_path / "web" / "src" / "data" / "aionis" / "model_card.json").read_bytes()
     assert b"\r" not in raw
