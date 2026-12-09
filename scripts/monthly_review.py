@@ -1535,7 +1535,12 @@ def lesson_seeds(month: str, repo: Path, errors: list[str],
     same records (see _focus_feedback_summary). Round 12
     (overdue-outcome-watch) adds overdue_outcome_count: facts-only count of
     prediction cards past due with no outcome yet (todo_or_die 呈报不阻断;
-    the engine never records an outcome — see overdue_outcome_records)."""
+    the engine never records an outcome — see overdue_outcome_records).
+    SJ-1 (backlog 96 SelfJev readout-port slice, deep-dive report
+    reports/audits/2026-12-09-backlog-92-96-deepdive.md §二(c)) adds
+    calibration_readout: the ECE-10bin + confidently-wrong sibling readouts
+    over the SAME records (pure tail-block functions, facts only — see
+    CALIBRATION_READOUT_NOTE; the defer gate is untouched)."""
     days, push_only = collect_log_days(repo, month, errors)
     persistent = [(d["date"], d["persistent_soft_fails"]) for d in days
                   if d["persistent_soft_fails"]]
@@ -1560,6 +1565,7 @@ def lesson_seeds(month: str, repo: Path, errors: list[str],
             "spin_findings": spin, "push_only": push_only,
             "watchdog_bounded_question": WATCHDOG_BOUNDED_QUESTION,
             "calibration_feedback": calibration,
+            "calibration_readout": calibration_readout_lines(pred_records),
             "focus_feedback": _focus_feedback_summary(pred_records),
             "resolved_prediction_rows": resolved_rows,
             "resolved_ids": sorted(_resolved_row_ids(pred_records, month)),
@@ -1629,6 +1635,10 @@ def render_reflexion_section(seeds: dict,
     for ln in seeds["calibration_feedback"]:
         out.append(f"  - {ln}")
     out.append(f"  - {CALIBRATION_FEEDBACK_NOTE}")
+    out.append("- 校准读出增补（SJ-1 兄弟读出——同源记录 facts only，零 LLM）:")
+    for ln in (seeds.get("calibration_readout") or calibration_readout_lines([])):
+        out.append(f"  - {ln}")
+    out.append(f"  - {CALIBRATION_READOUT_NOTE}")
     out.append("- 跨月校准演进（两窗口 facts-only；Hindsight ㉕ facts/beliefs 分离"
                "——p=演化中信念轨迹、outcome=事实）：")
     for ln in seeds["calibration_evolution"]:
@@ -2542,6 +2552,114 @@ def promotion_gate_summary_line(records: list[dict],
     return (f"- promotion gate assessment（round 14 桥·只呈现零启用）: "
             f"gate={state}［Argo: {argo_word}≈{gloss}］ | 轴判定 {axes} | "
             f"{GATE_BRIDGE_NOTE}")
+
+
+# SJ-1 (backlog 96 SelfJev readout-port slice, deep-dive report
+# reports/audits/2026-12-09-backlog-92-96-deepdive.md §二(c); placed at the
+# file tail per the round-139 zero-drift placement precedent so every
+# in-repo anchor above keeps its position): two PURE calibration readouts as
+# calibration_bucket_summary's siblings — ECE over 10 bins + a confidently-
+# wrong count — recomputed from the SAME _collect_prediction_records output
+# (one parser, N consumers, never a re-parse of rendered text). Pure
+# stdlib math, zero LLM, zero network, zero new dependencies, zero I/O
+# (H6 determinism surface: same input -> bit-identical output; no parallel
+# face). ECE bin edges are FIXED presentation constants, hardcoded
+# left-closed right-open [0.0,0.1)...[0.9,1.0] with the top bin closed at
+# p=1.0 — the same no-fitting discipline as _CALIBRATION_BAND_CUTS (n=1-era
+# monthly samples forbid threshold fitting, RouteLLM anchor). p stays
+# spoken confidence: these readouts RECORD, they never recalibrate; the
+# WATCHDOG defer gate ({answer,p} contract) semantics are untouched.
+_ECE_BIN_EDGES: tuple[float, ...] = (0.0, 0.1, 0.2, 0.3, 0.4,
+                                     0.5, 0.6, 0.7, 0.8, 0.9, 1.0)
+# Fixed presentation cut for the confidently-wrong count (deep-dive report
+# §二(a): SelfJev validation readout "confidently-wrong (conf >= 0.9)").
+_CONF_WRONG_CUT = 0.9
+
+
+def ece_10bin(records: list[dict]) -> float | None:
+    """Expected Calibration Error over 10 fixed bins (pure function).
+
+    Bins are the hardcoded left-closed right-open edges _ECE_BIN_EDGES
+    ([0.0,0.1)...[0.9,1.0], top bin closed at p=1.0 — the ONLY records at
+    the right edge are p==1.0). Population: resolved records with
+    p in [0.0, 1.0] (p-missing / y-missing rows skip, same 口径 as
+    calibration_bucket_summary's resolved filter; p>1.0 rows are bounded-
+    contract violations — they skip and are surfaced by
+    calibration_readout_lines, never binned). ECE = sum over populated
+    bins of (n_b/N) * |mean p − hit rate| with hit rate = mean(y) (y in
+    {0,1}, the same hit rule the reconciliation scores). Zero in-range
+    resolved rows -> None (honest baseline, nothing invented).
+    """
+    resolved = [r for r in records
+                if r["p"] is not None and r["y"] is not None
+                and 0.0 <= r["p"] <= 1.0]
+    n = len(resolved)
+    if not n:
+        return None
+    n_bins = len(_ECE_BIN_EDGES) - 1
+    ece = 0.0
+    for i in range(n_bins):
+        lo = _ECE_BIN_EDGES[i]
+        hi = _ECE_BIN_EDGES[i + 1]
+        last = i == n_bins - 1
+        rows = [r for r in resolved
+                if lo <= r["p"] < hi or (last and r["p"] == hi)]
+        if not rows:
+            continue
+        mean_p = sum(r["p"] for r in rows) / len(rows)
+        hit_rate = sum(r["y"] for r in rows) / len(rows)
+        ece += (len(rows) / n) * abs(mean_p - hit_rate)
+    return ece
+
+
+def confidently_wrong_count(records: list[dict]) -> int:
+    """Count of resolved records confidently wrong: p >= _CONF_WRONG_CUT
+    (0.9, fixed presentation constant) AND wrong under the SAME hit rule
+    the reconciliation scores, (p >= 0.5) == (y == 1). Pure function,
+    resolved rows only (p/y missing skip, same 口径 as the sibling
+    readouts); p>1.0 rows still count when confidently wrong (the spoken
+    confidence itself is the violation — the wrongness reading stands and
+    calibration_readout_lines surfaces the violation separately)."""
+    return sum(1 for r in records
+               if r["p"] is not None and r["y"] is not None
+               and r["p"] >= _CONF_WRONG_CUT
+               and (r["p"] >= 0.5) != (r["y"] == 1))
+
+
+def calibration_readout_lines(records: list[dict]) -> list[str]:
+    """SJ-1 digest block: ONE facts-only header line (ECE + conf-wrong
+    counts) over the same records the bucket summary reads, plus an honest
+    baseline line when nothing is scoreable. Out-of-range p>1.0 rows skip
+    the ECE and are surfaced as bounded-contract violations (same honesty
+    convention as calibration_bucket_summary's 越界 分列). ZERO judgment:
+    no recalibration output, no threshold advice — see
+    CALIBRATION_READOUT_NOTE, rendered by the caller."""
+    resolved = [r for r in records
+                if r["p"] is not None and r["y"] is not None]
+    in_range = [r for r in resolved if 0.0 <= r["p"] <= 1.0]
+    out_of_range = len(resolved) - len(in_range)
+    if not in_range:
+        return ["none yet（基线收集月——无可评分记录，ECE/conf-wrong 不造数）"]
+    ece = ece_10bin(in_range)
+    assert ece is not None  # in_range non-empty (guarded above)
+    cw = confidently_wrong_count(in_range)
+    lines = [f"ECE-10bin={ece:.4f}（n={len(in_range)}；桶界左闭右开 "
+             f"[0.0,0.1)…[0.9,1.0]、顶桶 p=1.0 闭合——固定呈现常量）、"
+             f"conf≥{_CONF_WRONG_CUT} 且答错 {cw} 条"
+             f"（答错=对账命中规则 (p≥0.5)==(y==1) 的否）"]
+    if out_of_range:
+        lines.append(f"  - p>1.0 越界 {out_of_range} 条不入 ECE"
+                     f"（bounded 契约违例，如实呈现）")
+    return lines
+
+
+# Standing context note for the SJ-1 digest block (file convention: facts
+# statistics + a fixed prohibition line — CALIBRATION_FEEDBACK_NOTE family).
+CALIBRATION_READOUT_NOTE = (
+    "EXPLORATORY 语境注记（backlog 96 SelfJev 验证读出面移植，深钻报告 §二(c)）："
+    "ECE/conf-wrong 为描述性事实统计——月度样本 n 极小、不构成校准评估，"
+    "禁据此调 p 或定阈值；p 仍是口头置信度，defer 门（{answer,p} 契约）"
+    "语义零改动，无再校准拟合输出")
 
 
 if __name__ == "__main__":
