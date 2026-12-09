@@ -94,7 +94,7 @@ target-version = "py310"
 extend-exclude = ["archive"]
 
 [tool.ruff.lint]
-select = ["E", "F", "I", "W", "UP", "B"]
+select = ["E", "F", "I", "W", "UP", "B", "BLE", "RUF100"]
 
 [tool.ruff.lint.per-file-ignores]
 # HTML/JS template generation inherently produces long lines.
@@ -106,3 +106,8 @@ select = ["E", "F", "I", "W", "UP", "B"]
 # Streamlit entrypoint: the repo-root sys.path bootstrap MUST precede the
 # dashboard.views imports (streamlit puts only the script dir on sys.path).
 "dashboard/app.py" = ["E402"]
+# Tests bootstrap scripts/-guard modules via sys.path.insert BEFORE their
+# imports, so module-level imports legitimately follow statements there; the
+# ignore replaces the old per-line `# noqa: E402` population (stale noqa is
+# forbidden — RUF100 + comment_hygiene_guard R1 keep it that way).
+"tests/*" = ["E402"]
