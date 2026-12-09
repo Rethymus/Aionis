@@ -1,6 +1,12 @@
 "use client";
 
-import { createContext, useContext, useEffect, useState } from "react";
+import {
+  createContext,
+  useContext,
+  useEffect,
+  useState,
+  useSyncExternalStore,
+} from "react";
 import { zh } from "./dict-zh";
 import type { DictKey, Lang } from "./dict";
 
@@ -23,28 +29,65 @@ function loadEn() {
   return enPromise;
 }
 
+// Persisted-language mini-store (module cache + listeners + localStorage, the
+// same pattern as lib/watchlist.ts). The provider reads the saved language via
+// useSyncExternalStore instead of setState-in-effect: the server snapshot is
+// always "zh" so the prerendered HTML stays deterministic, while the client
+// hydrates to the stored value on mount — identical observable behavior to the
+// previous mount-effect version, without the cascading render.
+const langListeners = new Set<() => void>();
+let cachedLang: Lang | null = null;
+
+function readLang(): Lang {
+  if (cachedLang === null) {
+    let saved: string | null = null;
+    try {
+      saved = window.localStorage.getItem(STORAGE_KEY);
+    } catch {
+      // storage unavailable — fall through to the default below
+    }
+    cachedLang = saved === "en" ? "en" : "zh";
+  }
+  return cachedLang;
+}
+
+function getServerLang(): Lang {
+  return "zh";
+}
+
+function subscribeLang(onStoreChange: () => void) {
+  langListeners.add(onStoreChange);
+  return () => {
+    langListeners.delete(onStoreChange);
+  };
+}
+
+function setStoredLang(next: Lang) {
+  cachedLang = next;
+  try {
+    localStorage.setItem(STORAGE_KEY, next);
+  } catch {
+    // storage full / private mode — in-memory only, silently degrade
+  }
+  for (const cb of langListeners) cb();
+}
+
 export function I18nProvider({ children }: { children: React.ReactNode }) {
-  const [lang, setLangState] = useState<Lang>("zh");
+  const lang = useSyncExternalStore(subscribeLang, readLang, getServerLang);
   const [table, setTable] = useState<Record<DictKey, string>>(zh);
 
   useEffect(() => {
-    // SSR-safe localStorage hydration: the prerendered HTML must stay
-    // deterministic ("zh"), so the saved language can only be applied after
-    // mount — the setState-in-effect here is the intended pattern.
-    const saved = localStorage.getItem(STORAGE_KEY);
-    if (saved === "en") {
-      setLangState(saved);
+    // Preload the English dictionary once the (stored) language resolves to
+    // "en"; the async .then callback is where the setState lives.
+    if (lang === "en") {
       void loadEn().then((m) => {
         setTable(m.en);
       });
-    } else if (saved === "zh") {
-      setLangState(saved);
     }
-  }, []);
+  }, [lang]);
 
   const setLang = (next: Lang) => {
-    setLangState(next);
-    localStorage.setItem(STORAGE_KEY, next);
+    setStoredLang(next);
     if (next === "en") {
       void loadEn().then((m) => setTable(m.en));
     } else {

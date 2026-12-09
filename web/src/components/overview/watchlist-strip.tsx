@@ -6,16 +6,44 @@
 // existing Worker price endpoint via useLivePrices.
 
 import Link from "next/link";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo } from "react";
 import { useLivePrices } from "@/lib/live-prices";
 import { getLastSeenRanks, saveCurrentRanks, useWatchlist } from "@/lib/watchlist";
 import { StarIcon, TrendingDownIcon, TrendingUpIcon } from "lucide-react";
 import { aionis } from "@/data/aionis";
 import { cn } from "@/lib/utils";
 
+// Rank-change tracking (round 165): compare the frozen picks ranks against
+// the last-seen snapshot in localStorage, show ↑N/↓N per watched ticker,
+// then persist the current ranks as the new baseline. Client-only (SSR
+// renders no badges — the strip itself renders null until mounted anyway).
+//
+// The delta computation is a pure derivation from the tickers list + the
+// persisted last-seen baseline, so it derives during render (useMemo) instead
+// of setState-in-effect; the effect below only persists the new baseline (an
+// external-system write). Read order is unchanged: the render-time derivation
+// reads the OLD baseline before the effect overwrites it, so badges are
+// identical to the previous effect-driven behavior.
+function computeRankInfo(tickers: Array<{ ticker: string }>) {
+  const picksMap = new Map<string, number>(
+    [...(aionis.picks ?? []), ...(aionis.shorts ?? [])].map(
+      (p) => [p.ticker, p.rank] as const,
+    ),
+  );
+  const last = getLastSeenRanks();
+  const deltas: Record<string, number | null> = {};
+  const next: Record<string, number> = {};
+  for (const { ticker } of tickers) {
+    const cur = picksMap.get(ticker);
+    if (cur != null) next[ticker] = cur;
+    const prev = last[ticker];
+    deltas[ticker] = prev != null && cur != null ? prev - cur : null; // rank improved => positive
+  }
+  return { deltas, next };
+}
+
 export function WatchlistStrip() {
   const { watched } = useWatchlist();
-  const [rankDeltas, setRankDeltas] = useState<Record<string, number | null>>({});
 
   const tickers = useMemo(() => {
     return [...watched].map((ticker) => ({
@@ -26,28 +54,11 @@ export function WatchlistStrip() {
 
   const { prices } = useLivePrices(tickers);
 
-  // Rank-change tracking (round 165): compare the frozen picks ranks against
-  // the last-seen snapshot in localStorage, show ↑N/↓N per watched ticker,
-  // then persist the current ranks as the new baseline. Client-only (SSR
-  // renders no badges — the strip itself renders null until mounted anyway).
+  const { deltas: rankDeltas } = useMemo(() => computeRankInfo(tickers), [tickers]);
+
   useEffect(() => {
     if (tickers.length === 0) return;
-    const picksMap = new Map<string, number>(
-      [...(aionis.picks ?? []), ...(aionis.shorts ?? [])].map(
-        (p) => [p.ticker, p.rank] as const,
-      ),
-    );
-    const last = getLastSeenRanks();
-    const deltas: Record<string, number | null> = {};
-    const next: Record<string, number> = {};
-    for (const { ticker } of tickers) {
-      const cur = picksMap.get(ticker);
-      if (cur != null) next[ticker] = cur;
-      const prev = last[ticker];
-      deltas[ticker] = prev != null && cur != null ? prev - cur : null; // rank improved => positive
-    }
-    setRankDeltas(deltas);
-    saveCurrentRanks(next);
+    saveCurrentRanks(computeRankInfo(tickers).next);
   }, [tickers]);
 
   if (tickers.length === 0) return null;

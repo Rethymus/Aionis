@@ -16,7 +16,7 @@
 // visit the strip compares current vs last-seen and shows ↑N/↓N badges —
 // the "personalized alerting" retention lever.
 
-import { useCallback, useSyncExternalStore } from "react";
+import { useCallback, useMemo, useSyncExternalStore } from "react";
 
 const STORAGE_KEY = "aionis-watchlist";
 const RANK_KEY = "aionis-watchlist-ranks";
@@ -81,7 +81,9 @@ export function saveCurrentRanks(ranks: Record<string, number>) {
 
 export function useWatchlist() {
   const snapshot = useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
-  const set = new Set(snapshot ? snapshot.split(",") : []);
+  // Stable per-snapshot Set so consumers' useCallback deps (isWatched) stay
+  // referentially stable across renders with the same watchlist.
+  const set = useMemo(() => new Set(snapshot ? snapshot.split(",") : []), [snapshot]);
 
   const toggle = useCallback((ticker: string) => {
     load();

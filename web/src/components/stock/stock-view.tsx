@@ -31,6 +31,13 @@ import {
   UsersIcon,
 } from "lucide-react";
 
+/** Top-pick rank for a ticker from the frozen picks/shorts panel (pure lookup). */
+function pickRankFor(ticker: string): number | null {
+  const all = [...(aionis.picks ?? []), ...(aionis.shorts ?? [])];
+  const hit = all.find((x) => x.ticker === ticker);
+  return hit ? (hit as { rank: number }).rank : null;
+}
+
 /** Honest-null disclaimer — mirrors picks-view's banner semantics. */
 function NullDisclaimer() {
   const { t } = useI18n();
@@ -438,11 +445,9 @@ export function StockView({ ticker }: { ticker: string }) {
   const histStd = hist.length > 1
     ? Math.sqrt(hist.reduce((a, b) => a + (b - (histMean ?? 0)) ** 2, 0) / (hist.length - 1))
     : null;
-  const pickRank = useMemo(() => {
-    const all = [...(aionis.picks ?? []), ...(aionis.shorts ?? [])];
-    const hit = all.find((x) => x.ticker === stock?.ticker);
-    return hit ? (hit as { rank: number }).rank : null;
-  }, [stock?.ticker]);
+  // Pure lookup (no hook): must stay out of the conditional path above so the
+  // hook order is identical on every render.
+  const pickRank = pickRankFor(stock.ticker);
   const percentile = stock
     ? Math.round((1 - (stock.rank - 1) / stock.n_region) * 100)
     : 0;
