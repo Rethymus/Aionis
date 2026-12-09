@@ -277,15 +277,38 @@ def main(
         assert failure is not None
         return failure
 
-    # 3. worktree health (read-only).
+    # 3. worktree health / self-provisioning.
+    created_worktree = False
     if not (worktree / ".git").exists():
-        print(f"[worktree]{tag} {worktree} missing or not a git worktree -> refusing")
-        print("       rebuild the worktree per the 轮 165 recovery flow first")
-        return exit_code_for("gate")
-    rc, out, err = run(["git", "rev-parse", "HEAD"], worktree, GIT_TIMEOUT)
-    if rc != 0:
-        print(f"[worktree]{tag} HEAD unreadable rc={rc}: {err.strip()[:200]}")
-        return exit_code_for("gate")
+        if dry:
+            print(
+                f"[dry-run][worktree] {worktree} missing -> would run: "
+                f"git worktree add {worktree} gh-pages"
+            )
+            print(
+                "[dry-run][worktree] would remove worktree after a successful push "
+                f"(git worktree remove {worktree})"
+            )
+        else:
+            worktree.parent.mkdir(parents=True, exist_ok=True)
+            print(f"[worktree] {worktree} missing -> git worktree add {worktree} gh-pages")
+            rc, out, err = run(
+                ["git", "worktree", "add", str(worktree), "gh-pages"],
+                root,
+                GIT_TIMEOUT,
+            )
+            if rc != 0:
+                print(
+                    f"[worktree] git worktree add failed rc={rc}\n"
+                    f"{(err.strip() or out.strip())[-400:]}"
+                )
+                return exit_code_for("gate")
+            created_worktree = True
+    if not dry or (worktree / ".git").exists():
+        rc, out, err = run(["git", "rev-parse", "HEAD"], worktree, GIT_TIMEOUT)
+        if rc != 0:
+            print(f"[worktree]{tag} HEAD unreadable rc={rc}: {err.strip()[:200]}")
+            return exit_code_for("gate")
 
     # 4. mirror (write step; plan-only under --dry-run).
     engine = mirror_engine()
@@ -304,10 +327,16 @@ def main(
             return exit_code_for("mirror")
 
     # 5. race gate (read-only probes; aborts with rc=2 before any push).
-    ok, failure = _race_gate(root, worktree, run)
-    if not ok:
-        assert failure is not None
-        return failure
+    if dry and not (worktree / ".git").exists():
+        print(
+            "[dry-run][race] worktree absent -> real run would check remote "
+            "tip after worktree add"
+        )
+    else:
+        ok, failure = _race_gate(root, worktree, run)
+        if not ok:
+            assert failure is not None
+            return failure
 
     # 6/7. commit + push (write steps; plan-only under --dry-run).
     if dry:
@@ -348,6 +377,12 @@ def main(
         print(f"[push] failed rc={rc}\n{(err.strip() or out.strip())[-600:]}")
         return exit_code_for("push")
     print("[push] ok -> origin gh-pages")
+    if created_worktree:
+        rc, _, err = run(["git", "worktree", "remove", str(worktree)], root, GIT_TIMEOUT)
+        if rc != 0:
+            print(f"[worktree] cleanup warning rc={rc}: {err.strip()[:200]}")
+        else:
+            print(f"[worktree] removed temporary worktree {worktree}")
     if args.clean_out:
         shutil.rmtree(web_out)
         print(f"[clean-out] removed {web_out} (owner storage discipline)")
