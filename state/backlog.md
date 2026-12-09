@@ -990,6 +990,13 @@ google/sre-book/accelerating-sre-on-call/，ch.9 页内交叉引用所指）—�
   不装包；BANKING77-20 分类域读数不外推金融域（基准域≠研究域，沿 84 渗透域同款口径）；
   不改判定门（defer 门语义零改动）。**边界注记**：仅引用零接入；零新依赖零 SDK 零框架；
   研究面零改动。
+  ——92 补注（append-only，2026-12-09）：上方 92 条目「论文身份未核」注记解除——
+  arXiv:2610.00831 身份已核（2026-12-09 arxiv.org+README bibtex 双证一致）：abs 页
+  题名「AnyJev Technical Report」与仓 README bibtex 九作者列表（Jiamu Zhang 等）
+  逐字一致（README bibtex eprint={2610.00831}，github.com/nokia-applied-research/
+  AnyJev 本日 gh api 一手复核；arxiv.org/abs/2610.00831 本日 WebFetch 一手复核）——
+  解除注记原行零回改沿 append-only 勘误先例；Technical Report 非同行评审地位如实
+  注记不变；深钻=reports/audits/2026-12-09-backlog-92-96-deepdive.md §三(a)。
   延伸索引93（2026-12-09 append，frontier-citation-anchors；仅引用零接入；**HIGH**；
   **标识符预检=『kev』子串高误报→jaredpalmer 定位+词边界检索，动工前全仓 rc=1 真增量**）：
   github.com/jaredpalmer/kev（**Apache-2.0**/10586★/pushed 2026-12-08——调研员本日 gh api
@@ -1037,6 +1044,74 @@ google/sre-book/accelerating-sre-on-call/，ch.9 页内交叉引用所指）—�
   登记」口径零弃登面零臆测补登；本批纯 append，「前沿吸收」节标题自 append 前 :981 起
   顺移（append-only 零回改；guard 双跑六值恒定=backlog 非扫描面沿 anchor_guard.py
   两 ledger 口径）。
+  延伸索引97（2026-12-09 append，frontier-citation-anchors；仅引用零接入；**张力对
+  第三点沿 69（:706）/82（:867）并列体例不择优偏引**）：SelfJev docs/finetune.md
+  「How the reward changes the model」拉力对照表（github.com/jwuthri-cloud/SelfJev
+  docs/finetune.md，本日 gh api 一手复核 2026-12-09）——sure-and-wrong（p(target)=
+  0.05）单例拉力 log=0.95 / Brier=0.18 / spherical=0.05（表行逐字「sure and wrong |
+  0.05 | **0.95** | 0.18 | 0.05」+文档逐字「The log score pushes hardest on
+  confident mistakes.」+表题逐字「How hard each score pulls the correct option's
+  score up」）——**同一打分对象（分布）前提下的单例拉力谱新轴，与在册 61（:630）
+  jevmark↔69（:706）RLCD² 张力对（一侧实证打在采样动作即崩、一侧称打分布可用作
+  奖励）并列第三点**：log 分对自信错误单例拉力最大、Brier/spherical 保 hedging
+  （文档自注默认 --reward log=1,brier=1,spherical=1 三规则混合、--reward brier=1,
+  spherical=1「drops the log score for the most hedging」去 log 取最强 hedging）
+  =**本仓 Brier 为主读出（calibration_bucket_summary+replay T1 (p−y)² 聚合）+
+  打分只作记录性对账禁回流优化信号的外源量化佐证**（谱系计数沿 82（:867）第四
+  数据点顺延本条为第五、交办口径对 61↔69 对并列第三，两口径并存如实注记）。
+  **不采部分**：RLCD 训练闭环本体零接入（96（:1029）原判训练面红线维持）；
+  finetune.md 读数系其模型/域不外推本仓。**边界注记**：仅引用零接入；零新依赖
+  零 SDK 零框架；研究面零改动。
+  延伸索引98（2026-12-09 append，frontier-citation-anchors；仅引用零接入；**92（:980）
+  AnyJev 同源深化登记（沿深钻报告 93 kev 观望口径：外源冻结/止停纪律=佐证非增量）**）：
+  AnyJev README defer 参数表+docs/levels.md level 契约（github.com/nokia-applied-
+  research/AnyJev，本日 gh api 一手复核 2026-12-09）两处同构对照并列登记不择优偏引
+  ——①**升级硬上限**：README 参数表逐字「max_cot_share | 0.2 | at most this share
+  of the last cot_window decisions escalates; None removes the cap」+「cot_window |
+  1000 | how many recent decisions the cap counts」
+  =千次决策窗升级份额 ≤20% 硬上限防漂移 ≡ WORKFLOW.md:344-351 十七节停止条件/
+  预算红线（「自动流程强制停止…超过 Token 预算」同族——升级=贵模型通道，份额硬顶=
+  预算红线同构外源形）；②**level 契约拒弱证据**：docs/levels.md 逐字
+  「decide(..., require="L0") raises LevelError when a decision is below the asked
+  level」=下游可拒绝弱读出证据 ≡ AGENTS.md:98-99 Researcher 三分账纪律
+  （「separates Fact/Inference/Hypothesis」——弱证据降级标注不冒充强证据，深钻
+  报告 §五同名口径）。两处均系既有纪律的外源同构佐证非增量：本仓止停条件/三分账
+  纪律零改动，外源文本不据改协议（沿⑨（:70）并列不偏引先例）。**不采部分**：anyjev
+  装包/Tacit·Tacitus 权重/vLLM 部署零接触（92 原判维持）。**边界注记**：仅引用零
+  接入；零新依赖零 SDK 零框架；研究面零改动。
+  延伸索引99（2026-12-09 append，frontier-citation-anchors；仅引用零接入；**扫描
+  入口候选档案沿 94（:1016-1017）S1-Arena 先例顺延：候选≠启用，扫描接入须业主点头；
+  零下载零装包零数据面网络**）：selfjev-decision-bench（huggingface.co/datasets/
+  Jwuthrich/selfjev-decision-bench；3,657 题=Text Decisions/AI Response Review/
+  Record Reasoning 三套+expected answers+provenance+评分脚本——SelfJev README
+  本日 gh api 一手复核 2026-12-09）候选档案——**诚实披露两处逐字入档**：①「The
+  first two suites have AI-authored, AI-checked labels」+「A fresh independent
+  holdout remains necessary.」（README 评测节逐字）；②同源偏置句逐字「they come
+  from the same authors and judges as SelfJev's training data, so they favour
+  SelfJev.」（README bias 节逐字）——AI-authored 标签+同源偏置双披露=7-gate
+  （docs/data-intake-rubric.md）selection-honesty 门预审材料在档，7-gate 未过前
+  零接入；作外置评测集的可信度未经本仓评估（深钻报告 Hypothesis 级如实注记）。
+  **不采部分**：HF 数据下载面零接触（业主红线）；基准本体零接入；96（:1029）小
+  社区读数不外推口径沿用。**边界注记**：仅引用零接入；零新依赖零 SDK 零框架；
+  研究面零改动。
+  ——本批辨明（backlog-92-补注+延伸索引97-99，2026-12-09）：交办四登记件=92 补注+
+  SJ-2（97）/AJ-3（98）/SJ-3（99），照深钻报告 reports/audits/2026-12-09-backlog-
+  92-96-deepdive.md §二(c)/§三(c)/§六.4-5 施工，编号沿 96 顺延；全部纯 append 零
+  回改（92 补注插入致 93-96 条目与「前沿吸收」节标题顺移 +7 行，本批条目内引用
+  行号一律按落盘后终态书写）；承重引文本日 gh api 四路一手复核（api.github.com，
+  每次间隔 ≥2.5s：AnyJev README bibtex eprint={2610.00831}/max_cot_share+cot_window
+  参数表/docs/levels.md require="L0" LevelError 句；SelfJev README 披露三连/
+  docs/finetune.md 拉力对照表 sure-and-wrong 行）；十词终验四件写入前全仓 git grep
+  rc=1 零命中（短语=「arXiv:2610.00831 身份已核（2026-12-09 arxiv.org+README
+  bibtex 双证一致）」/「log 分对自信错误单例拉力最大、Brier/spherical 保 hedging」/
+  「千次决策窗升级份额 ≤20% 硬上限防漂移」/「selection-honesty 门预审材料」，各取
+  自对应件正文）、写入后命中仅本批新增行；guard 双跑六值恒定 152/150/0/2/0/0/584
+  （backlog 非扫描面沿轮 175 先例）——**与交办目标六值 150/148/0/2/0/0/579 差异
+  预存如实辨明**：579 系轮 172（aaf40843d0）态实算吻合，轮 173-175 handoff 条目
+  散文新增显式锚 2（market.py:337/extract.py:50 皆 hit）+bare 5 致 HEAD 基线
+  152/150/0/2/0/0/584（逐 commit 实算在案）；本批触碰面=backlog 单文件，handoff/
+  runbook 零触碰（append-only 红线+触碰面约束双重），纯数字重钉不改变 explicit/
+  hit/bare 计数，预存 delta 非本批所致亦非本批可修，留业主裁处。
 
 ## 前沿吸收（轮 127，2026-11-11；来源=reports/audits/2026-11-11-env-testpipeline-round.md §6b——两路前沿调研中 high 但 L 规模/存疑/触红线者，逐条含来源 URL）
 

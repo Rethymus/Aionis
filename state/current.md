@@ -1,5 +1,8 @@
 # state/current.md — read first each session
 
+- **active (12-09，handoff 轮 176)【前沿深钻 92-96 实施级+backlog 登记批 97-99（docs lane；零代码零数据零研究面）】**：①深钻 reports/audits/2026-12-09-backlog-92-96-deepdive.md 354 行（四问深钻 SelfJev+AnyJev 两实施候选；kev/NanoJev+S1-Arena 观望；MemOS 拒收=自演化写回与 append-only 治理冲突；gh api ×9+arxiv ×1 一手）；②backlog 四件纯增 75+/0−：92 补注（arXiv:2610.00831 身份已核双证，原行零回改）+97 拉力对照表张力对第三点+98 升级硬上限/level 契约两处同构对照+99 decision-bench 扫描入口候选档案（AI-authored+同源偏置双披露逐字）；③边界：AJ-2 序翻转探针维持业主门控；AJ-1 auto-decidable@risk+SJ-1 ECE-10bin/conf≥0.9 读出纯函数待排（与 A6 wave-2 并行窗口）。
+  验证实跑：十词终验 4/4（写入前 rc=1/写入后仅自身）+guard 双跑六值恒定 152/150/0/2/0/0/584（基线预存漂移辨明入档留业主）+numstat 75/0+CRLF 保持+主会话四件全文复核。详见 handoff 轮 176+reports/audits/2026-12-09-backlog-92-96-deepdive.md。
+
 - **active (12-09，handoff 轮 173)【iterate 轮 29 代码卫生清理批（禁令标记/补丁注释/废话注释三轴全清+规则基建防回潮；两路实施 subagent+主会话合并收尾）】**：①P0 静默异常×2 根治（market.py:337 窄化+warning/extract.py failed+rate_limited 披露）；②causal_broadcast 4 连 ignore 根治+baostock Protocol helper（5 删）；③P3 一行批×5+B 级废话删×4+form4 改写+Web claim-browser NaN% 防御（tsc rc=0）；④规则基建：ruff+BLE,RUF100+tests E402 收编（新告警 115 处置：44 删/13 清/64 补理由 noqa）+新 comment_hygiene_guard.py 六规则 R1-R6+白名单+23 用例（pytest 即门禁）+ESLint 三规则+refresh yml :245 静音违例修复+6 尾注+Degrade summary step；⑤runbook 3 锚重钉六值回钉 150/148/0/2/0/0/579+causal_broadcast:307 双标记；⑥总评存档：本仓注释纪律远好于典型仓，真债=惰性 noqa+2 静默+巨石脚本（A6 长期未动）。
   验证实跑：全仓 ruff All checks passed+guard rc=0 R1-R6 全 0+guard 23 绿+anchor 11 绿+全量 pytest rc=0+web lint 4 error=HEAD 既有 react-hooks 存量如实+tsc rc=0。详见 handoff 轮 173+reports/audits/2026-12-09-iterate-round-29.md。
 
