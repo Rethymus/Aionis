@@ -118,6 +118,7 @@ jobs:
         # fetch only new filings and finish in minutes.
 
       - name: Fetch fresh positioning data (CFTC COT, weekly)
+        id: cot
         uses: nick-fields/retry@ad984534de44a9489a53aefd81eb77f87c70dc60 # v4
         with:
           timeout_minutes: 5
@@ -127,13 +128,15 @@ jobs:
         continue-on-error: true  # retries exhausted -> keep prior cache (qlib: retry THEN degrade)
 
       - name: Fetch fresh insider Form 4 (SEC EDGAR, daily filings)
+        id: form4
         run: uv run python scripts/form4_fetch.py
         timeout-minutes: 20  # step cap: Form 4 must NOT block downstream steps
         # (GDELT/reddit/export). With per-issuer checkpointing (05ab7b1), Form 4
         # accumulates across runs; 20min/run → converges over ~5 daily runs.
-        continue-on-error: true
+        continue-on-error: true  # checkpointed accumulation: a red Form 4 must not block the export chain; prior filings stay cached
 
       - name: Fetch recent SC 13D stakes (EDGAR daily index, unfreezes past EFTS cutoff)
+        id: stakes13d
         uses: nick-fields/retry@ad984534de44a9489a53aefd81eb77f87c70dc60 # v4
         with:
           timeout_minutes: 15
@@ -151,16 +154,18 @@ jobs:
         continue-on-error: true  # EDGAR rate-limits; per-day resilient skip
 
       - name: Fetch recent 8-K material events (EDGAR EFTS, 50 issuers)
+        id: form8k
         run: uv run python scripts/form8k_fetch.py
         timeout-minutes: 10  # EFTS + per-accession caches are idempotent; daily runs
         # fetch only new filings (cold pull ≈ 3min for 23 docs on 2026-08-21)
-        continue-on-error: true
+        continue-on-error: true  # EFTS outage keeps the prior per-accession cache; events resume next run
 
       - name: Fetch IPO registration/pricing stream (EDGAR EFTS form-level)
+        id: form_ipo
         run: uv run python scripts/form_ipo_fetch.py
         timeout-minutes: 10  # metadata-only: ~12 EFTS pages for ~1,000 filings
         # (no per-doc fetches); per root-form caches are idempotent
-        continue-on-error: true
+        continue-on-error: true  # metadata-only stream: an EFTS miss keeps the prior root-form caches, no panel corruption possible
 
       - name: Parse IPO cover prices (NEWEST <=80 priced filings, bounded walk)
         # form_ipo_price_parse.py must run AFTER the fetch (its docstring
@@ -177,20 +182,24 @@ jobs:
           max_attempts: 3
           retry_wait_seconds: 15
           command: uv run python scripts/form_ipo_price_parse.py
+        id: ipo_parse
         timeout-minutes: 10
         continue-on-error: true  # retries exhausted -> keep prior cache (qlib: retry THEN degrade)
 
       - name: Fetch House PTR politician trades (STOCK Act filing stream)
+        id: politician
         run: uv run python scripts/politician_trades_fetch.py
         timeout-minutes: 10  # 2 polite requests per year (GET token → POST index);
         # per-year parquet caches are idempotent
-        continue-on-error: true
+        continue-on-error: true  # STOCK Act stream is incremental; per-year caches keep prior data through a disclosure outage
 
       - name: Fetch fresh retail sentiment (Reddit zero-credential RSS)
+        id: reddit
         run: uv run python scripts/reddit_fetch.py
-        continue-on-error: true
+        continue-on-error: true  # transient Reddit RSS outages must not block the refresh lane; next run re-sweeps
 
       - name: Fetch display-only macro series (ALFRED dollar/yield-curve/unemployment)
+        id: macro_display
         uses: nick-fields/retry@ad984534de44a9489a53aefd81eb77f87c70dc60 # v4
         with:
           timeout_minutes: 5
@@ -200,6 +209,7 @@ jobs:
         continue-on-error: true  # retries exhausted -> keep prior cache (qlib: retry THEN degrade)
 
       - name: Fetch display-only VIX for market context (FRED VIXCLS, daily)
+        id: vix_display
         uses: nick-fields/retry@ad984534de44a9489a53aefd81eb77f87c70dc60 # v4
         with:
           timeout_minutes: 5
@@ -209,6 +219,7 @@ jobs:
         continue-on-error: true  # retries exhausted -> keep prior cache (qlib: retry THEN degrade)
 
       - name: Fetch GDELT news sentiment (news_sentiment theme, incremental)
+        id: gdelt
         uses: nick-fields/retry@ad984534de44a9489a53aefd81eb77f87c70dc60 # v4
         with:
           timeout_minutes: 8
@@ -221,6 +232,7 @@ jobs:
         continue-on-error: true  # GDELT 429/outage keeps the prior cache
 
       - name: Rebuild display panel (fresh as_of for terminal themes, option B1)
+        id: panel_rebuild
         # Owner-approved option B1: rebuild a DISPLAY-ONLY panel daily so the
         # terminal's panel-dependent themes (price/fundamentals/risk/market_structure/
         # macro) refresh with real data + as_of timestamps — instead of freezing at
@@ -242,7 +254,10 @@ jobs:
         # ITS step.
         run: |
           set +e
-          uv run python scripts/fetch_macro_display.py --force >/dev/null 2>&1 || true
+          # Aligned with the note below (and the 2026-08-15 DFF regression):
+          # best-effort (|| true) but never silenced — tracebacks land in the
+          # run log so a silent cache miss stays diagnosable.
+          uv run python scripts/fetch_macro_display.py --force || true
           # CPIAUCSL + PAYEMS are panel inputs (not in DISPLAY_SERIES) — fetch inline.
           # DFF likewise: it feeds the fedfunds + real_rate cards, but is NOT in
           # DISPLAY_SERIES because a naive realtime fetch hits FRED's 2000-vintage
@@ -261,6 +276,7 @@ jobs:
         continue-on-error: true  # SEC outage keeps the prior cache
 
       - name: Rebuild display panel prices (B1, budget exit)
+        id: panel_prices
         # --budget-minutes: exit GRACEFULLY inside the step window. A hard
         # timeout kill leaves orphan python writers → the cache post-step's
         # tar fails with "file changed as we read it" → cache save fails →
@@ -277,19 +293,22 @@ jobs:
         continue-on-error: true  # retries exhausted -> keep prior cache (qlib: retry THEN degrade)
 
       - name: Materialize display panel (B1)
+        id: panel_materialize
         # Expected to fail while the price cache is still converging (the
         # fetch step honestly refuses to write a below-cap partial panel, so
         # materialize finds no panel) — not an error state until coverage
         # lands. Once 587 tickers are cached this step turns the steady win.
         run: uv run python scripts/track_b_materialize_panel.py --display
         timeout-minutes: 15
-        continue-on-error: true
+        continue-on-error: true  # expected while the price cache converges (fetcher honestly refuses below-cap panels) — not an error state until coverage lands
 
       - name: Rebuild ticker metadata (names + sectors)
+        id: ticker_meta
         run: uv run --with baostock python scripts/build_ticker_metadata.py --no-cache
         continue-on-error: true  # network may fail; old cache still works
 
       - name: Build regime macro composite (macro theme input)
+        id: regime_macro
         # Feeds the themes' macro theme (data/cache/regime_macro.parquet). The
         # fetchers are self-populating (BAA/AAA/DGS10/DGS1 via polite FRED;
         # VIX + DFF from the shared caches this lane already fetches) — first
@@ -304,6 +323,7 @@ jobs:
         # BACKTEST_MONTHS defaults to 99 (full OOS history) in the script.
 
       - name: Re-export evidence chain (atlas -> dossier -> phase dossiers -> re-pin shelf + manifest)
+        id: evidence_export
         # R2-full M4: the evidence artifacts pin panel snapshot_ts and artifact
         # shas, so they must re-render AFTER the payload export above (canonical
         # order: panels -> atlas -> dossier -> phase dossiers -> shelf -> manifest).
@@ -442,3 +462,54 @@ jobs:
           cp -a data/cache/prices/. data/display-snapshot/prices/ 2>/dev/null || true
           cp -a data/cache/phase_b_fundamentals.parquet data/display-snapshot/ 2>/dev/null || true
           echo "snapshot: $(ls data/display-snapshot/prices | wc -l) tickers, fundamentals=$(test -f data/display-snapshot/phase_b_fundamentals.parquet && echo yes || echo no)"
+
+      - name: Degrade summary (best-effort step outcomes)
+        # Every continue-on-error step above is a deliberate degradation lane
+        # (qlib: retry THEN degrade). continue-on-error turns their conclusion
+        # green, so the run summary is the only place the raw outcome still
+        # surfaces — this step aggregates steps.<id>.outcome (which KEEPS the
+        # raw failure) into $GITHUB_STEP_SUMMARY. Raising the number of
+        # continue-on-error steps past the 17-ceiling (scripts/
+        # comment_hygiene_whitelist.json) is an owner decision; a new step
+        # must be added to this aggregation too.
+        if: always()
+        env:
+          OUT_COT: ${{ steps.cot.outcome }}
+          OUT_FORM4: ${{ steps.form4.outcome }}
+          OUT_STAKES13D: ${{ steps.stakes13d.outcome }}
+          OUT_FORM8K: ${{ steps.form8k.outcome }}
+          OUT_FORM_IPO: ${{ steps.form_ipo.outcome }}
+          OUT_IPO_PARSE: ${{ steps.ipo_parse.outcome }}
+          OUT_POLITICIAN: ${{ steps.politician.outcome }}
+          OUT_REDDIT: ${{ steps.reddit.outcome }}
+          OUT_MACRO_DISPLAY: ${{ steps.macro_display.outcome }}
+          OUT_VIX_DISPLAY: ${{ steps.vix_display.outcome }}
+          OUT_GDELT: ${{ steps.gdelt.outcome }}
+          OUT_PANEL_REBUILD: ${{ steps.panel_rebuild.outcome }}
+          OUT_PANEL_PRICES: ${{ steps.panel_prices.outcome }}
+          OUT_PANEL_MATERIALIZE: ${{ steps.panel_materialize.outcome }}
+          OUT_TICKER_META: ${{ steps.ticker_meta.outcome }}
+          OUT_REGIME_MACRO: ${{ steps.regime_macro.outcome }}
+          OUT_EVIDENCE_EXPORT: ${{ steps.evidence_export.outcome }}
+        run: |
+          {
+            echo "### Degrade report (continue-on-error steps)"
+            echo ""
+            echo "| step | outcome |"
+            echo "|---|---|"
+            degraded=0
+            for v in OUT_COT OUT_FORM4 OUT_STAKES13D OUT_FORM8K OUT_FORM_IPO \
+                     OUT_IPO_PARSE OUT_POLITICIAN OUT_REDDIT OUT_MACRO_DISPLAY \
+                     OUT_VIX_DISPLAY OUT_GDELT OUT_PANEL_REBUILD OUT_PANEL_PRICES \
+                     OUT_PANEL_MATERIALIZE OUT_TICKER_META OUT_REGIME_MACRO \
+                     OUT_EVIDENCE_EXPORT; do
+              step="${v#OUT_}"
+              outcome="${!v}"
+              echo "| ${step,,} | ${outcome:-skipped} |"
+              if [ "$outcome" != "success" ]; then
+                degraded=$((degraded + 1))
+              fi
+            done
+            echo ""
+            echo "degraded steps: **$degraded** / 17 (non-success outcomes above; the lane still succeeded)"
+          } >> "$GITHUB_STEP_SUMMARY"
