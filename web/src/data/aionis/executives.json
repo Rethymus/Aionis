@@ -1,13 +1,31 @@
 {
   "status": "ok",
-  "as_of": "2026-12-07",
-  "total": 85,
-  "issuers": 42,
+  "as_of": "2026-12-08",
+  "total": 87,
+  "issuers": 43,
   "window": {
     "start": "2026-05-01",
-    "end": "2026-12-07"
+    "end": "2026-12-08"
   },
   "events": [
+    {
+      "company": "Meta Platforms, Inc.",
+      "ticker": "META",
+      "filing_date": "2026-12-08",
+      "items": [
+        "5.02"
+      ],
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/meta-20261203.htm"
+    },
+    {
+      "company": "ADVANCED MICRO DEVICES INC",
+      "ticker": "AMD",
+      "filing_date": "2026-12-08",
+      "items": [
+        "5.02"
+      ],
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm"
+    },
     {
       "company": "JPMORGAN CHASE & CO",
       "ticker": "JPM",
@@ -865,13 +883,13 @@
     "HONEYWELL INTERNATIONAL INC": 4,
     "NVIDIA CORP": 4,
     "Salesforce, Inc.": 4,
+    "ADVANCED MICRO DEVICES INC": 3,
     "GENERAL DYNAMICS CORP": 3,
     "GENERAL ELECTRIC CO": 3,
     "HOME DEPOT, INC.": 3,
     "JPMORGAN CHASE & CO": 3,
     "MICROSOFT CORP": 3,
     "Merck & Co., Inc.": 3,
-    "ADVANCED MICRO DEVICES INC": 2,
     "AMERICAN EXPRESS CO": 2,
     "Alphabet Inc.": 2,
     "CHEVRON CORP": 2,
@@ -891,6 +909,7 @@
     "EXXON MOBIL CORP": 1,
     "JOHNSON & JOHNSON": 1,
     "MCDONALDS CORP": 1,
+    "Meta Platforms, Inc.": 1,
     "NETFLIX INC": 1,
     "ORACLE CORP": 1,
     "PEPSICO INC": 1,
@@ -903,6 +922,6 @@
     "VISA INC.": 1,
     "Walmart Inc.": 1
   },
-  "methodology": "SEC Form 8-K Item 5.02 officer/director-change filings \u2014 DERIVED from the committed form8k panel (category 'officer_changes'; public domain, 17 U.S.C. \u00a7105, filed-date PIT). v1 is FILING-STREAM level: one row per 8-K accession with the company, filing date, full item list and EDGAR primary-document link. Person-level extraction (who, which role, appointed vs departed) is DEFERRED: parsing names from 8-K free text is unreliable and an honest omission beats a guessed name \u2014 the same v1 boundary as the /congress PTR panel. Inherits the /events panel's bounded 50-issuer universe and its 2026-05-01..2026-12-07 window. Display-only, exploratory, not a research claim; NOT part of any OOS pipeline.",
-  "snapshot_ts": "2026-12-08T11:05:41.744430+00:00"
+  "methodology": "SEC Form 8-K Item 5.02 officer/director-change filings \u2014 DERIVED from the committed form8k panel (category 'officer_changes'; public domain, 17 U.S.C. \u00a7105, filed-date PIT). v1 is FILING-STREAM level: one row per 8-K accession with the company, filing date, full item list and EDGAR primary-document link. Person-level extraction (who, which role, appointed vs departed) is DEFERRED: parsing names from 8-K free text is unreliable and an honest omission beats a guessed name \u2014 the same v1 boundary as the /congress PTR panel. Inherits the /events panel's bounded 50-issuer universe and its 2026-05-01..2026-12-08 window. Display-only, exploratory, not a research claim; NOT part of any OOS pipeline.",
+  "snapshot_ts": "2026-12-09T11:05:10.400477+00:00"
 }
