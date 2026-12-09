@@ -203,7 +203,11 @@ def test_export_knowledge_shelf_end_to_end(tmp_path, monkeypatch) -> None:
     )
     web = tmp_path / "web"
     web.mkdir()
+    # 2026-12-09 monolith split: export_knowledge_shelf moved to export/shelf.py
+    # and reads its OWN module global — patch that binding; the facade attr is
+    # kept in sync for the split's re-export surface.
     monkeypatch.setattr(et, "WEB", web)
+    monkeypatch.setattr("export.shelf.WEB", web)
     monkeypatch.chdir(tmp_path)
     et.export_knowledge_shelf()
     payload = json.loads((web / "knowledge_shelf.json").read_text(encoding="utf-8"))

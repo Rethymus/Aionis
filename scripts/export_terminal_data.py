@@ -27,125 +27,101 @@ from pathlib import Path
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).parent))
-import export_quarto_data as eq  # reuse the shared payload builders
-
-WEB = Path("web/src/data/aionis")
-WEB.mkdir(parents=True, exist_ok=True)
-# Redirect the shared builders' output dir to the terminal data folder.
-eq.OUT = WEB
-
-
-def _stamp(payload: dict) -> dict:
-    """Inject an ISO-UTC snapshot timestamp (PIT honesty on the display layer).
-
-    Owner directive: every terminal panel must show 'as of when' so a visitor
-    can judge freshness. Mutates + returns the payload for chaining. Centralized
-    so all export_* writers carry a consistent ``snapshot_ts`` without per-function
-    drift.
-    """
-    payload["snapshot_ts"] = datetime.now(timezone.utc).isoformat()
-    return payload
-
-
-def _load_ticker_metadata() -> pd.DataFrame:
-    """Load cached ticker→(name, sector) map (built by scripts/build_ticker_metadata.py).
-
-    Returns an empty-frame fallback if the cache is missing (export must never
-    block on metadata — picks render with empty name/sector instead).
-    """
-    fp = Path("data/cache/ticker_metadata.parquet")
-    if not fp.exists():
-        return pd.DataFrame(columns=["ticker", "region", "name", "sector"])
-    return pd.read_parquet(fp)
-
-
-# B3: the calibration/drift exporters used to re-read the FULL price panels
-# (US track_b_panel: ~1.19M rows x 30 cols; CN) — five identical full loads
-# per export run where every consumer touches only
-# [date, ticker, forward_return_h]. One cached, column-pruned read per panel
-# per run; each caller gets a fresh COPY so downstream mutation (e.g.
-# picks_backtest's to_datetime on `date`) can never cross-contaminate
-# consumers. READ-side only: no panel file is ever written here.
-_CALIBRATION_PANEL_COLUMNS = ["date", "ticker", "forward_return_h"]
-_LONG_PANEL_CACHE: dict[str, pd.DataFrame] = {}
-
-
-def _load_long_panel(path_text: str, *, must_exist: bool = False) -> pd.DataFrame:
-    """Column-pruned long price-panel read, loaded ONCE per export run.
-
-    ``must_exist=True`` preserves the strict skip semantics of exporters that
-    deliberately let a missing panel raise FileNotFoundError (the _safe_export
-    guard then retains the tracked JSON); the tolerant default returns an
-    empty column-less frame — byte-identical downstream behavior to the old
-    ``if exists else DataFrame()`` fallbacks."""
-    cached = _LONG_PANEL_CACHE.get(path_text)
-    if cached is None:
-        path = Path(path_text)
-        if not path.exists():
-            if must_exist:
-                raise FileNotFoundError(2, "No such file or directory", path_text)
-            return pd.DataFrame()
-        cached = pd.read_parquet(path, columns=_CALIBRATION_PANEL_COLUMNS)
-        _LONG_PANEL_CACHE[path_text] = cached
-    return cached.copy()
-
-
-def _enrich_with_metadata(df: pd.DataFrame, meta: pd.DataFrame) -> pd.DataFrame:
-    """Left-join OOS scores with ticker metadata. Missing names ⇒ empty string."""
-    if meta.empty:
-        df = df.copy()
-        df["name"] = ""
-        df["sector"] = ""
-        return df
-    return df.merge(meta[["ticker", "name", "sector"]], on="ticker", how="left").fillna(
-        {"name": "", "sector": ""}
-    )
-
-
-def _calibration_disclaimer(calibration: dict) -> str:
-    """Honest null-aware disclosure, shown beside every prob_up readout."""
-    regions = calibration.get("regions", {})
-    parts = []
-    for r, payload in regions.items():
-        m = payload["meta"]  # CalibrationMeta dataclass
-        br = m.base_rate
-        spread = m.prob_max - m.prob_min
-        parts.append(
-            f"{r.upper()}: {m.n_pairs}-pair calibration, base rate "
-            f"{br:.2f}, calibrated range [{m.prob_min:.2f}, "
-            f"{m.prob_max:.2f}] (spread {spread:.2f})"
-        )
-    return (
-        "Model-readout probabilities (NOT investment advice). Method: "
-        f"{calibration.get('method', 'platt')} calibration on historical OOS "
-        "(score, realized forward-return) pairs; latest month predicted "
-        "out-of-sample. Research verdict (ledger #49): combined rank-IC "
-        "−0.0088, NULL — model discrimination is weak; calibrated probabilities "
-        "cluster near the base rate. "
-        + " | ".join(parts)
-    )
-
-
-def _committed_json(name: str):
-    """Parsed committed panel JSON (``web/src/data/aionis/<name>``), or None
-    when absent/malformed — the retain-guard's view of the tracked value."""
-    try:
-        return json.loads((WEB / name).read_text(encoding="utf-8"))
-    except Exception:  # noqa: BLE001 — missing optional payload -> None (skip-and-retain)
-        return None
-
-
-def _skip_retain(panel: str, reason: str) -> None:
-    """Degenerate-output retain guard (macro_drivers precedent, generalized
-    2026-08-22): a local run without the gitignored research caches (price
-    panels, ticker metadata) must never clobber a live committed panel with an
-    empty/partial shell — SKIP and keep the tracked JSON instead. Mirrors the
-    cot/form4/ipo 'retain last-committed value' convention."""
-    print(
-        f"[export-terminal] SKIP {panel}: {reason} "
-        "(tracked JSON retains last-committed value)",
-        flush=True,
-    )
+from export.common import (
+    _CALIBRATION_PANEL_COLUMNS as _CALIBRATION_PANEL_COLUMNS,
+)
+from export.common import (
+    _LONG_PANEL_CACHE as _LONG_PANEL_CACHE,
+)
+from export.common import (
+    WEB,
+    _calibration_disclaimer,
+    _committed_json,
+    _dh_read,
+    _enrich_with_metadata,
+    _load_long_panel,
+    _load_ticker_metadata,
+    _skip_retain,
+    _stamp,
+    _strict_jsonable,
+    eq,
+)
+from export.gitio import (
+    _COMMITTED_FP_CACHE as _COMMITTED_FP_CACHE,
+)
+from export.gitio import (
+    _HEAD_READER,
+)
+from export.gitio import (
+    _KS_GIT_DATE_CACHE as _KS_GIT_DATE_CACHE,
+)
+from export.gitio import (
+    _committed_fingerprint as _committed_fingerprint,
+)
+from export.gitio import (
+    _HeadBlobReader as _HeadBlobReader,
+)
+from export.gitio import (
+    _ks_git_date as _ks_git_date,
+)
+from export.gitio import (
+    _ks_git_date_map as _ks_git_date_map,
+)
+from export.gitio import (
+    _panel_fingerprint as _panel_fingerprint,
+)
+from export.gitio import (
+    _panel_fname as _panel_fname,
+)
+from export.runner import (
+    _EXPORT_DELTAS as _EXPORT_DELTAS,
+)
+from export.runner import (
+    _NEWEST_INPUT_MTIME as _NEWEST_INPUT_MTIME,
+)
+from export.runner import (
+    _PASS2_SKIP_UNCHANGED as _PASS2_SKIP_UNCHANGED,
+)
+from export.runner import (
+    _newest_input_mtime as _newest_input_mtime,
+)
+from export.runner import (
+    _safe_export,
+    export_panel_changes,
+)
+from export.shelf import (
+    _KS_CATEGORIES as _KS_CATEGORIES,
+)
+from export.shelf import (
+    _KS_CATEGORY_ORDER as _KS_CATEGORY_ORDER,
+)
+from export.shelf import (
+    _KS_EVIDENCE_ARTIFACTS as _KS_EVIDENCE_ARTIFACTS,
+)
+from export.shelf import (
+    _KS_META_SKIP as _KS_META_SKIP,
+)
+from export.shelf import (
+    _KS_RESEARCH_SOURCES as _KS_RESEARCH_SOURCES,
+)
+from export.shelf import (
+    _ks_classify as _ks_classify,
+)
+from export.shelf import (
+    _ks_clean_line as _ks_clean_line,
+)
+from export.shelf import (
+    _ks_evidence_artifacts as _ks_evidence_artifacts,
+)
+from export.shelf import (
+    _ks_summary as _ks_summary,
+)
+from export.shelf import (
+    _ks_title as _ks_title,
+)
+from export.shelf import (
+    export_knowledge_shelf,
+)
 
 
 def export_picks() -> tuple[str, int] | None:
@@ -3825,33 +3801,6 @@ _DATA_HEALTH_MANIFEST: list[tuple[str, str, str]] = [
 ]
 
 
-def _strict_jsonable(obj):
-    """Recursively map NaN/±Inf floats to None so the payload is STRICT JSON.
-
-    Python's json silently EMITS bare NaN (allow_nan default) and just as
-    silently reads it back — so every Python-side gate tolerated it while
-    Turbopack/browsers (strict parsers) rejected the file outright (the
-    2026-09-11 publish-site outage: theme_signals strength=NaN on a
-    degenerate cross-section). Display semantics: a non-computable strength
-    IS an honest null.
-    """
-    if isinstance(obj, float):
-        return None if (math.isnan(obj) or math.isinf(obj)) else obj
-    if isinstance(obj, dict):
-        return {k: _strict_jsonable(v) for k, v in obj.items()}
-    if isinstance(obj, list):
-        return [_strict_jsonable(v) for v in obj]
-    return obj
-
-
-def _dh_read(fname: str):
-    """Load a committed panel JSON defensively (missing/malformed → None)."""
-    try:
-        return json.loads((WEB / fname).read_text(encoding="utf-8"))
-    except (FileNotFoundError, json.JSONDecodeError):
-        return None
-
-
 # key → the panel's exported row list field (its natural "how many rows does
 # this panel carry" count). Panels that are indices/series rather than row
 # tables (metrics, market_context, macro_drivers, …) carry no entry → rows
@@ -7324,710 +7273,22 @@ def export_executives() -> None:
     )
 
 
-# --- knowledge shelf (browsable library over the repo's own method docs) ------
-#
-# The reference "bookshelf" equivalent, done WITHOUT content appropriation:
-# layer 1 is Aionis's OWN method library (docs/ + decisions/ — repo PolyForm-NC, zero
-# third-party copyright surface): a catalog of metadata + a first-paragraph
-# teaser extracted at EXPORT time into the tracked JSON (the web build
-# environment has no repo files, so the panel must carry its own catalog),
-# with the full text staying on GitHub (link-out). Layer 2 is a FIXED
-# editorially-curated bookmark list of first-hand public research sources —
-# link-out + one static sentence, no fetching, no scraping, no summary APIs.
-
-# Category whitelist — the shelf's five fixed rails (contract-tested).
-_KS_CATEGORIES = ("preregistration", "adr", "results", "rubric", "theory")
-_KS_CATEGORY_ORDER = {c: i for i, c in enumerate(_KS_CATEGORIES)}
-
-# Curated outbound bookmarks moved verbatim to scripts/ks_sources.py (round-34:
-# single source of truth shared with export_research_dossier — breaks the
-# circular hash dependency dossier<->shelf).
-from ks_sources import RESEARCH_SOURCES as _KS_RESEARCH_SOURCES  # noqa: E402
-
-# Layer 3 — generated evidence artifacts: the self-contained HTML evidence
-# cards produced by earlier research rounds (tracked under reports/evidence/).
-# The catalog entries are fixed literals (bilingual names/descriptions are
-# static strings, not scraped); sha256 + byte count are computed AT EXPORT
-# TIME from the local tracked file so a reader can verify the downloaded
-# artifact byte-for-byte against the catalog entry. A missing file degrades
-# honestly (sha256/n_bytes = null) — never a fabricated hash.
-_KS_EVIDENCE_ARTIFACTS: list[dict[str, str]] = [
-    {
-        "id": "atlas-claim-v1",
-        "name_en": "Headline claim evidence card",
-        "name_zh": "头条主张证据卡",
-        "desc_en": (
-            "Single-page glance of the headline claim: IC / CI / p / verdict "
-            "/ SESOI — the provenance-pinned counterpart of web/out/atlas.html."
-        ),
-        "desc_zh": (
-            "头条主张的单页速览：IC / CI / p / verdict / SESOI——"
-            "web/out/atlas.html 的可溯源对应物。"
-        ),
-        "path": "reports/evidence/atlas-claim-v1.html",
-        "url": (
-            "https://github.com/Rethymus/Aionis/blob/main/"
-            "reports/evidence/atlas-claim-v1.html"
-        ),
-    },
-    {
-        "id": "research-dossier-v1",
-        "name_en": "Research provenance dossier",
-        "name_zh": "溯源研究档案",
-        "desc_en": (
-            "Full provenance chain — 24-entry source register through report "
-            "to modeling analysis — with a closed [S#] citation loop."
-        ),
-        "desc_zh": (
-            "溯源研究档案：24 条来源登记表 → 报告 → 建模分析全流程，"
-            "[S#] 引用闭包。"
-        ),
-        "path": "reports/evidence/research-dossier-v1.html",
-        "url": (
-            "https://github.com/Rethymus/Aionis/blob/main/"
-            "reports/evidence/research-dossier-v1.html"
-        ),
-    },
-    {
-        "id": "research-dossier-b-v1",
-        "name_en": "Phase B meta dossier",
-        "name_zh": "Phase B 元档案",
-        "desc_en": (
-            "Meta-only card for the fundamental-timing claim: differential "
-            "values, ledger reconciliation, IC series summary, controls."
-        ),
-        "desc_zh": (
-            "基本面时点主张的 meta-only 卡：差分值、账本对账、IC 序列摘要、"
-            "控制检验。"
-        ),
-        "path": "reports/evidence/research-dossier-b-v1.html",
-        "url": (
-            "https://github.com/Rethymus/Aionis/blob/main/"
-            "reports/evidence/research-dossier-b-v1.html"
-        ),
-    },
-    {
-        "id": "research-dossier-d-v1",
-        "name_en": "Phase D meta dossier",
-        "name_zh": "Phase D 元档案",
-        "desc_en": (
-            "Meta-only card for the relationship-bundle claim: differential "
-            "values, ledger reconciliation, IC series summary, controls."
-        ),
-        "desc_zh": (
-            "关系网络主张的 meta-only 卡：差分值、账本对账、IC 序列摘要、"
-            "控制检验。"
-        ),
-        "path": "reports/evidence/research-dossier-d-v1.html",
-        "url": (
-            "https://github.com/Rethymus/Aionis/blob/main/"
-            "reports/evidence/research-dossier-d-v1.html"
-        ),
-    },
-    {
-        "id": "research-dossier-e1-v1",
-        "name_en": "Phase E1 meta dossier",
-        "name_zh": "Phase E1 元档案",
-        "desc_en": (
-            "Meta-only card for the cross-firm propagation claim: differential "
-            "values, ledger reconciliation, IC series summary, controls."
-        ),
-        "desc_zh": (
-            "跨公司传播主张的 meta-only 卡：差分值、账本对账、IC 序列摘要、"
-            "控制检验。"
-        ),
-        "path": "reports/evidence/research-dossier-e1-v1.html",
-        "url": (
-            "https://github.com/Rethymus/Aionis/blob/main/"
-            "reports/evidence/research-dossier-e1-v1.html"
-        ),
-    },
-]
-
-# ADR-style front-matter list rows ("- **date:** 2026-07-27") are registry
-# metadata, not prose — skipped when mining the teaser.
-_KS_META_SKIP = re.compile(
-    r"^(date|status|supersedes|superseded\s+by|deciders|tags?)\s*:", re.IGNORECASE
-)
-
-
-def _ks_clean_line(line: str) -> str:
-    """Strip markdown decoration from one line to plain prose."""
-    s = line.strip()
-    if s.startswith(">"):  # blockquote: the project's own status-line convention
-        s = s.lstrip(">").strip()
-    s = re.sub(r"<!--.*?-->", "", s)  # html comments
-    s = re.sub(r"^#{1,6}\s*", "", s)  # heading markers
-    s = re.sub(r"^[-*+]\s+", "", s)  # list markers
-    s = re.sub(r"`([^`]*)`", r"\1", s)  # inline code
-    s = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", s)  # links -> text
-    s = s.replace("**", "").replace("*", "")
-    return s.strip()
-
-
-def _ks_title(text: str, rel: str) -> str:
-    """First '# ' heading as the shelf title; filename stem when absent."""
-    for line in text.splitlines():
-        if line.startswith("# "):
-            t = _ks_clean_line(line[2:])
-            if t:
-                return t
-    return Path(rel).stem  # honest fallback: doc without a # heading
-
-
-def _ks_summary(text: str, max_sentences: int = 3, max_chars: int = 240) -> str:
-    """First 2-3 sentences of body prose as a safe teaser slice.
-
-    Skips the title line, code fences, tables, headings and html comments;
-    keeps blockquote status lines (the repo's own summary convention) and
-    list prose. Hard-capped at ``max_chars`` so the payload stays a catalog,
-    never a content copy.
-    """
-    prose: list[str] = []
-    in_fence = False
-    seen_title = False
-    for line in text.splitlines():
-        if line.strip().startswith("```"):
-            in_fence = not in_fence
-            continue
-        if in_fence:
-            continue
-        if not seen_title:
-            if line.startswith("# "):
-                seen_title = True
-            continue
-        s = line.strip()
-        if not s or s.startswith(("<!--", "|", "#")):
-            continue
-        c = _ks_clean_line(line)
-        if not c or _KS_META_SKIP.match(c):
-            continue
-        prose.append(c)
-    joined = " ".join(prose)
-    # Sentence boundaries: CJK terminators always; ASCII '.' only when the
-    # next char is whitespace/EOL (keeps "v0.1", "e.g" from splitting).
-    sentences: list[str] = []
-    buf = ""
-    for i, ch in enumerate(joined):
-        buf += ch
-        if ch in "。！？!?" or (
-            ch == "." and (i + 1 == len(joined) or joined[i + 1] in " \t")
-        ):
-            sentences.append(buf.strip())
-            buf = ""
-    if buf.strip():
-        sentences.append(buf.strip())
-    picked: list[str] = []
-    total = 0
-    for s in sentences:
-        if len(picked) >= max_sentences or total + len(s) > max_chars:
-            break
-        picked.append(s)
-        total += len(s) + 1
-    teaser = " ".join(picked)
-    if not teaser and sentences:  # single over-long first sentence
-        teaser = sentences[0]
-    if len(teaser) > max_chars:
-        teaser = teaser[:max_chars].rstrip() + "…"
-    return teaser
-
-
-def _ks_classify(rel: str) -> str:
-    """Shelf category for a repo .md path (the 5-rail whitelist)."""
-    parts = rel.split("/")
-    stem = Path(rel).stem.lower()
-    if "preregistration" in stem:
-        return "preregistration"
-    if stem == "results" or stem.endswith("-results"):
-        return "results"
-    if parts[0] == "decisions":  # ADR-*.md + the index registry
-        return "adr"
-    if "rubric" in stem or stem == "data-license-allowlist":
-        return "rubric"
-    return "theory"
-
-
-# B3: export_knowledge_shelf used to run one `git log -1` subprocess PER doc
-# (~75 docs/decisions files). One `git log --name-only` walk over HEAD
-# builds the whole path -> last-commit-date map in a single process; each
-# `_ks_git_date` call then reads the memo. Same values as the per-file calls
-# (first appearance of a path in the newest-first history = its last commit;
-# paths that never appear — untracked/new — degrade to the same honest null).
-_KS_GIT_DATE_CACHE: dict[str, str | None] | None = None
-
-
-def _ks_git_date_map() -> dict[str, str | None]:
-    """One-process map of {repo-relative path: last-commit YYYY-MM-DD}.
-
-    Walks the full HEAD history newest-first; the FIRST time a path appears
-    is its most recent touching commit. Local repo only — no network, no
-    fetch; any git failure degrades every entry to None (honest null)."""
-    import subprocess  # local-repo query; no network, no fetch
-
-    global _KS_GIT_DATE_CACHE
-    if _KS_GIT_DATE_CACHE is not None:
-        return _KS_GIT_DATE_CACHE
-    dates: dict[str, str | None] = {}
-    try:
-        out = subprocess.run(  # fixed argv, no user input
-            ["git", "-c", "core.quotePath=false", "log",
-             "--name-only", "--pretty=format:%x00%cI", "HEAD", "--"],
-            capture_output=True,
-            text=True,
-            encoding="utf-8",
-            errors="replace",
-            timeout=60,
-            check=True,
-        ).stdout
-    except Exception:  # noqa: BLE001 — git-date probe outside a repo; cache None dates
-        _KS_GIT_DATE_CACHE = dates
-        return dates  # outside a repo / git unavailable: every date None
-    current_date: str | None = None
-    for line in out.split("\n"):
-        if line.startswith("\x00"):
-            current_date = line[1:11] if len(line) >= 11 else None
-            continue
-        rel = line.strip()
-        if rel and current_date and rel not in dates:
-            dates[rel] = current_date
-    _KS_GIT_DATE_CACHE = dates
-    return dates
-
-
-def _ks_git_date(rel: str) -> str | None:
-    """Last commit date (YYYY-MM-DD) that touched the file — LOCAL git only."""
-    return _ks_git_date_map().get(rel)
-
-
-def _ks_evidence_artifacts() -> list[dict[str, object]]:
-    """Pin export-time sha256 + byte count for the tracked evidence artifacts.
-
-    The catalog entries are frozen literals; the hash and size are computed
-    HERE from the LOCAL tracked file so a reader can verify the downloaded
-    artifact byte-for-byte against the catalog entry. A missing file degrades
-    honestly (sha256/n_bytes = null) — never a fabricated hash.
-
-    Hashes/bytes are over **LF-normalized content** (CRLF folded to LF) — the
-    git-blob / GitHub-raw form. A working-tree checkout under autocrlf would
-    otherwise pin a checkout-dependent hash and break verification for anyone
-    downloading the raw artifact (observed live in the H3 integration: a CRLF
-    checkout pinned 47,057 bytes where the LF blob is 46,768).
-    """
-    out: list[dict[str, object]] = []
-    for spec in _KS_EVIDENCE_ARTIFACTS:
-        entry: dict[str, object] = dict(spec)
-        p = Path(spec["path"])
-        if p.is_file():
-            raw = p.read_bytes().replace(b"\r\n", b"\n")
-            entry["sha256"] = hashlib.sha256(raw).hexdigest()
-            entry["n_bytes"] = len(raw)
-        else:
-            entry["sha256"] = None  # honest null: artifact absent on checkout
-            entry["n_bytes"] = None
-        out.append(entry)
-    return out
-
-
-def export_knowledge_shelf() -> None:
-    """Method shelf catalog over docs/ + decisions/ (display-only, zero network).
-
-    Writes the browsable JSON the /shelf page renders: per-doc metadata (title
-    / path / category / last-commit date / char count / first-2-3-sentence
-    teaser) with link-outs to the GitHub source, category counters (KPI), and
-    the fixed curated research-source bookmarks. The web build environment has
-    no repo files — the panel MUST carry its own catalog (build-time static
-    read, never a runtime fs access). Zero network: git dates come from the
-    local repository; the curated layer is frozen literals in the exporter.
-    """
-    if not Path("docs").is_dir():
-        raise FileNotFoundError("docs/ (repo method library)")
-    if not Path("decisions").is_dir():
-        raise FileNotFoundError("decisions/ (ADR registry)")
-    files = sorted(
-        str(p).replace("\\", "/")
-        for p in (*Path("docs").glob("*.md"), *Path("decisions").glob("*.md"))
-    )
-    docs = []
-    for rel in files:
-        text = Path(rel).read_text(encoding="utf-8")
-        docs.append({
-            "title": _ks_title(text, rel),
-            "path": rel,
-            "category": _ks_classify(rel),
-            "date": _ks_git_date(rel),
-            "n_chars": len(re.sub(r"\s", "", text)),
-            "summary": _ks_summary(text),
-            "url": f"https://github.com/Rethymus/Aionis/blob/main/{rel}",
-        })
-    # Deterministic order: category rail order, then path.
-    docs.sort(key=lambda d: (_KS_CATEGORY_ORDER[d["category"]], d["path"]))
-    categories = {c: sum(1 for d in docs if d["category"] == c) for c in _KS_CATEGORIES}
-    dates = [d["date"] for d in docs if d["date"]]
-    artifacts = _ks_evidence_artifacts()
-    payload = {
-        "status": "ok",
-        # Shelf freshness = the newest last-commit date among the cataloged
-        # docs (the panel advances on the repo's own documentation cadence).
-        "as_of": max(dates) if dates else None,
-        "n_docs": len(docs),
-        "n_categories": sum(1 for c in categories.values() if c),
-        "categories": categories,
-        "docs": docs,
-        "research_sources": _KS_RESEARCH_SOURCES,
-        "evidence_artifacts": artifacts,
-        "methodology": (
-            "Layer 1 — Aionis's OWN method library: catalog of docs/ + "
-            "decisions/ markdown (repo PolyForm-NC; zero third-party copyright "
-            "surface). Each entry carries metadata plus a safe teaser slice "
-            "(first 2-3 sentences, <=240 chars) extracted at export time; "
-            "the full text stays on GitHub (link-out). Dates are last-commit "
-            "dates read from the LOCAL git repository (no network). Layer 2 "
-            "— a FIXED editorially-curated bookmark list of first-hand "
-            "public research sources (BIS / Fed FEDS / IMF / NBER / arXiv "
-            "q-fin / FRASER / FRED-ALFRED / RePEc): link-out + one static "
-            "sentence each, no fetching, no scraping, no summary APIs — "
-            "copyright stays with the authors, we only catalog. Categories "
-            "are a fixed 5-rail whitelist (preregistration / adr / results / "
-            "rubric / theory); n_docs reconciles to the sum of the rails. "
-            "Layer 3 — generated evidence artifacts: self-contained HTML, "
-            "byte-stable, sha256 + byte count pinned at export time from the "
-            "local tracked file so a reader can verify the download against "
-            "the catalog (a missing file degrades honestly to null — never "
-            "fabricated). Superseded artifact versions are retained under "
-            "reports/evidence/archive/ (move-don't-delete — the archive only "
-            "grows). Display-only reference lane — never part of any "
-            "research or OOS pipeline."
-        ),
-    }
-    (WEB / "knowledge_shelf.json").write_text(json.dumps(_stamp(payload), indent=2))
-    print(
-        f"[export-terminal] knowledge_shelf: {len(docs)} docs across "
-        f"{payload['n_categories']} categories "
-        f"({', '.join(f'{c}={n}' for c, n in categories.items())}), "
-        f"{len(artifacts)} evidence artifacts, "
-        f"as_of {payload['as_of']}",
-        flush=True,
-    )
-
-
-# Round 213: per-panel OLD->NEW capture for the "what changed last night"
-# view. Every exporter funnels through _safe_export — the wrapper snapshots
-# the committed panel's (sha, as_of) before the run and the new one after,
-# so the delta strip reflects the REAL committed transition, never a guess.
-_EXPORT_DELTAS: list[dict] = []
-
-
-def _panel_fname(name: str) -> str:
-    """Registration names are bare keys ('ark'), files are '<key>.json'
-    (round-245 bug: both fingerprint readers did WEB/name and found NOTHING
-    for every panel — the registry has been vacuous since round 213)."""
-    return name if name.endswith(".json") else f"{name}.json"
-
-
-class _HeadBlobReader:
-    """Long-lived ``git cat-file --batch`` child — ONE process for every HEAD
-    blob read in this run (B3: ``_committed_fingerprint`` used to spawn one
-    `git show` per panel, ~59 processes per export).
-
-    Request/response protocol per spec: write ``<spec>\n``, read the header
-    line (``<spec> missing`` or ``<spec> blob <size>``), then read exactly
-    ``size`` bytes + the trailing LF. Any failure kills the child; the next
-    call transparently re-spawns. Local repo only — no network."""
-
-    def __init__(self) -> None:
-        self._proc: object | None = None
-        self._atexit_registered = False
-
-    def _spawn(self):
-        import atexit
-        import subprocess
-
-        try:
-            proc = subprocess.Popen(
-                ["git", "cat-file", "--batch"],
-                stdin=subprocess.PIPE,
-                stdout=subprocess.PIPE,
-                stderr=subprocess.DEVNULL,
-                cwd=WEB.parent.parent,
-            )
-        except OSError:
-            return None
-        if not self._atexit_registered:
-            atexit.register(self.close)
-            self._atexit_registered = True
-        return proc
-
-    def get(self, spec: str) -> bytes | None:
-        proc = self._proc if (self._proc is not None and self._proc.poll() is None) else None
-        if proc is None:
-            proc = self._spawn()
-            self._proc = proc
-        if proc is None:
-            return None  # git unavailable: identical to "not in HEAD"
-        try:
-            proc.stdin.write((spec + "\n").encode("utf-8"))
-            proc.stdin.flush()
-            header = proc.stdout.readline()
-            if not header:
-                raise RuntimeError("cat-file closed the pipe")
-            parts = header.decode("utf-8", errors="replace").strip().split(" ")
-            if len(parts) < 2 or parts[-1] == "missing":
-                return None
-            size = int(parts[-1])
-            content = proc.stdout.read(size)
-            if content is None or len(content) != size:
-                raise RuntimeError("short read from cat-file")
-            proc.stdout.read(1)  # trailing LF after the blob
-            return content
-        except Exception:  # noqa: BLE001 — broken head-reader child torn down; next call re-spawns
-            # Broken child: tear it down; the next call re-spawns fresh.
-            self.close()
-            return None
-
-    def close(self) -> None:
-        proc, self._proc = self._proc, None
-        if proc is None:
-            return
-        try:
-            if proc.stdin is not None:
-                proc.stdin.close()
-            if proc.stdout is not None:
-                proc.stdout.close()
-            proc.terminate()
-            proc.wait(timeout=5)
-        except Exception:  # noqa: BLE001 — teardown swallow (audit-D whitelist: terminate/wait race)
-            pass
-
-
-_HEAD_READER = _HeadBlobReader()
-# Per-run memo: names are fingerprinted once (the wrapper calls this exactly
-# once per panel per run, but pass-2/panel_changes flows may re-query).
-_COMMITTED_FP_CACHE: dict[str, tuple[str, str | None]] = {}
-
-
-def _committed_fingerprint(name: str) -> tuple[str, str | None]:
-    """Fingerprint of the file AS LAST COMMITTED (git HEAD).
-
-    Round 243 bug fix: the lane runs export_terminal_data TWICE per evening
-    (pass 2 picks up the pct parse). The intra-process before/after capture
-    made pass 2 record changed=0 for everything (its "before" was pass 1's
-    fresh output), erasing the evening's true delta story from the registry.
-    Comparing against HEAD instead makes the registry mean "vs last commit"
-    — stable across passes. Untracked files have no HEAD version (new panel
-    = empty before, honestly "changed" once written).
-
-    B3: the HEAD blob is read through ONE shared ``git cat-file --batch``
-    child (see :class:`_HeadBlobReader`) instead of one `git show` per
-    panel; results are memoized per name for the run. Byte semantics are
-    unchanged (HEAD content or the honest ("", None) when absent)."""
-    if name in _COMMITTED_FP_CACHE:
-        return _COMMITTED_FP_CACHE[name]
-    raw = _HEAD_READER.get(f"HEAD:web/src/data/aionis/{_panel_fname(name)}")
-    if raw is None:
-        out = ("", None)
-        _COMMITTED_FP_CACHE[name] = out
-        return out
-    try:
-        payload = json.loads(raw)
-        as_of = payload.get("as_of")
-        payload.pop("snapshot_ts", None)
-        content = json.dumps(payload, sort_keys=True, ensure_ascii=False)
-        sha = hashlib.sha256(content.encode("utf-8")).hexdigest()[:12]
-        out = (sha, str(as_of) if as_of is not None else None)
-    except Exception:  # noqa: BLE001 — unreadable committed artifact -> raw-hash fingerprint
-        out = (hashlib.sha256(raw).hexdigest()[:12], None)
-    _COMMITTED_FP_CACHE[name] = out
-    return out
-
-
-def _panel_fingerprint(name: str) -> tuple[str, str | None]:
-    """Content fingerprint EXCLUDING snapshot_ts (every _stamp call refreshes
-    it, so raw-byte comparison would mark every panel "changed" every run —
-    meaningless). Hash the canonical re-serialization with snapshot_ts
-    dropped; as_of still reported separately (it IS the freshness signal)."""
-    fp = WEB / _panel_fname(name)
-    if not fp.exists():
-        return ("", None)
-    raw = fp.read_bytes()
-    try:
-        payload = json.loads(raw)
-        as_of = payload.get("as_of")
-        payload.pop("snapshot_ts", None)
-        content = json.dumps(payload, sort_keys=True, ensure_ascii=False)
-        sha = hashlib.sha256(content.encode("utf-8")).hexdigest()[:12]
-        return (sha, str(as_of) if as_of is not None else None)
-    except Exception:  # noqa: BLE001 — same raw-hash fallback for the gitignored bytes
-        sha = hashlib.sha256(raw).hexdigest()[:12]
-        return (sha, None)
-
-
-# B3: pass-2 incremental mode (opt-in via --pass2; --full restores the
-# unconditional export). The evening lane runs the exporter TWICE; pass 2
-# exists only to pick up caches that finished parsing after pass 1. In
-# pass-2 mode an exporter whose on-disk panel ALREADY equals its committed
-# HEAD fingerprint AND whose input artifacts (data/cache, runs) are all
-# OLDER than the on-disk panel is skipped: nothing has fed it since its
-# last write, so a rerun can only reproduce the same bytes. Any input newer
-# than the panel (the pct-parse case) forces a real rerun. --full disables
-# the skip entirely (the CI default is and stays a full export).
-_PASS2_SKIP_UNCHANGED = False
-_NEWEST_INPUT_MTIME: float | None = None
-
-
-def _newest_input_mtime() -> float:
-    """Newest mtime across the exporters' input artifact roots (data/cache,
-    runs) — computed once per run. 0.0 when the roots are absent (fresh CI
-    checkout; irrelevant there, CI never enters pass-2 mode)."""
-    global _NEWEST_INPUT_MTIME
-    if _NEWEST_INPUT_MTIME is not None:
-        return _NEWEST_INPUT_MTIME
-    newest = 0.0
-    for root in (Path("data/cache"), Path("runs")):
-        if not root.is_dir():
-            continue
-        for p in root.rglob("*"):
-            try:
-                m = p.stat().st_mtime
-            except OSError:
-                continue
-            if m > newest:
-                newest = m
-    _NEWEST_INPUT_MTIME = newest
-    return newest
-
-
-def _safe_export(name: str, fn, /, *args, **kwargs):
-    """Best-effort guard for the daily CI refresh.
-
-    ``refresh-terminal-data`` runs on a fresh checkout where the gitignored
-    research artifacts (``runs/*.parquet`` OOS scores + feature panels and
-    ``runs/*.json`` surveys) and some ``data/cache/*.parquet`` caches are absent
-    — they regenerate on research cadence, not daily. An exporter whose source is
-    missing skips with a log, leaving the tracked ``web/src/data/aionis/*.json``
-    at its last committed value. Only ``FileNotFoundError`` is swallowed, so
-    genuine bugs still surface. Returns the wrapped call's value, or ``None``.
-
-    Pass-2 mode (``--pass2``): an exporter whose on-disk panel already equals
-    its committed HEAD fingerprint and has not been fed by any newer input
-    artifact is skipped WITHOUT running (zero-change), while still appearing
-    in the what-changed registry (round-214 honesty). ``--full`` wins over
-    ``--pass2``."""
-    before_sha, before_as_of = _committed_fingerprint(name)
-    if _PASS2_SKIP_UNCHANGED:
-        cur_sha, cur_as_of = _panel_fingerprint(name)
-        fp = WEB / _panel_fname(name)
-        if cur_sha and cur_sha == before_sha:
-            try:
-                panel_mtime = fp.stat().st_mtime
-            except OSError:
-                panel_mtime = 0.0
-            if panel_mtime >= _newest_input_mtime():
-                _EXPORT_DELTAS.append({
-                    "file": name,
-                    "changed": False,
-                    "skipped": True,
-                    "skip_reason": "pass2-unchanged",
-                    "as_of_before": cur_as_of,
-                    "as_of_after": cur_as_of,
-                    "sha_before": cur_sha,
-                    "sha_after": cur_sha,
-                })
-                print(
-                    f"[export-terminal] PASS2-SKIP {name}: on-disk panel == HEAD "
-                    f"and no newer input artifact; exporter not run",
-                    flush=True,
-                )
-                return None
-    try:
-        out = fn(*args, **kwargs)
-    except FileNotFoundError as e:
-        print(
-            f"[export-terminal] SKIP {name}: {e.filename or e} not present "
-            f"(research/cache artifact absent on fresh CI checkout; tracked "
-            f"JSON retains last-committed value)",
-            flush=True,
-        )
-        # Round 214: a skipped exporter must still appear in the what-changed
-        # registry (honest absent-entry — the panel was retained, not ran);
-        # otherwise n_tracked undercounts and retained panels are invisible.
-        _EXPORT_DELTAS.append({
-            "file": name,
-            "changed": False,
-            "skipped": True,
-            "as_of_before": before_as_of,
-            "as_of_after": before_as_of,
-            "sha_before": before_sha or None,
-            "sha_after": before_sha or None,
-        })
-        return None
-    after_sha, after_as_of = _panel_fingerprint(name)
-    _EXPORT_DELTAS.append({
-        "file": name,
-        "changed": before_sha != after_sha,
-        "as_of_before": before_as_of,
-        "as_of_after": after_as_of,
-        "sha_before": before_sha or None,
-        "sha_after": after_sha or None,
-    })
-    return out
-
-
-def export_panel_changes() -> None:
-    """Round 213 — the "what changed last night" registry (display-only).
-
-    Persists the per-panel OLD->NEW transitions captured by _safe_export
-    during this run: which panels changed, as_of before/after, short shas.
-    Written AFTER every exporter (registered last in main()); regenerated
-    wholesale each run (idempotent — a re-run with unchanged panels records
-    changed=false everywhere, honestly). Consumers render the delta strip;
-    the ledger-of-record stays runs/ + git history — this is the human view.
-    """
-    if not _EXPORT_DELTAS:
-        _skip_retain("panel_changes", "no exporter ran (fresh checkout?)")
-        return
-    changed = [d for d in _EXPORT_DELTAS if d["changed"]]
-    advanced = [
-        d for d in changed if d["as_of_after"] and d["as_of_after"] != d["as_of_before"]
-    ]
-    payload = {
-        "status": "ok",
-        "as_of": datetime.now().date().isoformat(),
-        "n_tracked": len(_EXPORT_DELTAS),
-        "n_changed": len(changed),
-        "n_as_of_advanced": len(advanced),
-        "changes": _EXPORT_DELTAS,
-        "methodology": (
-            "Per-panel committed-transition registry captured by the export "
-            "wrapper (sha256[:12] + as_of before/after each exporter run). "
-            "changed=false means byte-identical this run (honest no-op). "
-            "Display-only view over git history; the audit trail of record "
-            "is runs/ + the repository itself."
-        ),
-    }
-    (WEB / "panel_changes.json").write_text(
-        json.dumps(_stamp(payload), indent=2, allow_nan=False)
-    )
-    print(
-        f"[export-terminal] panel_changes: {len(changed)}/{len(_EXPORT_DELTAS)} "
-        f"panels changed this run ({len(advanced)} as_of advanced)",
-        flush=True,
-    )
 
 
 def main(*, pass2: bool = False, full: bool = False) -> None:
     # B3: pass-2 incremental mode (see _PASS2_SKIP_UNCHANGED). Default flags =
     # the historical unconditional full export (CI unchanged); --full
     # overrides --pass2 (the fallback the evening lane keeps for forensics).
-    global _PASS2_SKIP_UNCHANGED
-    _PASS2_SKIP_UNCHANGED = pass2 and not full
-    if _PASS2_SKIP_UNCHANGED:
+    import export.runner as _runner_mod
+    _runner_mod._PASS2_SKIP_UNCHANGED = pass2 and not full
+    if _runner_mod._PASS2_SKIP_UNCHANGED:
         print("[export-terminal] pass-2 mode: zero-change panels (on-disk == "
               "HEAD, no newer inputs) will be skipped; --full disables",
               flush=True)
     try:
         _run_all_exporters()
     finally:
-        _PASS2_SKIP_UNCHANGED = False
+        _runner_mod._PASS2_SKIP_UNCHANGED = False
         _HEAD_READER.close()  # no lingering child past the run
 
 

@@ -101,6 +101,9 @@ select = ["E", "F", "I", "W", "UP", "B", "BLE", "RUF100"]
 "scripts/build_static_site.py" = ["E501"]
 # Data-export script: long event labels + collector/clearance descriptions.
 "scripts/export_terminal_data.py" = ["E501"]
+# Terminal export package (2026-12-09 monolith split): move-only code lifted
+# from export_terminal_data.py keeps the same long-line shape.
+"scripts/export/*.py" = ["E501"]
 # Form 4 orchestrator tests: compact XML fixtures + monkeypatch chains run long.
 "tests/test_form4_orchestrator.py" = ["E501"]
 # Streamlit entrypoint: the repo-root sys.path bootstrap MUST precede the
