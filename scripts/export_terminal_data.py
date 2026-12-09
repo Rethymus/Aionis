@@ -59,6 +59,37 @@ def _load_ticker_metadata() -> pd.DataFrame:
     return pd.read_parquet(fp)
 
 
+# B3: the calibration/drift exporters used to re-read the FULL price panels
+# (US track_b_panel: ~1.19M rows x 30 cols; CN) — five identical full loads
+# per export run where every consumer touches only
+# [date, ticker, forward_return_h]. One cached, column-pruned read per panel
+# per run; each caller gets a fresh COPY so downstream mutation (e.g.
+# picks_backtest's to_datetime on `date`) can never cross-contaminate
+# consumers. READ-side only: no panel file is ever written here.
+_CALIBRATION_PANEL_COLUMNS = ["date", "ticker", "forward_return_h"]
+_LONG_PANEL_CACHE: dict[str, pd.DataFrame] = {}
+
+
+def _load_long_panel(path_text: str, *, must_exist: bool = False) -> pd.DataFrame:
+    """Column-pruned long price-panel read, loaded ONCE per export run.
+
+    ``must_exist=True`` preserves the strict skip semantics of exporters that
+    deliberately let a missing panel raise FileNotFoundError (the _safe_export
+    guard then retains the tracked JSON); the tolerant default returns an
+    empty column-less frame — byte-identical downstream behavior to the old
+    ``if exists else DataFrame()`` fallbacks."""
+    cached = _LONG_PANEL_CACHE.get(path_text)
+    if cached is None:
+        path = Path(path_text)
+        if not path.exists():
+            if must_exist:
+                raise FileNotFoundError(2, "No such file or directory", path_text)
+            return pd.DataFrame()
+        cached = pd.read_parquet(path, columns=_CALIBRATION_PANEL_COLUMNS)
+        _LONG_PANEL_CACHE[path_text] = cached
+    return cached.copy()
+
+
 def _enrich_with_metadata(df: pd.DataFrame, meta: pd.DataFrame) -> pd.DataFrame:
     """Left-join OOS scores with ticker metadata. Missing names ⇒ empty string."""
     if meta.empty:
@@ -135,10 +166,8 @@ def export_picks() -> tuple[str, int] | None:
     meta = _load_ticker_metadata()
 
     # Calibration on real OOS history (per-region latest, walk-forward=False).
-    us_panel_path = Path("data/cache/track_b_panel.parquet")
-    cn_panel_path = Path("data/cache/cn_price_panel.parquet")
-    us_panel = pd.read_parquet(us_panel_path) if us_panel_path.exists() else pd.DataFrame()
-    cn_panel = pd.read_parquet(cn_panel_path) if cn_panel_path.exists() else pd.DataFrame()
+    us_panel = _load_long_panel("data/cache/track_b_panel.parquet")
+    cn_panel = _load_long_panel("data/cache/cn_price_panel.parquet")
     calibration = calibrate_latest_month(df, us_panel, cn_panel)
 
     # Per-region prob_up lookup.
@@ -274,10 +303,8 @@ def export_sector_breakdown() -> None:
     latest = _enrich_with_metadata(latest, meta)
     latest["sector"] = latest["sector"].replace("", "Unclassified").fillna("Unclassified")
 
-    us_panel_path = Path("data/cache/track_b_panel.parquet")
-    cn_panel_path = Path("data/cache/cn_price_panel.parquet")
-    us_panel = pd.read_parquet(us_panel_path) if us_panel_path.exists() else pd.DataFrame()
-    cn_panel = pd.read_parquet(cn_panel_path) if cn_panel_path.exists() else pd.DataFrame()
+    us_panel = _load_long_panel("data/cache/track_b_panel.parquet")
+    cn_panel = _load_long_panel("data/cache/cn_price_panel.parquet")
     calibration = calibrate_latest_month(oos, us_panel, cn_panel)
     prob_lookup: dict[tuple[str, str], float] = {}
     for r, payload in calibration["regions"].items():
@@ -348,9 +375,12 @@ def export_picks_backtest() -> None:
     oos = pd.read_parquet("runs/track_c_confirmatory_oos_scores.parquet")
     oos["date"] = pd.to_datetime(oos["date"])
     meta = _load_ticker_metadata()
-    us_panel = pd.read_parquet(Path("data/cache/track_b_panel.parquet"))
+    # must_exist=True keeps the historical behavior: a missing panel raises
+    # FileNotFoundError so _safe_export skips this exporter entirely (and the
+    # loader's per-run 3-column cache makes this a pruned read, not a full one).
+    us_panel = _load_long_panel("data/cache/track_b_panel.parquet", must_exist=True)
     us_panel["date"] = pd.to_datetime(us_panel["date"])
-    cn_panel = pd.read_parquet(Path("data/cache/cn_price_panel.parquet"))
+    cn_panel = _load_long_panel("data/cache/cn_price_panel.parquet", must_exist=True)
     cn_panel["date"] = pd.to_datetime(cn_panel["date"])
 
     # Number of months to show in the track record (env-configurable; default 99
@@ -1138,10 +1168,8 @@ def export_model_health() -> None:
     # tracked real data with an empty awaiting payload on every CI run.
     oos = pd.read_parquet(oos_path)
     oos["date"] = pd.to_datetime(oos["date"])
-    us_panel_path = Path("data/cache/track_b_panel.parquet")
-    cn_panel_path = Path("data/cache/cn_price_panel.parquet")
-    us_panel = pd.read_parquet(us_panel_path) if us_panel_path.exists() else pd.DataFrame()
-    cn_panel = pd.read_parquet(cn_panel_path) if cn_panel_path.exists() else pd.DataFrame()
+    us_panel = _load_long_panel("data/cache/track_b_panel.parquet")
+    cn_panel = _load_long_panel("data/cache/cn_price_panel.parquet")
     summary = drift_summary(oos, us_panel, cn_panel)
     if not summary.get("regions"):
         committed_mh = _committed_json("model_health.json")
@@ -1174,10 +1202,8 @@ def export_calibration_reliability() -> None:
     # tracked real data with an empty awaiting payload on every CI run.
     oos = pd.read_parquet(oos_path)
     oos["date"] = pd.to_datetime(oos["date"])
-    us_panel_path = Path("data/cache/track_b_panel.parquet")
-    cn_panel_path = Path("data/cache/cn_price_panel.parquet")
-    us_panel = pd.read_parquet(us_panel_path) if us_panel_path.exists() else pd.DataFrame()
-    cn_panel = pd.read_parquet(cn_panel_path) if cn_panel_path.exists() else pd.DataFrame()
+    us_panel = _load_long_panel("data/cache/track_b_panel.parquet")
+    cn_panel = _load_long_panel("data/cache/cn_price_panel.parquet")
     reliability = calibrate_walk_forward(oos, us_panel, cn_panel)
     if not reliability.get("regions"):
         committed_cr = _committed_json("calibration_reliability.json")
@@ -4531,10 +4557,8 @@ def export_stock_universe() -> None:
     df["date"] = pd.to_datetime(df["date"])
     meta = _load_ticker_metadata()
 
-    us_panel_path = Path("data/cache/track_b_panel.parquet")
-    cn_panel_path = Path("data/cache/cn_price_panel.parquet")
-    us_panel = pd.read_parquet(us_panel_path) if us_panel_path.exists() else pd.DataFrame()
-    cn_panel = pd.read_parquet(cn_panel_path) if cn_panel_path.exists() else pd.DataFrame()
+    us_panel = _load_long_panel("data/cache/track_b_panel.parquet")
+    cn_panel = _load_long_panel("data/cache/cn_price_panel.parquet")
     calibration = calibrate_latest_month(df, us_panel, cn_panel)
 
     prob_lookup: dict[tuple[str, str], float] = {}
@@ -7523,21 +7547,56 @@ def _ks_classify(rel: str) -> str:
     return "theory"
 
 
-def _ks_git_date(rel: str) -> str | None:
-    """Last commit date (YYYY-MM-DD) that touched the file — LOCAL git only."""
+# B3: export_knowledge_shelf used to run one `git log -1` subprocess PER doc
+# (~75 docs/decisions files). One `git log --name-only` walk over HEAD
+# builds the whole path -> last-commit-date map in a single process; each
+# `_ks_git_date` call then reads the memo. Same values as the per-file calls
+# (first appearance of a path in the newest-first history = its last commit;
+# paths that never appear — untracked/new — degrade to the same honest null).
+_KS_GIT_DATE_CACHE: dict[str, str | None] | None = None
+
+
+def _ks_git_date_map() -> dict[str, str | None]:
+    """One-process map of {repo-relative path: last-commit YYYY-MM-DD}.
+
+    Walks the full HEAD history newest-first; the FIRST time a path appears
+    is its most recent touching commit. Local repo only — no network, no
+    fetch; any git failure degrades every entry to None (honest null)."""
     import subprocess  # local-repo query; no network, no fetch
 
+    global _KS_GIT_DATE_CACHE
+    if _KS_GIT_DATE_CACHE is not None:
+        return _KS_GIT_DATE_CACHE
+    dates: dict[str, str | None] = {}
     try:
         out = subprocess.run(  # noqa: S603 — fixed argv, no user input
-            ["git", "log", "-1", "--format=%cI", "--", rel],
+            ["git", "-c", "core.quotePath=false", "log",
+             "--name-only", "--pretty=format:%x00%cI", "HEAD", "--"],
             capture_output=True,
             text=True,
-            timeout=10,
+            encoding="utf-8",
+            errors="replace",
+            timeout=60,
             check=True,
-        ).stdout.strip()
+        ).stdout
     except Exception:
-        return None  # honest null: outside a repo / git unavailable
-    return out[:10] if len(out) >= 10 else None
+        _KS_GIT_DATE_CACHE = dates
+        return dates  # outside a repo / git unavailable: every date None
+    current_date: str | None = None
+    for line in out.split("\n"):
+        if line.startswith("\x00"):
+            current_date = line[1:11] if len(line) >= 11 else None
+            continue
+        rel = line.strip()
+        if rel and current_date and rel not in dates:
+            dates[rel] = current_date
+    _KS_GIT_DATE_CACHE = dates
+    return dates
+
+
+def _ks_git_date(rel: str) -> str | None:
+    """Last commit date (YYYY-MM-DD) that touched the file — LOCAL git only."""
+    return _ks_git_date_map().get(rel)
 
 
 def _ks_evidence_artifacts() -> list[dict[str, object]]:
@@ -7665,6 +7724,87 @@ def _panel_fname(name: str) -> str:
     return name if name.endswith(".json") else f"{name}.json"
 
 
+class _HeadBlobReader:
+    """Long-lived ``git cat-file --batch`` child — ONE process for every HEAD
+    blob read in this run (B3: ``_committed_fingerprint`` used to spawn one
+    `git show` per panel, ~59 processes per export).
+
+    Request/response protocol per spec: write ``<spec>\n``, read the header
+    line (``<spec> missing`` or ``<spec> blob <size>``), then read exactly
+    ``size`` bytes + the trailing LF. Any failure kills the child; the next
+    call transparently re-spawns. Local repo only — no network."""
+
+    def __init__(self) -> None:
+        self._proc: object | None = None
+        self._atexit_registered = False
+
+    def _spawn(self):
+        import atexit
+        import subprocess
+
+        try:
+            proc = subprocess.Popen(
+                ["git", "cat-file", "--batch"],
+                stdin=subprocess.PIPE,
+                stdout=subprocess.PIPE,
+                stderr=subprocess.DEVNULL,
+                cwd=WEB.parent.parent,
+            )
+        except OSError:
+            return None
+        if not self._atexit_registered:
+            atexit.register(self.close)
+            self._atexit_registered = True
+        return proc
+
+    def get(self, spec: str) -> bytes | None:
+        proc = self._proc if (self._proc is not None and self._proc.poll() is None) else None
+        if proc is None:
+            proc = self._spawn()
+            self._proc = proc
+        if proc is None:
+            return None  # git unavailable: identical to "not in HEAD"
+        try:
+            proc.stdin.write((spec + "\n").encode("utf-8"))
+            proc.stdin.flush()
+            header = proc.stdout.readline()
+            if not header:
+                raise RuntimeError("cat-file closed the pipe")
+            parts = header.decode("utf-8", errors="replace").strip().split(" ")
+            if len(parts) < 2 or parts[-1] == "missing":
+                return None
+            size = int(parts[-1])
+            content = proc.stdout.read(size)
+            if content is None or len(content) != size:
+                raise RuntimeError("short read from cat-file")
+            proc.stdout.read(1)  # trailing LF after the blob
+            return content
+        except Exception:
+            # Broken child: tear it down; the next call re-spawns fresh.
+            self.close()
+            return None
+
+    def close(self) -> None:
+        proc, self._proc = self._proc, None
+        if proc is None:
+            return
+        try:
+            if proc.stdin is not None:
+                proc.stdin.close()
+            if proc.stdout is not None:
+                proc.stdout.close()
+            proc.terminate()
+            proc.wait(timeout=5)
+        except Exception:
+            pass
+
+
+_HEAD_READER = _HeadBlobReader()
+# Per-run memo: names are fingerprinted once (the wrapper calls this exactly
+# once per panel per run, but pass-2/panel_changes flows may re-query).
+_COMMITTED_FP_CACHE: dict[str, tuple[str, str | None]] = {}
+
+
 def _committed_fingerprint(name: str) -> tuple[str, str | None]:
     """Fingerprint of the file AS LAST COMMITTED (git HEAD).
 
@@ -7674,27 +7814,30 @@ def _committed_fingerprint(name: str) -> tuple[str, str | None]:
     fresh output), erasing the evening's true delta story from the registry.
     Comparing against HEAD instead makes the registry mean "vs last commit"
     — stable across passes. Untracked files have no HEAD version (new panel
-    = empty before, honestly "changed" once written)."""
-    import subprocess
-    try:
-        out = subprocess.run(
-            ["git", "show", f"HEAD:web/src/data/aionis/{_panel_fname(name)}"],
-            capture_output=True, cwd=WEB.parent.parent, timeout=15,
-        )
-    except (OSError, subprocess.TimeoutExpired):
-        return ("", None)
-    if out.returncode != 0:
-        return ("", None)
-    raw = out.stdout
+    = empty before, honestly "changed" once written).
+
+    B3: the HEAD blob is read through ONE shared ``git cat-file --batch``
+    child (see :class:`_HeadBlobReader`) instead of one `git show` per
+    panel; results are memoized per name for the run. Byte semantics are
+    unchanged (HEAD content or the honest ("", None) when absent)."""
+    if name in _COMMITTED_FP_CACHE:
+        return _COMMITTED_FP_CACHE[name]
+    raw = _HEAD_READER.get(f"HEAD:web/src/data/aionis/{_panel_fname(name)}")
+    if raw is None:
+        out = ("", None)
+        _COMMITTED_FP_CACHE[name] = out
+        return out
     try:
         payload = json.loads(raw)
         as_of = payload.get("as_of")
         payload.pop("snapshot_ts", None)
         content = json.dumps(payload, sort_keys=True, ensure_ascii=False)
         sha = hashlib.sha256(content.encode("utf-8")).hexdigest()[:12]
-        return (sha, str(as_of) if as_of is not None else None)
+        out = (sha, str(as_of) if as_of is not None else None)
     except Exception:
-        return (hashlib.sha256(raw).hexdigest()[:12], None)
+        out = (hashlib.sha256(raw).hexdigest()[:12], None)
+    _COMMITTED_FP_CACHE[name] = out
+    return out
 
 
 def _panel_fingerprint(name: str) -> tuple[str, str | None]:
@@ -7718,6 +7861,41 @@ def _panel_fingerprint(name: str) -> tuple[str, str | None]:
         return (sha, None)
 
 
+# B3: pass-2 incremental mode (opt-in via --pass2; --full restores the
+# unconditional export). The evening lane runs the exporter TWICE; pass 2
+# exists only to pick up caches that finished parsing after pass 1. In
+# pass-2 mode an exporter whose on-disk panel ALREADY equals its committed
+# HEAD fingerprint AND whose input artifacts (data/cache, runs) are all
+# OLDER than the on-disk panel is skipped: nothing has fed it since its
+# last write, so a rerun can only reproduce the same bytes. Any input newer
+# than the panel (the pct-parse case) forces a real rerun. --full disables
+# the skip entirely (the CI default is and stays a full export).
+_PASS2_SKIP_UNCHANGED = False
+_NEWEST_INPUT_MTIME: float | None = None
+
+
+def _newest_input_mtime() -> float:
+    """Newest mtime across the exporters' input artifact roots (data/cache,
+    runs) — computed once per run. 0.0 when the roots are absent (fresh CI
+    checkout; irrelevant there, CI never enters pass-2 mode)."""
+    global _NEWEST_INPUT_MTIME
+    if _NEWEST_INPUT_MTIME is not None:
+        return _NEWEST_INPUT_MTIME
+    newest = 0.0
+    for root in (Path("data/cache"), Path("runs")):
+        if not root.is_dir():
+            continue
+        for p in root.rglob("*"):
+            try:
+                m = p.stat().st_mtime
+            except OSError:
+                continue
+            if m > newest:
+                newest = m
+    _NEWEST_INPUT_MTIME = newest
+    return newest
+
+
 def _safe_export(name: str, fn, /, *args, **kwargs):
     """Best-effort guard for the daily CI refresh.
 
@@ -7728,8 +7906,38 @@ def _safe_export(name: str, fn, /, *args, **kwargs):
     missing skips with a log, leaving the tracked ``web/src/data/aionis/*.json``
     at its last committed value. Only ``FileNotFoundError`` is swallowed, so
     genuine bugs still surface. Returns the wrapped call's value, or ``None``.
-    """
+
+    Pass-2 mode (``--pass2``): an exporter whose on-disk panel already equals
+    its committed HEAD fingerprint and has not been fed by any newer input
+    artifact is skipped WITHOUT running (zero-change), while still appearing
+    in the what-changed registry (round-214 honesty). ``--full`` wins over
+    ``--pass2``."""
     before_sha, before_as_of = _committed_fingerprint(name)
+    if _PASS2_SKIP_UNCHANGED:
+        cur_sha, cur_as_of = _panel_fingerprint(name)
+        fp = WEB / _panel_fname(name)
+        if cur_sha and cur_sha == before_sha:
+            try:
+                panel_mtime = fp.stat().st_mtime
+            except OSError:
+                panel_mtime = 0.0
+            if panel_mtime >= _newest_input_mtime():
+                _EXPORT_DELTAS.append({
+                    "file": name,
+                    "changed": False,
+                    "skipped": True,
+                    "skip_reason": "pass2-unchanged",
+                    "as_of_before": cur_as_of,
+                    "as_of_after": cur_as_of,
+                    "sha_before": cur_sha,
+                    "sha_after": cur_sha,
+                })
+                print(
+                    f"[export-terminal] PASS2-SKIP {name}: on-disk panel == HEAD "
+                    f"and no newer input artifact; exporter not run",
+                    flush=True,
+                )
+                return None
     try:
         out = fn(*args, **kwargs)
     except FileNotFoundError as e:
@@ -7806,7 +8014,24 @@ def export_panel_changes() -> None:
     )
 
 
-def main() -> None:
+def main(*, pass2: bool = False, full: bool = False) -> None:
+    # B3: pass-2 incremental mode (see _PASS2_SKIP_UNCHANGED). Default flags =
+    # the historical unconditional full export (CI unchanged); --full
+    # overrides --pass2 (the fallback the evening lane keeps for forensics).
+    global _PASS2_SKIP_UNCHANGED
+    _PASS2_SKIP_UNCHANGED = pass2 and not full
+    if _PASS2_SKIP_UNCHANGED:
+        print("[export-terminal] pass-2 mode: zero-change panels (on-disk == "
+              "HEAD, no newer inputs) will be skipped; --full disables",
+              flush=True)
+    try:
+        _run_all_exporters()
+    finally:
+        _PASS2_SKIP_UNCHANGED = False
+        _HEAD_READER.close()  # no lingering child past the run
+
+
+def _run_all_exporters() -> None:
     # Daily CI refresh on a fresh checkout lacks the gitignored runs/ research
     # artifacts (OOS scores, panels, surveys) and some data/cache caches. Guard
     # every exporter so a missing source skips (tracked JSON keeps its value)
@@ -7925,4 +8150,27 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    import argparse
+
+    _parser = argparse.ArgumentParser(
+        description="Export aggregated data for the Next.js fintech terminal.",
+    )
+    _parser.add_argument(
+        "--pass2", action="store_true",
+        help=(
+            "Pass-2 incremental mode (evening lane's second run): skip an "
+            "exporter whose on-disk panel already equals its committed HEAD "
+            "fingerprint and has no input artifact newer than the panel. "
+            "Skipped panels still appear in panel_changes as honest no-ops."
+        ),
+    )
+    _parser.add_argument(
+        "--full", action="store_true",
+        help=(
+            "Force a full export even under --pass2 (forensics fallback; "
+            "the default with no flags is already a full export — this is "
+            "the CI contract)."
+        ),
+    )
+    _args = _parser.parse_args()
+    main(pass2=_args.pass2, full=_args.full)
