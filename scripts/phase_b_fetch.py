@@ -13,11 +13,47 @@ import pandas as pd
 
 from aionis.config import settings
 from aionis.ingest.fundamentals import build_fundamentals
-from aionis.ingest.market import _from_alpaca, _from_tiingo, _missing_prices_error
+from aionis.ingest.market import (
+    _from_alpaca,
+    _from_alpaca_batch,
+    _from_tiingo,
+    _missing_prices_error,
+)
 from aionis.ingest.universe import build_oos_resolvable_universe
 
 START, END = "2011-01-01", "2026-06-30"  # train 2011-2016 + OOS 2017-2026 (FROZEN research panel)
 CACHE = settings.data_dir / "cache"
+
+# Display tail window (B1): a per-ticker cache whose last bar is older than
+# the stale-grace horizon is NOT refetched over its full 2011..today range —
+# display mode fetches only the ~last ``_DISPLAY_TAIL_DAYS`` days through the
+# target end (via the Alpaca multi-symbol batch kernel, one request per
+# window-group) and merges the tail onto the cached series. Daily cadence
+# turns the per-run tail into a handful of fresh sessions; the frozen path
+# (not --display) never enters this branch and keeps its full-range fetch.
+_DISPLAY_TAIL_DAYS = 10
+
+
+def _display_tail_start(last_ts: pd.Timestamp, end_ts: pd.Timestamp) -> str:
+    """Fetch-window start for a stale display cache: ``last bar − _DISPLAY_TAIL_DAYS``.
+
+    Clamped at START so an old cache can never ask for pre-2011 data. Exposed
+    for tests (window-boundary pin)."""
+    floor = max(pd.Timestamp(START), last_ts.normalize() - pd.Timedelta(days=_DISPLAY_TAIL_DAYS))
+    return min(floor, pd.Timestamp(end_ts).normalize()).strftime("%Y-%m-%d")
+
+
+def _merge_tail(cached: pd.Series, tail: pd.Series) -> pd.Series:
+    """Append a fetched tail onto a cached series (dedupe keep=LAST, sorted).
+
+    ``keep='last'`` gives the fresh tail precedence on overlapping sessions —
+    an Alpaca adjusted close rewrites the stale cached value for the shared
+    days instead of duplicating the index. Name/index/dtype follow the cached
+    series convention (tz-naive normalized dates, float adjClose)."""
+    merged = pd.concat([cached, tail])
+    merged = merged[~merged.index.duplicated(keep="last")].sort_index()
+    merged.name = cached.name
+    return merged
 
 
 def _require_complete_prices(tickers: list[str], series: dict[str, pd.Series]) -> None:
@@ -78,9 +114,11 @@ def main() -> None:
         help=(
             "Display-only mode: fetch prices through TODAY and write "
             "phase_b_prices_display.parquet. Does NOT touch the frozen research "
-            "panel (phase_b_prices.parquet, END=2026-06-30). The display panel "
-            "feeds terminal themes with fresh as_of dates; it never enters "
-            "aionis.eval / the research pipeline."
+            "panel (phase_b_prices.parquet, END=2026-06-30). Stale per-ticker "
+            "caches are extended TAIL-INCREMENTALLY (last ~10 days via the "
+            "Alpaca multi-symbol batch kernel, falling back to the serial "
+            "Tiingo path); the display panel feeds terminal themes with fresh "
+            "as_of dates; it never enters aionis.eval / the research pipeline."
         ),
     )
     parser.add_argument(
@@ -185,6 +223,11 @@ def main() -> None:
         # wave, so this converges across runs like the cold pull does.
         end_ts = pd.Timestamp(end)
         stale_grace = pd.Timedelta(days=5)  # weekends/holidays slack
+        # Display tail mode: keep the STALE cached series (fails the grace
+        # check) so the fetched ~10-day tail can be merged onto it — the tail
+        # slice alone would truncate the ticker's history in the wide panel.
+        tail_cached: dict[str, pd.Series] = {}
+        tail_starts: dict[str, str] = {}
         for t in tickers:
             fp = pdir / f"{t}.parquet"
             if fp.exists():
@@ -196,10 +239,14 @@ def main() -> None:
                     )
                     if not args.display or s.index.max() >= (end_ts - stale_grace):
                         series[t] = s
+                    else:
+                        tail_cached[t] = s
+                        tail_starts[t] = _display_tail_start(s.index.max(), end_ts)
         todo = [t for t in tickers if t not in series]
         print(f"[{label}] prices {START}..{end}: {len(series)} cached, {len(todo)} to fetch",
               flush=True)
         use_tiingo = bool(settings.tiingo_api_key)
+        use_alpaca = bool(settings.alpaca_key_id and settings.alpaca_secret_key)
         BATCH = 20
         import time as _time
         _t0 = _time.monotonic()
@@ -217,13 +264,41 @@ def main() -> None:
                 break
             batch = todo[i:i + BATCH]
             got: dict[str, pd.Series] = {}
-            if use_tiingo:
-                got = _from_tiingo(batch, START, end, settings.tiingo_api_key)
+            if args.display and use_alpaca:
+                # Display tail path: the Alpaca MULTI-SYMBOL batch kernel first
+                # (one /v2/stocks/bars?symbols=... request per window-group of
+                # ≤50 via _policy_get — same host spacing as every serial call).
+                # Cold tickers (no cache) fetch the full START..end range; stale
+                # cached tickers fetch only their ~10-day tail window. Any
+                # symbol the kernel cannot supply falls back to the EXISTING
+                # serial chain below (Tiingo, then per-symbol Alpaca) so the
+                # providers' failure modes stay exactly where they were.
+                by_window: dict[str, list[str]] = {}
+                for t in batch:
+                    by_window.setdefault(tail_starts.get(t, START), []).append(t)
+                for fstart, syms in by_window.items():
+                    try:
+                        got.update(_from_alpaca_batch(
+                            syms, fstart, end,
+                            settings.alpaca_key_id, settings.alpaca_secret_key,
+                        ))
+                    except Exception as exc:
+                        print(f"[{label}] alpaca batch failed "
+                              f"({type(exc).__name__}: {str(exc)[:80]}); "
+                              f"falling back to serial providers", flush=True)
             miss = [t for t in batch if t not in got]
-            if miss and settings.alpaca_key_id and settings.alpaca_secret_key:
+            if miss and use_tiingo:
+                got.update(_from_tiingo(miss, START, end, settings.tiingo_api_key))
+            miss = [t for t in miss if t not in got]
+            if miss and use_alpaca:
                 got.update(_from_alpaca(miss, START, end,
                                         settings.alpaca_key_id, settings.alpaca_secret_key))
             for t, s in got.items():
+                if t in tail_cached:
+                    # Tail slice: merge onto the retained stale cache so the
+                    # ticker's history survives the wide-panel rebuild (schema
+                    # per column identical: date + adjClose).
+                    s = _merge_tail(tail_cached[t], s)
                 pd.DataFrame({"date": s.index, "adjClose": s.to_numpy()}).to_parquet(
                     pdir / f"{t}.parquet")
                 series[t] = s

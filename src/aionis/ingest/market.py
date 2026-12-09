@@ -157,6 +157,140 @@ def _from_alpaca(
     return out
 
 
+_ALPACA_BATCH_MAX = 50
+
+
+def _to_alpaca_symbol(symbol: str) -> str:
+    """Convert canonical hyphen share-class ticker to Alpaca dot form (BRK-B -> BRK.B)."""
+    return symbol.replace("-", ".")
+
+
+def _from_alpaca_batch(
+    symbols: list[str],
+    start: str,
+    end: str,
+    key_id: str,
+    secret_key: str,
+    *,
+    batch_size: int = _ALPACA_BATCH_MAX,
+    retries: int = 3,
+    backoff: int = 4,
+    max_pages: int = 200,
+) -> dict[str, pd.Series]:
+    """Alpaca multi-symbol adjusted daily bars via ``/v2/stocks/bars``.
+
+    Sends sequential batches of at most ``batch_size`` (<= 50) symbols through
+    the shared host-scoped ``_policy_get`` (>=2.0s spacing + bounded retries),
+    following ``next_page_token`` until complete. Share-class tickers using
+    Aionis's canonical hyphen form (e.g. ``BRK-B``, ``BF-B``) are mapped to
+    Alpaca's dot form (``BRK.B``, ``BF.B``) on the wire and mapped back on
+    return so a single hyphenated symbol cannot 400-reject the whole batch.
+    """
+    if not 1 <= batch_size <= _ALPACA_BATCH_MAX:
+        raise ValueError(f"batch_size must be in 1..{_ALPACA_BATCH_MAX}, got {batch_size}")
+    if not symbols:
+        return {}
+
+    out: dict[str, pd.Series] = {}
+    headers = {
+        "APCA-API-KEY-ID": key_id,
+        "APCA-API-SECRET-KEY": secret_key,
+        "User-Agent": "aionis/0.1",
+    }
+    url = "https://data.alpaca.markets/v2/stocks/bars"
+    _diag_logged = False
+
+    for i in range(0, len(symbols), batch_size):
+        chunk = symbols[i : i + batch_size]
+        wire_to_canon: dict[str, str] = {}
+        wire_syms: list[str] = []
+        for sym in chunk:
+            wire = _to_alpaca_symbol(sym)
+            if wire not in wire_to_canon:
+                wire_to_canon[wire] = sym
+                wire_syms.append(wire)
+
+        accum: dict[str, list[dict]] = {}
+        page_token: str | None = None
+        pages = 0
+        try:
+            while pages < max_pages:
+                params: dict[str, object] = {
+                    "symbols": ",".join(wire_syms),
+                    "timeframe": "1Day",
+                    "start": start,
+                    "end": end,
+                    "adjustment": "all",
+                    "limit": 10000,
+                    "feed": "iex",
+                }
+                if page_token:
+                    params["page_token"] = page_token
+                r = _policy_get(
+                    url,
+                    total_attempts=retries,
+                    backoff_base=backoff,
+                    backoff_mode="linear",
+                    headers=headers,
+                    params=params,
+                    timeout=30,
+                )
+                pages += 1
+                status = getattr(r, "status_code", 200)
+                if status != 200:
+                    if not _diag_logged:
+                        body = ""
+                        try:
+                            body = str(r.text)[:160]
+                        except Exception:
+                            pass
+                        log.warning(
+                            "alpaca_batch_non_200",
+                            batch_size=len(wire_syms),
+                            http_status=status,
+                            body_preview=body,
+                        )
+                        _diag_logged = True
+                    break
+                payload = r.json()
+                bars_map = payload.get("bars") or {}
+                if isinstance(bars_map, dict):
+                    for wire_sym, sym_bars in bars_map.items():
+                        if not sym_bars:
+                            continue
+                        canon = wire_to_canon.get(wire_sym, wire_sym)
+                        accum.setdefault(canon, []).extend(sym_bars)
+                page_token = payload.get("next_page_token")
+                if not page_token:
+                    break
+        except Exception as exc:
+            if not _diag_logged:
+                log.warning(
+                    "alpaca_batch_fetch_failed",
+                    batch_size=len(wire_syms),
+                    sample_symbols=wire_syms[:5],
+                    error=f"{type(exc).__name__}: {exc}"[:160],
+                )
+                _diag_logged = True
+            continue
+
+        for canon, bars in accum.items():
+            if not bars:
+                continue
+            df = pd.DataFrame(bars)
+            idx = (
+                pd.DatetimeIndex(pd.to_datetime(df["t"], utc=True))
+                .tz_localize(None)
+                .normalize()
+            )
+            col = pd.Series(df["c"].to_numpy(float), index=idx, name=canon)
+            col = col[~col.index.duplicated(keep="last")].sort_index()
+            if not col.empty:
+                out[canon] = col
+
+    return out
+
+
 def _volume_from_alpaca(
     symbols: list[str], start: str, end: str, key_id: str, secret_key: str,
     retries: int = 3, backoff: int = 4,
