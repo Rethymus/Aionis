@@ -668,7 +668,7 @@ def fetch_def14a_persons(
                         rec["doc_url"] = _doc_url(int(cik), accession, doc)
                 else:
                     rec["error"] = "no_primary_doc_in_index"
-            except Exception as exc:  # bounded per-filing failure, honest record
+            except Exception as exc:  # noqa: BLE001 — bounded per-filing failure, honest record
                 log.warning(
                     "def14a_persons_fetch_failed",
                     accession=accession, error=str(exc)[:200],

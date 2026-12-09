@@ -141,7 +141,7 @@ def fetch_dff_vintages(fred_api_key: str, cache_dir: Path) -> pd.DataFrame:
                     )
                 else:
                     log.info("dff_alfred_cache_current", year=current_year, path=str(cache_file))
-            except Exception as exc:
+            except Exception as exc:  # noqa: BLE001 — FRED outage degrades to the cached panel
                 # The cached panel stays authoritative on a FRED outage — a
                 # failed tail refresh degrades to the plain cache hit, it never
                 # kills the consumer (export/regime build) that called us.

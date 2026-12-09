@@ -79,7 +79,7 @@ def parse_task_file(file_path: Path) -> tuple[dict[str, str], list[str]]:
     """
     try:
         content = file_path.read_text(encoding="utf-8")
-    except Exception as e:
+    except Exception as e:  # noqa: BLE001 — any read/parse failure -> PARSE_ERROR record
         return {}, [f"PARSE_ERROR:Cannot read file: {e}"]
 
     fields = {}
@@ -169,7 +169,7 @@ def lint_task_file(file_path: Path) -> list[str]:
     # Read full content for dangerous command check
     try:
         content = file_path.read_text(encoding="utf-8")
-    except Exception:
+    except Exception:  # noqa: BLE001 — unreadable file degrades to empty content for checks
         content = ""
 
     # Run all checks

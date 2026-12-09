@@ -37,7 +37,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).parent.parent / "src"))
 
-from aionis.ingest.politician_trades import (  # noqa: E402
+from aionis.ingest.politician_trades import (
     _cache_dir,
     _doc_id_from_url,
     extract_ptr_text,

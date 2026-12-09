@@ -29,7 +29,7 @@ import pytest
 DATA = Path("web/src/data/aionis")
 PANEL = DATA / "model_card.json"
 sys.path.insert(0, str(Path("scripts").resolve()))
-import export_terminal_data as et  # noqa: E402
+import export_terminal_data as et
 
 # --- fixture machinery (labeled synthetic test fixtures) ----------------------
 

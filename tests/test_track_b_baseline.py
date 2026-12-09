@@ -443,5 +443,5 @@ class TestResultImmutability:
         try:
             result.mean_ic = 999.0
             raise AssertionError("Should have raised an exception when mutating frozen dataclass")
-        except Exception:
+        except Exception:  # noqa: BLE001 — frozen dataclass mutation is expected to raise
             pass  # Expected: frozen dataclass prevents mutation

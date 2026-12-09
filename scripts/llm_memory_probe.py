@@ -249,7 +249,7 @@ def _run_pool(months: list[str], winners: dict[str, dict[str, Any]],
             raw, err = "", None
             for _attempt in (1, 2):  # bounded single retry (token discipline)
                 try:
-                    raw = client._chat(system, user)  # noqa: SLF001 — probe is
+                    raw = client._chat(system, user)
                     # deliberately thin over the client's JSON-mode chat.
                     err = None  # a successful retry clears the earlier error
                     break

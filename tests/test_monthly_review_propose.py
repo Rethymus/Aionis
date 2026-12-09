@@ -21,7 +21,7 @@ from pathlib import Path
 _SCRIPTS = Path(__file__).resolve().parents[1] / "scripts"
 sys.path.insert(0, str(_SCRIPTS))
 
-import monthly_review as mr  # noqa: E402
+import monthly_review as mr
 
 NOW = datetime(2026, 11, 11, 12, 0)
 

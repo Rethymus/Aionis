@@ -149,7 +149,7 @@ def _resolve_creds(client_id: str | None, client_secret: str | None) -> tuple[st
         from dotenv import load_dotenv
 
         load_dotenv()
-    except Exception:  # pragma: no cover - dotenv is a transitive dep; if missing, env-only
+    except Exception:  # noqa: BLE001 — dotenv is transitive; pragma: no cover - missing means env-only
         pass
     cid = client_id or os.environ.get(_ENV_ID)
     csec = client_secret or os.environ.get(_ENV_SECRET)

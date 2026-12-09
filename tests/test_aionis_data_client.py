@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CLIENT_SRC = ROOT / "clients" / "aionis-data" / "src"
 sys.path.insert(0, str(CLIENT_SRC))
 
-from aionis_data import DEFAULT_BASE_URL, AionisDataClient  # noqa: E402
+from aionis_data import DEFAULT_BASE_URL, AionisDataClient
 
 FIX = ROOT / "tests" / "fixtures" / "aionis-data"
 

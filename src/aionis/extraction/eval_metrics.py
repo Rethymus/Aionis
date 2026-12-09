@@ -122,7 +122,7 @@ def evaluate_event(
                         # Parse as CausalEdge
                         edge = CausalEdge(**edge_dict)
                         pred_tuple = EdgeTuple.from_edge(edge)
-        except Exception:
+        except Exception:  # noqa: BLE001 — any prediction-parse error invalidates the sample
             # Any parse error = invalid
             prediction_valid = False
 

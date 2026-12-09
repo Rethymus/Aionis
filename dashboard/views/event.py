@@ -25,7 +25,7 @@ def view_event_study(run: dict, is_syn: bool = False) -> None:
     if not is_syn:
         try:
             from aionis.config import settings
-            from aionis.eval import event_study  # noqa: F401
+            from aionis.eval import event_study
 
             cache = settings.data_dir / "cache"
             etype = st.selectbox("event type", ["13D", "earnings"], key="event_type_real")

@@ -122,7 +122,7 @@ def _http_get(url: str) -> str | None:
             return None
         resp.raise_for_status()
         return resp.text
-    except Exception as e:  # HTTPError, Timeout, ConnectionError: fail-soft
+    except Exception as e:  # noqa: BLE001 — transport/parse failures are fail-soft (logged, None)
         log.warning("text_fetch_failed", url=url, error=str(e))
         return None
 
@@ -272,7 +272,7 @@ def fetch_edgar_primary_text(
         # www.sec.gov, so there is no user-controlled destination (SSRF-safe).
         try:
             resp = _policy_get(url, timeout=_TIMEOUT_S, headers=_EDGAR_HEADERS)
-        except Exception as e:  # HTTPError, Timeout, ConnectionError: fail-soft
+        except Exception as e:  # noqa: BLE001 — transport/parse failures are fail-soft (logged)
             log.warning("edgar_text_fetch_failed", event_id=ev.event_id, url=url, error=str(e))
             failed += 1
             rows.append({"event_id": ev.event_id, "text": ""})

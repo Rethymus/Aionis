@@ -55,7 +55,7 @@ def _main() -> int:
             target_sharpe=0.0, alpha=ALPHA, skew=skew, kurtosis=kurt,
         )
         note = None
-    except Exception as exc:  # negative/degenerate observed Sharpe
+    except Exception as exc:  # noqa: BLE001 — negative/degenerate observed Sharpe is a valid input
         n_star_months = None
         note = f"minTRL undefined for this input ({exc})"
     if n_star_months is not None and math.isinf(n_star_months):

@@ -282,7 +282,7 @@ def main() -> None:
                             syms, fstart, end,
                             settings.alpaca_key_id, settings.alpaca_secret_key,
                         ))
-                    except Exception as exc:
+                    except Exception as exc:  # noqa: BLE001 — batch failure logged; batch skipped
                         print(f"[{label}] alpaca batch failed "
                               f"({type(exc).__name__}: {str(exc)[:80]}); "
                               f"falling back to serial providers", flush=True)

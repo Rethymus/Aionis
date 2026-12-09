@@ -43,7 +43,7 @@ DICT = Path("web/src/i18n/dict.ts")
 DICT_ZH = Path("web/src/i18n/dict-zh.ts")
 DICT_EN = Path("web/src/i18n/dict-en.ts")
 sys.path.insert(0, str(Path("scripts").resolve()))
-import export_terminal_data as et  # noqa: E402
+import export_terminal_data as et
 
 # The first confirmatory phase-B run's frozen dir (gitignored; present on the
 # research machine, absent on a fresh CI checkout — used by the local-artifact

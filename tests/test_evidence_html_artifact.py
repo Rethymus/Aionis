@@ -27,7 +27,7 @@ _SCRIPTS = Path(__file__).resolve().parent.parent / "scripts"
 if str(_SCRIPTS) not in sys.path:
     sys.path.insert(0, str(_SCRIPTS))
 
-import export_evidence_html as ex  # noqa: E402
+import export_evidence_html as ex
 
 DATA = Path("web/src/data/aionis")
 ARTIFACT = Path("reports/evidence/atlas-claim-v1.html")

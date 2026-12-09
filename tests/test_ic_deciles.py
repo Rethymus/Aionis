@@ -18,7 +18,7 @@ import pandas as pd
 import pytest
 
 sys.path.insert(0, "scripts")
-import export_terminal_data as et  # noqa: E402
+import export_terminal_data as et
 
 
 def _synth_scores(

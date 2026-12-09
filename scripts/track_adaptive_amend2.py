@@ -26,7 +26,7 @@ from track_adaptive_amend1 import (
     LEDGER,
     PHASE,
 )
-from track_adaptive_amend1 import (  # noqa: E402
+from track_adaptive_amend1 import (
     TRACK_ADAPTIVE_CONFIG as _BASE,
 )
 

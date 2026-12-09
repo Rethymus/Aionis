@@ -122,7 +122,7 @@ def fetch_recent_13g_daily(
     while cur <= end:
         try:
             text = fetch_daily_crawler_index(cur, cache_dir, force=force)
-        except Exception:
+        except Exception:  # noqa: BLE001 — unparseable daily row skips to the next day
             cur += timedelta(days=1)
             continue
         if text:

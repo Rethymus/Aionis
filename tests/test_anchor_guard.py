@@ -21,7 +21,7 @@ from pathlib import Path
 _SCRIPTS = Path(__file__).resolve().parents[1] / "scripts"
 sys.path.insert(0, str(_SCRIPTS))
 
-import anchor_guard as ag  # noqa: E402
+import anchor_guard as ag
 
 _REPO = Path(__file__).resolve().parents[1]
 

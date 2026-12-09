@@ -124,7 +124,7 @@ def collect_13d_forward(
         tkr = str(ticker).strip().upper()
         try:
             sub = stakes_13d.fetch_submissions(int(cik), cdir)
-        except Exception as e:  # a stubborn CIK must not abort the whole snapshot
+        except Exception as e:  # noqa: BLE001 — a stubborn CIK must not abort the whole snapshot
             log.warning("forward_13d_cik_skip", ticker=tkr, cik=cik, error=str(e))
             continue
         recent = sub.get("filings", {}).get("recent", {})

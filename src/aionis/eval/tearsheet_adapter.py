@@ -97,7 +97,7 @@ def compute_risk_metrics(
     # annual_return
     try:
         metrics["annual_return"] = float(ep.annual_return(returns, period=period))
-    except Exception:
+    except Exception:  # noqa: BLE001 — quantstats metric failure -> NaN sentinel
         metrics["annual_return"] = np.nan
 
     # annual_volatility
@@ -105,7 +105,7 @@ def compute_risk_metrics(
         metrics["annual_volatility"] = float(
             ep.annual_volatility(returns, period=period)
         )
-    except Exception:
+    except Exception:  # noqa: BLE001 — quantstats metric failure -> NaN sentinel
         metrics["annual_volatility"] = np.nan
 
     # sharpe_ratio
@@ -113,7 +113,7 @@ def compute_risk_metrics(
         metrics["sharpe_ratio"] = float(
             ep.sharpe_ratio(returns, period=period)
         )
-    except Exception:
+    except Exception:  # noqa: BLE001 — quantstats metric failure -> NaN sentinel
         metrics["sharpe_ratio"] = np.nan
 
     # sortino_ratio
@@ -121,19 +121,19 @@ def compute_risk_metrics(
         metrics["sortino_ratio"] = float(
             ep.sortino_ratio(returns, period=period)
         )
-    except Exception:
+    except Exception:  # noqa: BLE001 — quantstats metric failure -> NaN sentinel
         metrics["sortino_ratio"] = np.nan
 
     # max_drawdown
     try:
         metrics["max_drawdown"] = float(ep.max_drawdown(returns))
-    except Exception:
+    except Exception:  # noqa: BLE001 — quantstats metric failure -> NaN sentinel
         metrics["max_drawdown"] = np.nan
 
     # calmar_ratio
     try:
         metrics["calmar_ratio"] = float(ep.calmar_ratio(returns, period=period))
-    except Exception:
+    except Exception:  # noqa: BLE001 — quantstats metric failure -> NaN sentinel
         metrics["calmar_ratio"] = np.nan
 
     # omega_ratio
@@ -142,7 +142,7 @@ def compute_risk_metrics(
         metrics["omega_ratio"] = float(
             ep.omega_ratio(returns, risk_free=0.0, period=period)
         )
-    except Exception:
+    except Exception:  # noqa: BLE001 — quantstats metric failure -> NaN sentinel
         metrics["omega_ratio"] = np.nan
 
     return metrics
@@ -204,7 +204,7 @@ def cumulative_returns(
         # empyrical.cum_returns 返回 Series，起点为 1.0
         cum = ep.cum_returns(returns, starting_value=1.0)
         return cum.tolist()
-    except Exception:
+    except Exception:  # noqa: BLE001 — quantstats path failed -> simple cumprod fallback
         # 降级方案：简单 cumprod
         cum = (1 + returns).cumprod()
         return cum.tolist()

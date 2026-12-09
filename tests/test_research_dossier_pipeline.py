@@ -31,7 +31,7 @@ _SCRIPTS = Path(__file__).resolve().parent.parent / "scripts"
 if str(_SCRIPTS) not in sys.path:
     sys.path.insert(0, str(_SCRIPTS))
 
-import export_research_dossier as dr  # noqa: E402
+import export_research_dossier as dr
 
 DATA = Path("web/src/data/aionis")
 LEDGER = Path("runs/ledger.jsonl")

@@ -141,7 +141,7 @@ def build_fundamentals(
             continue
         try:
             facts = company_facts(cik, cache_dir)
-        except Exception as e:  # a stubborn CIK must not abort the whole universe
+        except Exception as e:  # noqa: BLE001 — a stubborn CIK must not abort the whole universe
             log.warning("ticker_facts_failed", ticker=t, cik=cik, error=str(e))
             continue
         n_before = len(rows)

@@ -197,7 +197,7 @@ def main() -> None:
     print(json.dumps(out, indent=2))
 
     if args.measure_llm:
-        _measure_llm_sample(args.measure_llm)  # pragma: no cover
+        _measure_llm_sample(args.measure_llm)  # pragma: no cover - opt-in pilot mode
 
 
 if __name__ == "__main__":

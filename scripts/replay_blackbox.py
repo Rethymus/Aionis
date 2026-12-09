@@ -771,7 +771,7 @@ def _make_ask(config: dict,
         raw, err = "", None
         for _attempt in (1, 2):  # bounded single retry (token discipline)
             try:
-                raw = client._chat(system, user)  # noqa: SLF001 — deliberately thin
+                raw = client._chat(system, user)  # deliberately thin
                 err = None
                 break
             except Exception as exc:  # noqa: BLE001 — log & bounded retry

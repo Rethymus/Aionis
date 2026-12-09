@@ -211,7 +211,7 @@ def _apply_rule(text: str, event_id: str, event_type: str, rule: Rule) -> tuple[
             source_text_hash=hashlib.sha256(text.encode("utf-8")).hexdigest()[:16],
         )
         return erl, "success"
-    except Exception as e:
+    except Exception as e:  # noqa: BLE001 — per-rule ERL construction failure recorded; rule skipped
         log.error("erl_construction_failed", rule_id=rule.rule_id, error=str(e))
         return None, f"erl_construction_failed:{str(e)[:80]}"
 
@@ -285,7 +285,7 @@ def extract(
     load_path = rule_table_path or RULE_TABLE_PATH
     try:
         table = _load_rule_table()
-    except Exception as e:
+    except Exception as e:  # noqa: BLE001 — rule-table load failure -> error result, never a crash
         log.error("rule_table_load_failed", path=str(load_path), error=str(e))
         return ZeroLLMResult(
             erl=None,

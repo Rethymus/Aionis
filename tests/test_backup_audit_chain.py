@@ -12,7 +12,7 @@ from pathlib import Path
 _SCRIPTS = Path(__file__).resolve().parents[1] / "scripts"
 sys.path.insert(0, str(_SCRIPTS))
 
-import backup_audit_chain as bac  # noqa: E402
+import backup_audit_chain as bac
 
 
 def _mk(path: Path) -> None:

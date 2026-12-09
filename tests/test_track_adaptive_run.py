@@ -10,7 +10,7 @@ import pandas as pd
 import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
-import track_adaptive_run as ta  # noqa: E402
+import track_adaptive_run as ta
 
 _FEATURES = ta.FEATURES
 
@@ -82,7 +82,7 @@ def test_frozen_arm_train_excludes_oos(monkeypatch: pytest.MonkeyPatch) -> None:
         def __init__(self, params: dict) -> None:
             self.params = params
 
-        def fit_predict_rank(self, train, test, feats, rel, groups):  # noqa: ANN001
+        def fit_predict_rank(self, train, test, feats, rel, groups):
             captured["train"] = train
             return pd.Series(np.zeros(len(test)), index=test.index, name="score")
 
@@ -106,7 +106,7 @@ def test_expanding_arm_embargo_enforced(monkeypatch: pytest.MonkeyPatch) -> None
         def __init__(self, params: dict) -> None:
             self.params = params
 
-        def fit_predict_rank(self, train, test, feats, rel, groups):  # noqa: ANN001
+        def fit_predict_rank(self, train, test, feats, rel, groups):
             captured.append({"train_max": train["date"].max(), "test_date": test["date"].iloc[0]})
             return pd.Series(np.zeros(len(test)), index=test.index, name="score")
 
@@ -145,7 +145,7 @@ def test_expanding_arm_train_labels_realized_by_predict_time(
         def __init__(self, params: dict) -> None:
             pass
 
-        def fit_predict_rank(self, train, test, feats, rel, groups):  # noqa: ANN001
+        def fit_predict_rank(self, train, test, feats, rel, groups):
             captured.append({"train_max": train["date"].max(), "test_date": test["date"].iloc[0]})
             return pd.Series(np.zeros(len(test)), index=test.index, name="score")
 
@@ -178,7 +178,7 @@ def test_expanding_arm_skips_weeks_with_insufficient_train(monkeypatch: pytest.M
         def __init__(self, params: dict) -> None:
             pass
 
-        def fit_predict_rank(self, train, test, feats, rel, groups):  # noqa: ANN001
+        def fit_predict_rank(self, train, test, feats, rel, groups):
             nonlocal n_fits
             n_fits += 1
             return pd.Series(np.zeros(len(test)), index=test.index, name="score")

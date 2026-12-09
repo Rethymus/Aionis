@@ -277,7 +277,7 @@ def fetch_tone_series(
         qs = _build_query_string(cs, ce)
         try:
             payload = _gdelt_timeline(qs, "timelinetone")
-        except Exception as exc:  # bounded retry already applied; skip chunk
+        except Exception as exc:  # noqa: BLE001 — bounded retry already applied; skip chunk
             log.warning(
                 "gdelt_chunk_skip",
                 start=cs.isoformat(),
@@ -287,7 +287,7 @@ def fetch_tone_series(
             continue
         try:
             vol_payload = _gdelt_timeline(qs, "timelinevol")
-        except Exception as exc:  # tone survives a volume outage — degrade honestly
+        except Exception as exc:  # noqa: BLE001 — tone survives a volume outage — degrade honestly
             vol_payload = {}
             log.warning(
                 "gdelt_volume_chunk_skip",

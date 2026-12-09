@@ -17,7 +17,7 @@ import pytest
 _SCRIPTS = Path(__file__).resolve().parents[1] / "scripts"
 sys.path.insert(0, str(_SCRIPTS))
 
-import t1_advance as ta  # noqa: E402
+import t1_advance as ta
 
 # ---------------------------------------------------------------------------
 # plan generation / parsing

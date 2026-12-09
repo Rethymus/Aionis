@@ -7,8 +7,8 @@ from pathlib import Path
 
 sys.path.insert(0, "scripts")
 sys.path.insert(0, "tests")
-import export_evidence_html as ex  # noqa: E402
-from test_evidence_matrix_manifest import _write_fixture_tree  # noqa: E402
+import export_evidence_html as ex
+from test_evidence_matrix_manifest import _write_fixture_tree
 
 tmp = Path(tempfile.mkdtemp())
 fx = _write_fixture_tree(tmp)

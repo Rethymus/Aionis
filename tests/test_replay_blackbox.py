@@ -20,8 +20,8 @@ import pytest
 _SCRIPTS = Path(__file__).resolve().parents[1] / "scripts"
 sys.path.insert(0, str(_SCRIPTS))
 
-import monthly_review as mr  # noqa: E402
-import replay_blackbox as rb  # noqa: E402
+import monthly_review as mr
+import replay_blackbox as rb
 
 # ---------------------------------------------------------------------------
 # fixtures / helpers

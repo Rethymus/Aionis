@@ -22,7 +22,7 @@ _SCRIPTS = Path(__file__).resolve().parents[1] / "scripts"
 if str(_SCRIPTS) not in sys.path:
     sys.path.insert(0, str(_SCRIPTS))
 
-import export_evidence_html as ex  # noqa: E402
+import export_evidence_html as ex
 
 REAL_MATRIX = Path("reports/evidence/evidence-matrix-v1.json")
 

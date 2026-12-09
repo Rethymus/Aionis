@@ -14,8 +14,8 @@ from pathlib import Path
 _SCRIPTS = Path(__file__).resolve().parents[1] / "scripts"
 sys.path.insert(0, str(_SCRIPTS))
 
-import ops_evening_hook as hook  # noqa: E402
-import ops_local_refresh as lane  # noqa: E402
+import ops_evening_hook as hook
+import ops_local_refresh as lane
 
 
 def _monday(hour: int = 19) -> datetime:
@@ -201,7 +201,7 @@ def test_hook_spawns_detached_run_when_guard_runs(monkeypatch, tmp_path) -> None
     """On RUN the launcher spawns exactly one detached --run process."""
     spawned = {}
 
-    class _FakeProc:  # noqa: D401 - minimal stand-in
+    class _FakeProc:  # minimal stand-in
         pass
 
     monkeypatch.setattr(hook.lane, "guard_decision", lambda now, state: "RUN")

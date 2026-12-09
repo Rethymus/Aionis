@@ -290,7 +290,7 @@ def replay_fixture(
             parser_version_sha256=parser_sha256,
             error_summary=f"Fixture JSON decode error: {str(e)}",
         )
-    except Exception as e:
+    except Exception as e:  # noqa: BLE001 — replay failure is itself a recorded ReplayResult
         return ReplayResult(
             fixture_name=fixture_name,
             verdict=Verdict.UNKNOWN,

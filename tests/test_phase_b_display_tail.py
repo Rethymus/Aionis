@@ -30,9 +30,9 @@ _SCRIPTS = Path(__file__).resolve().parent.parent / "scripts"
 if str(_SCRIPTS) not in sys.path:
     sys.path.insert(0, str(_SCRIPTS))
 
-import phase_b_fetch as pbf  # noqa: E402
+import phase_b_fetch as pbf
 
-from aionis.ingest import market as mkt  # noqa: E402
+from aionis.ingest import market as mkt
 
 # --- 1. Window boundary -------------------------------------------------------
 

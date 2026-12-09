@@ -40,7 +40,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CLIENT_SRC = ROOT / "clients" / "aionis-data" / "src"
 sys.path.insert(0, str(CLIENT_SRC))
 
-import aionis_data  # noqa: E402
+import aionis_data
 
 
 def _fake_records(ips: tuple[str, ...], port: int | None) -> list[tuple]:
@@ -56,7 +56,7 @@ def _fake_records(ips: tuple[str, ...], port: int | None) -> list[tuple]:
 def _dns(monkeypatch: pytest.MonkeyPatch, *ips: str) -> None:
     """Fake the guard's resolver seam to return exactly ``ips``."""
 
-    def fake(host, port, family=0, type=0):  # noqa: A002 — getaddrinfo shape
+    def fake(host, port, family=0, type=0):  # getaddrinfo shape
         return _fake_records(ips, port)
 
     monkeypatch.setattr(guard, "_getaddrinfo", fake)
@@ -135,7 +135,7 @@ def test_every_resolved_record_checked_mixed_families(monkeypatch) -> None:
 
 
 def test_dns_failure_and_empty_resolution_fail_closed(monkeypatch) -> None:
-    def boom(host, port, family=0, type=0):  # noqa: A002
+    def boom(host, port, family=0, type=0):
         raise OSError("resolver unreachable")
 
     monkeypatch.setattr(guard, "_getaddrinfo", boom)

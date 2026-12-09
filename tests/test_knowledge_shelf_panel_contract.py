@@ -19,7 +19,7 @@ import pytest
 
 DATA = Path("web/src/data/aionis")
 sys.path.insert(0, str(Path("scripts").resolve()))
-import export_terminal_data as et  # noqa: E402
+import export_terminal_data as et
 
 # The shelf's fixed 5-rail category whitelist (mirror of _KS_CATEGORIES).
 CATEGORIES = {"preregistration", "adr", "results", "rubric", "theory"}

@@ -126,7 +126,7 @@ def _default_fetch_json(url: str, timeout: float = DEFAULT_TIMEOUT_S) -> Any:
     # SSRF guard (fail-closed): pinned host allowlist + resolved-IP deny
     # table — see the stdlib-only twin block above.
     _assert_safe_url(url)
-    with urllib.request.urlopen(url, timeout=timeout) as resp:  # noqa: S310
+    with urllib.request.urlopen(url, timeout=timeout) as resp:
         return json.loads(resp.read().decode("utf-8"))
 
 

@@ -68,7 +68,7 @@ def backtest_audit(oos: pd.DataFrame, model_name: str, n_trials: int) -> dict[st
                 mean_ret, n_trials=n_trials, var_sharpe=var_sharpe, bars_per_year=_BARS_PER_YEAR
             )
         )
-    except Exception as e:  # pragma: no cover - defensive
+    except Exception as e:  # noqa: BLE001 — metric failure -> NaN row; pragma: no cover - defensive
         log.warning("dsr_failed", error=str(e))
         out["dsr"] = float("nan")
 
@@ -85,7 +85,7 @@ def backtest_audit(oos: pd.DataFrame, model_name: str, n_trials: int) -> dict[st
             out["pbo"] = float(getattr(res, "pbo", float("nan")))
         else:
             out["pbo"] = float("nan")
-    except Exception as e:  # pragma: no cover - defensive
+    except Exception as e:  # noqa: BLE001 — metric failure -> NaN row; pragma: no cover - defensive
         log.warning("pbo_failed", error=str(e))
         out["pbo"] = float("nan")
 

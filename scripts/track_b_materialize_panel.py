@@ -258,7 +258,7 @@ def _load_volume(tickers: list[str]) -> pd.DataFrame | None:
                         index=pd.to_datetime(df["date"]).dt.normalize(),
                         name=t,
                     )
-            except Exception:
+            except Exception:  # noqa: BLE001 — per-ticker volume read failure skips the ticker
                 pass
 
     if not series:

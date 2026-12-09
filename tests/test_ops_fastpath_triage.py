@@ -18,8 +18,8 @@ for _p in (_SCRIPTS,):
     if str(_p) not in sys.path:
         sys.path.insert(0, str(_p))
 
-import ops_evening_hook as hook  # noqa: E402
-import ops_local_refresh as lane  # noqa: E402
+import ops_evening_hook as hook
+import ops_local_refresh as lane
 
 
 def _row(created: str, updated: str, workflow: str = "Tests",

@@ -112,7 +112,7 @@ def compute_ff5_for_arm(
 
         return result
 
-    except Exception as e:
+    except Exception as e:  # noqa: BLE001 — ff5 arm failure logged; arm degrades to None
         log.warning("ff5_failed", arm=arm_name, error=str(e))
         return None
 

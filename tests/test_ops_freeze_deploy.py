@@ -23,7 +23,7 @@ import pytest
 _SCRIPTS = Path(__file__).resolve().parents[1] / "scripts"
 sys.path.insert(0, str(_SCRIPTS))
 
-import ops_freeze_deploy as dep  # noqa: E402
+import ops_freeze_deploy as dep
 
 # Real values observed in the repo at introduction (2026-11-06): the live
 # web/out build was a MONTH behind the deployed site — the exact trap the

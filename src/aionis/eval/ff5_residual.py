@@ -164,7 +164,7 @@ def ff5_residual_regression(
     try:
         model = OLS(y, X)
         res = model.fit(cov_type="HAC", cov_kwds={"maxlags": nw_lag})
-    except Exception as e:
+    except Exception as e:  # noqa: BLE001 — regression failure -> NaN regression keeps the panel
         log.error("ff5_regression_failed", error=str(e))
         result = _make_nan_regression()
         result["n_obs"] = n
@@ -290,7 +290,7 @@ def _fallback_load_ff5(start: str, end: str) -> pd.DataFrame | None:
         resp = _policy_get(zip_url, timeout=30)
         resp.raise_for_status()
         raw_zip = resp.content
-    except Exception as e:
+    except Exception as e:  # noqa: BLE001 — fallback failure logged; returns None, caller skips
         log.error("ff5_fallback_failed", error=str(e))
         return None
 
@@ -304,7 +304,7 @@ def _fallback_load_ff5(start: str, end: str) -> pd.DataFrame | None:
                 # Skip first 4 rows (3 doc + 1 blank)
                 # Read monthly data only (755 rows from 196307 to 202605)
                 df = pd.read_csv(f, skiprows=4, encoding="latin1", nrows=755)
-    except Exception as e:
+    except Exception as e:  # noqa: BLE001 — malformed zip -> parse failure logged; returns None
         log.error("ff5_zip_parse_failed", error=str(e))
         return None
 

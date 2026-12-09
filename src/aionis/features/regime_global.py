@@ -115,7 +115,7 @@ def dy_total_spillover(
             spillovers.append(total)
             dates.append(t_date)
 
-        except Exception:
+        except Exception:  # noqa: BLE001 — VAR/FEVD failure -> NaN window keeps the series aligned
             # VAR estimation or FEVD computation failed -> NaN for this window
             spillovers.append(float("nan"))
             dates.append(t_date)

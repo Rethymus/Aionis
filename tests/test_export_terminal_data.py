@@ -21,7 +21,7 @@ _SCRIPTS = Path(__file__).resolve().parent.parent / "scripts"
 if str(_SCRIPTS) not in sys.path:
     sys.path.insert(0, str(_SCRIPTS))
 
-import export_terminal_data as etd  # noqa: E402
+import export_terminal_data as etd
 
 
 def test_safe_export_returns_wrapped_value_on_success() -> None:

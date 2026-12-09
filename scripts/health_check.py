@@ -53,7 +53,7 @@ def probe_http(name: str, url: str, expect: int | None = None) -> dict:
                 "name": name, "kind": "http", "status": r.status_code,
                 "ok": bool(ok), "bytes": len(r.content),
             }
-        except Exception:  # pragma: no cover - network path
+        except Exception:  # noqa: BLE001 — outage -> status None; pragma: no cover - network path
             time.sleep(2 ** attempt)
     return {"name": name, "kind": "http", "status": None, "ok": False,
             "error": "connection-failed"}
@@ -77,7 +77,7 @@ def probe_tiingo() -> dict:
             return {"name": "Tiingo (prices)", "kind": "http",
                     "status": r.status_code, "ok": r.status_code == 200,
                     "bytes": len(r.content)}
-        except Exception:  # pragma: no cover - network path
+        except Exception:  # noqa: BLE001 — outage -> status None; pragma: no cover - network path
             time.sleep(2 ** attempt)
     return {"name": "Tiingo (prices)", "kind": "http", "status": None,
             "ok": False, "error": "connection-failed"}
@@ -102,7 +102,7 @@ def probe_alpaca() -> dict:
             return {"name": "Alpaca (prices backup)", "kind": "http",
                     "status": r.status_code, "ok": r.status_code == 200,
                     "bytes": len(r.content)}
-        except Exception:  # pragma: no cover - network path
+        except Exception:  # noqa: BLE001 — outage -> status None; pragma: no cover - network path
             time.sleep(2 ** attempt)
     return {"name": "Alpaca (prices backup)", "kind": "http", "status": None,
             "ok": False, "error": "connection-failed"}
@@ -130,7 +130,7 @@ def probe_repo(repo: str) -> dict:
         ok = archived == "false" and not stale
         return {"name": repo, "kind": "repo", "pushed_at": pushed, "stars": stars,
                 "archived": archived, "days_since_push": days, "ok": ok}
-    except Exception as e:  # pragma: no cover - network/parse path
+    except Exception as e:  # noqa: BLE001 — probe failure -> error type; pragma: no cover - net/parse
         return {"name": repo, "kind": "repo", "ok": False, "error": type(e).__name__}
 
 

@@ -36,7 +36,7 @@ _SCRIPTS = Path(__file__).resolve().parent.parent / "scripts"
 if str(_SCRIPTS) not in sys.path:
     sys.path.insert(0, str(_SCRIPTS))
 
-import form_ipo_price_parse as walker  # noqa: E402
+import form_ipo_price_parse as walker
 
 ACC = "0001493152-26-039508"
 CIK = 1786471

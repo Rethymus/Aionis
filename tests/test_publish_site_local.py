@@ -15,7 +15,7 @@ from pathlib import Path
 _SCRIPTS = Path(__file__).resolve().parents[1] / "scripts"
 sys.path.insert(0, str(_SCRIPTS))
 
-import publish_site_local as psl  # noqa: E402
+import publish_site_local as psl
 
 SHA_A = "a" * 40
 SHA_B = "b" * 40

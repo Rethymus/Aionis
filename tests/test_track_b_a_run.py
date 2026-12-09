@@ -27,7 +27,7 @@ _SCRIPTS = Path(__file__).resolve().parent.parent / "scripts"
 if str(_SCRIPTS) not in sys.path:
     sys.path.insert(0, str(_SCRIPTS))
 
-import track_b_a_run as runner  # noqa: E402
+import track_b_a_run as runner
 
 _SHA256_RE = re.compile(r"^[0-9a-f]{64}$")
 

@@ -262,7 +262,7 @@ def fetch_recent_13d_daily(
             # rewritten) falls through and recomputes the day below.
             try:
                 text = fetch_daily_crawler_index(cur, cache_dir)
-            except Exception:
+            except Exception:  # noqa: BLE001 — unparseable daily row skips to the next day
                 cur += timedelta(days=1)
                 continue
             if text and _fingerprint(text) == entry["fingerprint"]:
@@ -272,7 +272,7 @@ def fetch_recent_13d_daily(
         else:
             try:
                 text = fetch_daily_crawler_index(cur, cache_dir, force=force)
-            except Exception:
+            except Exception:  # noqa: BLE001 — per-day resilience: rate-limited day is skipped
                 # Per-day resilience: a 403/429/5xx on one day (EDGAR
                 # rate-limits) must not kill the whole backfill. Skip +
                 # continue; cached days still parse. A failed day gets NO

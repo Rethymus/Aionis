@@ -28,8 +28,8 @@ import pytest
 DATA = Path("web/src/data/aionis")
 PANEL = DATA / "score_diagnostics.json"
 sys.path.insert(0, str(Path("scripts").resolve()))
-import export_quarto_data as eq  # noqa: E402
-import export_terminal_data as et  # noqa: E402
+import export_quarto_data as eq
+import export_terminal_data as et
 
 # --- fixture machinery (labeled synthetic test fixtures) ----------------------
 

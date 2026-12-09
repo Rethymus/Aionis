@@ -14,7 +14,7 @@ from pathlib import Path
 import pytest
 
 sys.path.insert(0, "scripts")
-import probe_provider_cutoff as probe  # noqa: E402
+import probe_provider_cutoff as probe
 
 
 @pytest.fixture()

@@ -18,7 +18,7 @@ import yaml
 _SCRIPTS = Path(__file__).resolve().parents[1] / "scripts"
 sys.path.insert(0, str(_SCRIPTS))
 
-import ops_local_refresh as lane  # noqa: E402
+import ops_local_refresh as lane
 
 ROOT = Path(__file__).resolve().parents[1]
 NO_LOGS = Path("Z:") / "nonexistent-deadman-fixture"  # hermetic: no run logs

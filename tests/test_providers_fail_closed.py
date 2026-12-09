@@ -16,7 +16,7 @@ import pytest
 
 from aionis.extraction import providers
 
-_GLM = providers._CATALOG[0]  # noqa: SLF001 — fixture: patch the glm entry
+_GLM = providers._CATALOG[0]  # fixture: patch the glm entry
 
 
 def test_glm_key_without_pinned_model_fails_closed(

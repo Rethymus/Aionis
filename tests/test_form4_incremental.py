@@ -23,7 +23,7 @@ _SCRIPTS = Path(__file__).resolve().parent.parent / "scripts"
 if str(_SCRIPTS) not in sys.path:
     sys.path.insert(0, str(_SCRIPTS))
 
-import form4_fetch as f4  # noqa: E402
+import form4_fetch as f4
 
 
 def _txns(

@@ -103,7 +103,7 @@ Just some content without field markers.
             fields, errors = parse_task_file(task_file)
             # If we can read it, that's fine - just verify no errors
             assert len(errors) == 0
-        except Exception:
+        except Exception:  # noqa: BLE001 — unreadable fixture degrades; PARSE_ERROR recorded
             # Permission errors are caught by the try/except in parse_task_file
             # which returns empty fields
             pass

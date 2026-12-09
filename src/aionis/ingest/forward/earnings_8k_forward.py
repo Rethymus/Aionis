@@ -160,7 +160,7 @@ def collect_8k_forward(
                 window_start=(
                     str(_common.to_utc_dt(last_poll_ts).date())
                     if last_poll_ts else None))
-        except Exception as e:  # a stubborn CIK must not abort the whole snapshot
+        except Exception as e:  # noqa: BLE001 — a stubborn CIK must not abort the whole snapshot
             log.warning("forward_8k_cik_skip", ticker=tkr, cik=cik, error=str(e))
             continue
         recent = sub.get("filings", {}).get("recent", {})

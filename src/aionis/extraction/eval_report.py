@@ -228,7 +228,7 @@ def write_report(
         # Clean up temp file if replace fails
         try:
             tmp_path.unlink()
-        except BaseException:
+        except BaseException:  # noqa: BLE001 - tmp cleanup; original re-raises below
             pass
         raise
 

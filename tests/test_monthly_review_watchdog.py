@@ -20,8 +20,8 @@ import pytest
 _SCRIPTS = Path(__file__).resolve().parents[1] / "scripts"
 sys.path.insert(0, str(_SCRIPTS))
 
-import monthly_review as mr  # noqa: E402
-import ops_local_refresh as lane  # noqa: E402
+import monthly_review as mr
+import ops_local_refresh as lane
 
 
 def _row(created: str, updated: str, run_id: int = 1,

@@ -131,7 +131,7 @@ def _committed_json(name: str):
     when absent/malformed — the retain-guard's view of the tracked value."""
     try:
         return json.loads((WEB / name).read_text(encoding="utf-8"))
-    except Exception:
+    except Exception:  # noqa: BLE001 — missing optional payload -> None (skip-and-retain)
         return None
 
 
@@ -7569,7 +7569,7 @@ def _ks_git_date_map() -> dict[str, str | None]:
         return _KS_GIT_DATE_CACHE
     dates: dict[str, str | None] = {}
     try:
-        out = subprocess.run(  # noqa: S603 — fixed argv, no user input
+        out = subprocess.run(  # fixed argv, no user input
             ["git", "-c", "core.quotePath=false", "log",
              "--name-only", "--pretty=format:%x00%cI", "HEAD", "--"],
             capture_output=True,
@@ -7579,7 +7579,7 @@ def _ks_git_date_map() -> dict[str, str | None]:
             timeout=60,
             check=True,
         ).stdout
-    except Exception:
+    except Exception:  # noqa: BLE001 — git-date probe outside a repo; cache None dates
         _KS_GIT_DATE_CACHE = dates
         return dates  # outside a repo / git unavailable: every date None
     current_date: str | None = None
@@ -7779,7 +7779,7 @@ class _HeadBlobReader:
                 raise RuntimeError("short read from cat-file")
             proc.stdout.read(1)  # trailing LF after the blob
             return content
-        except Exception:
+        except Exception:  # noqa: BLE001 — broken head-reader child torn down; next call re-spawns
             # Broken child: tear it down; the next call re-spawns fresh.
             self.close()
             return None
@@ -7795,7 +7795,7 @@ class _HeadBlobReader:
                 proc.stdout.close()
             proc.terminate()
             proc.wait(timeout=5)
-        except Exception:
+        except Exception:  # noqa: BLE001 — teardown swallow (audit-D whitelist: terminate/wait race)
             pass
 
 
@@ -7834,7 +7834,7 @@ def _committed_fingerprint(name: str) -> tuple[str, str | None]:
         content = json.dumps(payload, sort_keys=True, ensure_ascii=False)
         sha = hashlib.sha256(content.encode("utf-8")).hexdigest()[:12]
         out = (sha, str(as_of) if as_of is not None else None)
-    except Exception:
+    except Exception:  # noqa: BLE001 — unreadable committed artifact -> raw-hash fingerprint
         out = (hashlib.sha256(raw).hexdigest()[:12], None)
     _COMMITTED_FP_CACHE[name] = out
     return out
@@ -7856,7 +7856,7 @@ def _panel_fingerprint(name: str) -> tuple[str, str | None]:
         content = json.dumps(payload, sort_keys=True, ensure_ascii=False)
         sha = hashlib.sha256(content.encode("utf-8")).hexdigest()[:12]
         return (sha, str(as_of) if as_of is not None else None)
-    except Exception:
+    except Exception:  # noqa: BLE001 — same raw-hash fallback for the gitignored bytes
         sha = hashlib.sha256(raw).hexdigest()[:12]
         return (sha, None)
 
