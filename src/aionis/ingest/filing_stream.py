@@ -24,15 +24,16 @@ at a time, so the stream IS the source (no panel caps inherited):
     dissemination feed — via the shared per-day caches of the 13D/13G lanes.
 
 CAP SAFETY (the Form D / 13F lesson): EFTS hard-caps a query at 10,000 hits and
-pagination beyond the cap silently returns nothing, so every window is checked
-against its DECLARED total and split at the midpoint when ``total >= 9,500``
-(the same threshold/floor pattern as :mod:`aionis.ingest.form13f_dir`, floors
-scaled to this module's 14-day windows). Form 4 — the busiest family, estimated
-10-15k/14d in filing season — is split UNCONDITIONALLY into two ~7-day halves
-(so its cache files are the split transcript), which costs the same page count
-as one unsplit query and is season-proof. Measured 2026-08-23 (August lull):
-4 = 6,196 over 14 days — under the cap; the unconditional halves landed ~3k
-each and the machinery stays armed for earnings season.
+pagination beyond the cap silently returns nothing. B2 (2026-12-09) re-based
+every lane onto IMMUTABLE SINGLE-DAY shards
+(:mod:`aionis.ingest.efts_day_cache`): each day is one query, cached forever
+once closed — a daily refresh pays only the one unclosed day per form instead
+of re-querying the whole sliding window, and the old window files are
+deprecated (never re-read). Per-day totals make the former midpoint-split
+machinery unnecessary (measured 2026-08-23: Form 4 = 6,196 over 14 days ≈
+450/day — an order of magnitude under the cap); the ``total >= 9,500`` check
+stays ARMED per day and a capped day keeps its newest-first hits, disclosed
+via ``stats["capped_kept"]``.
 
 ROWS are normalized to the v1 stream shape ``{form, who, ticker, filed_date,
 doc_url}`` (plus ``accession`` for dedup): ``who`` = company name
@@ -61,19 +62,21 @@ registry carries them).
 7-gate: SEC EDGAR public domain (17 U.S.C. §105) — G1✓; PIT via ``file_date``
 / dissemination date — G2✓; immutable (every /A amendment is a NEW accession,
 never a silent overwrite) — G3✓; exploratory display-only — G5✓; polite ≥2s
-spacing (process-wide HttpRequestPolicy + explicit 2.1s page sleeps) +
-idempotent per-form caches — G7✓.
+spacing (process-wide HttpRequestPolicy; no explicit page sleeps stacked on
+top of it) + idempotent per-DAY shard caches
+(:mod:`aionis.ingest.efts_day_cache`; the retired ``{start}_{end}`` sliding-
+window files are deprecated and never re-read) — G7✓.
 """
 from __future__ import annotations
 
 import json
-import time
 from datetime import date as date_t
 from pathlib import Path
 
 import pandas as pd
 import structlog
 
+from aionis.ingest.efts_day_cache import day_is_closed, day_shard_path, day_shards
 from aionis.ingest.form4_efts import _cache_dir, _get_json
 from aionis.ingest.form_ipo import (
     _filing_index_url,
@@ -103,17 +106,14 @@ ROOT_EFTS_FORMS = (
 # machine-verified zero), rows recovered from the daily crawler index.
 SCHEDULE13_ROOT_FORMS = ("SC 13D", "SC 13G")
 
-# Cap safety (form13f_dir pattern): split a window whose DECLARED total is
-# this close to EFTS's 10,000-hit hard cap. Floor scaled to 14-day windows —
-# a ~7-day half of the busiest family cannot approach 10k (measured 4 ≈ 3k
-# per 7-day half); a capped window AT the floor keeps its capped hits,
-# disclosed by the caller.
+# Cap safety (form13f_dir pattern): a DAY whose DECLARED total reaches this
+# threshold is near EFTS's 10,000-hit hard cap and its pagination may
+# silently truncate. A single day cannot be split further, so the day keeps
+# its newest-first hits and the caller discloses ``capped_kept``. Under the
+# day-shard layout the busiest measured family (Form 4, ~6k/14d ≈ 450/day in
+# season) is an order of magnitude under the threshold — the guard stays
+# armed but no window midpoint-splitting machinery is needed anymore.
 _SPLIT_THRESHOLD = 9500
-_SPLIT_FLOOR_DAYS = 7
-# Form 4 is split UNCONDITIONALLY into two halves: the busiest family
-# (10-15k/14d in filing season exceeds the 10k cap), and two 7-day halves
-# cost the same page count as one unsplit query.
-_ALWAYS_SPLIT_FORMS = ("4",)
 
 _STREAM_COLUMNS = [
     "form", "who", "ticker", "filed_date", "doc_url", "accession",
@@ -132,30 +132,35 @@ def _efts_url(root_form: str, start: str, end: str, from_: int) -> str:
     )
 
 
-def _fetch_window_hits(
-    root_form: str, start: str, end: str, cache_dir: Path | None = None,
+def _fetch_day_hits(
+    root_form: str, day: str, cache_dir: Path | None = None,
 ) -> dict:
-    """Every ``_source`` for ``root_form`` filed in [start, end], paginated and
-    cached as ONE assembled window file.
+    """Every ``_source`` for ``root_form`` filed ON ``day`` (one immutable
+    single-day shard, B2), paginated.
 
-    Returns ``{"hits", "capped", "total", "requests"}`` — ``total`` is the
-    DECLARED window total (the cap check), ``requests`` the page GET count for
-    the request accounting the panel methodology discloses. ``capped`` is True
-    when the declared total hit EFTS's 10,000 ceiling and the caller should
-    split (the capped hits still carry the newest-first 10k; the split halves
-    are the honest full coverage)."""
+    Cache file ``efts_fstream_{slug}_{YYYY-MM-DD}.json`` — written ONLY for
+    closed days (strictly before today): the unclosed day keeps receiving
+    filings until midnight ET, so it is fetched live every run and never
+    cached. The retired sliding-window files (``..._{start}_{end}.json``) are
+    deprecated and never re-read (:mod:`aionis.ingest.efts_day_cache`).
+
+    Returns ``{"hits", "capped", "total", "requests"}`` — same shape as the
+    retired window fetcher, so the stats accounting the fetcher prints (and
+    the export discloses) is unchanged apart from per-day granularity. Page
+    spacing is the shared host-scoped ``HttpRequestPolicy`` (≥2.0s) — no
+    explicit sleep is stacked on top of it anymore."""
     slug = root_form.replace(" ", "").replace("/", "-")
-    fp = _cache_dir(cache_dir) / f"efts_fstream_{slug}_{start}_{end}.json"
-    if fp.exists():
-        return json.loads(fp.read_text())
+    fp: Path | None = None
+    if day_is_closed(day):
+        fp = day_shard_path(f"efts_fstream_{slug}", day, _cache_dir(cache_dir))
+        if fp.exists():
+            return json.loads(fp.read_text())
     out: list[dict] = []
     from_ = 0
     total = 0
     requests_ = 0
     while True:
-        if requests_:
-            time.sleep(2.1)  # explicit page spacing (policy adds its own ≥2s)
-        data = _get_json(_efts_url(root_form, start, end, from_))
+        data = _get_json(_efts_url(root_form, day, day, from_))
         requests_ += 1
         hits = data.get("hits", {})
         batch = [h.get("_source", {}) for h in hits.get("hits", [])]
@@ -176,52 +181,34 @@ def _fetch_window_hits(
         "total": total,
         "requests": requests_,
     }
-    fp.write_text(json.dumps(rec))
+    if fp is not None:
+        fp.write_text(json.dumps(rec))
     return rec
-
-
-def _split_window(start: str, end: str) -> tuple[str, str] | None:
-    """(left, right) midpoint split of [start, end], or None at the floor.
-
-    Same Timestamp midpoint arithmetic as form13f_dir (day-number averaging
-    would break across month boundaries). The halves share the boundary day —
-    aggregation dedups by accession, mirroring the 13F lane."""
-    ts_start, ts_end = pd.Timestamp(start), pd.Timestamp(end)
-    if (ts_end - ts_start).days <= _SPLIT_FLOOR_DAYS:
-        return None
-    mid = (ts_start + (ts_end - ts_start) / 2).date().isoformat()
-    return (start, mid), (mid, end)
 
 
 def _fetch_form_window(
     root_form: str, start: str, end: str,
     cache_dir: Path | None, stats: dict,
 ) -> list[dict]:
-    """One window's hits, adaptively split near the cap (form13f_dir pattern).
+    """[start, end] hits as the union of immutable single-day shards (B2).
 
-    A window whose DECLARED total is ≥ ``_SPLIT_THRESHOLD`` (9,500) — close
-    enough to EFTS's 10,000 hard cap that pagination may silently truncate —
-    splits at the midpoint into two halves (recursion bounded by the split
-    floor). A capped window AT the floor keeps its capped hits: the honest
-    newest-first 10k, disclosed via ``stats["capped_kept"]``."""
-    rec = _fetch_window_hits(root_form, start, end, cache_dir)
-    stats["windows"].append(
-        {"start": start, "end": end, "total": rec["total"],
-         "requests": rec["requests"], "capped": rec["capped"]}
-    )
-    if rec["total"] >= _SPLIT_THRESHOLD:
-        halves = _split_window(start, end)
-        if halves is None:
-            if rec["capped"]:
-                # Floor reached while capped: keep the newest-first 10k.
-                stats["capped_kept"] = True
-            return rec["hits"]
-        (ls, le), (rs, re_) = halves
-        left = _fetch_form_window(root_form, ls, le, cache_dir, stats)
-        time.sleep(2.1)  # spacing between sibling windows
-        right = _fetch_form_window(root_form, rs, re_, cache_dir, stats)
-        return left + right
-    return rec["hits"]
+    Each day contributes one ``stats["windows"]`` entry (``start == end`` —
+    the per-form request ledger the fetcher prints stays key-compatible). A
+    day at/above ``_SPLIT_THRESHOLD`` keeps its newest-first hits and flags
+    ``stats["capped_kept"]`` (a day cannot be split further)."""
+    hits: list[dict] = []
+    for day in day_shards(start, end):
+        rec = _fetch_day_hits(root_form, day, cache_dir)
+        stats["windows"].append(
+            {"start": day, "end": day, "total": rec["total"],
+             "requests": rec["requests"], "capped": rec["capped"]}
+        )
+        if rec["total"] >= _SPLIT_THRESHOLD:
+            # A single day cannot be split: keep the newest-first hits and
+            # disclose the cap risk honestly.
+            stats["capped_kept"] = True
+        hits.extend(rec["hits"])
+    return hits
 
 
 def fetch_form_family(
@@ -230,26 +217,16 @@ def fetch_form_family(
     """(hits, stats) for one root form over [start, end], cap-safe.
 
     ``stats`` = ``{"windows": [{start, end, total, requests, capped}], "rows":
-    n, "split": bool, "capped_kept": bool}`` — the per-form request accounting
-    (filing_stream_fetch prints it; the export discloses it). Form 4 is split
-    unconditionally into two ~7-day halves (busiest family; same page count as
-    one query, season-proof)."""
+    n, "split": False, "capped_kept": bool}`` — the per-form request accounting
+    (filing_stream_fetch prints it; the export discloses it). ``split`` stays
+    in the schema (key-compat with the fetcher's print) but is always False
+    under the day-shard layout: per-day totals are far below the EFTS cap, and
+    a capped DAY is disclosed via ``capped_kept`` instead."""
     stats: dict = {"windows": [], "rows": 0, "split": False, "capped_kept": False}
-    if root_form in _ALWAYS_SPLIT_FORMS:
-        halves = _split_window(start, end)
-        if halves:
-            stats["split"] = True
-            (ls, le), (rs, re_) = halves
-            hits = _fetch_form_window(root_form, ls, le, cache_dir, stats)
-            time.sleep(2.1)
-            hits += _fetch_form_window(root_form, rs, re_, cache_dir, stats)
-        else:
-            hits = _fetch_form_window(root_form, start, end, cache_dir, stats)
-    else:
-        hits = _fetch_form_window(root_form, start, end, cache_dir, stats)
+    hits = _fetch_form_window(root_form, start, end, cache_dir, stats)
     seen_acc: set[str] = set()
     deduped: list[dict] = []
-    for s in hits:  # sibling halves share the boundary day — dedup by accession
+    for s in hits:  # dedup by accession (defensive; day shards never overlap)
         acc = str(s.get("adsh", ""))
         if acc and acc not in seen_acc:
             seen_acc.add(acc)
@@ -445,7 +422,9 @@ def fetch_filing_stream(
             seen.add(row["accession"])
             rows.append(row)
     if SCHEDULE13_ROOT_FORMS:
-        time.sleep(2.1)
+        # No explicit sleep: the Schedule-13 daily lanes ride the same
+        # process-wide HttpRequestPolicy (≥2.0s host spacing, efts and
+        # www.sec.gov each spaced on their own host clock).
         daily_rows = _schedule13_rows(start, end, cache_dir, cik2tk)
         stats["schedule13_daily_lane_rows"] = len(daily_rows)
         for r in daily_rows:

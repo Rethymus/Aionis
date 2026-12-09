@@ -111,6 +111,14 @@ def fetch_form4_xml(
 
     doc = _pick_form4_doc(idx, accession)
     if not doc:
+        # B2: cache the EMPTY parse (count=0 marker). An accession's
+        # index.json directory listing is immutable once filed — "no usable
+        # Form 4 document" is a permanent property, so writing the empty
+        # marker makes every later rerun a cache hit instead of re-reading
+        # the index and re-running the picker. The marker is an empty file:
+        # the read path (``xml_fp.exists() -> read_text()``) returns "" —
+        # byte-identical to this function's historical no-doc return.
+        xml_fp.write_text("")
         log.warning("form4_no_doc_in_index", issuer_cik=issuer_cik, accession=accession)
         return ""
 

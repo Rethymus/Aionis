@@ -40,6 +40,7 @@ from pathlib import Path
 
 import pandas as pd
 
+from aionis.ingest.efts_day_cache import day_is_closed, day_shard_path, day_shards
 from aionis.ingest.form4_efts import _cache_dir, _get_json
 from aionis.ingest.form_ipo import _filing_index_url, _issuer_cik, _parse_company, parse_ticker
 
@@ -50,22 +51,34 @@ _ROOT_FORM = "D"
 
 
 def _efts_url(start: str, end: str, from_: int) -> str:
-    """One efts page URL for the FORM-LEVEL (whole-market) Form D query."""
+    """One efts page URL for the FORM-LEVEL (whole-market) Form D query.
+
+    Under the B2 day-shard layout ``start == end`` (one immutable day per
+    query)."""
     return (
         f"{_EFTS_URL}?q=&forms={_ROOT_FORM}"
         f"&dateRange=custom&startdt={start}&enddt={end}&from={from_}"
     )
 
 
-def _fetch_efts_hits(start: str, end: str, cache_dir: Path | None = None) -> list[dict]:
-    """Every ``_source`` for Form D / D/A filings filed in [start, end]."""
-    fp = _cache_dir(cache_dir) / f"efts_form_d_{start}_{end}.json"
-    if fp.exists():
-        return json.loads(fp.read_text())
+def _fetch_day_hits(day: str, cache_dir: Path | None = None) -> list[dict]:
+    """Every ``_source`` for Form D / D/A filings filed ON ``day`` — one
+    immutable single-day shard (B2), paginated.
+
+    Cache file ``efts_form_d_{YYYY-MM-DD}.json``, written ONLY for closed
+    days (the unclosed day keeps receiving filings). The retired sliding-
+    window files (``efts_form_d_{start}_{end}.json``) are deprecated and
+    never re-read (:mod:`aionis.ingest.efts_day_cache`). At DAY granularity
+    the measured ~145/day cannot approach EFTS's 10,000 cap."""
+    fp: Path | None = None
+    if day_is_closed(day):
+        fp = day_shard_path("efts_form_d", day, _cache_dir(cache_dir))
+        if fp.exists():
+            return json.loads(fp.read_text())
     out: list[dict] = []
     from_ = 0
     while True:
-        data = _get_json(_efts_url(start, end, from_))
+        data = _get_json(_efts_url(day, day, from_))
         hits = data.get("hits", {})
         batch = [h.get("_source", {}) for h in hits.get("hits", [])]
         out.extend(batch)
@@ -74,8 +87,21 @@ def _fetch_efts_hits(start: str, end: str, cache_dir: Path | None = None) -> lis
         if len(batch) < _PAGE_SIZE or len(out) >= total:
             break
         from_ += _PAGE_SIZE
-    fp.write_text(json.dumps(out))
+    if fp is not None:
+        fp.write_text(json.dumps(out))
     return out
+
+
+def _fetch_efts_hits(start: str, end: str, cache_dir: Path | None = None) -> list[dict]:
+    """Every ``_source`` for Form D / D/A filings filed in [start, end].
+
+    The union of immutable single-day shards; per-accession dedup happens in
+    :func:`fetch_form_d_filings` (day shards never overlap, the dedup is
+    defense-in-depth)."""
+    hits: list[dict] = []
+    for day in day_shards(start, end):
+        hits.extend(_fetch_day_hits(day, cache_dir))
+    return hits
 
 
 def form_d_status(form: str) -> str:

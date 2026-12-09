@@ -125,13 +125,17 @@ def main() -> None:
             .sort_values("filing_date", ascending=False)
             .reset_index(drop=True)
         )
-        OUT.parent.mkdir(parents=True, exist_ok=True)
-        running.to_parquet(OUT, index=False)
-        print(f"[form8k-fetch] checkpoint: {len(running)} filings -> {OUT}", flush=True)
 
+    # ONE write at the end of the loop (B2): the per-round full-parquet
+    # rewrite cost 51 full dumps per run for ~zero benefit — the merge is
+    # in-memory + deduplicated by globally-unique accessions, and a crashed
+    # run simply reruns against the idempotent per-accession caches.
     if running is None or running.empty:
         print("[form8k-fetch] no filings; nothing written", flush=True)
         return
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    running.to_parquet(OUT, index=False)
+    print(f"[form8k-fetch] checkpoint: {len(running)} filings -> {OUT}", flush=True)
     print(
         f"[form8k-fetch] final: {len(running)} filings across "
         f"{running['ticker'].nunique()} issuers -> {OUT}",

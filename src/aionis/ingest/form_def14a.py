@@ -25,9 +25,11 @@ VERIFIED efts query (2026-08-23 live probe; do not re-derive)::
     a future window carries one.
   * The fetch window's fixed anchor only grows forward, so within a year it
     rolls into the next Jan-Apr proxy season (DEF 14A volume is strongly
-    seasonal — off-season ~12/day vs peak multiples of that) and WILL
-    approach the 10,000 cap; the fetch therefore reuses form13f_dir's
-    adaptive cap-split from day one.
+    seasonal — off-season ~12/day vs peak multiples of that). B2's immutable
+    single-DAY shards (``efts_def14a_{YYYY-MM-DD}.json``; unclosed day never
+    cached; retired ``{start}_{end}`` window files never re-read — see
+    :mod:`aionis.ingest.efts_day_cache`) keep every day an order of magnitude
+    under EFTS's 10,000 cap, so the former window cap-split recursion is gone.
 
 STATUS DERIVATION (v1, filing-stream level): ``DEF 14A`` -> ``new`` (a new
 definitive proxy statement, 新申报); ``DEF 14A/A`` -> ``amendment`` (修正 — a
@@ -45,17 +47,18 @@ still holds for the stream panel).
 
 7-gate: SEC EDGAR public domain (17 U.S.C. §105) — G1✓; PIT via
 ``file_date`` — G2✓; immutable (amendments are NEW accessions) — G3✓;
-exploratory display-only — G5✓; polite >=2s page spacing + idempotent
+exploratory display-only — G5✓; polite >=2s host spacing (shared
+HttpRequestPolicy, no explicit page sleeps) + idempotent per-day shard
 caches — G7✓. See ``docs/data-intake-edgar-def14a.md``.
 """
 from __future__ import annotations
 
 import json
-import time
 from pathlib import Path
 
 import pandas as pd
 
+from aionis.ingest.efts_day_cache import day_is_closed, day_shard_path, day_shards
 from aionis.ingest.form4_efts import _cache_dir, _get_json
 from aionis.ingest.form_ipo import _filing_index_url, _issuer_cik, _parse_company, parse_ticker
 
@@ -64,43 +67,43 @@ _PAGE_SIZE = 100
 
 _ROOT_FORM = "DEF 14A"  # space URL-encoded below (form_ipo pattern)
 
-# Cap-split contingency (form13f_dir pattern): the fixed anchor's window only
-# grows, so it will eventually roll into proxy season and approach the cap.
-# A window this small cannot approach 10k — the recursion floor.
-_SPLIT_FLOOR_DAYS = 21
-
 
 def _efts_url(start: str, end: str, from_: int) -> str:
     """One efts page URL for the FORM-LEVEL (whole-market) DEF 14A query.
 
     ``forms`` uses the root form with the space URL-encoded (form_ipo's
-    ``root_form.replace(' ', '%20')`` pattern). Exposed for tests."""
+    ``root_form.replace(' ', '%20')`` pattern). Exposed for tests. Under the
+    B2 day-shard layout ``start == end`` (one immutable day per query)."""
     return (
         f"{_EFTS_URL}?q=&forms={_ROOT_FORM.replace(' ', '%20')}"
         f"&dateRange=custom&startdt={start}&enddt={end}&from={from_}"
     )
 
 
-def _fetch_window_hits(
-    start: str, end: str, cache_dir: Path | None = None,
-) -> tuple[list[dict], bool]:
-    """Every ``_source`` for DEF 14A-family filings filed in [start, end],
-    paginated (>=2.1s sleep between page GETs) and cached as one list.
+def _fetch_day_hits(
+    day: str, cache_dir: Path | None = None,
+) -> list[dict]:
+    """Every ``_source`` for DEF 14A-family filings filed ON ``day`` — one
+    immutable single-day shard (B2), paginated.
 
-    Returns ``(hits, capped)``: ``capped`` is True when the declared total hit
-    EFTS's 10,000 ceiling and the caller should split the window
-    (:func:`fetch_def14a_window` does; form13f_dir's cap-split pattern)."""
-    fp = _cache_dir(cache_dir) / f"efts_def14a_{start}_{end}.json"
-    if fp.exists():
-        cached = json.loads(fp.read_text())
-        return cached["hits"], cached["capped"]
+    Cache file ``efts_def14a_{YYYY-MM-DD}.json``, written ONLY for closed
+    days (the unclosed day keeps receiving filings). The retired sliding-
+    window files (``efts_def14a_{start}_{end}.json``) are deprecated and
+    never re-read (:mod:`aionis.ingest.efts_day_cache`). Page spacing is the
+    shared host-scoped ``HttpRequestPolicy`` (>=2.0s) — no explicit sleep is
+    stacked on top of it anymore. A proxy-season day (measured ~12/day
+    off-season) cannot approach EFTS's 10,000 cap at DAY granularity, so the
+    former window cap-split recursion is gone."""
+    fp: Path | None = None
+    if day_is_closed(day):
+        fp = day_shard_path("efts_def14a", day, _cache_dir(cache_dir))
+        if fp.exists():
+            return json.loads(fp.read_text())
     out: list[dict] = []
     from_ = 0
     total = 0
     while True:
-        if from_:
-            time.sleep(2.1)
-        data = _get_json(_efts_url(start, end, from_))
+        data = _get_json(_efts_url(day, day, from_))
         hits = data.get("hits", {})
         batch = [h.get("_source", {}) for h in hits.get("hits", [])]
         if not total:
@@ -114,34 +117,19 @@ def _fetch_window_hits(
         if len(batch) < _PAGE_SIZE or len(out) >= total:
             break
         from_ += _PAGE_SIZE
-    capped = total >= 10_000
-    fp.write_text(json.dumps({"hits": out, "capped": capped, "total": total}))
-    return out, capped
+    if fp is not None:
+        fp.write_text(json.dumps(out))
+    return out
 
 
 def fetch_def14a_window(
     start: str, end: str, cache_dir: Path | None = None,
 ) -> list[dict]:
-    """Full hit list for [start, end], splitting adaptively near the cap.
-
-    Not triggered by the 2026-08-23 probe (1,387 hits) but the fetch window's
-    fixed anchor only grows — the recursion is the durable guard for the
-    Jan-Apr proxy season."""
-    hits, capped = _fetch_window_hits(start, end, cache_dir)
-    if not capped:
-        return hits
-    # Split at the range midpoint (Timestamp arithmetic — day-number
-    # averaging would break across month boundaries).
-    ts_start, ts_end = pd.Timestamp(start), pd.Timestamp(end)
-    if (ts_end - ts_start).days <= _SPLIT_FLOOR_DAYS:
-        # Floor reached with a capped window: keep the capped hits (the
-        # honest newest-first 10k) — disclosed by the caller.
-        return hits
-    mid = (ts_start + (ts_end - ts_start) / 2).date().isoformat()
-    left = fetch_def14a_window(start, mid, cache_dir)
-    time.sleep(2.1)
-    right = fetch_def14a_window(mid, end, cache_dir)
-    return left + right
+    """Full hit list for [start, end] as the union of immutable day shards."""
+    hits: list[dict] = []
+    for day in day_shards(start, end):
+        hits.extend(_fetch_day_hits(day, cache_dir))
+    return hits
 
 
 def def14a_status(form: str) -> str:

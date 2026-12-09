@@ -47,7 +47,10 @@ filing's EDGAR index page, which lists every document in the filing.
 7-gate: SEC EDGAR public domain (17 U.S.C. §105) — G1✓; PIT via ``file_date``
 — G2✓; immutable (S-1/A amendments are NEW accessions, never silent
 overwrites) — G3✓; exploratory display-only — G5✓; polite ≥2s +
-idempotent caches — G7✓. See ``docs/data-intake-edgar-ipo.md``.
+idempotent per-day shard caches (``efts_ipo_{form}_{YYYY-MM-DD}.json``;
+unclosed day never cached; retired ``{start}_{end}`` window files never
+re-read — see ``aionis.ingest.efts_day_cache``) — G7✓. See
+``docs/data-intake-edgar-ipo.md``.
 """
 from __future__ import annotations
 
@@ -58,6 +61,7 @@ from pathlib import Path
 import pandas as pd
 import structlog
 
+from aionis.ingest.efts_day_cache import day_is_closed, day_shard_path, day_shards
 from aionis.ingest.form4_efts import _cache_dir, _get_json
 
 log = structlog.get_logger()
@@ -89,18 +93,28 @@ def _efts_url(root_form: str, start: str, end: str, from_: int) -> str:
     )
 
 
-def _fetch_efts_hits(
-    root_form: str, start: str, end: str, cache_dir: Path | None = None,
+def _fetch_day_hits(
+    root_form: str, day: str, cache_dir: Path | None = None,
 ) -> list[dict]:
-    """Every ``_source`` for ``root_form`` filings filed in [start, end],
-    paginated across ``from=`` pages and cached as one assembled list."""
-    fp = _cache_dir(cache_dir) / f"efts_ipo_{root_form.replace('/', '-')}_{start}_{end}.json"
-    if fp.exists():
-        return json.loads(fp.read_text())
+    """Every ``_source`` for ``root_form`` filings filed ON ``day`` — one
+    immutable single-day shard (B2), paginated across ``from=`` pages.
+
+    Cache file ``efts_ipo_{slug}_{YYYY-MM-DD}.json`` (slug = the root form's
+    ``/`` -> ``-``), written ONLY for closed days — the unclosed day keeps
+    receiving filings, so it is fetched live and never cached. The retired
+    sliding-window files (``..._{start}_{end}.json``) are deprecated and
+    never re-read (:mod:`aionis.ingest.efts_day_cache`)."""
+    fp: Path | None = None
+    if day_is_closed(day):
+        fp = day_shard_path(
+            f"efts_ipo_{root_form.replace('/', '-')}", day, _cache_dir(cache_dir)
+        )
+        if fp.exists():
+            return json.loads(fp.read_text())
     out: list[dict] = []
     from_ = 0
     while True:
-        data = _get_json(_efts_url(root_form, start, end, from_))
+        data = _get_json(_efts_url(root_form, day, day, from_))
         hits = data.get("hits", {})
         batch = [h.get("_source", {}) for h in hits.get("hits", [])]
         out.extend(batch)
@@ -109,8 +123,23 @@ def _fetch_efts_hits(
         if len(batch) < _PAGE_SIZE or len(out) >= total:
             break
         from_ += _PAGE_SIZE
-    fp.write_text(json.dumps(out))
+    if fp is not None:
+        fp.write_text(json.dumps(out))
     return out
+
+
+def _fetch_efts_hits(
+    root_form: str, start: str, end: str, cache_dir: Path | None = None,
+) -> list[dict]:
+    """Every ``_source`` for ``root_form`` filings filed in [start, end].
+
+    The union of immutable single-day shards; per-accession dedup happens in
+    :func:`fetch_ipo_filings` (day shards never overlap, the dedup is
+    defense-in-depth)."""
+    hits: list[dict] = []
+    for day in day_shards(start, end):
+        hits.extend(_fetch_day_hits(root_form, day, cache_dir))
+    return hits
 
 
 def _parse_company(display_names: list | str | None) -> str:
