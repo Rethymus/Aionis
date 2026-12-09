@@ -977,6 +977,66 @@ google/sre-book/accelerating-sre-on-call/，ch.9 页内交叉引用所指）—�
   若业主裁定应弃登，勘误按 append-only 追加不回改。调研 JSON 截断：本批仅登记交办给定
   三 ID；调研完整输出如有 ①-88 外其余真增量，待调研员报告落盘或重新派单补登（沿 86-88
   批辨明先例）；rejected 清单调研员未落盘，零弃登面如实注记。
+  延伸索引92（2026-12-09 append，frontier-citation-anchors；仅引用零接入；**HIGH**）：
+  github.com/nokia-applied-research/AnyJev（Nokia 官方 applied-research org 仓；
+  **Apache-2.0**/1715★/pushed 2026-10-21——调研员本日 gh api 一手复核；arXiv:2610.00831
+  全仓检索零命中如实注记=论文身份未核仅仓读数消费，沿 82-84 无官方旁证如实注记先例）
+  ——**auto-decidable@risk 阈值=WATCHDOG {answer,p} defer 门同构对照**：Qwen3-8B
+  BANKING77-20 读数 order-flip 0.230→0.073/accuracy 0.747→0.803/auto-decidable@5% risk
+  7.7%→46.3%（调研给定三条读数）：①按风险阈值划自动可判定域+域外 defer=WATCHDOG
+  {answer,p} 置信 defer 门（:732 消费形态）同构外源对照；②order-flip 下降≈rank 稳定性
+  外源点（名词指认区⑥同题选项序翻转敏感度警示同轴，2026-11-12 同批语义锚）；③real
+  probabilities=61（:630）↔69（:706）↔70（:725）概率（分布）质量张力轴新点。**不采部分**：
+  不装包；BANKING77-20 分类域读数不外推金融域（基准域≠研究域，沿 84 渗透域同款口径）；
+  不改判定门（defer 门语义零改动）。**边界注记**：仅引用零接入；零新依赖零 SDK 零框架；
+  研究面零改动。
+  延伸索引93（2026-12-09 append，frontier-citation-anchors；仅引用零接入；**HIGH**；
+  **标识符预检=『kev』子串高误报→jaredpalmer 定位+词边界检索，动工前全仓 rc=1 真增量**）：
+  github.com/jaredpalmer/kev（**Apache-2.0**/10586★/pushed 2026-12-08——调研员本日 gh api
+  一手复核）——**冻结评测套件=config_committed-before-result/H6 位一致契约第三方同构
+  佐证**：Qwen3.5/3.8 底座 0.8B-27B HF 权重+kev-suites 冻结评测套件+CI 一体发布（调研
+  会话给定三读数）——套件先冻结后评测随权重同发=「先冻结配置后见 OOS 数」第三方工程
+  实践同构（本仓 config sha256 先入 ledger 后观察读数，AGENTS.md 反泄漏锚+H6 同配重跑
+  位一致）；0.8B-27B 决策模型谱系=训练面规模轴外源参照。**不采部分**：不下载权重；
+  不训练；零接线零装包（HF 权重下载面零接触）。**边界注记**：仅引用零接入；零新依赖
+  零 SDK 零框架；研究面零改动。
+  延伸索引94（2026-12-09 append，frontier-citation-anchors；仅引用零接入；**MED-HIGH**；
+  双仓同批登记）：github.com/TianyuCodings/NanoJev（**MIT**/2636★/pushed 2026-10-16）+
+  github.com/TianyuCodings/S1-Arena（**Apache-2.0**/8★/pushed 2026-10-16——均调研员本日
+  gh api 一手复核）——①NanoJev=0.6B 并行决策『complete probability distributions out,
+  zero output-token decoding』（逐字，调研会话给定）=分布直出零生成解码，与 WATCHDOG
+  {answer,p} 消费形态（:732）同构+概率质量张力轴（61（:630）↔69（:706）↔70（:725））
+  新数据点；②S1-Arena=arXiv:2610.21244 ~100K 题 Jev-like 评测基准+leaderboard——**扫描
+  入口候选**（沿 85（:883-886）『第六扫描入口候选』先例顺延：候选≠启用，扫描接入须业主
+  点头）。**不采部分**：不跑 ViZDoom 游戏演示域（演示域≠研究域）；基准本体零接入。
+  **边界注记**：仅引用零接入；零新依赖零 SDK 零框架；研究面零改动。
+  延伸索引95（2026-12-09 append，frontier-citation-anchors；仅引用零接入；**MED**）：
+  github.com/MemTensor/MemOS（**Apache-2.0**/12607★/pushed 2026-12-09 本日活跃——调研员
+  本日 gh api 一手复核；arXiv:2507.03724 全仓检索零命中如实注记=论文身份未核仅仓读数
+  消费，沿 82-84 先例）——**记忆生命周期轴（㉛ Mem0（:299）后继）最活跃新数据点**：
+  MemOS 2.0 Stardust 自演化记忆 OS（调研会话给定读数）——记忆采集/巩固/淘汰全生命周期
+  管理=状态治理轴外部对照（对照 super-agent gen2 报告记忆写回契约在册态（:226-228）与
+  state/ 四件套 append-only 治理（current/handoff/backlog/blockers））。**不采部分**：
+  不部署不装包；Mem0/A-MEM/Hindsight 既有裁定不变（㉕/㉗/㉛ 写回契约语义零改动）。
+  **边界注记**：仅引用零接入；零新依赖零 SDK 零框架；研究面零改动。
+  延伸索引96（2026-12-09 append，frontier-citation-anchors；仅引用零接入；**MED-LOW**；
+  **memoir 备选未入额如实注记：zhangfengcdt/memoir git-like 版本控制让位 MemOS（95）
+  同轴更活跃数据点，本批不双登**）：github.com/jwuthri-cloud/SelfJev（**Apache-2.0**/
+  33★/pushed 2026-11-29——调研员本日 gh api 一手复核）——**RLCD 轴新数据点（openjev-rlcd
+  （:729）之外唯一显式闭环）**：selfjev-4b 含 vision+selfjev-decision-bench 数据集+PyPI
+  SDK+Jev 兼容 API+显式 RLCD 微调闭环（调研会话给定读数）——显式 RLCD 训练闭环=69
+  （:706）RLCD²↔70（:725）PRDO 概率（分布）质量张力轴训练面新数据点。**不采部分**：
+  33★ 小社区读数不外推（小社区 repo 读数外推沿 81（:856）2★ repo 同款口径）；不下载
+  权重；微调面零接入（PyPI SDK 零安装）。**边界注记**：仅引用零接入；零新依赖零 SDK
+  零框架；研究面零改动。
+  ——本批辨明（frontier-anchors-92-96，2026-12-09）：交办文称调研五 ID 为真增量；施工
+  侧动工前实跑全仓 git grep -il 十词（AnyJev/jaredpalmer/2610.00831/2610.21244/
+  2507.03724/MemOS/SelfJev/NanoJev/S1-Arena/memoir）均 rc=1 零命中（『kev』子串高误报
+  弃用、以 jaredpalmer 定位防误报；写入后命中仅本条目自身=登记即预期不另辨明）；五条
+  license/★/pushed 均调研员 gh api 本日一手，施工侧沿 86-88 批「交办给定候选逐条复核
+  登记」口径零弃登面零臆测补登；本批纯 append，「前沿吸收」节标题自 append 前 :981 起
+  顺移（append-only 零回改；guard 双跑六值恒定=backlog 非扫描面沿 anchor_guard.py
+  两 ledger 口径）。
 
 ## 前沿吸收（轮 127，2026-11-11；来源=reports/audits/2026-11-11-env-testpipeline-round.md §6b——两路前沿调研中 high 但 L 规模/存疑/触红线者，逐条含来源 URL）
 

@@ -3044,3 +3044,7 @@ dashboard realizing `docs/dashboard-v2-design.md`'s 5 dimensions on deterministi
     - surface: web/src/components/{overview/watchlist-strip,stock/stock-view}.tsx+web/src/i18n/provider.tsx+web/src/lib/watchlist.ts+报告追加节。
     - evidence: Verified——lint 0 error/tsc rc=0/build rc=0 三验收 subagent 实跑+主会话独立复跑 lint 同值。
     - rollback: revert 本 commit 即回 4 error 原状；零数据/零研究面。
+  - **轮 175（2026-12-09）前沿扫描 12-09 轮收官（backlog 92-96 五锚登记+拆分设计文档；docs lane）**：①前沿扫描（subagent 只读调研，gh api 一手+终验零命中）：92 AnyJev（Nokia 官方 Apache-2.0/1715★，auto-decidable@5% risk 7.7%→46.3% 与 WATCHDOG defer 门同构）93 kev（Apache-2.0/10586★，kev-suites 冻结评测套件=H6 同构佐证）94 NanoJev+S1-Arena（概率分布零解码+Jev-like 评测基准候选）95 MemOS（记忆轴 ㉛ 后继本日活跃）96 SelfJev（RLCD 微调闭环唯一外源实现）+memoir 备选未入额尾注；23 项拒收辨明+三方向如实报零（2406.16964 复现零新证据/FinBERT int8 原生零合规候选/Loggymemory 专名不存在）。②A6 拆分设计文档推送（71f0b11c50，439 行全实测：8176 行/106 def/11 模块绞杀者 12 步渐进/59-sha 空 diff 等价验收/8 风险表；实施归业主审批）。登记六项验证：numstat 60+/0-+guard 六值前后恒定 152/150/0/2/0/0（bare 581）+双零 0/0+CRLF 保持+十词终验零命中（kev 以 jaredpalmer 定位防子串误报）。
+    - surface: state/backlog.md（92-96 五锚 :980-:1040 纯增+批尾辨明+前沿吸收节顺移 :981→:1041）+reports/design/2026-12-09-export-monolith-split.md。
+    - evidence: Verified——登记 subagent 六项实测（numstat/guard 前后/双零/file/终验 grep rc=1/写入后命中面仅 backlog 自身）+拆分文档行数聚类全 wc/grep 实测。
+    - rollback: revert 本 docs commit 即退回 91 止；零代码零数据零研究面。
