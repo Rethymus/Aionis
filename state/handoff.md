@@ -3052,3 +3052,7 @@ dashboard realizing `docs/dashboard-v2-design.md`'s 5 dimensions on deterministi
     - surface: state/backlog.md 纯增 75 行（92 补注 :993-:999+延伸索引 97-99 :1047-:1096+批尾辨明 :1097-:1114；93-96 条目与「前沿吸收」节标题顺移 +7 行零回改）+reports/audits/2026-12-09-backlog-92-96-deepdive.md 新建 354 行。
     - evidence: Verified——登记 subagent 十词终验 4/4+guard 写入前后双跑六值恒定+numstat 75/0 删除 0+承重引文 gh api 四路一手复核；主会话只读复核 numstat 75/0+四件全文合规通读（补注体例/张力对并列/同构对照不偏引/候选档案双披露逐字）+CRLF 保持。
     - rollback: revert 本 docs commit 即回 96 止态；零代码零数据零 ledger/frozen/OOS 面。
+  - **轮 177（2026-12-10）双线全权托管章程 v1 生效（mandate 批；docs lane；业主四轮访谈定稿）**：①业主四轮目标访谈（任务对象=前沿迭代线+训练推演线双线/授权=完全放手/前沿成功四轴=落地+情报+提案+可读性/训练终点=里程碑+永续/配额=节奏分时/汇报=纯例外驱动/高危暂停=花钱类+破坏类两类/落地下限=无硬下限/里程碑终采=全自主[epoch-2 与 X-N-Y-M 均按预注册判据自主执行]）→章程 v1 确认生效；②新文件 state/mandate.md（纯新增零回改既有治理文档）：任务定义/线A 四轴判据[落地无硬下限季度回看]/线B 冲刺→永续两段+GLM 配额节奏分时[训练窗口优先]/授权边界[仅花钱+破坏两类暂停询问；即时上报=事故只报不问；反泄漏四铁律+AGENTS.md Forbidden+append-only=永不为非问了再做]/纯例外驱动汇报+第三方外发自律加严/停机条件[GLM 全池 ≥3 天不可用降级只读+断点]/修订规则[条款修改须业主明示、代理只许收紧不许放宽、仓宪法优先]；③访谈四轮答案实录入附录防失忆。
+    - surface: state/mandate.md 新建（章程全文+访谈附录）+本条目+current.md 顶部条。
+    - evidence: Verified——章程逐条对照业主四轮 AskUserQuestion 答案原文转写零增删（自律加严两条[第三方外发默认不发+修订只许收紧]如实标注为代理自律非业主条款）。
+    - rollback: revert 本 docs commit 即回无章程态（mandate.md 为纯新增文件，删除即回退）；授权行为本身零仓内副作用。

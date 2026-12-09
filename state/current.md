@@ -1,5 +1,8 @@
 # state/current.md — read first each session
 
+- **active (12-10，handoff 轮 177)【双线全权托管章程 v1 生效（state/mandate.md）】**：业主四轮访谈定稿——前沿迭代线+训练推演线全权托管（完全放手/纯例外驱动汇报）；线A 成功四轴=落地（无硬下限季度回看）+情报覆盖+方向性提案+决策可读性；线B epoch-2 与 X-N-Y-M 均按预注册判据全自主执行、达成后转永续月度运维；GLM 配额节奏分时（训练窗口优先）；仅花钱类+破坏类两类动作暂停询问、事故即时上报、四铁律与 AGENTS.md Forbidden 永不为；条款修订须业主明示、代理只许收紧。**两线行为边界争议时以 state/mandate.md 为准**。
+  验证实跑：章程逐条对照访谈答案原文转写。详见 handoff 轮 177+state/mandate.md。
+
 - **active (12-09，handoff 轮 176)【前沿深钻 92-96 实施级+backlog 登记批 97-99（docs lane；零代码零数据零研究面）】**：①深钻 reports/audits/2026-12-09-backlog-92-96-deepdive.md 354 行（四问深钻 SelfJev+AnyJev 两实施候选；kev/NanoJev+S1-Arena 观望；MemOS 拒收=自演化写回与 append-only 治理冲突；gh api ×9+arxiv ×1 一手）；②backlog 四件纯增 75+/0−：92 补注（arXiv:2610.00831 身份已核双证，原行零回改）+97 拉力对照表张力对第三点+98 升级硬上限/level 契约两处同构对照+99 decision-bench 扫描入口候选档案（AI-authored+同源偏置双披露逐字）；③边界：AJ-2 序翻转探针维持业主门控；AJ-1 auto-decidable@risk+SJ-1 ECE-10bin/conf≥0.9 读出纯函数待排（与 A6 wave-2 并行窗口）。
   验证实跑：十词终验 4/4（写入前 rc=1/写入后仅自身）+guard 双跑六值恒定 152/150/0/2/0/0/584（基线预存漂移辨明入档留业主）+numstat 75/0+CRLF 保持+主会话四件全文复核。详见 handoff 轮 176+reports/audits/2026-12-09-backlog-92-96-deepdive.md。
 
