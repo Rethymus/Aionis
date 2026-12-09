@@ -27,7 +27,7 @@ G3 缓解).
 from __future__ import annotations
 
 import time
-from typing import Any
+from typing import Any, Protocol
 
 import pandas as pd
 import structlog
@@ -63,6 +63,33 @@ def _ensure_login(bs: Any) -> None:
         )
 
 
+class _BaoStockResultSet(Protocol):
+    """Structural type for baostock ``ResultData`` (the SDK ships no stubs)."""
+
+    fields: list[str]
+
+    def next(self) -> bool:
+        """Advance to the next row (server-side pagination); False when exhausted."""
+        ...
+
+    def get_row_data(self) -> list[str]:
+        """Return the current row's string cells."""
+        ...
+
+
+def _baostock_rows(rs: _BaoStockResultSet) -> list[list[str]]:
+    """Drain a baostock result set into plain rows (shared typed shim).
+
+    Single landing point for the ``while rs.next()`` drain that ashare_price /
+    regime_meso / build_ticker_metadata all perform on the untyped SDK, so no
+    call site needs ``type: ignore[union-attr]``.
+    """
+    rows: list[list[str]] = []
+    while rs.next():
+        rows.append(list(rs.get_row_data()))
+    return rows
+
+
 def _query_one(
     bs: Any, code: str, start: str, end: str, adjustflag: str
 ) -> pd.DataFrame:
@@ -83,9 +110,7 @@ def _query_one(
             f"baostock query failed for {code}: code={getattr(rs, 'error_code', '?')} "
             f"msg={getattr(rs, 'error_msg', '?')}"
         )
-    rows: list[list[str]] = []
-    while rs.next():  # type: ignore[union-attr]
-        rows.append(list(rs.get_row_data()))  # type: ignore[union-attr]
+    rows = _baostock_rows(rs)
     cols = list(getattr(rs, "fields", []) or _COLUMNS)
     if not rows:
         return pd.DataFrame(columns=_COLUMNS)

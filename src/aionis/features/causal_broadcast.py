@@ -274,10 +274,10 @@ def extract_event_edges(
     gracefully — failures are NEVER cached, so a rerun retries them
     incrementally (self-healing across runs).
     """
-    use_cache = cache_dir is not None
-    if use_cache:
-        cache_dir = Path(cache_dir)  # type: ignore[assignment]
-        cache_dir.mkdir(parents=True, exist_ok=True)  # type: ignore[union-attr]
+    cd = Path(cache_dir) if cache_dir is not None else None
+    use_cache = cd is not None
+    if cd is not None:
+        cd.mkdir(parents=True, exist_ok=True)
     out: dict[str, ForwardCausalExtraction] = {}
     hits = 0
     failed = 0
@@ -294,8 +294,8 @@ def extract_event_edges(
             log.warning("no_text_for_event", event_id=ev.event_id)
             continue
         h = text_hash(str(text))
-        if use_cache:
-            path = cache_dir / f"causal_edge_{h}.json"  # type: ignore[union-attr]
+        if cd is not None:
+            path = cd / f"causal_edge_{h}.json"
             if path.exists():
                 out[ev.event_id] = ForwardCausalExtraction.model_validate_json(
                     path.read_text()
@@ -304,7 +304,7 @@ def extract_event_edges(
                 continue
         try:
             ext = client.extract_causal(str(text), ev.event_id)
-        except Exception as e:  # pragma: no cover - network/model path
+        except Exception as e:  # noqa: BLE001 ; pragma: no cover - network/model path, per-edge failure disclosed via failed counter + extract_edge_failed log
             failed += 1
             log.error("extract_edge_failed", event_id=ev.event_id, error=str(e))
             msg = str(e).lower()
@@ -321,8 +321,9 @@ def extract_event_edges(
                 time.sleep(_EDGE_429_COOLDOWN_S)
             continue
         consecutive_429 = 0
-        if use_cache:
-            path.write_text(ext.model_dump_json(indent=2))  # type: ignore[used-before-assignment]
+        if cd is not None:
+            path = cd / f"causal_edge_{h}.json"
+            path.write_text(ext.model_dump_json(indent=2))
         _add_usage(usage_totals, getattr(client, "last_usage", None))
         out[ev.event_id] = ext
         time.sleep(_EDGE_CALL_PACE_S)

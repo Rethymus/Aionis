@@ -33,6 +33,7 @@ import structlog
 
 from aionis.config import settings
 from aionis.features.price_features import momentum
+from aionis.ingest.ashare_price import _baostock_rows
 
 log = structlog.get_logger()
 
@@ -131,10 +132,8 @@ def _fetch_shenwan_sector_for_tickers(
                     continue
 
                 # Get first row's industry value
-                industry = None
-                while rs.next():  # type: ignore[union-attr]
-                    industry = rs.get_row_data()[1]  # column 1 = industry name
-                    break
+                rows = _baostock_rows(rs)
+                industry = rows[0][1] if rows else None  # column 1 = industry name
 
                 if industry:
                     mapping[ticker] = industry

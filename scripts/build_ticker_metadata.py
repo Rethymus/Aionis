@@ -55,6 +55,7 @@ from typing import Any
 
 import pandas as pd
 
+from aionis.ingest.ashare_price import _baostock_rows
 from aionis.ingest.universe import _policy_get  # reuse polite HTTP primitive (G7 spacing + retry)
 
 CACHE = Path("data/cache/ticker_metadata.parquet")
@@ -128,7 +129,7 @@ def fetch_a_share_metadata() -> pd.DataFrame:
     try:
         resp = _policy_get(CN_LISTING_URL, timeout=30, total_attempts=2)
         rows = resp.json()
-    except Exception as exc:  # pragma: no cover - network-conditional
+    except Exception as exc:  # noqa: BLE001 — fetch failure; pragma: no cover - network
         print(f"  [warn] A-share listing fetch failed: {exc!r}; returning empty cn frame")
         return pd.DataFrame(columns=["ticker", "region", "name", "cn_tier"])
     out = []
@@ -209,9 +210,7 @@ def fetch_cn_industry(force_refresh: bool = False) -> pd.DataFrame:
                     f"query_stock_industry failed: code={getattr(rs, 'error_code', '?')} "
                     f"msg={getattr(rs, 'error_msg', '?')}"
                 )
-            rows: list[list[str]] = []
-            while rs.next():  # type: ignore[union-attr]
-                rows.append(list(rs.get_row_data()))  # type: ignore[union-attr]
+            rows = _baostock_rows(rs)
             cols = list(getattr(rs, "fields", []) or [])
         finally:
             try:
@@ -229,7 +228,7 @@ def fetch_cn_industry(force_refresh: bool = False) -> pd.DataFrame:
         print(f"[cn_industry] cached {len(df)} rows "
               f"(update_date max={df['update_date'].max()}) → {CN_INDUSTRY_CACHE}")
         return df
-    except Exception as exc:  # pragma: no cover - network/dependency-conditional
+    except Exception as exc:  # noqa: BLE001 — fetch failure; pragma: no cover - network/deps
         print(f"  [warn] CN industry fetch failed: {exc!r}; "
               "CN sector falls back to exchange-board tier")
         return pd.DataFrame(columns=["ticker", "industry", "update_date"])
@@ -240,7 +239,7 @@ def fetch_us_metadata() -> pd.DataFrame:
     headers = {"User-Agent": SEC_UA}  # SEC fair-access policy needs a real-reachable contact
     try:
         resp = _policy_get(SEC_URL, headers=headers, timeout=30, total_attempts=2)
-    except Exception as exc:  # pragma: no cover - network-conditional
+    except Exception as exc:  # noqa: BLE001 — fetch failure; pragma: no cover - network
         print(f"  [warn] SEC fetch failed: {exc!r}; returning empty us frame")
         return pd.DataFrame(columns=["ticker", "region", "name", "sector", "cn_tier"])
     payload: dict[str, Any] = resp.json()
