@@ -14,6 +14,7 @@ from __future__ import annotations
 from pathlib import Path
 
 import pandas as pd
+import requests
 import structlog
 
 from aionis.config import settings
@@ -67,7 +68,7 @@ def _from_tiingo(
                     body_preview=str(rows)[:120],
                 )
                 _diag_logged = True
-        except Exception as exc:
+        except Exception as exc:  # noqa: BLE001 — provider diag logging must not mask the fetch
             if not _diag_logged:
                 log.warning(
                     "tiingo_fetch_failed", symbol=sym,
@@ -128,7 +129,7 @@ def _from_alpaca(
                 body = ""
                 try:
                     body = str(r.text)[:160]
-                except Exception:
+                except Exception:  # noqa: BLE001 — non-200 body coercion; warning logs after
                     pass
                 log.warning(
                     "alpaca_non_200", symbol=sym,
@@ -145,7 +146,7 @@ def _from_alpaca(
             elif status == 200 and not _diag_logged:
                 log.warning("alpaca_empty_200", symbol=sym, body_preview=str(r.text)[:120])
                 _diag_logged = True
-        except Exception as exc:
+        except Exception as exc:  # noqa: BLE001 — provider diag logging must not mask the fetch
             if not _diag_logged:
                 log.warning(
                     "alpaca_fetch_failed", symbol=sym,
@@ -242,7 +243,7 @@ def _from_alpaca_batch(
                         body = ""
                         try:
                             body = str(r.text)[:160]
-                        except Exception:
+                        except Exception:  # noqa: BLE001 — non-200 body coercion; warning logs after
                             pass
                         log.warning(
                             "alpaca_batch_non_200",
@@ -263,7 +264,7 @@ def _from_alpaca_batch(
                 page_token = payload.get("next_page_token")
                 if not page_token:
                     break
-        except Exception as exc:
+        except Exception as exc:  # noqa: BLE001 — provider diag logging must not mask the fetch
             if not _diag_logged:
                 log.warning(
                     "alpaca_batch_fetch_failed",
@@ -333,8 +334,13 @@ def _volume_from_alpaca(
                     None
                 ).normalize()
                 col = pd.Series(df["v"].to_numpy(float), index=idx, name=sym)
-        except Exception:
-            pass
+        except (KeyError, TypeError, ValueError, requests.RequestException) as exc:
+            # One bad symbol must not kill the batch, but it also must not
+            # vanish: same disclosure discipline as alpaca_non_200 above.
+            log.warning(
+                "alpaca_volume_fetch_failed", symbol=sym,
+                error=f"{type(exc).__name__}: {exc}"[:160],
+            )
         if col is not None and not col.empty:
             out[sym] = col
     return out
@@ -479,13 +485,13 @@ def fetch_ohlcv_panel(
                             "open": df["open"].to_numpy(float),
                             "high": df["high"].to_numpy(float),
                             "low": df["low"].to_numpy(float),
-                            "close": df["adjClose"].to_numpy(float),  # Use adjusted close
+                            "close": df["adjClose"].to_numpy(float),
                             "volume": df["volume"].to_numpy(float),
                         },
                         index=idx,
                     )
                     panels[sym] = ohlcv
-            except Exception:
+            except Exception:  # noqa: BLE001 — per-symbol panel failure skips the ticker
                 pass
 
     # Fill missing symbols with Alpaca
@@ -532,7 +538,7 @@ def fetch_ohlcv_panel(
                         index=idx,
                     )
                     panels[sym] = ohlcv
-            except Exception:
+            except Exception:  # noqa: BLE001 — per-symbol panel failure skips the ticker
                 pass
 
     # Verify all symbols were fetched
