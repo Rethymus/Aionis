@@ -107,7 +107,7 @@ def _snapshot_one(spec: dict) -> dict:
         try:
             d = json.loads(raw)
             rec["coverage"] = [d.get("coverage_start"), d.get("coverage_end")]
-        except Exception:
+        except (ValueError, KeyError, json.JSONDecodeError):
             pass
         return rec
 

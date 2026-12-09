@@ -159,9 +159,11 @@ def main() -> None:
         )
         print(f"[form4-fetch] latest cached dates: {latest_dates}", flush=True)
 
-    # Initialize running aggregate from OUT if it exists and has valid cursor.
-    # This enables per-issuer write-through: each completed issuer is immediately
-    # merged and saved, so a timeout mid-run preserves progress for completed issuers.
+    # Resume semantics (why OUT matters): OUT is the run's checkpoint. When it
+    # exists with a valid cursor (latest_dates), the running aggregate seeds from
+    # it and each completed issuer is merged back immediately — so a timeout
+    # mid-run keeps its progress and the next run resumes instead of restarting
+    # from the 2016-01-01 cold pull.
     running_agg = pd.read_parquet(OUT) if (OUT.exists() and latest_dates) else None
     if running_agg is not None and not running_agg.empty:
         print(

@@ -2216,7 +2216,8 @@ def calibration_month_snapshot(records: list[dict], month: str) -> str | None:
     for key, (n, hit) in _bucket_stats(resolved).items():
         parts.append(f"{key}: n={n}、hit {hit:.3f}")
     comp = _bss_components(resolved)
-    bs, _, p_bar, bss = comp  # type: ignore[misc]  # resolved non-empty
+    assert comp is not None  # resolved non-empty (guarded above)
+    bs, _, p_bar, bss = comp
     tail = (f"BSS={bss:.3f}" if bss is not None
             else f"BSS 无定义（p̄={p_bar:.3f} 退化）")
     parts.append(f"Brier={bs:.3f}、{tail}、p̄={p_bar:.3f}")
@@ -2297,7 +2298,8 @@ def calibration_evolution_lines(records: list[dict], snapshots_text: str,
             pn, ph = prior["buckets"][key]
             lines.append(f"{key} 桶本月空（上月 n={pn}、hit {ph:.3f}）")
     comp = _bss_components(resolved)
-    _, _, cur_p_bar, cur_bss = comp  # type: ignore[misc]
+    assert comp is not None  # resolved non-empty (guarded above)
+    _, _, cur_p_bar, cur_bss = comp
     if cur_bss is not None and prior["bss"] is not None:
         lines.append(f"BSS {prior['bss']:.3f}→{cur_bss:.3f}"
                      f"（p̄ {prior['p_bar']:.3f}→{cur_p_bar:.3f}）")

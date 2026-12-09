@@ -788,8 +788,8 @@ def write_night_package(now: datetime, state: dict | None = None) -> dict:
         (day_dir / "night_package.json").write_text(
             json.dumps(package, ensure_ascii=False, indent=2) + "\n",
             encoding="utf-8")
-    except OSError:
-        pass
+    except OSError as exc:
+        log(f"[warn] night_package.json write failed: {exc}")
     return package
 
 

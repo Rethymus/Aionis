@@ -226,7 +226,6 @@ def fit_track_b_baseline(
         if len(test_idx_arr) == 0:
             continue  # Skip empty test folds
 
-        # Get the first date in the test month
         test_month_first_date = panel.loc[test_mask, date_col].min()
         train_cutoff = test_month_first_date - embargo_td
 

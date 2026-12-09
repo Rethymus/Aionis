@@ -216,7 +216,7 @@ def _fill_events_text(
 
 def _assemble_panels(
     px: pd.DataFrame, fund: pd.DataFrame, mem: pd.DataFrame,
-    extra_features: pd.DataFrame, tickers: list[str],  # noqa: ARG001 (tickers reserved for layout checks)
+    extra_features: pd.DataFrame, _tickers: list[str],  # reserved for layout checks
     predict_session: pd.Timestamp | None = None,
 ) -> tuple[pd.DataFrame, pd.DataFrame]:
     """Build the PIT-masked arm_base + arm_e13 panels (shared (date, ticker) layout).

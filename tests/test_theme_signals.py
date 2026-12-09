@@ -7,7 +7,6 @@ import dataclasses
 import numpy as np
 import pytest
 
-# Import the module to test
 from aionis.eval.theme_signals import (
     SIGNAL_POLARITY,
     summarize_theme,

@@ -63,7 +63,7 @@ def _guard(url: str) -> None:
 
 
 class _NoRedirect(urllib.request.HTTPRedirectHandler):
-    def redirect_request(self, req, fp, code, msg, headers, newurl):  # noqa: ANN001
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
         return None  # redirects disabled — pinned target only
 
 
@@ -253,8 +253,8 @@ def _panel_events(n: int = 3) -> list[tuple[str, str]]:
             item = str(it.get("item") or "")
             if d and co:
                 out.append((d, f"{co} filed an 8-K (Item {item})"))
-    except Exception:
-        pass
+    except Exception as exc:  # noqa: BLE001 — ladder read failure reported; panel continues
+        print(f"[panel] form8k ladder read failed: {exc!r}", flush=True)
     return out[:n]
 
 

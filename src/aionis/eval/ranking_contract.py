@@ -223,7 +223,6 @@ def transform_to_relevance(
     if n_bins not in (5, 10):
         raise ValueError(f"n_bins must be 5 or 10, got {n_bins}")
 
-    # Initialize outputs
     relevance = np.full(len(returns), fill_value=-1, dtype=int)
     reason_codes: list[str] = [""] * len(returns)
 

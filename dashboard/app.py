@@ -53,7 +53,6 @@ from dashboard.views.charts import (
 from dashboard.views.coverage import view_coverage
 
 # Re-export demo run generator that tests import
-# Import data loading functions for main()
 from dashboard.views.data_loading import (
     _coverage,
     _latest_strategy_return,
