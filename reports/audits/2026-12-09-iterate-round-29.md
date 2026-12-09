@@ -65,3 +65,10 @@ anchor_guard 11 绿；全量 pytest 见提交信息（收尾实跑）；web lint
 
 ①web lint 4 个 react-hooks 存量 error（HEAD 既有，修复属业务代码不越界）；②node_modules
 prune 裁决；③billing/XNY 终采/Mimosa 排除/-wj 孤儿（原有四项不变）。
+
+## 追加：web react-hooks 存量清零（同日追加批，4 error→0）
+
+stock-view 条件 useMemo→模块级纯函数（rules-of-hooks+preserve-manual-memoization 双修）/
+watchlist-strip effect-setState→render 派生 useMemo+effect 只留持久化（徽章输出逐字节等价）/
+i18n mount-setState→useSyncExternalStore mini-store（SSG 确定性 zh+水合等价）/watchlist.ts
+Set→useMemo（warn 37→36）。验收：lint 0 error（36 warn 既有）/tsc rc=0/build 1421 SSG rc=0。
