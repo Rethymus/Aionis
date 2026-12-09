@@ -177,7 +177,21 @@ def count_bare(text: str) -> int:
 
 
 _PRUNE_DIRS = frozenset(
-    {".git", "node_modules", "__pycache__", ".venv", ".next", "dist", "data", "runs"}
+    {
+        ".git",
+        ".mimosa",
+        ".mypy_cache",
+        ".ruff_cache",
+        ".pytest_cache",
+        ".zcode",
+        "node_modules",
+        "__pycache__",
+        ".venv",
+        ".next",
+        "dist",
+        "data",
+        "runs",
+    }
 )
 
 
@@ -218,16 +232,26 @@ def _norm_src(src: str, repo: Path) -> str:
         return p.as_posix()
 
 
-def verify_anchor(a: Anchor, repo: Path, index: dict[str, list[str]]) -> Row:
+def verify_anchor(
+    a: Anchor,
+    repo: Path,
+    index: dict[str, list[str]],
+    lines_cache: dict[Path, list[str]] | None = None,
+) -> Row:
     """Classify one anchor: hit / drifted / lost / external / semantic."""
     if a.target in EXTERNAL_TARGETS:
         return Row(a, STATUS_EXTERNAL, "citation-only upstream file (skip-list)")
     path, how = resolve_target(a.target, repo, index)
     if path is None:
         return Row(a, STATUS_LOST, how)
-    lines = path.read_text(
-        encoding="utf-8", errors="replace"
-    ).splitlines()
+    if lines_cache is not None and path in lines_cache:
+        lines = lines_cache[path]
+    else:
+        lines = path.read_text(
+            encoding="utf-8", errors="replace"
+        ).splitlines()
+        if lines_cache is not None:
+            lines_cache[path] = lines
     n_lines = len(lines)
     upper = a.end if a.end is not None else a.start
     if not (a.start >= 1 and upper <= n_lines):
@@ -280,6 +304,7 @@ def run(sources: tuple[str, ...], repo: Path) -> tuple[dict[str, int], list[Row]
         "bare": 0,
     }
     index = index_repo(repo)
+    lines_cache: dict[Path, list[str]] = {}
     for src in sources:
         p = Path(src) if Path(src).is_absolute() else repo / src
         if not p.is_file():
@@ -288,7 +313,7 @@ def run(sources: tuple[str, ...], repo: Path) -> tuple[dict[str, int], list[Row]
         text = p.read_text(encoding="utf-8", errors="replace")
         summary["bare"] += count_bare(text)
         for a in parse_anchors(text, src):
-            row = verify_anchor(a, repo, index)
+            row = verify_anchor(a, repo, index, lines_cache)
             rows.append(row)
             summary["anchors"] += 1
             summary[row.status] += 1
