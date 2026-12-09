@@ -612,8 +612,12 @@ def collect_reddit_sentiment(
         )
         score_available = False
 
-    # Score posts with FinBERT — only AFTER a successful pull (heavy lazy load).
-    sentiment_fn = _build_sentiment_fn(cdir)
+    # Zero-work short-circuit: when no posts were pulled, skip the heavy
+    # FinBERT/torch load — scoring over zero posts never invokes the scorer
+    # (see _aggregate_snapshot: ``sentiment_fn(texts) if texts else []``), so a
+    # None scorer is safe. Raw archival, the empty snapshot, the ledger row and
+    # the status sidecar all proceed exactly as before.
+    sentiment_fn = _build_sentiment_fn(cdir) if posts else None
 
     snapshot_ts = datetime.now(tz=timezone.utc).isoformat(timespec="seconds")
     ts_compact = datetime.now(tz=timezone.utc).strftime("%Y%m%dT%H%M%SZ")

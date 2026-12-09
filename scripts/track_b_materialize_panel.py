@@ -62,6 +62,49 @@ def _output_path() -> Path:
     return settings.data_dir / "cache" / name
 
 
+def _display_fingerprint_path() -> Path:
+    return settings.data_dir / "cache" / ".display_materialize_fingerprint.json"
+
+
+def _compute_display_fingerprint() -> dict[str, dict[str, int] | None]:
+    """Compute (size, mtime_ns) fingerprint for --display input parquets."""
+    cache_dir = settings.data_dir / "cache"
+    inputs = (
+        "phase_b_prices_display.parquet",
+        "phase_b_fundamentals.parquet",
+        "spy_benchmark.parquet",
+    )
+    fp: dict[str, dict[str, int] | None] = {}
+    for name in inputs:
+        p = cache_dir / name
+        try:
+            st = p.stat()
+            fp[name] = {"size": int(st.st_size), "mtime_ns": int(st.st_mtime_ns)}
+        except OSError:
+            fp[name] = None
+    return fp
+
+
+def _load_display_fingerprint() -> dict | None:
+    path = _display_fingerprint_path()
+    if not path.exists():
+        return None
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        return data if isinstance(data, dict) else None
+    except (OSError, ValueError):
+        return None
+
+
+def _save_display_fingerprint(fp: dict[str, dict[str, int] | None]) -> None:
+    path = _display_fingerprint_path()
+    try:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps(fp, sort_keys=True), encoding="utf-8")
+    except OSError as exc:
+        log.warning("display_fingerprint_write_failed", path=str(path), error=str(exc))
+
+
 def _load_prices() -> tuple[pd.DataFrame, list[str]]:
     """Load prices from cache. Returns (long_df, tickers).
 
@@ -295,6 +338,21 @@ def main() -> None:
     args = parser.parse_args()
     _DISPLAY = args.display
     mode_label = "DISPLAY" if _DISPLAY else "RESEARCH"
+
+    # Zero-work short-circuit in --display mode when all input parquets are
+    # unchanged and the output panel already exists.
+    display_fp: dict[str, dict[str, int] | None] | None = None
+    if _DISPLAY:
+        display_fp = _compute_display_fingerprint()
+        prior_fp = _load_display_fingerprint()
+        if prior_fp == display_fp and _output_path().exists():
+            print(
+                f"[track_b_materialize_panel] skip (--display inputs unchanged, "
+                f"output exists: {_output_path()})",
+                flush=True,
+            )
+            return
+
     log.info("track_b_panel_materialization_start", mode=mode_label)
 
     # 1. Load prices
@@ -448,6 +506,8 @@ def main() -> None:
     # 11. Persist
     out_path = _output_path()
     panel_2016.to_parquet(out_path, index=False)
+    if _DISPLAY and display_fp is not None:
+        _save_display_fingerprint(display_fp)
 
     # 12. Report
     coverage = _compute_coverage(panel_2016)

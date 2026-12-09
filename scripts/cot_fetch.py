@@ -16,6 +16,7 @@ Usage::
 """
 from __future__ import annotations
 
+from datetime import date
 from pathlib import Path
 
 import pandas as pd
@@ -47,10 +48,10 @@ MARKETS: dict[str, tuple[str, ...]] = {
     "Euro FX": ("EURO FX - CHICAGO MERCANTILE EXCHANGE",),
     "Japanese Yen": ("JAPANESE YEN - CHICAGO MERCANTILE EXCHANGE",),
 }
-# Full Trump-era history (2016→today) so the positioning chart shows the
-# multi-year arc, not just the recent ~1.5y. cot_year fetches one CFTC zip per
-# year (legacy_fut archives back to 1986); resilient skip-on-fail (cftc.gov is
-# intermittently unstable from some edge networks) keeps a partial year set usable.
+# Historical years 2016-2025 are immutable/frozen once cached in OUT.
+# Incremental runs only fetch the current year (and skip entirely on non-Friday
+# days when current-year rows are already present in OUT).
+FROZEN_HISTORY_END = 2025
 YEARS: tuple[int, ...] = tuple(range(2016, 2027))
 LONG_C = "Noncommercial Positions-Long (All)"
 SHORT_C = "Noncommercial Positions-Short (All)"
@@ -61,10 +62,37 @@ OUT = Path("data/cache/cot_aggregate.parquet")
 
 
 def main() -> None:
+    today = date.today()
+    current_year = today.year
+    has_current_year = False
+    if OUT.exists():
+        try:
+            existing_dates = pd.to_datetime(
+                pd.read_parquet(OUT, columns=["date"])["date"]
+            )
+            has_current_year = bool((existing_dates.dt.year == current_year).any())
+        except Exception:  # noqa: BLE001 — unreadable cache falls through to fetch
+            has_current_year = False
+
+    # CFTC releases weekly COT on Fridays (weekday == 4). When current-year
+    # rows already exist in OUT and today is not Friday, skip the network fetch.
+    if has_current_year and today.weekday() != 4:
+        print(
+            f"[cot] skip: {today.isoformat()} is not Friday and {current_year} "
+            f"data already cached in {OUT}",
+            flush=True,
+        )
+        return
+
+    # Freeze 2016-2025 when OUT already exists: only fetch the current year.
+    target_years: tuple[int, ...] = (
+        (current_year,) if OUT.exists() else YEARS
+    )
+
     # Fetch per-year, resiliently: cftc.gov historical zips occasionally time out
     # (transient). Skip a failed year and use what's available rather than aborting.
     frames: list[pd.DataFrame] = []
-    for y in YEARS:
+    for y in target_years:
         try:
             frames.append(cot_year(y, cot_report_type="legacy_fut"))
         except Exception as exc:  # noqa: BLE001 — a flaky source year must not abort the batch
