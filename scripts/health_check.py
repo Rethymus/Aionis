@@ -28,8 +28,22 @@ from pathlib import Path
 
 import requests
 
+from aionis.ingest._url_guard import assert_safe_url
+
 UA = {"User-Agent": "Aionis/0.1 research health-check"}
 MIN_GAP_S = 2.0  # polite floor between any two network calls
+
+# SSRF guard pass-1 close (aionis.ingest._url_guard, fail-closed): exactly the
+# hosts hardcoded in DATA_SOURCES + probe_tiingo + probe_alpaca below. The
+# guard is wired at each probe's own call site BEFORE requests.get —
+# semantics zero-change for these static literal URLs.
+ALLOWED_HOSTS = frozenset({
+    "data.sec.gov", "api.stlouisfed.org", "github.com",
+    "api.tiingo.com", "data.alpaca.markets",
+})
+# Pinned probe endpoints — single source of truth for the guard + the request.
+_TIINGO_PROBE_URL = "https://api.tiingo.com/tiingo/daily/SPY/prices"
+_ALPACA_PROBE_URL = "https://data.alpaca.markets/v2/stocks/SPY/bars"
 
 _last = [0.0]
 
@@ -44,6 +58,9 @@ def _gap() -> None:
 def probe_http(name: str, url: str, expect: int | None = None) -> dict:
     """GET with polite spacing + exp backoff. `expect` = the status that means
     'reachable' (e.g. 401 for Alpaca-without-key, 400 for FRED-no-key)."""
+    # SSRF guard, fail-closed, BEFORE any request work: scheme+host allowlist,
+    # then every resolved A/AAAA record against the deny table.
+    assert_safe_url(url, ALLOWED_HOSTS)
     _gap()
     for attempt in range(3):
         try:
@@ -66,11 +83,12 @@ def probe_tiingo() -> dict:
     if not key:
         return {"name": "Tiingo (prices)", "kind": "http", "status": None,
                 "ok": False, "error": "no-key-in-env"}
+    assert_safe_url(_TIINGO_PROBE_URL, ALLOWED_HOSTS)  # SSRF guard, fail-closed
     _gap()
     for attempt in range(3):
         try:
             r = requests.get(
-                "https://api.tiingo.com/tiingo/daily/SPY/prices",
+                _TIINGO_PROBE_URL,
                 headers={"Authorization": f"Token {key}"}, timeout=20,
                 params={"startDate": "2024-01-02", "endDate": "2024-01-03"},
             )
@@ -89,11 +107,12 @@ def probe_alpaca() -> dict:
     if not (kid and sec):
         return {"name": "Alpaca (prices backup)", "kind": "http", "status": None,
                 "ok": False, "error": "no-creds-in-env"}
+    assert_safe_url(_ALPACA_PROBE_URL, ALLOWED_HOSTS)  # SSRF guard, fail-closed
     _gap()
     for attempt in range(3):
         try:
             r = requests.get(
-                "https://data.alpaca.markets/v2/stocks/SPY/bars",
+                _ALPACA_PROBE_URL,
                 headers={"APCA-API-KEY-ID": kid, "APCA-API-SECRET-KEY": sec},
                 params={"timeframe": "1Day", "start": "2024-01-02", "end": "2024-01-03",
                         "adjustment": "all", "limit": 1},

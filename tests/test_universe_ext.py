@@ -9,11 +9,13 @@ are likewise synthetic. The only network-capable call path
 """
 from __future__ import annotations
 
+import socket
+
 import pandas as pd
 import pytest
 from pandas.testing import assert_frame_equal
 
-from aionis.ingest import universe_ext
+from aionis.ingest import _url_guard, universe_ext
 from aionis.ingest.universe_ext import (
     extend_membership,
     fetch_wiki_changes_html,
@@ -325,6 +327,24 @@ class _FakeResponse:
         return None
 
 
+def _fake_guard_dns(monkeypatch: pytest.MonkeyPatch, *ips: str) -> None:
+    """Fake the url-guard resolver seam — no real DNS in the suite
+    (the guard now runs inside the real fetch path before _policy_get)."""
+
+    def fake(host, port, family=0, type=0):  # getaddrinfo shape
+        records = []
+        for ip in ips:
+            if ":" in ip:
+                records.append((socket.AF_INET6, socket.SOCK_STREAM, 6, "",
+                                (ip, port, 0, 0)))
+            else:
+                records.append((socket.AF_INET, socket.SOCK_STREAM, 6, "",
+                                (ip, port)))
+        return records
+
+    monkeypatch.setattr(_url_guard, "_getaddrinfo", fake)
+
+
 def test_fetch_html_cache_hit_is_zero_http(tmp_path, monkeypatch) -> None:
     (tmp_path / "wiki_spy_changes.html").write_text(_WIKI_HTML, encoding="utf-8")
 
@@ -337,6 +357,7 @@ def test_fetch_html_cache_hit_is_zero_http(tmp_path, monkeypatch) -> None:
 
 def test_fetch_html_single_polite_get_declares_ua_and_caches(tmp_path,
                                                              monkeypatch) -> None:
+    _fake_guard_dns(monkeypatch, "93.184.216.34")  # guard runs on the fetch path
     calls = []
 
     def _fake_get(url, **kwargs):
@@ -355,3 +376,46 @@ def test_fetch_html_single_polite_get_declares_ua_and_caches(tmp_path,
     # force=True bypasses the cache and re-fetches
     assert fetch_wiki_changes_html(tmp_path, force=True) == "<html>fetched</html>"
     assert len(calls) == 2
+
+
+def test_fetch_html_guard_refuses_substituted_host_before_request(
+    tmp_path, monkeypatch
+) -> None:
+    """The SSRF guard is on the fetch path (call-site wiring, round-25
+    paradigm): a host substituted into the module constant (simulated
+    tampering) is refused at pass 1 — before any DNS work and before
+    ``_policy_get`` is reached."""
+    monkeypatch.setattr(universe_ext, "WIKI_URL", "https://attacker.example.com/wiki")
+    dns_calls: list = []
+    monkeypatch.setattr(
+        _url_guard, "_getaddrinfo", lambda *a, **k: dns_calls.append(a)
+    )
+
+    def _no_http(url, **kwargs):
+        raise AssertionError("guard must refuse before _policy_get")
+
+    monkeypatch.setattr(universe_ext, "_policy_get", _no_http)
+    with pytest.raises(_url_guard.UrlGuardError, match="allowlist"):
+        fetch_wiki_changes_html(tmp_path)
+    assert dns_calls == []  # pass-1 refusal: no DNS work either
+
+
+def test_fetch_html_guard_passes_pinned_wiki_host_unchanged(tmp_path, monkeypatch) -> None:
+    """Zero-change proof: the pinned en.wikipedia.org URL passes the guard and
+    reaches ``_policy_get`` with exactly the pre-wiring URL / UA / timeout."""
+    _fake_guard_dns(monkeypatch, "93.184.216.34")
+    calls: list = []
+
+    def _fake_get(url, **kwargs):
+        calls.append((url, kwargs))
+        return _FakeResponse("<html>fetched</html>")
+
+    monkeypatch.setattr(universe_ext, "_policy_get", _fake_get)
+    assert fetch_wiki_changes_html(tmp_path) == "<html>fetched</html>"
+    assert calls == [(
+        universe_ext.WIKI_URL,
+        {
+            "headers": {"User-Agent": "Aionis research universe-ext contact@example.com"},
+            "timeout": 120,
+        },
+    )]

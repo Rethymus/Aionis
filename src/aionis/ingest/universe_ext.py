@@ -33,6 +33,7 @@ import pandas as pd
 import structlog
 from bs4 import BeautifulSoup
 
+from aionis.ingest._url_guard import assert_safe_url
 from aionis.ingest.universe import (
     _PB_PARQUET_NAME,
     _cache_dir,
@@ -43,6 +44,13 @@ from aionis.ingest.universe import (
 log = structlog.get_logger()
 
 WIKI_URL = "https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500"
+# SSRF guard pass-1 close: the single pinned Wikipedia host fetched below.
+# NOTE the guard is wired at THIS module's own fetch call site, NOT inside the
+# shared ``_policy_get`` helper — same call-site-wiring rationale as
+# :mod:`aionis.ingest.universe` (see its ALLOWED_HOSTS note: the shared choke
+# point also serves many other modules whose hosts are not this module's
+# business).
+ALLOWED_HOSTS = frozenset({"en.wikipedia.org"})
 # Declared UA per the politeness contract (who we are + a contact point).
 _WIKI_UA = "Aionis research universe-ext contact@example.com"
 _WIKI_CACHE_NAME = "wiki_spy_changes.html"
@@ -65,6 +73,7 @@ def fetch_wiki_changes_html(
         log.info("universe_ext_wiki_html_cache_hit", path=str(cache))
         return cache.read_text(encoding="utf-8")
     log.info("universe_ext_wiki_html_fetch", url=WIKI_URL)
+    assert_safe_url(WIKI_URL, ALLOWED_HOSTS)  # SSRF guard, fail-closed
     r = _policy_get(WIKI_URL, headers={"User-Agent": _WIKI_UA}, timeout=120)
     r.raise_for_status()
     cache.write_text(r.text, encoding="utf-8")

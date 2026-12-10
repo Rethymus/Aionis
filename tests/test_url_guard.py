@@ -7,7 +7,7 @@ Pins the OWASP-blueprint behaviors the ingest-host-guard task requires:
   explicit deny table (mocked: RFC1918 / loopback / CGNAT — the
   ``is_private == False`` miss / IPv4-mapped IPv6 / NAT64);
 * scheme gate — http/https only, fail-closed;
-* offline smoke — every URL the nine wired fetchers can request today
+* offline smoke — every URL the wired call sites can request today
   passes pass 1 (semantics zero-change proof, no network);
 * the aionis-data client's stdlib-only twin guard stays table-in-sync with
   the canonical module and refuses rebound addresses on its own path.
@@ -34,6 +34,7 @@ from aionis.ingest import (
     reddit_sentiment,
     theme_etfs,
     universe,
+    universe_ext,
 )
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -41,6 +42,8 @@ CLIENT_SRC = ROOT / "clients" / "aionis-data" / "src"
 sys.path.insert(0, str(CLIENT_SRC))
 
 import aionis_data
+
+from scripts import health_check  # repo root on sys.path via pyproject pythonpath
 
 
 def _fake_records(ips: tuple[str, ...], port: int | None) -> list[tuple]:
@@ -160,11 +163,11 @@ def test_non_http_schemes_rejected() -> None:
             guard.assert_safe_url(url, ape_wisdom.ALLOWED_HOSTS)
 
 
-# --- smoke: all nine wired fetchers pass pass 1 offline (zero semantics change)
+# --- smoke: all wired call sites pass pass 1 offline (zero semantics change) --
 
 
 def test_all_wired_fetcher_urls_pass_allowlist() -> None:
-    """Semantics zero-change proof: every URL the nine wired call sites can
+    """Semantics zero-change proof: every URL the wired call sites can
     request today passes pass 1 (scheme + host allowlist) — offline, no DNS.
     """
     ok = guard.assert_scheme_host_allowed
@@ -219,6 +222,15 @@ def test_all_wired_fetcher_urls_pass_allowlist() -> None:
         aionis_data.DEFAULT_BASE_URL + "/panels/data_health.json",
         aionis_data._ALLOW_HOSTS,
     )
+    # 10. universe_ext — its OWN pinned Wikipedia fetch (guard wired at this
+    # module's own call site; NOT served by universe's _policy_get choke point).
+    ok(universe_ext.WIKI_URL, universe_ext.ALLOWED_HOSTS)
+    # 11. scripts/health_check — the ops probes' pinned literal endpoints
+    # (guard wired before each probe's requests.get).
+    for _name, url, _expect in health_check.DATA_SOURCES:
+        ok(url, health_check.ALLOWED_HOSTS)
+    ok(health_check._TIINGO_PROBE_URL, health_check.ALLOWED_HOSTS)
+    ok(health_check._ALPACA_PROBE_URL, health_check.ALLOWED_HOSTS)
 
 
 # --- the client's stdlib-only twin guard ---------------------------------------

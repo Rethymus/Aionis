@@ -4,11 +4,15 @@ Blueprint: OWASP SSRF Prevention Cheat Sheet, three rules in order:
 
 1. **Allowlist first.** Every wired fetcher passes its own pinned set of
    endpoint hosts; a URL whose host is not in that set is refused before any
-   DNS work. The nine wired call sites (ape_wisdom / ark_holdings / ff5 /
+   DNS work. The wired call sites (ape_wisdom / ark_holdings / ff5 /
    news_feed / news_sentiment_gdelt / reddit_sentiment / theme_etfs /
-   universe [shared choke point also serves universe_ext's Wikipedia fetch] /
-   clients/aionis-data) mechanically close over their existing hardcoded
-   endpoint domains — semantics zero-change for today's URLs.
+   universe / universe_ext / clients/aionis-data, plus the ops HTTP probes
+   in scripts/health_check.py) mechanically close over their existing
+   hardcoded endpoint domains — semantics zero-change for today's URLs. The
+   guard is wired at each module's OWN fetch call sites, never inside the
+   shared ``_policy_get`` choke point, which also serves many other modules
+   whose hosts are not a given caller's business (see the ALLOWED_HOSTS note
+   in ``universe.py``).
 
 2. **Validate every resolved address, immediately before the request.** A
    hostname that passes the name check is resolved via ``socket.getaddrinfo``
@@ -36,7 +40,7 @@ but the subsequent ``requests``/``urllib`` connect performs its OWN
 resolution — a TOCTOU window remains between the two lookups. This wiring
 narrows that window and blocks hostname→private-address cases; it does NOT
 eliminate the race. Pinning the validated IP and connecting to it directly
-was deliberately rejected: for nine static endpoint domains it is
+was deliberately rejected: for these static endpoint domains it is
 over-engineering and would change request behavior (virtual-host routing,
 TLS SNI), violating the semantics-zero-change red line of this change.
 """
