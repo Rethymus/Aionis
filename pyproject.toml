@@ -37,7 +37,17 @@ extraction = [
 ]
 # Phase 4 robustness: combinatorial purged CV + Deflated Sharpe.
 robustness = ["purgedcv"]
-dev = ["pytest>=8.0", "ruff>=0.5"]
+# hypothesis (6.170.40, MPL-2.0): property-based testing, TESTS ONLY — zero
+# imports from src/aionis (the research pipeline stays hypothesis-free).
+# License ruling (PBT batch P1, 2026-12-11): docs/data-license-allowlist.md
+# governs the DATA-SOURCE face, not the code-dependency face; MPL-2.0 dev-only
+# deps are already precedented in the round-163 license audit (2 MPL-2.0 items
+# on the books). Carry this ruling into the commit message when committing.
+dev = [
+    "hypothesis>=6.168.5",
+    "pytest>=8.0",
+    "ruff>=0.5",
+]
 dashboard = [
     "plotly>=5.18",
     "streamlit>=1.30",

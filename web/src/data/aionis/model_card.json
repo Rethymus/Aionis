@@ -108,7 +108,7 @@
     },
     "contract_note": "The config_committed row precedes the result row sharing its sha256 — the anti-leakage ordering, verifiable against runs/ledger.jsonl.",
     "uv_lock_sha256": "e045a023c5ea8d9a91ef41f183dc95447f61788d79c5fa974229c7b32d5b34a0",
-    "uv_lock_recomputed_sha256": "5c5cff1c84ece3e556fce275191377bca3eb2f84d97326527e3439a7e9cbc845",
+    "uv_lock_recomputed_sha256": "55ea8a99da3af7ed8ce7ff9078e6ffe363fbd3aa11a35aaefffc81c3abe84fde",
     "uv_lock_match": false,
     "uv_lock_note": "Dependency lock drifted since the freeze (later repo lanes added dependencies); the frozen training environment stays pinned by uv_lock_sha256 and versions. The current lock hash is embedded beside it for honest comparison."
   },
