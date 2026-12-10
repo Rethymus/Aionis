@@ -174,6 +174,20 @@ def pit_align(
         (Phase B ``arm_base``); intentionally ignores ``filed``. Slow-filers
         (filed > end+lag) make this arm mildly leaky-optimistic for them — that
         bias is *against* the filed-date arm by construction.
+
+    Tie-break (documented rule, INV-17): within one (metric, ticker) the panel
+    keeps ONE row per ``align_dt``; when two fact rows share the same align_dt
+    (e.g. same-day ``filed`` — a 10-K/A amendment filed the same day as its
+    original, or two period-ends mapped to the same lag-shifted date), the
+    LAST row in the underlying ``long`` frame order wins (``drop_duplicates(
+    keep="last")`` after a stable ``sort_values("align_dt")`` — an earlier
+    date sorts first and the later input row displaces it). This makes the
+    result dependent on the input row order BY DESIGN; that dependence is
+    captured by the data-sha contract: a differently-ordered (or otherwise
+    changed) ``long`` frame is a different data file with a different sha256,
+    so the H6 bit-identical-rerun guarantee is scoped to same-sig configs over
+    the same cached data, and an upstream row-order change surfaces as a new
+    config/ledger row — never as a silent value flip under an unchanged sha.
     """
     metrics = metrics or list(METRIC_TAGS)
     if align_on not in ("filed", "end_lag"):
@@ -196,6 +210,8 @@ def pit_align(
         sub = df[df["metric"] == metric]
         for t in tickers:
             s = sub[sub["ticker"] == t].sort_values("align_dt")
+            # Tie-break per the docstring (INV-17): same align_dt → last input
+            # row wins (stable sort keeps input order within equal align_dt).
             s = s.drop_duplicates("align_dt", keep="last")[["align_dt", "value"]]
             s = s.rename(columns={"align_dt": "d"})
             if s.empty:

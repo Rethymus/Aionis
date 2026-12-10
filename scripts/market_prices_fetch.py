@@ -19,6 +19,7 @@ Re-run safely: FRED responses are cached; existing cache is reused on re-fetch.
 from __future__ import annotations
 
 import json
+import sys
 from datetime import datetime
 from pathlib import Path
 
@@ -142,7 +143,7 @@ def fetch_vix_fred(api_key: str, cache_path: Path, start: str = START, end: str 
     return cache_path
 
 
-def main() -> None:
+def main() -> int:
     """Fetch VIX data and cache it for the terminal market context.
 
     The market index (equal-weight US) uses existing track_b_panel.parquet from
@@ -152,25 +153,60 @@ def main() -> None:
     print(f"[market-prices] Window: {START} → {END}", flush=True)
 
     # Fetch VIX via FRED
-    vix_path = fetch_vix_fred(
-        api_key=settings.fred_api_key or "",
-        cache_path=VIX_CACHE,
-        start=START,
-        end=END,
-    )
+    try:
+        vix_path = fetch_vix_fred(
+            api_key=settings.fred_api_key or "",
+            cache_path=VIX_CACHE,
+            start=START,
+            end=END,
+        )
+    except Exception as e:  # noqa: BLE001 — transport failure = total failure
+        print(
+            f"[market-prices] TOTAL-FAILURE: VIX fetch raised "
+            f"{type(e).__name__}: {e} — exiting nonzero so the lane records "
+            "a soft-fail (INV-05); the prior cache file is retained.",
+            file=sys.stderr,
+            flush=True,
+        )
+        return 1
 
-    # Verify VIX cache
-    if vix_path.exists():
-        vix_data = json.loads(vix_path.read_text())
-        obs = vix_data.get("observations", [])
-        print(f"[market-prices] VIX: {len(obs)} daily observations", flush=True)
-        if obs:
-            print(f"[market-prices] VIX range: {obs[0]['date']} to {obs[-1]['date']}", flush=True)
-    else:
-        print("[market-prices] WARNING: VIX cache not written", flush=True)
+    # Verify VIX cache. A weekend/holiday tail refresh that merges +0 new
+    # observations is a legitimate no-new-data day (the cache keeps its real
+    # days) — only a MISSING or fully EMPTY cache is a total failure.
+    if not vix_path.exists():
+        print(
+            "[market-prices] TOTAL-FAILURE: VIX cache not written — exiting "
+            "nonzero so the lane records a soft-fail (INV-05).",
+            file=sys.stderr,
+            flush=True,
+        )
+        return 1
+    vix_data = json.loads(vix_path.read_text())
+    obs = vix_data.get("observations", [])
+    print(f"[market-prices] VIX: {len(obs)} daily observations", flush=True)
+    if obs:
+        print(f"[market-prices] VIX range: {obs[0]['date']} to {obs[-1]['date']}", flush=True)
+    if not obs:
+        print(
+            "[market-prices] TOTAL-FAILURE: VIX cache holds 0 observations "
+            "(FRED served an empty series) — exiting nonzero so the lane "
+            "records a soft-fail (INV-05).",
+            file=sys.stderr,
+            flush=True,
+        )
+        return 1
 
     print("[market-prices] Complete.", flush=True)
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        sys.exit(main())
+    except Exception as e:  # one-line honest attribution (INV-05)
+        print(
+            f"[market-prices] FAIL: {type(e).__name__}: {e}",
+            file=sys.stderr,
+            flush=True,
+        )
+        raise SystemExit(1) from e

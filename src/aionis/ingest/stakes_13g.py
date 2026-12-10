@@ -106,7 +106,12 @@ def parse_daily_13g(idx_text: str) -> list[dict]:
 
 
 def fetch_recent_13g_daily(
-    start: date, end: date, cache_dir: Path | None = None, *, force: bool = False
+    start: date,
+    end: date,
+    cache_dir: Path | None = None,
+    *,
+    force: bool = False,
+    stats: dict[str, int] | None = None,
 ) -> list[dict]:
     """Every SC 13G / SC 13G/A filing in [start, end], business days only.
 
@@ -116,17 +121,34 @@ def fetch_recent_13g_daily(
     skip + continue — the cron re-runs daily and fills gaps once EDGAR cools.
     Returns rows sorted newest-first (per-(accession, company) — dedup happens
     in the export lane, mirroring the 13D daily path).
+
+    ``stats`` (optional) receives ``{"days", "ok", "failed"}`` — business-day
+    crawler-index accounting (weekends excluded: EDGAR disseminates nothing
+    Sat/Sun, so they are neither attempts nor failures). INV-05: lets the
+    runner distinguish a TOTAL source outage (``ok == 0`` with ``days > 0``)
+    from a legitimately filing-free window (``ok > 0``, 0 rows) without
+    changing the per-day skip semantics. Rows are identical with or without
+    ``stats``.
     """
     rows: list[dict] = []
+    n_days = n_ok = n_failed = 0
     cur = start
     while cur <= end:
+        if cur.weekday() >= 5:  # Sat/Sun: no dissemination, not an attempt
+            cur += timedelta(days=1)
+            continue
+        n_days += 1
         try:
             text = fetch_daily_crawler_index(cur, cache_dir, force=force)
         except Exception:  # noqa: BLE001 — unparseable daily row skips to the next day
+            n_failed += 1
             cur += timedelta(days=1)
             continue
+        n_ok += 1
         if text:
             rows.extend(parse_daily_13g(text))
         cur += timedelta(days=1)
+    if stats is not None:
+        stats.update({"days": n_days, "ok": n_ok, "failed": n_failed})
     rows.sort(key=lambda r: r["date"], reverse=True)
     return rows

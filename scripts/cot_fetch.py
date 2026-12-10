@@ -16,6 +16,7 @@ Usage::
 """
 from __future__ import annotations
 
+import sys
 from datetime import date
 from pathlib import Path
 
@@ -61,7 +62,7 @@ TRAIL = 52  # weeks for the crowding z-score window
 OUT = Path("data/cache/cot_aggregate.parquet")
 
 
-def main() -> None:
+def main() -> int:
     today = date.today()
     current_year = today.year
     has_current_year = False
@@ -82,7 +83,7 @@ def main() -> None:
             f"data already cached in {OUT}",
             flush=True,
         )
-        return
+        return 0
 
     # Freeze 2016-2025 when OUT already exists: only fetch the current year.
     target_years: tuple[int, ...] = (
@@ -92,15 +93,48 @@ def main() -> None:
     # Fetch per-year, resiliently: cftc.gov historical zips occasionally time out
     # (transient). Skip a failed year and use what's available rather than aborting.
     frames: list[pd.DataFrame] = []
+    n_year_fail = 0
     for y in target_years:
         try:
             frames.append(cot_year(y, cot_report_type="legacy_fut"))
         except Exception as exc:  # noqa: BLE001 — a flaky source year must not abort the batch
+            n_year_fail += 1
             print(f"[cot] year {y} fetch failed ({type(exc).__name__}), skipping", flush=True)
+    # INV-05 (2026-12-10 hidden-invariants ops audit): every attempted source
+    # year hard-failing is a TOTAL fetch failure (upstream outage/silent
+    # migration), not a per-year honest skip — exit nonzero so the lane
+    # records a soft-fail instead of silently keeping a stale panel.
+    if n_year_fail == len(target_years):
+        print(
+            f"[cot] TOTAL-FAILURE: 0/{len(target_years)} source year(s) "
+            f"fetched from cftc.gov ({n_year_fail} failed) — upstream outage "
+            "or silent migration. Exiting nonzero so the lane records a "
+            "soft-fail; the existing parquet is retained.",
+            file=sys.stderr,
+            flush=True,
+        )
+        return 1
     if not frames:
-        print("[cot] no years fetched; nothing written", flush=True)
-        return
+        # Years were reachable but served zero rows (e.g. the first days of a
+        # new calendar year, before CFTC's first release) — a legitimate
+        # "no data served yet" day, NOT a failure: keep exit 0 with a loud log.
+        print(
+            "[cot] no years fetched (source reachable, 0 rows served); "
+            "nothing written — keeping prior cache",
+            flush=True,
+        )
+        return 0
     df = pd.concat(frames, ignore_index=True)
+    if df.empty:
+        # Reachable year(s) served empty table(s) — same legitimate
+        # "no data served yet" day as above (early calendar year), NOT a
+        # failure: keep exit 0 with a loud log.
+        print(
+            "[cot] fetched rows total 0 (source reachable, 0 rows served); "
+            "nothing written — keeping prior cache",
+            flush=True,
+        )
+        return 0
     df[DATE_C] = pd.to_datetime(df[DATE_C])
 
     out_frames: list[pd.DataFrame] = []
@@ -138,8 +172,19 @@ def main() -> None:
     Path("annual.txt").unlink(missing_ok=True)
 
     if not out_frames:
-        print("[cot] no markets matched; nothing written", flush=True)
-        return
+        # Rows arrived but NO market name matched — the CFTC renamed/rebuilt
+        # its contract names again (2022 precedent in MARKETS). That is a
+        # parse-level total failure (the 2026-12-10 INV-05 audit): exit
+        # nonzero so the lane records a soft-fail instead of silently
+        # freezing every market at its last cached week.
+        print(
+            f"[cot] TOTAL-FAILURE: 0/{len(MARKETS)} markets matched the "
+            "fetched rows — CFTC schema/name drift. Exiting nonzero so the "
+            "lane records a soft-fail; the existing parquet is retained.",
+            file=sys.stderr,
+            flush=True,
+        )
+        return 1
     out = pd.concat(out_frames, ignore_index=True)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     # Monotonic merge: cftc.gov is intermittently unstable (per-year timeouts),
@@ -162,7 +207,16 @@ def main() -> None:
         f"[cot] wrote {len(out)} rows across {out['market'].nunique()} markets to {OUT}",
         flush=True,
     )
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        sys.exit(main())
+    except Exception as e:  # one-line honest attribution (INV-05)
+        print(
+            f"[cot] FAIL: {type(e).__name__}: {e}",
+            file=sys.stderr,
+            flush=True,
+        )
+        raise SystemExit(1) from e

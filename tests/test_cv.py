@@ -181,3 +181,75 @@ def test_purged_group_kfold_is_cross_fit_not_chronological() -> None:
     )
     with pytest.raises(ValueError, match="not chronological"):
         assert_chronological_split(splits[0], df["date"], df["eval"])
+
+
+# ---------------------------------------------------------------------------
+# INV-14 (2026-12-10 hidden-invariants audit): empty-fold DROPS must be
+# explicitly accounted (structlog), never silent; strict mode is env-gated
+# and default-OFF (the default path's returned splits are unchanged).
+# ---------------------------------------------------------------------------
+
+def _pathological_all_overlapping_panel() -> pd.DataFrame:
+    """Labeled fixture: 12 monthly rows, 12 month-groups, every label window
+    reaching past the timeline end. Purge then empties the TRAIN partition of
+    every fold (purgedcv yields 6 folds of (0 train, 2 test)) — the
+    pathological input the cv.py empty-fold drop branch exists for."""
+    n = 12
+    pt = pd.date_range("2020-01-31", periods=n, freq="ME")
+    et = pd.Series([pt[-1] + pd.Timedelta(days=20)] * n)
+    return pd.DataFrame(
+        {"date": pt, "eval": et, "month": [f"2020-{i + 1:02d}" for i in range(n)]}
+    )
+
+
+def test_purged_group_kfold_empty_folds_dropped_are_accounted() -> None:
+    """Default path: degenerate folds are dropped exactly as before (here:
+    every fold degenerates -> the pre-existing 'no usable splits' ValueError),
+    but the drop is now explicitly accounted via one structlog event."""
+    from structlog.testing import capture_logs
+
+    df = _pathological_all_overlapping_panel()
+    with capture_logs() as cap:
+        with pytest.raises(ValueError, match="no usable splits"):
+            purged_group_kfold_splits(
+                df["date"], df["eval"], df["month"],
+                n_splits=6, embargo=pd.Timedelta(days=21),
+            )
+    events = [e for e in cap if e.get("event") == "cv_empty_folds_dropped"]
+    assert len(events) == 1
+    ev = events[0]
+    assert ev["n_folds_requested"] == 6
+    assert ev["n_folds_usable"] == 0
+    assert ev["n_folds_dropped"] == 6
+    assert ev["folds_dropped"] == [1, 2, 3, 4, 5, 6]
+    assert ev["n_rows_in_dropped_folds"] == 12  # 6 folds x (0 train + 2 test)
+
+
+def test_purged_group_kfold_strict_env_raises_on_first_empty_fold(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    """Opt-in strict gate (default OFF): with the env var truthy, the FIRST
+    empty partition is a hard ValueError naming the fold and the gate."""
+    df = _pathological_all_overlapping_panel()
+    monkeypatch.setenv("AIONIS_CV_STRICT_EMPTY_FOLDS", "1")
+    with pytest.raises(ValueError, match="strict mode AIONIS_CV_STRICT_EMPTY_FOLDS"):
+        purged_group_kfold_splits(
+            df["date"], df["eval"], df["month"],
+            n_splits=6, embargo=pd.Timedelta(days=21),
+        )
+
+
+def test_purged_group_kfold_healthy_path_emits_no_accounting() -> None:
+    """Zero-change guarantee on the normal path: a healthy panel returns
+    splits as before and emits NO empty-fold accounting event."""
+    from structlog.testing import capture_logs
+
+    df = _monthly_panel()
+    with capture_logs() as cap:
+        splits = purged_group_kfold_splits(
+            df["date"], df["eval"], df["month"],
+            n_splits=5, embargo=pd.Timedelta(days=21),
+        )
+    assert len(splits) >= 2
+    assert all(split.validation_kind == "purged_cross_fit" for split in splits)
+    assert not [e for e in cap if e.get("event") == "cv_empty_folds_dropped"]

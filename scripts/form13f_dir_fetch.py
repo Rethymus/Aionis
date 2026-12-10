@@ -12,6 +12,7 @@ Usage::
 """
 from __future__ import annotations
 
+import sys
 from datetime import date
 from pathlib import Path
 
@@ -30,7 +31,7 @@ _QUARTERS = [
 ]
 
 
-def main() -> None:
+def main() -> int:
     print(
         f"[13f-dir-fetch] windows {_QUARTERS[0][0]}..{_QUARTERS[-1][1]} "
         f"(today {date.today().isoformat()})",
@@ -38,8 +39,20 @@ def main() -> None:
     )
     df = fetch_filer_directory(quarters=_QUARTERS)
     if df.empty:
-        print("[13f-dir-fetch] 0 filers (graceful skip; nothing written)", flush=True)
-        return
+        # INV-05 (2026-12-10 hidden-invariants ops audit): thousands of
+        # 13F-HR filers exist every quarter — a ZERO-filer directory across
+        # the whole cycle is the EFTS freeze / silent-schema-drift signature
+        # (2024-12-17 precedent), not a legitimate no-data day. Exit nonzero
+        # so the lane records a soft-fail; the prior parquet is retained.
+        print(
+            f"[13f-dir-fetch] TOTAL-FAILURE: 0 filers across "
+            f"{len(_QUARTERS)} window(s) — EFTS outage or schema drift. "
+            "Exiting nonzero so the lane records a soft-fail; the existing "
+            f"{OUT.name} is retained.",
+            file=sys.stderr,
+            flush=True,
+        )
+        return 1
     OUT.parent.mkdir(parents=True, exist_ok=True)
     df.to_parquet(OUT, index=False)
     with_amend = int((df["n_amendments"] > 0).sum())
@@ -49,7 +62,16 @@ def main() -> None:
         f"amendments, latest {df['latest_filed'].max()})",
         flush=True,
     )
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        sys.exit(main())
+    except Exception as e:  # one-line honest attribution (INV-05)
+        print(
+            f"[13f-dir-fetch] FAIL: {type(e).__name__}: {e}",
+            file=sys.stderr,
+            flush=True,
+        )
+        raise SystemExit(1) from e

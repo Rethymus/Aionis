@@ -539,3 +539,35 @@ def test_main_provider_contrast_refuses_mapping(tmp_path: Path, ic_parquet: Path
     assert rb.main(["--tier", "t1", "--out", str(out), "--from", "2016-01",
                     "--to", "2016-03", "--provider", "siliconflow",
                     "--params", str(params)]) == rb.EXIT_USAGE
+
+
+# ---------------------------------------------------------------------------
+# INV-19b (2026-12-10 hidden-invariants ops audit): run_ts second-resolution
+# directory uniqueness — a same-second collision between two concurrent
+# processes must not let the later _write_jsonl_header overwrite (and destroy)
+# the earlier process's month-records archive.
+# ---------------------------------------------------------------------------
+
+def test_claim_run_dir_free_name_claimed_verbatim(tmp_path: Path):
+    """Legal single-process path: a free <ts>-<tier> name is claimed verbatim
+    (zero behavior change), parent runs/ created, directory exists."""
+    d = rb._claim_run_dir(tmp_path, "20261210-120000", "t1")
+    assert d == tmp_path / "runs" / "20261210-120000-t1"
+    assert d.is_dir()
+
+
+def test_claim_run_dir_same_second_collision_yields_distinct_dir(tmp_path: Path):
+    """Two processes launching in the same UTC second: the first claim owns the
+    plain name; the second (simulated by pre-claiming) must get a DIFFERENT,
+    still-`-t1`-suffixed directory — the t1_advance presence-cursor scans
+    `*-t1` dirs, so the suffixed run stays counted."""
+    first = rb._claim_run_dir(tmp_path, "20261210-120000", "t1")
+    second = rb._claim_run_dir(tmp_path, "20261210-120000", "t1")
+    assert first != second
+    assert second.is_dir()
+    assert second.parent == first.parent
+    assert second.name.startswith("20261210-120000-") and second.name.endswith("-t1")
+    # Atomic-claim sanity: 4 same-second claims → 4 distinct existing dirs
+    # (no two processes can ever share a month-records.jsonl).
+    dirs = {rb._claim_run_dir(tmp_path, "20261210-120000", "t1") for _ in range(4)}
+    assert len(dirs) == 4

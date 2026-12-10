@@ -3,17 +3,39 @@
 ``WalkForwardSplit`` is chronological; ``PurgedGroupKFold`` is purged cross-fit
 and may train on observations later than its test block. ``validation_kind`` makes
 that distinction explicit on every returned split.
+
+INV-14 (2026-12-10 hidden-invariants audit): an empty train/test partition is
+DROPPED by both builders (``purgedcv`` may emit degenerate folds on pathological
+inputs). The drop is now explicitly accounted — one structlog event per call
+listing the dropped folds and their row counts — instead of being silent. The
+default path is unchanged (drop + count, never raise); setting
+``AIONIS_CV_STRICT_EMPTY_FOLDS=1`` (env-gated, default OFF) turns the first
+empty partition into a hard ``ValueError`` for forensic runs.
 """
 from __future__ import annotations
 
+import os
 from dataclasses import dataclass
 from typing import Literal
 
 import numpy as np
 import pandas as pd
+import structlog
+
+log = structlog.get_logger()
 
 _ZERO_EMBARGO = pd.Timedelta(0)
 ValidationKind = Literal["chronological", "purged_cross_fit"]
+
+#: Opt-in strict gate (INV-14): truthy values turn an empty fold partition
+#: into a hard error. Default is OFF — the drop + explicit-accounting path is
+#: the unchanged default.
+STRICT_EMPTY_FOLDS_ENV = "AIONIS_CV_STRICT_EMPTY_FOLDS"
+_STRICT_TRUTHY = {"1", "true", "yes", "on"}
+
+
+def _strict_empty_folds() -> bool:
+    return os.environ.get(STRICT_EMPTY_FOLDS_ENV, "").strip().lower() in _STRICT_TRUTHY
 
 
 @dataclass(frozen=True)
@@ -151,11 +173,24 @@ def purged_group_kfold_splits(
         embargo=embargo,
     )
     out: list[CVSplit] = []
+    dropped_folds: list[int] = []
+    dropped_rows = 0
     X = np.zeros((n, 1))
     for fold, (train_idx, test_idx) in enumerate(pg.split(X), start=1):
         train_idx = np.asarray(train_idx, dtype=int)
         test_idx = np.asarray(test_idx, dtype=int)
         if len(train_idx) == 0 or len(test_idx) == 0:
+            # INV-14: degenerate fold — dropped (unchanged default semantics),
+            # but now counted and, under AIONIS_CV_STRICT_EMPTY_FOLDS=1,
+            # a hard error instead of a silent drop.
+            dropped_folds.append(fold)
+            dropped_rows += len(train_idx) + len(test_idx)
+            if _strict_empty_folds():
+                raise ValueError(
+                    f"fold {fold} has an empty train or test partition "
+                    f"(strict mode {STRICT_EMPTY_FOLDS_ENV}=1; "
+                    f"{len(train_idx)} train / {len(test_idx)} test rows)"
+                )
             continue
         out.append(
             CVSplit(
@@ -164,6 +199,16 @@ def purged_group_kfold_splits(
                 fold=fold,
                 validation_kind="purged_cross_fit",
             )
+        )
+    if dropped_folds:
+        log.warning(
+            "cv_empty_folds_dropped",
+            n_folds_requested=n_splits,
+            n_folds_usable=len(out),
+            n_folds_dropped=len(dropped_folds),
+            folds_dropped=dropped_folds,
+            n_rows_in_dropped_folds=dropped_rows,
+            strict_env=STRICT_EMPTY_FOLDS_ENV,
         )
     if not out:
         raise ValueError("CV produced no usable splits (too few groups?)")

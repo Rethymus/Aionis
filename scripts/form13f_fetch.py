@@ -37,6 +37,7 @@ Usage (from the repo root)::
 """
 from __future__ import annotations
 
+import sys
 from pathlib import Path
 
 import pandas as pd
@@ -151,7 +152,7 @@ def _replace_manager_rows(
     return pd.concat([kept, new], ignore_index=True)
 
 
-def main() -> None:
+def main() -> int:
     _assert_registry_sane()
     # Seed the running aggregate with the previous run's output so a rerun
     # (warm cache) or a resume (cold crash) starts from what is already on
@@ -164,12 +165,14 @@ def main() -> None:
             flush=True,
         )
 
+    n_managers_ok = 0
     for i, (cik, (name, zh, cat)) in enumerate(MANAGERS.items(), 1):
         print(f"[form13f-fetch] ({i}/{len(MANAGERS)}) {name} (CIK {cik:010d})", flush=True)
         df = fetch_manager_holdings(cik, name, quarters=QUARTERS)
         if df.empty:
             print("  -> 0 holdings (graceful skip; manager excluded)", flush=True)
             continue
+        n_managers_ok += 1
         df["zh_name"] = zh
         df["category"] = cat
         quarters_found = sorted(df["quarter"].unique(), reverse=True)
@@ -191,9 +194,22 @@ def main() -> None:
             flush=True,
         )
 
-    if running is None or running.empty:
-        print("[form13f-fetch] no holdings across managers; nothing written", flush=True)
-        return
+    # INV-05 (2026-12-10 hidden-invariants ops audit): a per-manager 0-holdings
+    # graceful skip is honest, but when NO manager in the registry yielded
+    # holdings this run the source is systemically broken (EDGAR submissions
+    # outage with cached-empty responses, or a schema/EFTS drift — the
+    # 2024-12-17 EFTS freeze precedent). Exit nonzero so the lane records a
+    # soft-fail; a seeded prior aggregate is retained untouched.
+    if n_managers_ok == 0:
+        print(
+            f"[form13f-fetch] TOTAL-FAILURE: 0/{len(MANAGERS)} managers "
+            "yielded holdings this run — EDGAR outage or upstream drift. "
+            "Exiting nonzero so the lane records a soft-fail; any prior "
+            "aggregate on disk is retained.",
+            file=sys.stderr,
+            flush=True,
+        )
+        return 1
 
     # Drop managers that vanished from the registry (honest shrink, never a
     # silent leftover) and report the category mix for the record.
@@ -208,7 +224,16 @@ def main() -> None:
         f"categories {cat_mix} -> {OUT}",
         flush=True,
     )
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        sys.exit(main())
+    except Exception as e:  # one-line honest attribution (INV-05)
+        print(
+            f"[form13f-fetch] FAIL: {type(e).__name__}: {e}",
+            file=sys.stderr,
+            flush=True,
+        )
+        raise SystemExit(1) from e

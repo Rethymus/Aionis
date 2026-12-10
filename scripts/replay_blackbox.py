@@ -49,6 +49,7 @@ import math
 import re
 import sys
 import time
+import uuid
 from collections.abc import Callable
 from datetime import datetime, timezone
 from pathlib import Path
@@ -574,6 +575,47 @@ def version_params(params: dict, out_dir: Path) -> tuple[str, Path]:
 # tier runners
 # ---------------------------------------------------------------------------
 
+def _claim_run_dir(out_dir: Path, run_ts: str, tier: str) -> Path:
+    """Atomically claim ``<out>/runs/<run_ts>-<tier>`` (INV-19b).
+
+    ``run_ts`` is second-resolution; two concurrent processes (schtasks cadence
+    + a manual catch-up run) starting in the SAME UTC second used to derive the
+    SAME run_dir, and the later ``_write_jsonl_header`` — a whole-file
+    ``write_text`` — would silently DESTROY the earlier process's month
+    records (the archive is not regenerable). The claim is a bare ``mkdir()``
+    (O_EXCL semantics — atomic), so exactly one process owns a given name. On
+    a collision the loser retries with a short uuid4 hex tail; the suffixed
+    name still ``endswith("-t1")`` so the t1_advance presence-cursor (which
+    scans ``*-t1`` dirs) keeps counting it. The legal single-process path is
+    unchanged: a free name is claimed verbatim.
+    """
+    runs = out_dir / "runs"
+    runs.mkdir(parents=True, exist_ok=True)
+    base = runs / f"{run_ts}-{tier}"
+    try:
+        base.mkdir()
+        return base
+    except FileExistsError:
+        print(
+            f"[replay] WARNING: run dir {base.name} already claimed "
+            "(same-second collision with a concurrent process?) — INV-19b "
+            "guard: allocating a unique suffixed directory so the earlier "
+            "month-records archive cannot be overwritten",
+            file=sys.stderr,
+            flush=True,
+        )
+    for _ in range(8):
+        cand = runs / f"{run_ts}-{uuid.uuid4().hex[:8]}-{tier}"
+        try:
+            cand.mkdir()
+            return cand
+        except FileExistsError:
+            continue
+    raise ReplayError(
+        EXIT_USAGE, f"could not claim a unique run dir under {runs} "
+        "(16 collision retries exhausted — pathological clock/dir state)")
+
+
 def _write_jsonl_header(path: Path, tier: str, config_sha: str) -> None:
     path.write_text(json.dumps({
         "_header": {"kind": "replay-month-records", "exploratory": True,
@@ -841,8 +883,8 @@ def _cmd_run(args: argparse.Namespace, out_dir: Path) -> int:
     from_ym = args.from_ym or cfg["windows"]["training"]["from"]
     to_ym = args.to_ym or cfg["windows"]["training"]["to"]
     run_ts = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S")
-    run_dir = out_dir / "runs" / f"{run_ts}-{args.tier}"
     if args.tier == "t0":
+        run_dir = _claim_run_dir(out_dir, run_ts, args.tier)
         result = run_t0(cfg, series, from_ym, to_ym, run_dir)
         p_bar = result["bss_check"]["p_bar"]
         print(f"[replay] T0 climatology [{from_ym}..{to_ym}]: {len(result['records'])} "
@@ -896,6 +938,7 @@ def _cmd_run(args: argparse.Namespace, out_dir: Path) -> int:
                 "identity arm (mapping is fitted on the frozen provider's outputs; "
                 "T2 contrast arm red line)")
         ask, usage, model = _make_ask(cfg, provider_name=effective_provider)
+        run_dir = _claim_run_dir(out_dir, run_ts, args.tier)
         result = run_t1(cfg, series, from_ym, to_ym, run_dir, ask=ask,
                         lessons=lessons, params_meta=params_meta, mapping=mapping)
         manifest = result["manifest"]
