@@ -1112,6 +1112,67 @@ google/sre-book/accelerating-sre-on-call/，ch.9 页内交叉引用所指）—�
   152/150/0/2/0/0/584（逐 commit 实算在案）；本批触碰面=backlog 单文件，handoff/
   runbook 零触碰（append-only 红线+触碰面约束双重），纯数字重钉不改变 explicit/
   hit/bare 计数，预存 delta 非本批所致亦非本批可修，留业主裁处。
+  延伸索引100（2026-12-10 append，frontier-citation-anchors；仅引用零接入；**MED-HIGH**；
+  **标识符预检=全仓 git grep -il JevHarness 2 命中均系既有审计溯源非 backlog 条目（深钻
+  报告 §四 边注+handoff 轮 176 散文「如需须独立 intake」），backlog 引用锚空间 rc=1
+  真增量（沿 86（:889）引用锚空间口径）**；**license=NONE 三证一手（gh api license
+  字段空+git trees main 全 1331 blob 零 LICENSE/COPYING/NOTICE/COPYRIGHT 路径+README
+  217 行零许可声明）=未声明非 allowlist 定性→沿 68（:699）/74（:773）/85（:883）/
+  87（:900）严口径仅链接+短句引注零正文复制零装包（交办「未声明→拒收」默认口径与
+  既定先例冲突处从先例，辨明入批尾留业主裁处）**）：github.com/TianyuCodings/JevHarness
+  （**license=NONE**/564★/26 forks/pushed 2026-10-16/archived=false/main 分支/desc=
+  「LLM-authored task-specific Jev harnesses with optional full-trajectory reward
+  reflection and GEPA evolution.」——调研员本日 gh api 一手复核 2026-12-10（meta+
+  README raw+trees recursive 三路，≥2.6s 间隔））——**LLM 构建 task-specific decision
+  harness 轴首件一手档案（92-96 深钻报告 §四 边注+Hypothesis 4「未 intake」项的本
+  intake 答复）**，同构点并列不择优偏引（沿 98 并列体例）：①**reward 完整性边界=
+  95（:1020）MemOS 治理冲突的镜像正面**：README 逐字「That boundary makes it possible
+  to change the harness without letting it rewrite its own reward or read hidden task
+  state」（任务适配器持 observations/legal actions/side effects/scoring，harness 仅持
+  特征构建+Jev 判定+决策逻辑）=「评分面不可被优化主体改写」外部架构明文——97（:1047）
+  打分记录性对账禁回流优化信号+state 四件套业主突变权的外源同构佐证（与 95 拒收案
+  正反并列如实注记）；②**开发冻结面**：README 逐字「Reason deeply during development.
+  Freeze the strategy. Let Jev make fast, fuzzy decisions.」+「Once the harness is fixed,
+  execution uses that code and its Jev calls; it does not need the authoring LLM on
+  every decision.」=开发期 LLM 推理策略冻结为显式代码化策略、执行期零 authoring-LLM
+  ——93（:1000）kev 冻结评测轴外源同构新形态（kev 冻结物=数据评测套件 blob，本件
+  冻结物=LLM-authored 代码策略，仓树 auto_jev/frozen.py 一手在案；本仓 config sha256
+  先入 ledger 后观察 OOS 数+H6 位一致同族），两形态并列不择优；③**动作分布概率≠
+  结果概率+{answer,p} 消费形态**：README 逐字「These are action-choice probabilities,
+  not the probability of winning the battle」+response 例 answers.action 三元组
+  {choice:"switch:2", probabilities{}, confidence:0.64}（逐值一手复核）=61（:630）↔
+  69（:706）↔70（:725）概率（分布）质量张力轴新数据点+WATCHDOG {answer,p} 消费
+  形态（:732）同构外源形；④**selection 诚实披露两处逐字入档**：「The reported
+  improvement is an example result on the selection Eval set, not an independent
+  estimate of performance on unseen games」+「The page shows Train/Eval only,
+  distinguishes sampled training coverage, and includes rejected proposals」（Pokémon
+  25%→75% 系 selection-Eval 读数非未见域估计如实注记）=7-gate selection-honesty 门
+  外源佐证（沿 99 披露入档体例）；⑤**完整执行轨迹**（每 episode 全量 decisions/
+  observations/node 输入输出/Jev 问答/memory/failures 入轨迹+超限输入整件归档拒收
+  零截断 byte cap）=replay_blackbox 引擎+monthly_review 外环（轨迹→反思→lessons
+  蒸馏）同构外源形。**不采部分**：不装包不装 plugin（/plugin marketplace add 安装
+  面零接触）不 clone；GEPA/reflection 进化优化训练面零接触（94（:1010）训练结构面
+  口径沿袭，仓树 auto_jev/evolution.py 仅档案注记）；Pokémon 演示域读数不外推
+  （演示域≠研究域沿 94 口径）；license 未声明=实施门禁（7-gate+许可证白名单）未过
+  前零接入零代码复用——按现行 allowlist 该门结构性不可通过，本条目按永久仅引用
+  定位。**边界注记**：仅引用零接入；严口径=仅链接+短句引注零正文复制（非 allowlist
+  定性沿 68/74/85/87 先例）；零新依赖零 SDK 零框架零 clone；研究面零改动。
+  ——本批辨明（延伸索引100 JevHarness 独立 intake，2026-12-10）：交办=深钻报告 §四
+  94 边注披露未登记件的独立 intake（handoff 轮 176「如需须独立 intake」闭环+深钻
+  Hypothesis 4 答复）；裁决=**严口径登记非拒收**，辨明三点：①轴价值成立——五同构点
+  跨 93 冻结轴新形态/97 打分记录性外源佐证/95 治理冲突镜像反例互证/61↔69↔70 概率
+  质量轴/:732 {answer,p} 消费形态，multi-strand 新数据点（mandate §二 情报覆盖轴
+  「宁多看多拒，不错杀好方向」）；②license=NONE 系一手三证如实入档，严口径（仅
+  链接+短句引注零正文复制零装包零 clone）已把许可风险中性化：登记态=零实施零复用
+  零接触，非 allowlist 下实施门禁结构性不可通过即永久仅引用；③交办步骤 4 默认口径
+  「未声明→拒收」与本仓 68/74/85/87 四件既定先例（未声明/非 allowlist 引用锚一律
+  严口径登记）冲突处**从先例**——在册拒收实践先例系语义/治理冲突或零轴价值（95
+  MemOS 自演化写回冲突、96 memoir 让位同轴更活跃点），本件非此类；业主如不认可
+  从先例判定，append-only 勘误改判路径在案。编号沿 99 顺延；纯 append 零回改
+  （「前沿吸收」节标题自 append 前 :1116 起顺移）；十词终验五短语写入前全仓
+  git grep rc=1 零命中、写入后命中仅本批新增行；guard 双跑六值恒定（backlog 非扫描
+  面沿轮 175/176 先例；写入前实测 152/150/0/2/0/0/591，较交办备忘 590 差 1 系轮
+  173-176 handoff 散文自然增长预存漂移如实注记）。
 
 ## 前沿吸收（轮 127，2026-11-11；来源=reports/audits/2026-11-11-env-testpipeline-round.md §6b——两路前沿调研中 high 但 L 规模/存疑/触红线者，逐条含来源 URL）
 
