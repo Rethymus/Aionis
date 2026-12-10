@@ -1,6 +1,6 @@
 # state/current.md — read first each session
 
-- **active (12-10 深夜，handoff 轮 181)【隐藏底线挖掘收官 58 条（37 已证/11 被破/10 表面）+修复波配额墙断点】**：三面普查报告已推（a64a6a13ec）；最重被破项=INV-03 HIGH（config_sig 不含代码身份+results 原地覆写=改码重跑静默覆写官方 artifacts）。F1a/F1b/F2 三修复波被 GLM 1308 五小时墙击落（重置 2026-12-11 01:49:44），工作树零污染，**续跑指令在 handoff 轮 181 ②③**：重置后重派三波→门禁→提交→轮 182 master 合成（G-02 设计项+INV-03 实施批排队）。
+- **active (12-10 深夜，handoff 轮 181)【隐藏底线挖掘收官 58 条（37 已证/11 被破/10 表面）+修复波配额墙断点】**：三面普查报告已推（a64a6a13ec）；最重被破项=INV-03 HIGH（config_sig 不含代码身份+results 原地覆写=改码重跑静默覆写官方 artifacts）。F1a/F1b/F2 三修复波被 GLM 1308 五小时墙击落（重置 2026-12-11 01:49:44），工作树零污染。**重置后队列（01:50 唤醒器触发即执行）**：①重派 F1a/F1b/F2（F2 照勘误文本）②**新指令 PBT 批**（业主 12-10 深夜令：「翻一遍历史上修过的所有 Bug，每坑变随机压力规则测试：定底线→机器生成大量极端随机输入撞代码→同类永不复发」）——P0 挖掘 agent（git log fix+handoff+audit 全量翻坑→坑类清单：每坑=根因/修复 commit/须恒成立的底线/属性测试草案）→P1 基建（hypothesis dev 依赖裁决=代理自裁倾向 hypothesis[MPL-2.0 dev-only，轮 163 已有 2 件 MPL 在册先例]+derandomize 确定性 profile 沿 H6 文化；若不可用回退 stdlib 定seed 生成器）→P2 分坑建测试（hermetic fixture 红线不变）③门禁→提交→轮 182 master 合成。
   验证实跑：三报告纯增 1014 行+工作树零污染实证+1308 时点一手。详见 handoff 轮 181+三报告。
 
 - **active (12-10 深夜，handoff 轮 180)【六件待裁事项全权裁决闭环（业主批注授权自行裁决）】**：①AJ-2 序翻转探针施工（原题字节钉+季频硬上限+只记录不进门+15 测试抓真 bug；guard 153/151/0/2/0/0）；②判读面勘误追认+guard 基线正典化（四值判据恒定=唯一红线，bare 自然增长豁免）+-wj 孤儿封存证据裁决（事项终结）+billing 终结登记；③Mimosa deep 审计 79 findings 三类裁决（69 构建产物假阳+8 guarded 实证+1 假阳关闭+1 真漏网）——轮 169 遗留 2 项终裁：health_check:50 接线闭环、track_b_mounts:176 假阳关闭；④SSRF 残项接线加固（health_check 三探针+universe_ext:68+文档串勘误+10 新测试）。**待业主清单清零**；余下全部时间门控项（明晚 lane 双观察/epoch-2 约 1月4日池重置续跑）。
