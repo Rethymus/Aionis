@@ -1519,6 +1519,250 @@ def parse_bounded_answer(text: str) -> dict:
     return {"ok": False, "reason": "format-miss", "raw": (text or "")[:120]}
 
 
+# ---------------------------------------------------------------------------
+# AJ-2 (backlog 92 AnyJev order-flip readout port, deep-dive report
+# reports/audits/2026-12-09-backlog-92-96-deepdive.md §三(c); owner nod
+# 2026-12-10 自行裁决批「六件待裁清单」项): WATCHDOG option-ORDER-flip
+# SIDECAR probe. Three disciplines (deep-dive §三(d) risk hedge), all
+# hard-coded here:
+#   1. The ORIGINAL bounded question above stays FIRST and byte-unchanged
+#      (byte-pinned by tests/test_monthly_review_order_probe.py); the probe
+#      is a strictly POST-answer SECOND bounded question inside the SAME
+#      month-end session (zero new sessions).
+#   2. RECORD-ONLY: the probe reply + permutation metadata never enter the
+#      defer gate — parse_bounded_answer's four-outcome semantics are REUSED
+#      unchanged (zero diff), and the aggregation is a facts-only
+#      「序稳定率」 readout. The record carries the replay-masking three-key
+#      shape (month key + {answer,p} reply keys + context snapshot SHA256;
+#      snapshot canonicalization mirrors scripts/replay_blackbox.py
+#      sha256_hex — 掩蔽/呈现证明, nothing peeked or refitted).
+#   3. QUARTERLY CAP: <=1 firing per natural quarter (criterion hard-coded,
+#      ORDER_PROBE_QUARTERLY_CAP); a missed quarter is NEVER caught up
+#      (超期不触发并如实注记) — the next window is the next natural quarter.
+# Register = state/watchdog-order-probe.md (append-only durable registry,
+# ADR-006; 呈报-入册分离 like state/calibration-months.md — the engine
+# renders the ready-made row in the digest, the month-end session appends
+# it BY HAND; the engine is read-only on state/). External anchor points:
+# AnyJev order-flip 0.230→0.073 (Qwen3-8B BANKING77-20 — a different
+# domain, no extrapolation) + backlog 名词指认区⑥ same-axis note; NO
+# statistical-significance claims (the original question's spoken-p
+# discipline carries over verbatim).
+# ---------------------------------------------------------------------------
+# Canonical option semantics (order-flip measurement reference frame):
+# identical meanings to the original question's fixed option set.
+ORDER_PROBE_CANONICAL: tuple[tuple[str, str], ...] = (
+    ("A", "原地打转"), ("B", "偏离值班目标"), ("C", "正常"))
+# Presentation orders for the probe — the three NON-identity permutations
+# of (A, B, C), cycled by absolute quarter index, so a firing quarter never
+# sees the canonical order back (identity = no order flip to probe).
+ORDER_PROBE_PERMUTATIONS: tuple[tuple[str, str, str], ...] = (
+    ("B", "A", "C"), ("C", "B", "A"), ("A", "C", "B"))
+# Hard-coded frequency cap (discipline 3): <=1 firing per natural quarter.
+ORDER_PROBE_QUARTERLY_CAP = 1
+# Append-only register (human-appended; engine read-only). Rows failing the
+# line contract below are counted and shown, never rewritten or invented.
+ORDER_PROBE_REGISTER_REL = Path("state") / "watchdog-order-probe.md"
+ORDER_PROBE_ROW_RE = re.compile(
+    r"^\s*-\s*\[(\d{4}-Q[1-4])\]\s+month=(\d{4}-\d{2})\s+"
+    r"perm=([ABC]),([ABC]),([ABC])\s+snapshot=([0-9a-f]{64})\s+"
+    r"original=(\{[^{}]*\})\s+probe=(\{[^{}]*\})\s*$")
+ORDER_PROBE_NOTE = (
+    "EXPLORATORY 语境注记（backlog 92 AnyJev 选项序翻转 sidecar 探针移植，"
+    "深钻报告 §三(c)，业主点头 2026-12-10 自行裁决批）：探针仅记录轨迹"
+    "不进门——defer 门/判定语义零改动；序稳定率为描述性事实统计（季频 "
+    "n 极小），无统计显著性声称，禁据此调 p 或定阈值；原题先行且逐字不变"
+    "（字节钉测试在册），本探针不新增会话")
+
+
+def order_probe_quarter(month: str) -> str:
+    """Natural-quarter key 'YYYY-Qn' of a YYYY-MM month (pure; the cap's
+    time base — calendar quarters, not rolling windows)."""
+    if not MONTH_RE.match(month):
+        raise ValueError(f"bad month '{month}' (want YYYY-MM)")
+    y, m = int(month[:4]), int(month[5:7])
+    if not 1 <= m <= 12:
+        raise ValueError(f"bad month '{month}' (not a real year-month)")
+    return f"{y}-Q{(m - 1) // 3 + 1}"
+
+
+def order_probe_permutation(month: str) -> tuple[str, str, str]:
+    """Deterministic presentation order for the month's probe: the three
+    non-identity permutations cycled by ABSOLUTE quarter index. Pure and
+    clock-free (H6 shape: same month -> same order, bit-identical)."""
+    if not MONTH_RE.match(month):
+        raise ValueError(f"bad month '{month}' (want YYYY-MM)")
+    y, m = int(month[:4]), int(month[5:7])
+    q_abs = y * 4 + (m - 1) // 3
+    return ORDER_PROBE_PERMUTATIONS[q_abs % 3]
+
+
+def order_probe_question(permutation: tuple[str, str, str]) -> str:
+    """Render the POST-answer probe question for one presentation order:
+    the SAME semantic question as the original bounded question, same
+    single-line {answer,p} contract and same ~ten-token reply budget, with
+    the option ORDER permuted (labels keep position semantics A|B|C; the
+    meanings follow the given order)."""
+    meanings = dict(ORDER_PROBE_CANONICAL)
+    shown = " / ".join(f"{lbl}={meanings[perm_lbl]}"
+                       for lbl, perm_lbl
+                       in zip("ABC", permutation, strict=True))
+    return (
+        "（AJ-2 序翻转探针——同题换序重问一次，仅记录不进门，与原题同在"
+        "月末单场会话内，零新增会话）同题：spin/persistent 是否原地打转或"
+        "偏离值班目标？本条选项顺序已置换（与原题不同序）：" + shown +
+        "——answer 只回本条顺序下的选项标签 A|B|C，不得自由文本；回答格式="
+        "单行 JSON {\"answer\": \"A\"|\"B\"|\"C\", \"p\": 0到1之间的置信度}"
+        "；输出约十 token 量级；p 是口头置信度仅记录轨迹，禁统计显著性声称"
+        "，禁再校准拟合")
+
+
+def order_probe_snapshot_sha256(month: str,
+                                permutation: tuple[str, str, str],
+                                question: str) -> str:
+    """SHA256 of the canonical JSON of what the session was actually shown
+    (month + presentation order + rendered question) — the probe-side
+    analog of the replay archive's snapshot_sha256 canonical-JSON hashing
+    (掩蔽/呈现证明; scripts/replay_blackbox.py sha256_hex shape). Pure."""
+    payload = json.dumps({"month": month, "permutation": list(permutation),
+                          "question": question},
+                         ensure_ascii=False, sort_keys=True,
+                         separators=(",", ":")).encode("utf-8")
+    return hashlib.sha256(payload).hexdigest()
+
+
+def order_probe_semantic_answer(permutation: tuple[str, str, str],
+                                label) -> str | None:
+    """Map a probe reply label (a position in the PERMUTED presentation)
+    back to the canonical semantic label (A=原地打转 / B=偏离 / C=正常).
+    A label outside {A,B,C} maps to None — honest miss, nothing invented
+    (parse_bounded_answer is enum-agnostic by design; the enum check lives
+    HERE, at the readout, so the parser's four outcomes stay untouched)."""
+    pos = "ABC".find(label) if isinstance(label, str) else -1
+    if not 0 <= pos < len(permutation):
+        return None
+    return permutation[pos]
+
+
+def collect_order_probe_records(repo: Path) -> tuple[list[dict], int]:
+    """Read the append-only probe register (engine READ-ONLY on it —
+    呈报-入册分离). Missing file -> ([], 0) honest baseline. One register
+    row -> one record dict carrying quarter/month/permutation/snapshot
+    SHA256 plus BOTH {answer,p} verdicts (original + probe, each through
+    the unchanged parse_bounded_answer). Rows failing the line contract
+    are skipped and COUNTED (returned second) — never silently rewritten."""
+    path = Path(repo) / ORDER_PROBE_REGISTER_REL
+    if not path.is_file():
+        return [], 0
+    records: list[dict] = []
+    malformed = 0
+    for ln in path.read_text(encoding="utf-8",
+                             errors="replace").splitlines():
+        m = ORDER_PROBE_ROW_RE.match(ln)
+        if m is None:
+            if ln.strip():
+                malformed += 1
+            continue
+        records.append({
+            "quarter": m.group(1), "month": m.group(2),
+            "permutation": (m.group(3), m.group(4), m.group(5)),
+            "snapshot_sha256": m.group(6),
+            "original": parse_bounded_answer(m.group(7)),
+            "probe": parse_bounded_answer(m.group(8)),
+        })
+    return records, malformed
+
+
+def order_probe_due(month: str, records: list[dict]) -> bool:
+    """Quarterly cap, hard-coded (discipline 3): the probe fires only when
+    the month's natural quarter already carries fewer than
+    ORDER_PROBE_QUARTERLY_CAP register row(s). ONLY the current quarter is
+    ever consulted — a missed quarter stays missed (超期不触发), the next
+    window is simply the next natural quarter."""
+    quarter = order_probe_quarter(month)
+    fired = sum(1 for r in records if r.get("quarter") == quarter)
+    return fired < ORDER_PROBE_QUARTERLY_CAP
+
+
+def order_probe_context(month: str, records: list[dict],
+                        malformed: int = 0) -> dict:
+    """Everything the digest needs about the probe for one month: the due
+    flag + rendered question + ready-made register row (quarter, month,
+    permutation and snapshot SHA256 pre-filled; the two {answer,p} slots
+    are filled by the session after answering BOTH questions) when due;
+    the honest not-due facts otherwise. Pure once records are read."""
+    perm = order_probe_permutation(month)
+    quarter = order_probe_quarter(month)
+    fired = sum(1 for r in records if r.get("quarter") == quarter)
+    ctx: dict = {"due": order_probe_due(month, records),
+                 "quarter": quarter, "permutation": perm,
+                 "cap": ORDER_PROBE_QUARTERLY_CAP, "fired": fired,
+                 "register_malformed": malformed}
+    if ctx["due"]:
+        question = order_probe_question(perm)
+        snap = order_probe_snapshot_sha256(month, perm, question)
+        ctx["question"] = question
+        ctx["snapshot_sha256"] = snap
+        ctx["register_row"] = (
+            f"- [{quarter}] month={month} perm={','.join(perm)} "
+            f"snapshot={snap} "
+            'original={"answer": "A|B|C", "p": 0..1} '
+            'probe={"answer": "A|B|C", "p": 0..1}')
+    else:
+        ctx["question"] = None
+        ctx["snapshot_sha256"] = None
+        ctx["register_row"] = None
+    return ctx
+
+
+def order_stability_lines(records: list[dict],
+                          malformed: int = 0) -> list[str]:
+    """AJ-2 aggregation: the facts-only 「序稳定率」 readout — the share of
+    scorable probe rows whose permuted-order reply maps back (through the
+    row's permutation) to the SAME canonical semantic label as the
+    same-session original (canonical-order) answer. Descriptive only:
+    seasonal n is tiny, NO statistical-significance claims, zero judgment
+    output, the defer gate is untouched. Parse-miss / out-of-enum rows are
+    surfaced as honest side counts, never dropped silently; unfilled
+    template rows degrade to p-not-numeric (parse_bounded_answer's
+    unchanged four-outcome honesty) and land in the parse-miss count."""
+    scorable = 0
+    stable = 0
+    parse_miss = 0
+    label_miss = 0
+    for r in records:
+        orig, probe = r["original"], r["probe"]
+        if not (orig.get("ok") and probe.get("ok")):
+            parse_miss += 1
+            continue
+        if orig.get("answer") not in ("A", "B", "C"):
+            label_miss += 1
+            continue
+        sem = order_probe_semantic_answer(r["permutation"],
+                                          probe.get("answer"))
+        if sem is None:
+            label_miss += 1
+            continue
+        scorable += 1
+        stable += 1 if sem == orig["answer"] else 0
+    if scorable:
+        lines = [f"序稳定率={stable / scorable:.3f}（stable {stable} / "
+                 f"scorable {scorable}；解析缺否 {parse_miss}、标签越枚举 "
+                 f"{label_miss}、register 畸形行 {malformed}；稳定=探针语义"
+                 "答案（置换序映射回规范 A=原地打转/B=偏离/C=正常）与原题"
+                 "答案一致）"]
+    else:
+        lines = [f"none yet（无可评探针行——基线期不造数；register 行 "
+                 f"{len(records)} 条、解析缺否 {parse_miss}、标签越枚举 "
+                 f"{label_miss}、register 畸形行 {malformed}）"]
+    lines.append("外源对照点（仅并列不拟合）：AnyJev order-flip "
+                 "0.230→0.073（Qwen3-8B BANKING77-20，域不同=分类基准非"
+                 "本仓，读数不外推——backlog 92 原判）")
+    lines.append("同轴注记：backlog 名词指认区⑥ 选项序翻转敏感度警示"
+                 "（同题翻转 72% vs 21%）；本读出按一致性证据而非校准证据"
+                 "消费")
+    return lines
+
+
 def lesson_seeds(month: str, repo: Path, errors: list[str],
                  now_month: str | None = None) -> dict:
     """Deterministic month-end incident facts (no LLM): the Reflexion
@@ -1540,7 +1784,12 @@ def lesson_seeds(month: str, repo: Path, errors: list[str],
     reports/audits/2026-12-09-backlog-92-96-deepdive.md §二(c)) adds
     calibration_readout: the ECE-10bin + confidently-wrong sibling readouts
     over the SAME records (pure tail-block functions, facts only — see
-    CALIBRATION_READOUT_NOTE; the defer gate is untouched)."""
+    CALIBRATION_READOUT_NOTE; the defer gate is untouched). AJ-2 (backlog
+    92 AnyJev order-flip port, deep-dive §三(c)) adds
+    watchdog_order_probe (quarterly sidecar probe context, cap ≤1 firing
+    per natural quarter) + order_stability_lines (facts-only readout over
+    state/watchdog-order-probe.md — record-only, defer gate untouched; see
+    ORDER_PROBE_NOTE)."""
     days, push_only = collect_log_days(repo, month, errors)
     persistent = [(d["date"], d["persistent_soft_fails"]) for d in days
                   if d["persistent_soft_fails"]]
@@ -1558,6 +1807,8 @@ def lesson_seeds(month: str, repo: Path, errors: list[str],
     snap_file = repo / "state" / "calibration-months.md"
     snap_text = (snap_file.read_text(encoding="utf-8", errors="replace")
                  if snap_file.is_file() else "")
+    probe_records, probe_malformed = collect_order_probe_records(repo)
+    probe_ctx = order_probe_context(month, probe_records, probe_malformed)
     return {"month": month, "days_with_summary": len(days),
             "persistent_soft_fails": persistent,
             "missing_weekdays": missing_weekdays(
@@ -1573,7 +1824,10 @@ def lesson_seeds(month: str, repo: Path, errors: list[str],
             "calibration_snapshot_line": calibration_month_snapshot(
                 pred_records, month),
             "calibration_evolution": calibration_evolution_lines(
-                pred_records, snap_text, month)}
+                pred_records, snap_text, month),
+            "watchdog_order_probe": probe_ctx,
+            "order_stability_lines": order_stability_lines(
+                probe_records, probe_malformed)}
 
 
 # Ring 1b injection discipline (design report §2): the calibration feedback
@@ -1631,6 +1885,34 @@ def render_reflexion_section(seeds: dict,
                f"晚 {len(seeds['persistent_soft_fails'])})")
     out.append("  - 回答请落单行 JSON（{answer, p} 契约，round 131）；不合法"
                "回答由 parse_bounded_answer 判 format-miss 原文保留——不补猜")
+    probe_ctx = seeds.get("watchdog_order_probe")
+    if probe_ctx is not None:
+        if probe_ctx.get("due"):
+            out.append("- AJ-2 序翻转 sidecar 探针（后置第二条 bounded "
+                       "question——原题应答完成后追加作答，仅记录不进门；"
+                       f"自然季 ≤{probe_ctx.get('cap')} 次硬上限，判据"
+                       "写死防漂移）: 本季 "
+                       f"{probe_ctx.get('quarter')} 到节律:")
+            out.append(f"  - {probe_ctx.get('question')}")
+            out.append("  - 探针回复单行 JSON 同 {answer,p} 契约（复用 "
+                       "parse_bounded_answer 四态判定零改动）；回复行写进"
+                       "草稿；下方记录行（双槽位按两题实际作答填写）由月末"
+                       "会话人工 append 入 state/watchdog-order-probe.md"
+                       "（append-only 寄存档——呈报-入册分离，引擎只渲染"
+                       "绝不写 state/，与 calibration-months.md 同模式）:")
+            out.append(f"    {probe_ctx.get('register_row')}")
+        else:
+            out.append(f"- AJ-2 序翻转 sidecar 探针: 本月不触发——季频硬"
+                       f"上限 ≤{probe_ctx.get('cap')} 次/自然季（判据写死），"
+                       f"本季 {probe_ctx.get('quarter')} 已有记录行 "
+                       f"{probe_ctx.get('fired')} 条；超期不补，下次触发"
+                       "窗口=下一自然季的月末会话（如实注记）")
+    out.append("- 序稳定率读出（AJ-2 聚合，facts only——零判定输出，defer "
+               "门零改动）:")
+    for ln in (seeds.get("order_stability_lines")
+               or order_stability_lines([])):
+        out.append(f"  - {ln}")
+    out.append(f"  - {ORDER_PROBE_NOTE}")
     out.append("- 校准事实（呈现≠校准——环 1b 注入，facts only）:")
     for ln in seeds["calibration_feedback"]:
         out.append(f"  - {ln}")
