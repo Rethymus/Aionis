@@ -426,9 +426,13 @@ def test_stock_universe_retains_committed_when_degenerate(
         json.dumps({"status": "ok", "stocks": [{"ticker": "KEPT"}]})
     )
     monkeypatch.setattr(etd, "WEB", web)
+    monkeypatch.setattr("export.panels_filings.WEB", web)
     monkeypatch.setattr(pd, "read_parquet", lambda *_a, **_k: _fake_oos_df())
     monkeypatch.setattr(
         etd, "_load_ticker_metadata", lambda: pd.DataFrame()
+    )
+    monkeypatch.setattr(
+        "export.panels_filings._load_ticker_metadata", lambda: pd.DataFrame()
     )
     monkeypatch.setattr(
         score_calibration,
@@ -504,8 +508,13 @@ def test_form_ipo_retains_committed_when_walk_cache_absent(
         "form": ["424B4", "424B4"],
         "filed_date": ["2026-08-20", "2026-08-21"],
     }).to_parquet(fp)
+    # 2026-12-10 monolith split wave-3: export_form_ipo moved to
+    # export/panels_filings.py and reads its OWN module globals — patch those
+    # bindings; the facade attrs are kept in sync for the re-export surface.
     monkeypatch.setattr(etd, "WEB", web)
+    monkeypatch.setattr("export.panels_filings.WEB", web)
     monkeypatch.setattr(etd, "_FORM_IPO_PARQUET", fp)
+    monkeypatch.setattr("export.panels_filings._FORM_IPO_PARQUET", fp)
     monkeypatch.setattr(fip, "load_cache_meta", lambda *a, **k: {})
 
     etd.export_form_ipo()

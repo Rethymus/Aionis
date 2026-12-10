@@ -206,7 +206,11 @@ def test_assembly_cleanse_stale_cache_trio(tmp_path, monkeypatch) -> None:
     stripped-twin pair counts ONE seat per company."""
     web = tmp_path / "web" / "src" / "data" / "aionis"
     web.mkdir(parents=True)
+    # 2026-12-10 monolith split wave-3: export_def14a_persons moved to
+    # export/panels_filings.py and reads its OWN module global — patch that
+    # binding; the facade attr is kept in sync for the re-export surface.
     monkeypatch.setattr(etd, "WEB", web)
+    monkeypatch.setattr("export.panels_filings.WEB", web)
     cache_dir = tmp_path / "data" / "cache"
     cache_dir.mkdir(parents=True)
     filings = {
