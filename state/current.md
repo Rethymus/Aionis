@@ -1,5 +1,8 @@
 # state/current.md — read first each session
 
+- **active (12-10 深夜，handoff 轮 180)【六件待裁事项全权裁决闭环（业主批注授权自行裁决）】**：①AJ-2 序翻转探针施工（原题字节钉+季频硬上限+只记录不进门+15 测试抓真 bug；guard 153/151/0/2/0/0）；②判读面勘误追认+guard 基线正典化（四值判据恒定=唯一红线，bare 自然增长豁免）+-wj 孤儿封存证据裁决（事项终结）+billing 终结登记；③Mimosa deep 审计 79 findings 三类裁决（69 构建产物假阳+8 guarded 实证+1 假阳关闭+1 真漏网）——轮 169 遗留 2 项终裁：health_check:50 接线闭环、track_b_mounts:176 假阳关闭；④SSRF 残项接线加固（health_check 三探针+universe_ext:68+文档串勘误+10 新测试）。**待业主清单清零**；余下全部时间门控项（明晚 lane 双观察/epoch-2 约 1月4日池重置续跑）。
+  验证实跑：byte-pin 实证+置换解析抓真 bug+163/52 定向 RC=0+-wj 四重一手+triage 10 站点追数据流+seal digest 核对+主会话合并终态全量 pytest/ruff/guard 独立门禁。详见 handoff 轮 180。
+
 - **active (12-10 晚，handoff 轮 179)【夜通道第二晚验证+backlog 100+epoch-2 预注册/断点+theme_etfs 修复】**：①lane 第二晚 ok_committed/38.9m——暖分片三坍缩证实（def14a 3.4m/form_d 0.3m/filing_stream 2.1m）+A6 拆分代码生产首跑通过；form_ipo 超时=新观察项（连 2 晚才动）。②backlog 100 JevHarness 严口径登记（license=NONE→永久仅引用；五同构点；偏差辨明留业主）。③epoch-2 触发达成（120/120）+预注册两行落盘（基线 0.082054+判读面 p_pre_mapping 勘误留业主）+重答诚实断点（月度池耗尽 resetIn≈576h，约 1 月 4 日续跑，指令在 BREAKPOINT）。④theme_etfs Global X 上游漂移修复落地——10/10 恢复（连败 2 个月根因=10-13/14 Vercel 迁移；dated-URL 降序探测；as-of=12-09）。
   验证实跑：lane SUMMARY 亲读+三批 numstat 纯增+guard 六值判据恒定+实跑 10/10+130 定向测试+主会话全量 pytest/ruff 独立门禁。详见 handoff 轮 179。
 
