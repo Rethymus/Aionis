@@ -300,6 +300,28 @@ not-run」。格式（轮次叙事 bullet 末尾、缩进三行子条目）：
 - `rollback:` 回滚方式——docs/state 批=git revert 对应 commit；handoff 条目自身=
   append-only 勘误节追加不回改（沿轮 8 §7+轮 10/11 hunk errata 先例）
 
+**state/ 回改三分类（G-01 成文，2026-12-10 隐藏底线修复波 F1b；审计正文=
+reports/audits/2026-12-10-hidden-invariants-governance.md §G-01）**——「state 零
+回改」红线的有效规则实为三分类，git 史实证在案（字面绝对零删改已被两起**已裁定
+的**豁免实践破过——判例即法，2026-11 在案）：①**零语义回改**（基线禁区）——对
+既有行**原位改写语义内容**（行数不变或删后不补）永不允许：handoff 是「history,
+not a scratchpad」（append_lessons docstring），既有行是被 file:line 锚、
+KNOWN_BAD src_line、勘误链、lessons 块 id 按行按字节引用的目标，原位改写=无声
+失效他人引用且 commit/push 时刻零门禁可检。②**数字重钉豁免**——平衡形
+del=add、变化仅限行号数字 token 的锚刷新（目标文件合法插入导致锚位移时只动数字
+不动词面）；判例=c30390dc4c（numstat 1/1）+7586d23782（7/7），「handoff 轮
+148-151 条目裸锚 8/11 值刷」提交自注「历史记录锚豁免沿前轮裁定」（2026-11-14）。
+③**引用式标记豁免**——勘误以新增**引用式标记**承载：UPDATE[supersedes]/
+DELETE[voids]/「以某轮补记为准」指针不改被指对象字节（与 ledger 新行不覆盖同构
+同族）；及勘误展开形（删 1 行→增 N 行，被删行由指针/勘误块替换）；判例=
+af6e1af275（1/13 anchor-debt-cleanup）+53b8da4b2b（1/3）+9c498a54cb（1/4）
+（2026-11-13）。三分类之外的任何删改形态=违例。**检测提案（列案待裁，本轮不
+实施）**：pre-commit 增第三 hook，对 `state/*.md` staged diff 断言「删=0，或删
+行恰属白名单形状（纯数字重钉行/被引用式标记替换行）」——需 diff 内容级分类器
+（`git diff --cached -U0` 逐删行判形状，numstat 只给计数不够），非纯增量几行，
+形状枚举待业主核对判例全集（上两判例+轮 180 runbook 15 行纯数字重钉先例）；
+现有 `.pre-commit-config.yaml` 两 hook（aionis-ruff+aionis-guard）本波零改动。
+
 ### 判别层/生成层分层（值班协议认知固化，2026-11-12 轮 130-续；Jev 专题条目 4，docs-only）
 
 值班协议按两层固化——System 1/2 仅作快/慢分层的认知类比**命名**，止步于分层事实，
@@ -858,13 +880,13 @@ uv run python scripts/monthly_review.py --month 2026-11 --lessons \
      计划形「下次 X 触发时做 Y」+ `- event: ADD|UPDATE|DELETE|NONE`（**必须
      bullet 语法**：EVENT_OP_RE `monthly_review.py:1320(EVENT_OP_RE)` 要求
      `[-*]` 前缀——tmp 预演首跑实测陷阱，
-     见本文件 `ops-local-refresh.md:447-451(event)` 注记——原 421 行系旧值，
+     见本文件 `ops-local-refresh.md:469-473(event)` 注记——原 421 行系旧值，
      现值以词面定位）+ `evidence:` 路径引用；bounded answer 行写进草稿
      （=步 3 的校验对象）。
 - **检查点**：p 仅记录轨迹，禁再校准拟合/禁显著性声称（红线）；首月如实面——
   校准事实=`none yet (baseline collection month)`、insight 钩子=「本月无
   resolved 对账行，insight 步跳过」（零 resolved 降级行）——**两处空态均如实
-  输出，首跑勿当缺陷、勿造数据**（`ops-local-refresh.md:433-439(prediction)`
+  输出，首跑勿当缺陷、勿造数据**（`ops-local-refresh.md:455-461(prediction)`
   预演注记 (a)/(b) 同口径——原 401 行系旧值，现值以词面定位）。
 - **失败处置**：answer 写偏（自由文本/p 越界）→步 3 逐行抓住（exit 1），改草稿
   重校验（有界单次重试）；草稿缺 event: 行→步 6 exit 3 契约门拒（回改草稿，

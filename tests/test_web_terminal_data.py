@@ -1,7 +1,8 @@
 """Contract tests for the web terminal's alt-data payloads (web/src/data/aionis/).
 
 These guard the fintech terminal's special-data modules: the JSON files are the
-only thing CI renders against (data/cache + runs/ are gitignored), so a silent
+only thing CI renders against (data/cache + runs/ artifacts are gitignored —
+the append-only runs/ledger.jsonl is the tracked exception), so a silent
 change to export_cot/export_form4/export_pick_conviction or to the underlying
 fetch must surface here. Pure checks on tracked artifacts — hermetic, no network,
 no runs/cache dependency. They also lock the schema the React views depend on
@@ -1476,7 +1477,38 @@ def test_ledger_append_only_not_mutated_by_export() -> None:
 
     ledger = Path("runs/ledger.jsonl")
     if not ledger.exists():
-        return  # fresh CI checkout may lack the gitignored ledger
+        # G-06 fail-closed (2026-12-10 fix wave; audit
+        # reports/audits/2026-12-10-hidden-invariants-governance.md G-06): the
+        # old `return` silently passed a missing ledger. Its excuse ("fresh CI
+        # checkout may lack the gitignored ledger") was documentation rot:
+        # runs/ledger.jsonl is TRACKED — git ls-files lists it, .gitignore's
+        # run-artifacts note states "The append-only ledger IS tracked", and
+        # CONTRIBUTING 2 agrees. A tracked audit root going missing means a
+        # broken clone, an accidental deletion, or a future re-gitignore —
+        # exactly when this pin must go red, not silently green.
+        import subprocess
+
+        tracked = (
+            subprocess.run(
+                ["git", "ls-files", "--error-unmatch", "runs/ledger.jsonl"],
+                capture_output=True,
+            ).returncode
+            == 0
+        )
+        where = (
+            "tracked but absent from the working copy (broken clone or "
+            "accidental deletion; restore with: git checkout -- runs/ledger.jsonl)"
+            if tracked
+            else "absent AND untracked (removed from the index or gitignored; "
+            "untracking the audit root is a forbidden change)"
+        )
+        raise AssertionError(
+            "runs/ledger.jsonl (the append-only audit ledger) is missing — "
+            f"{where}. Expected path: <repo>/runs/ledger.jsonl. First-time pin "
+            "bootstrap (only for a deliberately NEW ledger): commit the seed "
+            "ledger, then pin its committed-state LF-normalized sha256 here in "
+            "the same batch (see the re-pin protocol note below)."
+        )
     # 2026-09-02 (CI-green fix): the digest is computed over LF-NORMALIZED bytes
     # (the git-blob form) so the pin is platform-stable. The prior raw-bytes pin
     # (91bc7640, from a CRLF Windows working copy) failed on Linux LF checkouts
@@ -1557,6 +1589,16 @@ def test_ledger_append_only_not_mutated_by_export() -> None:
     # insertions, 0 deletions vs the committed chain; a phantom-pin
     # correction, NOT an accepted ledger mutation. If the writing session
     # re-lands that row in a commit, re-pin on that new append-only diff.
+    # Re-pin protocol (codified 2026-12-10, G-06 fix wave; lesson = round 165
+    # phantom-pin): a pin update MUST ride the same commit batch that
+    # introduces the new ledger row(s), or land in a commit immediately after
+    # it — never decoupled "at leisure". At re-pin time the ledger working
+    # copy must equal HEAD (`git diff --numstat -- runs/ledger.jsonl` prints
+    # nothing): pins are computed against the COMMITTED audit chain, never
+    # against uncommitted working-copy rows. Round 165 (2026-11-16, 42bd3d5a)
+    # pinned a parallel session's uncommitted row; the writing session never
+    # committed it, the row later vanished, and the pin went red again —
+    # corrected 2026-11-17 back to the committed truth (see the note above).
     assert digest == "ec6d28921a68f377d79f8f78151311b9382bf69abc75e5d58b5cb706516cca10", (
         f"ledger sha256 changed to {digest}; re-verify append-only then re-pin"
     )

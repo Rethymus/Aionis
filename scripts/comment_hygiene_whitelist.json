@@ -1,13 +1,9 @@
 {
-  "_readme": "comment_hygiene_guard.py whitelist. Keys are 'path:line' anchors of AUDITED declared-semantics sites (audit-D batch, engineer-2 规则基建批 2026-12-09); each entry records the verified live state at audit time. Lines may drift if code above them changes — re-verify before removing. r6_max_continue_on_error is the deliberate-degradation ceiling for .github/workflows/refresh-terminal-data.yml; raising it needs an owner decision.",
+  "_readme": "comment_hygiene_guard.py whitelist. Keys are 'path:line' anchors of AUDITED declared-semantics sites (audit-D batch, engineer-2 规则基建批 2026-12-09); each entry records the verified live state at audit time. Lines may drift if code above them changes — re-verify before removing. Clearance record (G-07 fix wave, 2026-12-10): the five temporary 'PARALLEL-BATCH HANDOFF ... until then' entries (market.py :132/:246/:494/:541 + extract.py:84) were REMOVED after verifying at HEAD that the round-173 fixes landed — all four market.py lines carry `except Exception:  # noqa: BLE001 — <reason>` disclosure form and the extract.py:84 pragma carries its reason suffix, so none triggers R2/R5 anymore (guard re-run rc=0 after removal). Remaining entries are audited declared-semantics records. r6_max_continue_on_error is the deliberate-degradation ceiling for .github/workflows/refresh-terminal-data.yml; raising it needs an owner decision.",
   "scan_excludes": [
     "tests/test_comment_hygiene_guard.py"
   ],
   "r2_bare_pass": {
-    "src/aionis/ingest/market.py:132": "PARALLEL-BATCH HANDOFF (engineer-1 touching market.py:336/:482): body=str(r.text) on a non-200 response — a malformed body must not mask the real HTTP warning logged right after. Fix owned by the engineer-1 merge; whitelist keeps the guard green until then.",
-    "src/aionis/ingest/market.py:246": "PARALLEL-BATCH HANDOFF (engineer-1 touching market.py:336/:482): same non-200 body-coercion swallow as :132 (alpaca fallback path). Fix owned by the engineer-1 merge.",
-    "src/aionis/ingest/market.py:494": "PARALLEL-BATCH HANDOFF (engineer-1 touching market.py:336/:482): per-symbol panel fetch failure skips the ticker; the loop continues and coverage is reported downstream. Fix owned by the engineer-1 merge.",
-    "src/aionis/ingest/market.py:541": "PARALLEL-BATCH HANDOFF (engineer-1 touching market.py:336/:482): same per-symbol panel skip as :494 (second fetch arm). Fix owned by the engineer-1 merge.",
     "scripts/export_terminal_data.py:7798": "AUDIT TRIGGERS-R2: bare-except teardown of the head-blob reader subprocess (terminate+wait(5) may raise mid-close); swallow keeps the export alive. Real trigger, whitelisted.",
     "scripts/track_b_materialize_panel.py:261": "AUDIT TRIGGERS-R2: per-ticker volume read failure skips the ticker (panel continues with remaining series); next log line declares 'volume_cache_empty'. Real trigger, whitelisted.",
     "scripts/build_ticker_metadata.py:219": "AUDIT NOT-TRIGGERING: bare pass has a same-line noqa reason 'logout is best-effort' (disclosure present). Kept as declared-semantics record.",
@@ -17,8 +13,6 @@
     "scripts/ops_local_refresh.py:337": "AUDIT NOT-TRIGGERING: narrow `except OSError` around killpg SIGKILL teardown — process may already be gone; rule does not scan narrow catches. Kept as declared-semantics record.",
     "scripts/ops_local_refresh.py:1378": "AUDIT NOT-TRIGGERING: narrow `except OSError` reading .env key names for the health check — missing file means keys are absent, which the check reports honestly. Kept as declared-semantics record."
   },
-  "r5_pragma_no_reason": {
-    "src/aionis/extraction/extract.py:84": "PARALLEL-BATCH HANDOFF (engineer-1 touching extract.py:50): pragma on the retry/disabled branch inside the extraction LLM call path; the reason suffix must be written by whoever owns the extract.py merge. Guard stays green until then."
-  },
+  "r5_pragma_no_reason": {},
   "r6_max_continue_on_error": 17
 }
