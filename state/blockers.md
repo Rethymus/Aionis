@@ -37,3 +37,16 @@
 - ~~strict-JSON NaN 上线（09-11）~~ → 轮 98 三层修复。
 - ~~三晚契约门自锁（09-16/17/18）~~ → 92b088cbf 漂移免疫修钉 + da15bb70d 恢复推送（轮 99）。
 - ~~form_ipo walk_cap / macro_drivers 部分缓存 CI 病理（09-04）~~ → 轮 83 修复+回归钉。
+- ~~guard 基线预存漂移裁处（2026-12-10 业主批注「这种事情不要烦我，自行裁决！」授权自行裁决）~~ →
+  **现值 explicit=152/hit=150/drifted=0/lost=2/external=0/semantic=0 登记为正典判读基线**（2026-12-10 裁决）。
+  漂移轨迹辨明（轮 176 逐 commit 实算 aaf40843d0+轮 179 复测+本批写入前实测）：579=轮 172 旧态，
+  581（轮 175）→584（轮 176）→591（轮 179）→594（本批写入前）系轮 173-179 handoff 条目散文自然增长
+  （explicit/hit 同步 150/148→152/150=新增显式锚沿轮 25/171 口径自然增长；bare 随 prose 自然增长非回退）；
+  唯一红线判据=drifted/lost/external/semantic 四值全程恒定 0/2/0/0（lost=2 系既存量：handoff prompts.py:113
+  + iterate-round-2.md:79-83 两目标文件不在仓，轮 161 基线 100/98/0/2/0/503 即含）。后续判读只核四值恒定，
+  explicit/hit/bare 随批如实注记即可，不再逐批呈报裁处。
+- ~~billing 解锁代办（2026-12-10 业主批注「这种事情不要烦我，自行裁决！」授权自行裁决）~~ → 业主
+  侧外部动作定性终结：billing 项=**业主侧外部动作**（GitHub 账户级计费锁，唯一出路 Settings→Billing
+  结清/解锁；ZCode 无代付能力，轮 171 如实注记不变），代理侧零动作空间，从代理待办清单移除不再追扰；
+  billing playbook（docs/ops-local-refresh.md billing 节）+ integration.md §5 钥匙区 #1 + GHA 7 工作流
+  停用待命态全部零改动，业主未来解锁时按既有 playbook 走（解锁日操作顺序 handoff 轮 125 在案）。

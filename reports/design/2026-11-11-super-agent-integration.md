@@ -229,3 +229,31 @@ cap 300 后契约门**按设计自锁**（防泄漏纪律的胜利，非平台/�
   如实标 partial（§2 文章 4）。
 - 本报告自身未触研究管线：`git status` 干净树起始，改动仅本报告 +
   `state/handoff.md`（轮 126 指引行）。
+
+---
+
+## 7. 附记：钥匙区 #3 裁决终结（2026-12-10 append-only 追记；§5 表行零回改）
+
+业主 2026-12-10 批注「这种事情不要烦我，自行裁决！」授权代理自行裁决。**裁决
+= -wj 账本孤儿 2 行定性为封存证据态（归并/弃置两径均不执行），事项终结不再
+追扰。**
+
+查证发现（2026-12-10 本批实测）：①两行系 data_ingest/reddit_sentiment 数据摄取
+台账行（2026-08-27T10:00:59Z / 10:59:18Z，RSS-atom+FinBERT zero-credential，
+exploratory forward_only，n_posts=32/1 ticker 与 43/6 tickers，各带 data_sha256），
+非研究结果行（无 config_sig/results 字段）；②唯一完整保存面=data/archive-wj-evidence/
+ledger-wj-final.jsonl 第 55-56 行（全 56 行中 54 行与 main 账本逐字节相同，恰
+2 行孤儿；两 data_sha256 在 main 账本零命中；文件 mtime 2026-11-16 18:36，
+系 worktree 收束期快照）；③原始载体已灭失——worktree F:/ZCodeData/Aionis-wj
+与 branch feat/local-refresh-sweep 均已不存在（git worktree list + git branch
+-a 实测），5475f6d1a2 仅余孤立提交对象；④同日 refs/archive/forensic-scan-2026-11-18
+（b2fa0fdf51，data/cache 取证仪器封存快照）与本案**无涉**——系 11-18 归档清理
+先例本体（「孤儿 2 行」所指不在该 ref 内），两事仅时代相邻。
+
+record-once 定性：两行当年在 -wj 账本各记录一次（record-once 未违）；未并入
+main 系 worktree 生命周期收束所致，非删改；**不回填 main 账本**（2026-12 回插
+2026-08 时序行=破坏 append-only 时序，且 runs/ledger 零触碰为既定红线）；
+main reddit_sentiment 相邻行 08-08/08-28 在案，08-27 当日两行仅存于证据件；
+无任何研究判定/冻结 config/OOS 面依赖该两行（exploratory-only）。工程侧零代办
+原则维持（runbook 处置矩阵 -wj 先例行不回改）；本裁决后 -wj 项自各报告待业主
+区清单事实终结（既有清单行零回改）。
