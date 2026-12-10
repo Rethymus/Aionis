@@ -1,13 +1,22 @@
 {
   "status": "ok",
-  "as_of": "2026-12-08",
-  "total": 87,
+  "as_of": "2026-12-09",
+  "total": 88,
   "issuers": 43,
   "window": {
     "start": "2026-05-01",
-    "end": "2026-12-08"
+    "end": "2026-12-09"
   },
   "events": [
+    {
+      "company": "NVIDIA CORP",
+      "ticker": "NVDA",
+      "filing_date": "2026-12-09",
+      "items": [
+        "5.02"
+      ],
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm"
+    },
     {
       "company": "Meta Platforms, Inc.",
       "ticker": "META",
@@ -879,9 +888,9 @@
   ],
   "by_company": {
     "NIKE, Inc.": 8,
+    "NVIDIA CORP": 5,
     "ADOBE INC.": 4,
     "HONEYWELL INTERNATIONAL INC": 4,
-    "NVIDIA CORP": 4,
     "Salesforce, Inc.": 4,
     "ADVANCED MICRO DEVICES INC": 3,
     "GENERAL DYNAMICS CORP": 3,
@@ -922,6 +931,6 @@
     "VISA INC.": 1,
     "Walmart Inc.": 1
   },
-  "methodology": "SEC Form 8-K Item 5.02 officer/director-change filings \u2014 DERIVED from the committed form8k panel (category 'officer_changes'; public domain, 17 U.S.C. \u00a7105, filed-date PIT). v1 is FILING-STREAM level: one row per 8-K accession with the company, filing date, full item list and EDGAR primary-document link. Person-level extraction (who, which role, appointed vs departed) is DEFERRED: parsing names from 8-K free text is unreliable and an honest omission beats a guessed name \u2014 the same v1 boundary as the /congress PTR panel. Inherits the /events panel's bounded 50-issuer universe and its 2026-05-01..2026-12-08 window. Display-only, exploratory, not a research claim; NOT part of any OOS pipeline.",
-  "snapshot_ts": "2026-12-09T11:05:10.400477+00:00"
+  "methodology": "SEC Form 8-K Item 5.02 officer/director-change filings \u2014 DERIVED from the committed form8k panel (category 'officer_changes'; public domain, 17 U.S.C. \u00a7105, filed-date PIT). v1 is FILING-STREAM level: one row per 8-K accession with the company, filing date, full item list and EDGAR primary-document link. Person-level extraction (who, which role, appointed vs departed) is DEFERRED: parsing names from 8-K free text is unreliable and an honest omission beats a guessed name \u2014 the same v1 boundary as the /congress PTR panel. Inherits the /events panel's bounded 50-issuer universe and its 2026-05-01..2026-12-09 window. Display-only, exploratory, not a research claim; NOT part of any OOS pipeline.",
+  "snapshot_ts": "2026-12-10T10:42:43.692422+00:00"
 }

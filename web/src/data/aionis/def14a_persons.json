@@ -1,31 +1,41 @@
 {
   "status": "ok",
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-09",
   "n_filings_target": 150,
   "n_filings_processed": 150,
-  "n_with_persons": 103,
-  "coverage_pct": 68.7,
-  "n_persons_distinct": 519,
+  "n_with_persons": 102,
+  "coverage_pct": 68.0,
+  "n_persons_distinct": 545,
   "by_role": {
-    "ceo": 133,
-    "cfo": 87,
-    "coo": 23,
+    "ceo": 152,
+    "cfo": 83,
+    "coo": 27,
     "cto": 7,
-    "chairman": 123,
-    "president": 78,
-    "vice_president": 62,
-    "treasurer": 18,
-    "secretary": 31,
-    "director": 394,
-    "officer": 97
+    "chairman": 124,
+    "president": 92,
+    "vice_president": 66,
+    "treasurer": 13,
+    "secretary": 27,
+    "director": 404,
+    "officer": 108
   },
   "confidence": {
     "section_age_rows": 82,
-    "section_name_roles": 21,
-    "unparsed_no_persons": 47,
+    "section_name_roles": 20,
+    "unparsed_no_persons": 48,
     "fetch_or_doc_errors": 0
   },
   "boards": [
+    {
+      "company": "Simply Good Foods Co",
+      "ticker": "SMPL",
+      "issuer_cik": "1702744",
+      "n_persons": 19,
+      "n_directors": 13,
+      "n_officers": 14,
+      "filed_date": "2026-12-09",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1702744/000110465926135848/tm2630432-1_def14a.htm"
+    },
     {
       "company": "LINDSAY CORP",
       "ticker": "LNN",
@@ -57,6 +67,16 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/65312/000143774926038137/evi20261111_def14a.htm"
     },
     {
+      "company": "NEW JERSEY RESOURCES CORP",
+      "ticker": "NJR",
+      "issuer_cik": "356309",
+      "n_persons": 12,
+      "n_directors": 3,
+      "n_officers": 10,
+      "filed_date": "2026-12-09",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/356309/000035630926000042/njr-20261208.htm"
+    },
+    {
       "company": "GREENBRIER COMPANIES INC",
       "ticker": "GBX",
       "issuer_cik": "923120",
@@ -75,6 +95,16 @@
       "n_officers": 10,
       "filed_date": "2026-11-16",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/813298/000119312526462019/dxlg-20261114.htm"
+    },
+    {
+      "company": "COSTCO WHOLESALE CORP /NEW",
+      "ticker": "COST",
+      "issuer_cik": "909832",
+      "n_persons": 11,
+      "n_directors": 10,
+      "n_officers": 9,
+      "filed_date": "2026-12-09",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000176/cost-20261209.htm"
     },
     {
       "company": "Zedge, Inc.",
@@ -97,6 +127,16 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1843973/000119312526465491/flyx-20261117.htm"
     },
     {
+      "company": "RGC RESOURCES INC",
+      "ticker": "RGCO",
+      "issuer_cik": "1069533",
+      "n_persons": 10,
+      "n_directors": 4,
+      "n_officers": 10,
+      "filed_date": "2026-12-08",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1069533/000143774926039135/rgco20261207_def14a.htm"
+    },
+    {
       "company": "NORTHERN TECHNOLOGIES INTERNATIONAL CORP",
       "ticker": "NTIC",
       "issuer_cik": "875582",
@@ -117,14 +157,14 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1498547/000149854726000082/cimgroupinc2026definitivep.htm"
     },
     {
-      "company": "Ainos, Inc.",
-      "ticker": "",
-      "issuer_cik": "1014763",
-      "n_persons": 10,
-      "n_directors": 8,
-      "n_officers": 4,
-      "filed_date": "2026-11-10",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1014763/000149315226050962/formdef14a.htm"
+      "company": "VISA INC.",
+      "ticker": "V",
+      "issuer_cik": "1403161",
+      "n_persons": 9,
+      "n_directors": 9,
+      "n_officers": 1,
+      "filed_date": "2026-12-09",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1403161/000130817926000453/v-20261209.htm"
     },
     {
       "company": "LASE Corp.",
@@ -157,24 +197,14 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1789192/000149315226053248/formdef14a.htm"
     },
     {
-      "company": "VEEA INC.",
-      "ticker": "",
-      "issuer_cik": "1840317",
-      "n_persons": 9,
-      "n_directors": 5,
-      "n_officers": 7,
-      "filed_date": "2026-11-10",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1840317/000121390026118136/ea0311268-01.htm"
-    },
-    {
-      "company": "Franklin BSP Real Estate Debt, Inc.",
-      "ticker": "",
-      "issuer_cik": "2035428",
-      "n_persons": 9,
-      "n_directors": 8,
-      "n_officers": 2,
-      "filed_date": "2026-11-10",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2035428/000110465926125356/tm2629157d2_def14a.htm"
+      "company": "ESCO TECHNOLOGIES INC",
+      "ticker": "ESE",
+      "issuer_cik": "866706",
+      "n_persons": 8,
+      "n_directors": 7,
+      "n_officers": 3,
+      "filed_date": "2026-12-09",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/866706/000110465926135945/tm2629065d3_def14a.htm"
     },
     {
       "company": "COMMERCIAL METALS Co",
@@ -317,14 +347,14 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1402328/000168316826008615/sunshine_idef14a.htm"
     },
     {
-      "company": "PRINCETON CAPITAL CORP",
-      "ticker": "PIAC",
-      "issuer_cik": "845385",
-      "n_persons": 7,
-      "n_directors": 7,
-      "n_officers": 4,
-      "filed_date": "2026-11-10",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/845385/000121390026118008/ea0311529-01.htm"
+      "company": "Greenland Mines Ltd",
+      "ticker": "",
+      "issuer_cik": "1907223",
+      "n_persons": 6,
+      "n_directors": 6,
+      "n_officers": 3,
+      "filed_date": "2026-12-08",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1907223/000121390026127709/ea0313209-03.htm"
     },
     {
       "company": "NEXTNRG, INC.",
@@ -427,14 +457,14 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/883107/000199937126025533/slsn-def14a_121626.htm"
     },
     {
-      "company": "YUNHONG GREEN CTI LTD.",
-      "ticker": "YHGJ",
-      "issuer_cik": "1042187",
-      "n_persons": 6,
-      "n_directors": 5,
-      "n_officers": 3,
-      "filed_date": "2026-11-12",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1042187/000149315226051292/formdef14a.htm"
+      "company": "KURA SUSHI USA, INC.",
+      "ticker": "KRUS",
+      "issuer_cik": "1772177",
+      "n_persons": 5,
+      "n_directors": 3,
+      "n_officers": 4,
+      "filed_date": "2026-12-09",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1772177/000119312526492082/krus-20261209.htm"
     },
     {
       "company": "iSpecimen Inc.",
@@ -617,16 +647,6 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1962481/000149315226051709/formdef14a.htm"
     },
     {
-      "company": "RCM TECHNOLOGIES, INC.",
-      "ticker": "RCMT",
-      "issuer_cik": "700841",
-      "n_persons": 5,
-      "n_directors": 5,
-      "n_officers": 3,
-      "filed_date": "2026-11-12",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/700841/000143774926036334/rcmt20261023_def14a.htm"
-    },
-    {
       "company": "BioNexus Gene Lab Corp",
       "ticker": "BGLC",
       "issuer_cik": "1737523",
@@ -717,6 +737,26 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1716947/000149315226051410/formdef14a.htm"
     },
     {
+      "company": "ChampionsGate Acquisition Corp",
+      "ticker": "",
+      "issuer_cik": "2024460",
+      "n_persons": 3,
+      "n_directors": 3,
+      "n_officers": 0,
+      "filed_date": "2026-12-09",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2024460/000121390026128030/ea0314404-01.htm"
+    },
+    {
+      "company": "Amentum Holdings, Inc.",
+      "ticker": "AMTM",
+      "issuer_cik": "2011286",
+      "n_persons": 3,
+      "n_directors": 2,
+      "n_officers": 2,
+      "filed_date": "2026-12-08",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2011286/000110465926135590/amtm-20270121xdef14a.htm"
+    },
+    {
       "company": "Newton Golf Company, Inc.",
       "ticker": "NWTG",
       "issuer_cik": "1934245",
@@ -777,44 +817,14 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1384905/000138490526000065/rng-20261116.htm"
     },
     {
-      "company": "Investcorp Credit Management BDC, Inc.",
-      "ticker": "ICMB",
-      "issuer_cik": "1578348",
-      "n_persons": 3,
+      "company": "DAWSON GEOPHYSICAL CO",
+      "ticker": "DWSN",
+      "issuer_cik": "799165",
+      "n_persons": 2,
       "n_directors": 2,
-      "n_officers": 3,
-      "filed_date": "2026-11-12",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1578348/000119312526458725/d182265ddef14a.htm"
-    },
-    {
-      "company": "Arrive AI Inc.",
-      "ticker": "ARAI",
-      "issuer_cik": "1818274",
-      "n_persons": 3,
-      "n_directors": 1,
-      "n_officers": 3,
-      "filed_date": "2026-11-10",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1818274/000149315226051010/formdef14a.htm"
-    },
-    {
-      "company": "Celularity Inc",
-      "ticker": "CELU",
-      "issuer_cik": "1752828",
-      "n_persons": 3,
-      "n_directors": 2,
-      "n_officers": 1,
-      "filed_date": "2026-11-10",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1752828/000149315226050988/formdef14a.htm"
-    },
-    {
-      "company": "CREATIVE MEDICAL TECHNOLOGY HOLDINGS, INC.",
-      "ticker": "CELZ",
-      "issuer_cik": "1187953",
-      "n_persons": 3,
-      "n_directors": 3,
-      "n_officers": 1,
-      "filed_date": "2026-11-10",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1187953/000147793226006814/celz_def14a.htm"
+      "n_officers": 2,
+      "filed_date": "2026-12-08",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/799165/000110465926135578/tm264396-2_def14a.htm"
     },
     {
       "company": "Silver Pegasus Acquisition Corp.",
@@ -905,6 +915,16 @@
       "n_officers": 2,
       "filed_date": "2026-11-13",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1393584/000139358426000028/amwl-20261113.htm"
+    },
+    {
+      "company": "Lexaria Bioscience Corp.",
+      "ticker": "LEXX",
+      "issuer_cik": "1348362",
+      "n_persons": 1,
+      "n_directors": 0,
+      "n_officers": 1,
+      "filed_date": "2026-12-09",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1348362/000164033426001907/lxrp_def14a.htm"
     },
     {
       "company": "Maison Solutions Inc.",
@@ -1025,36 +1045,6 @@
       "n_officers": 1,
       "filed_date": "2026-11-16",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/2032528/000110465926128258/tm2628059d2_def14a.htm"
-    },
-    {
-      "company": "AMC Robotics Corp",
-      "ticker": "AMCI",
-      "issuer_cik": "1937891",
-      "n_persons": 1,
-      "n_directors": 1,
-      "n_officers": 0,
-      "filed_date": "2026-11-12",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1937891/000149315226051368/formdef14a.htm"
-    },
-    {
-      "company": "EXICURE, INC.",
-      "ticker": "XCUR",
-      "issuer_cik": "1698530",
-      "n_persons": 1,
-      "n_directors": 0,
-      "n_officers": 1,
-      "filed_date": "2026-11-12",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1698530/000119312526457986/d142601ddef14a.htm"
-    },
-    {
-      "company": "Nano Dimension Ltd.",
-      "ticker": "NNDM",
-      "issuer_cik": "1643303",
-      "n_persons": 1,
-      "n_directors": 1,
-      "n_officers": 1,
-      "filed_date": "2026-11-10",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1643303/000119312526455744/nndm-20261110.htm"
     }
   ],
   "top_persons": [
@@ -1073,6 +1063,20 @@
         "Aterian, Inc.",
         "Sow Good Inc.",
         "Sunshine Biopharma Inc."
+      ]
+    },
+    {
+      "name": "Pay Versus Performance",
+      "roles": [
+        "director",
+        "officer"
+      ],
+      "n_companies": 3,
+      "n_director_seats": 2,
+      "companies": [
+        "NEW JERSEY RESOURCES CORP",
+        "LINDSAY CORP",
+        "MICRON TECHNOLOGY INC"
       ]
     },
     {
@@ -1118,6 +1122,19 @@
       "companies": [
         "Zedge, Inc.",
         "Trump Media & Technology Group Corp."
+      ]
+    },
+    {
+      "name": "Evan M. Graj",
+      "roles": [
+        "director",
+        "officer"
+      ],
+      "n_companies": 2,
+      "n_director_seats": 2,
+      "companies": [
+        "ChampionsGate Acquisition Corp",
+        "PANTAGES CAPITAL ACQUISITION Corp"
       ]
     },
     {
@@ -1195,28 +1212,18 @@
       ]
     },
     {
-      "name": "Pay Versus Performance",
+      "name": "William W. Snyder",
       "roles": [
+        "ceo",
+        "cfo",
+        "chairman",
         "director"
       ],
       "n_companies": 2,
       "n_director_seats": 2,
       "companies": [
-        "LINDSAY CORP",
-        "MICRON TECHNOLOGY INC"
-      ]
-    },
-    {
-      "name": "Yi Tsai",
-      "roles": [
-        "cfo",
-        "director"
-      ],
-      "n_companies": 2,
-      "n_director_seats": 1,
-      "companies": [
-        "Zedge, Inc.",
-        "Ainos, Inc."
+        "ChampionsGate Acquisition Corp",
+        "PANTAGES CAPITAL ACQUISITION Corp"
       ]
     },
     {
@@ -1228,6 +1235,20 @@
       "n_director_seats": 1,
       "companies": [
         "BioNexus Gene Lab Corp"
+      ]
+    },
+    {
+      "name": "Abney S. Boxley III",
+      "roles": [
+        "chairman",
+        "president",
+        "vice_president",
+        "director"
+      ],
+      "n_companies": 1,
+      "n_director_seats": 1,
+      "companies": [
+        "RGC RESOURCES INC"
       ]
     },
     {
@@ -1313,14 +1334,14 @@
       ]
     },
     {
-      "name": "Alan Black",
+      "name": "Alan E. Goldberg",
       "roles": [
         "director"
       ],
       "n_companies": 1,
       "n_director_seats": 1,
       "companies": [
-        "VEEA INC."
+        "Amentum Holdings, Inc."
       ]
     },
     {
@@ -1418,19 +1439,6 @@
       ]
     },
     {
-      "name": "Allen Salmasi",
-      "roles": [
-        "ceo",
-        "chairman",
-        "director"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 1,
-      "companies": [
-        "VEEA INC."
-      ]
-    },
-    {
       "name": "Allison Surette",
       "roles": [
         "vice_president",
@@ -1463,6 +1471,18 @@
       "n_director_seats": 1,
       "companies": [
         "Nexentis Technologies Inc."
+      ]
+    },
+    {
+      "name": "Amy B. Mansue",
+      "roles": [
+        "ceo",
+        "president"
+      ],
+      "n_companies": 1,
+      "n_director_seats": 0,
+      "companies": [
+        "NEW JERSEY RESOURCES CORP"
       ]
     },
     {
@@ -1613,17 +1633,6 @@
       ]
     },
     {
-      "name": "Asset Management Tanya Mollova",
-      "roles": [
-        "director"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 1,
-      "companies": [
-        "Franklin BSP Real Estate Debt, Inc."
-      ]
-    },
-    {
       "name": "Avraham Shemesh",
       "roles": [
         "vice_president",
@@ -1656,25 +1665,14 @@
       "companies": [
         "NEXTNRG, INC."
       ]
-    },
-    {
-      "name": "Bennett Weintraub",
-      "roles": [
-        "director"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 1,
-      "companies": [
-        "Apimeds Pharmaceuticals US, Inc."
-      ]
     }
   ],
   "request_accounting": {
-    "n_http_requests_last_fetch": 0,
+    "n_http_requests_last_fetch": 34,
     "budget_seconds": 2700,
     "budget_hit": false,
-    "fetched_at": "2026-12-09T10:34:52.479188+00:00"
+    "fetched_at": "2026-12-10T10:30:32.774724+00:00"
   },
-  "methodology": "DEF 14A person-level panel (\u8463\u4e8b/\u9ad8\u7ba1\u4eba\u7ea7\u6863\u6848) over the NEWEST 150 proxy filings of the /executives DEF 14A stream \u2014 a bounded lane: each filing's primary document resolved from its EDGAR filing index (<= 2 GETs per filing, idempotent per-accession caches, >= 2.1s spacing, hard 45-minute wall-clock budget; the last fetch spent 0 HTTP requests and did not hit the budget). Parsing is CONSERVATIVE and TIERED: (1) section_age_rows (HIGH) \u2014 the classic 'Name (Age) Title Since' roster row in any spelling, a 2-4 token capitalized name with a standalone age bounded 30-99 and a role word witnessed on the same row, also reconstructed from word-fragmented inline-XBRL layouts by anchor-delimiting the joined stream; (2) section_name_roles (MEDIUM) \u2014 'First M. Last' (middle-initial) + a role word inside a located directors/executives section. Everything else yields persons=[] and parsed=false \u2014 an honest NULL, never a guessed name (\u5b81\u53ef null \u4e0d\u731c\u6d4b); coverage below counts only what was processed (103/150 filings with persons = 68.7%), never an extrapolation. Roles are canonical role WORDS witnessed near the person's row or bio \u2014 they may include past or external-company titles (e.g. a director who is CEO of another firm), displayed as text-witnessed hints not employment records; boards-card director/officer counts are independent sets (a CEO-director counts in both). Distinct-person identity keys on the normalized full name across filings \u2014 same-name merges may join namesakes and hyphenated/apostrophe/initials-first names (JW Roth) are conservatively MISSED, both disclosed. Display-only, exploratory, NOT a research claim.",
-  "snapshot_ts": "2026-12-09T11:04:40.913853+00:00"
+  "methodology": "DEF 14A person-level panel (\u8463\u4e8b/\u9ad8\u7ba1\u4eba\u7ea7\u6863\u6848) over the NEWEST 150 proxy filings of the /executives DEF 14A stream \u2014 a bounded lane: each filing's primary document resolved from its EDGAR filing index (<= 2 GETs per filing, idempotent per-accession caches, >= 2.1s spacing, hard 45-minute wall-clock budget; the last fetch spent 34 HTTP requests and did not hit the budget). Parsing is CONSERVATIVE and TIERED: (1) section_age_rows (HIGH) \u2014 the classic 'Name (Age) Title Since' roster row in any spelling, a 2-4 token capitalized name with a standalone age bounded 30-99 and a role word witnessed on the same row, also reconstructed from word-fragmented inline-XBRL layouts by anchor-delimiting the joined stream; (2) section_name_roles (MEDIUM) \u2014 'First M. Last' (middle-initial) + a role word inside a located directors/executives section. Everything else yields persons=[] and parsed=false \u2014 an honest NULL, never a guessed name (\u5b81\u53ef null \u4e0d\u731c\u6d4b); coverage below counts only what was processed (102/150 filings with persons = 68.0%), never an extrapolation. Roles are canonical role WORDS witnessed near the person's row or bio \u2014 they may include past or external-company titles (e.g. a director who is CEO of another firm), displayed as text-witnessed hints not employment records; boards-card director/officer counts are independent sets (a CEO-director counts in both). Distinct-person identity keys on the normalized full name across filings \u2014 same-name merges may join namesakes and hyphenated/apostrophe/initials-first names (JW Roth) are conservatively MISSED, both disclosed. Display-only, exploratory, NOT a research claim.",
+  "snapshot_ts": "2026-12-10T10:42:16.555528+00:00"
 }
