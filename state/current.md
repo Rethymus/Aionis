@@ -1,5 +1,8 @@
 # state/current.md — read first each session
 
+- **active (12-10 晚，handoff 轮 179)【夜通道第二晚验证+backlog 100+epoch-2 预注册/断点+theme_etfs 修复】**：①lane 第二晚 ok_committed/38.9m——暖分片三坍缩证实（def14a 3.4m/form_d 0.3m/filing_stream 2.1m）+A6 拆分代码生产首跑通过；form_ipo 超时=新观察项（连 2 晚才动）。②backlog 100 JevHarness 严口径登记（license=NONE→永久仅引用；五同构点；偏差辨明留业主）。③epoch-2 触发达成（120/120）+预注册两行落盘（基线 0.082054+判读面 p_pre_mapping 勘误留业主）+重答诚实断点（月度池耗尽 resetIn≈576h，约 1 月 4 日续跑，指令在 BREAKPOINT）。④theme_etfs Global X 上游漂移修复落地——10/10 恢复（连败 2 个月根因=10-13/14 Vercel 迁移；dated-URL 降序探测；as-of=12-09）。
+  验证实跑：lane SUMMARY 亲读+三批 numstat 纯增+guard 六值判据恒定+实跑 10/10+130 定向测试+主会话全量 pytest/ruff 独立门禁。详见 handoff 轮 179。
+
 - **active (12-10，handoff 轮 178)【A6 巨石拆分十二步收官+AJ/SJ 读出批（四波 subagent+主会话逐波门禁）】**：①A6 收官——8176 行巨石→444 行纯 re-export 门面+scripts/export/ 12 模块包 8408 行；四波链 419d053144→c7fb227df7→a93cf5b953→w4（cli.py+DAG 守卫 test_export_package_dag.py 9 测试）；59-sha 全程零违例；pytest 2645→2731 RC=0；报告 reports/audits/2026-12-10-iterate-round-30.md。②协议精化三条入档：as_of 派生族分层（基线与对拍间不得落 commit）/UTC 日界陷阱/字符串补丁双指机制（27 处）。③AJ-1+SJ-1（51687b1165）：auto-decidable@risk+ECE-10bin/conf-wrong 读出，25 新测试，ledger 结构性零写，defer 门零动。
   验证实跑：每波主会话独立门禁（FP-EQUAL 复跑/受控对拍逐字段定性/stash 零残迹/终态 pytest 2731 RC=0）+搬移块 sha 双向断言+140 名 is 同对象+守卫双向突变验证。详见 handoff 轮 178+reports/audits/2026-12-10-iterate-round-30.md。
 
