@@ -191,11 +191,16 @@ def test_all_wired_fetcher_urls_pass_allowlist() -> None:
         f"https://www.reddit.com/r/stocks/new.rss?limit={reddit_sentiment._RSS_LIMIT}",
         reddit_sentiment.ALLOWED_HOSTS,
     )
-    # 7. theme_etfs — iShares direct CSVs + Global X fund pages + the dated
-    # Global X CSV href shape extracted from those pages (_GX_CSV_RE).
+    # 7. theme_etfs — iShares direct CSVs + the dated Global X asset URLs
+    # constructed from the slug config by _resolve_file (since the 2026-10-14
+    # Next.js migration the www fund pages are no longer fetched).
     for spec in theme_etfs.FUND_DEFS.values():
-        if "page" in spec:
-            ok(spec["page"], theme_etfs.ALLOWED_HOSTS)
+        if "slug" in spec:
+            ok(
+                f"https://assets.globalxetfs.com/funds/holdings/"
+                f"{spec['slug']}_full-holdings_20260101.csv",
+                theme_etfs.ALLOWED_HOSTS,
+            )
         if "url" in spec:
             ok(spec["url"], theme_etfs.ALLOWED_HOSTS)
     ok(

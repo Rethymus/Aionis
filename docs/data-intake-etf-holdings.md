@@ -108,3 +108,35 @@
 ## 结论
 
 **7/7 PASS（G1 事实性数据 + 归属披露；G6 剔除记录在案）** — 准入为 **display-only / exploratory**。违反任一门（如把该数据接入研究管线、或静默改 FUND_DEFS 不更新本文档）即失效。
+
+---
+
+## 附录 — 事件记录（append-only，不改上文 2026-08-23 原始准入记录）
+
+### 2026-12-10 — Global X 官网 WordPress→Next.js/Vercel 迁移（2026-10-13→10-14 夜）与 dated-URL 降序探测修复
+
+- **事件**：2026-10-13 18:29 → 2026-10-14 19:12 之间，Global X（Mirae Asset）把官网从
+  服务端渲染 WordPress 迁移到 Next.js on Vercel（含 Vercel Security Checkpoint 机器人
+  防线）。基金页 HTML 不再内嵌 `assets.globalxetfs.com` 的 dated holdings CSV 链接
+  （RSC payload 实测 0 个 csv href），`theme_etfs._resolve_file` 原依赖
+  `_GX_CSV_RE` 从页面 HTML 抽取该链接 → 6 个 Global X 基金（AIQ/CLOU/BKCH/LIT/BOTZ/BUG）
+  自 2026-10-14 晚起每晚失败，`as_of` 冻结在 2026-10-12 两个月；iShares 四基金走稳定
+  直链 `latest-holdings.csv`，不受影响。完整证据链见
+  `reports/audits/2026-12-10-theme-etfs-upstream-drift.md`。
+- **修复方式（2026-12-10 实施）**：Global X 六基金配置 `"page"`（基金页 URL）→ `"slug"`
+  （小写 ticker）；`_resolve_file` 的 globalx 分支改为 **dated-URL 降序探测**——
+  不再抓取 www 基金页（该域受 checkpoint 干扰、不可作可靠 oracle），从 ET 时区今天
+  往回 ≤6 个自然日逐个探测
+  `https://assets.globalxetfs.com/funds/holdings/<slug>_full-holdings_<YYYYMMDD>.csv`
+  （404 = 该日未发布 → 下一候选日；全耗尽 = 诚实单基金失败，错误信息含尝试日期列表）。
+  探测命中即复用该响应（探测 = 抓取本身，绝不重复请求）：典型 1 GET/基金，
+  最坏 ≤6 GET/基金。旧文件宿主与命名约定 2026-12-10 实测仍 6/6 存活
+  （含 2026-12-09 当日文件，CSV 列结构逐列兼容 `parse_globalx`，零解析器改动）。
+  `ALLOWED_HOSTS` 未变（assets 域本就在白名单；www.globalxetfs.com 保留在白名单但
+  不再被请求）。hermetic fake-transport 测试钉住三例：首日命中 / 404 逐日降级 /
+  全 404 诚实失败（`tests/test_theme_etfs_fetch.py`）。
+- **G 门影响**：G2/G3 不变（文件自带 as-of 行；本地 dated 快照即时间序列，绝不回改）；
+  G6 剔除记录不变；**G7 请求账更新**——稳态从 16 GET/run 变为 **典型 10 GET/run**
+  （4 iShares + 6 Global X 各 1），最坏 ≤40（Global X 每基金 ≤6 次降序探测 + 4 iShares），
+  礼貌间隔不变（`fetch_all` ≥2.1s 基金间 + `HttpRequestPolicy` 同主机 ≥2.0s 串行，
+  降序探测逐个过间距闸）。G5 display-only 边界不变：本模块仍不进任何研究管线。
