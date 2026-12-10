@@ -1,5 +1,8 @@
 # state/current.md — read first each session
 
+- **active (12-10，handoff 轮 178)【A6 巨石拆分十二步收官+AJ/SJ 读出批（四波 subagent+主会话逐波门禁）】**：①A6 收官——8176 行巨石→444 行纯 re-export 门面+scripts/export/ 12 模块包 8408 行；四波链 419d053144→c7fb227df7→a93cf5b953→w4（cli.py+DAG 守卫 test_export_package_dag.py 9 测试）；59-sha 全程零违例；pytest 2645→2731 RC=0；报告 reports/audits/2026-12-10-iterate-round-30.md。②协议精化三条入档：as_of 派生族分层（基线与对拍间不得落 commit）/UTC 日界陷阱/字符串补丁双指机制（27 处）。③AJ-1+SJ-1（51687b1165）：auto-decidable@risk+ECE-10bin/conf-wrong 读出，25 新测试，ledger 结构性零写，defer 门零动。
+  验证实跑：每波主会话独立门禁（FP-EQUAL 复跑/受控对拍逐字段定性/stash 零残迹/终态 pytest 2731 RC=0）+搬移块 sha 双向断言+140 名 is 同对象+守卫双向突变验证。详见 handoff 轮 178+reports/audits/2026-12-10-iterate-round-30.md。
+
 - **active (12-10，handoff 轮 177)【双线全权托管章程 v1 生效（state/mandate.md）】**：业主四轮访谈定稿——前沿迭代线+训练推演线全权托管（完全放手/纯例外驱动汇报）；线A 成功四轴=落地（无硬下限季度回看）+情报覆盖+方向性提案+决策可读性；线B epoch-2 与 X-N-Y-M 均按预注册判据全自主执行、达成后转永续月度运维；GLM 配额节奏分时（训练窗口优先）；仅花钱类+破坏类两类动作暂停询问、事故即时上报、四铁律与 AGENTS.md Forbidden 永不为；条款修订须业主明示、代理只许收紧。**两线行为边界争议时以 state/mandate.md 为准**。
   验证实跑：章程逐条对照访谈答案原文转写。详见 handoff 轮 177+state/mandate.md。
 
