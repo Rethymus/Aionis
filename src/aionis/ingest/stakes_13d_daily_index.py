@@ -209,6 +209,7 @@ def fetch_recent_13d_daily(
     *,
     force: bool = False,
     use_checkpoint: bool = True,
+    stats: dict[str, int] | None = None,
 ) -> list[dict]:
     """Every SC 13D filing in [start, end], business days only.
 
@@ -224,8 +225,18 @@ def fetch_recent_13d_daily(
     output); ``force=True`` ignores the checkpoint and rebuilds it. Returns
     rows sorted newest-first — byte-identical to the checkpoint-free walk for
     the same input sequence.
+
+    ``stats`` (optional) receives ``{"days", "ok", "failed"}`` — business-day
+    crawler-index accounting (weekends excluded: EDGAR disseminates nothing
+    Sat/Sun, so they are neither attempts nor failures; a verified checkpoint
+    hit counts as ``ok`` — the day IS fetched, from the local cache).
+    INV-05: lets the runner distinguish a TOTAL EDGAR outage (``ok == 0``
+    with ``days > 0``) from a legitimately filing-free window (``ok > 0``,
+    0 rows) without changing the per-day skip semantics. Rows are identical
+    with or without ``stats``.
     """
     rows: list[dict] = []
+    n_days = n_ok = n_failed = 0
     checkpoint: dict[str, dict[str, Any]] = {}
     if use_checkpoint and not force:
         checkpoint = load_checkpoint(cache_dir)
@@ -238,6 +249,10 @@ def fetch_recent_13d_daily(
 
     cur = start
     while cur <= end:
+        if cur.weekday() >= 5:  # Sat/Sun: no dissemination, not an attempt
+            cur += timedelta(days=1)
+            continue
+        n_days += 1
         entry = checkpoint.get(str(cur))
         text = ""
         if entry is not None:
@@ -249,6 +264,7 @@ def fetch_recent_13d_daily(
                 raw_fp.exists()
                 and _fingerprint(raw_fp.read_text()) == entry["fingerprint"]
             ):
+                n_ok += 1
                 rows.extend(entry["rows"])
                 cur += timedelta(days=1)
                 continue
@@ -259,9 +275,11 @@ def fetch_recent_13d_daily(
             try:
                 text = fetch_daily_crawler_index(cur, cache_dir)
             except Exception:  # noqa: BLE001 — unparseable daily row skips to the next day
+                n_failed += 1
                 cur += timedelta(days=1)
                 continue
             if text and _fingerprint(text) == entry["fingerprint"]:
+                n_ok += 1
                 rows.extend(entry["rows"])
                 cur += timedelta(days=1)
                 continue
@@ -274,12 +292,16 @@ def fetch_recent_13d_daily(
                 # continue; cached days still parse. A failed day gets NO
                 # checkpoint entry, so the daily cron re-runs fill exactly the
                 # missing days once EDGAR cools.
+                n_failed += 1
                 cur += timedelta(days=1)
                 continue
+        n_ok += 1
         if text:
             day_rows = parse_daily_13d(text)
             rows.extend(day_rows)
             _persist(cur, text, day_rows)
         cur += timedelta(days=1)
+    if stats is not None:
+        stats.update({"days": n_days, "ok": n_ok, "failed": n_failed})
     rows.sort(key=lambda r: r["date"], reverse=True)
     return rows

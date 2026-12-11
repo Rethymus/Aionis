@@ -20,6 +20,7 @@ Usage::
 """
 from __future__ import annotations
 
+import sys
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -37,20 +38,46 @@ END = date.today().isoformat()
 OUT = Path("data/cache/form_d_aggregate.parquet")
 
 
-def main() -> None:
+def main() -> int:
     print(f"[form-d-fetch] window {START}..{END}", flush=True)
     running = pd.read_parquet(OUT) if OUT.exists() else None
-    if running is not None and not running.empty:
+    seeded = running is not None and not running.empty
+    if seeded:
         print(f"[form-d-fetch] seeded aggregate: {len(running)} filings", flush=True)
 
     df = fetch_form_d_filings(start=START, end=END)
     if df.empty:
+        # INV-05 (2026-12-10 hidden-invariants ops audit; 2026-12-11 r2
+        # re-scan coverage gap — this fetcher was outside the F1a eight):
+        # with a seeded aggregate (prior runs proved this window serves
+        # filings) a ZERO-row result over a non-degenerate window is the
+        # EFTS freeze/outage signature (2024-12-17 precedent; form13f_dir's
+        # "0 filers -> exit 1" twin), NOT a legitimate no-data day — ~244
+        # Form D notices/day means a rolling 30-day window cannot
+        # legitimately serve 0 rows once it has served filings before.
+        # Exit nonzero so the lane records a soft-fail; the existing
+        # parquet is retained. Without a seed (first run — e.g. a year-end
+        # low-filing stretch) or over a degenerate window (START > END),
+        # 0 rows keeps the graceful skip (exit 0) — never a false positive;
+        # a normal rerun that dedups to 0 NEW filings also stays exit 0.
+        if seeded and START <= END:
+            print(
+                f"[form-d-fetch] TOTAL-FAILURE: 0 filings for the whole "
+                f"window {START}..{END} while the seeded aggregate holds "
+                f"{len(running)} filings from prior runs — EFTS outage or "
+                "freeze (a 30-day window at ~244 notices/day cannot "
+                "legitimately serve 0). Exiting nonzero so the lane records "
+                f"a soft-fail; the existing {OUT.name} is retained.",
+                file=sys.stderr,
+                flush=True,
+            )
+            return 1
         print("[form-d-fetch] 0 filings (graceful skip; nothing written)", flush=True)
-        return
+        return 0
     by_form = df["form"].value_counts().to_dict()
     print(f"[form-d-fetch] fetched: {len(df)} filings {by_form}", flush=True)
 
-    if running is not None and not running.empty:
+    if seeded:
         df = pd.concat([running, df], ignore_index=True)
     df = (
         df.drop_duplicates(subset=["accession"], keep="last")
@@ -65,7 +92,16 @@ def main() -> None:
         f"{df['issuer_cik'].nunique()} issuers {by_form} -> {OUT}",
         flush=True,
     )
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        sys.exit(main())
+    except Exception as e:  # one-line honest attribution (INV-05)
+        print(
+            f"[form-d-fetch] FAIL: {type(e).__name__}: {e}",
+            file=sys.stderr,
+            flush=True,
+        )
+        raise SystemExit(1) from e

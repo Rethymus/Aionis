@@ -33,6 +33,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import sys
 from datetime import date, datetime
 from pathlib import Path
 
@@ -50,7 +51,7 @@ def _parse_start(s: str) -> date:
     return datetime.strptime(s, "%Y-%m-%d").date()
 
 
-def main() -> None:
+def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument(
         "--start",
@@ -70,7 +71,27 @@ def main() -> None:
         flush=True,
     )
 
-    rows = fetch_recent_13d_daily(start, end)
+    stats: dict[str, int] = {}
+    rows = fetch_recent_13d_daily(start, end, stats=stats)
+    # INV-05 (2026-12-10 hidden-invariants ops audit; 2026-12-11 r2 re-scan
+    # coverage gap — this fetcher was outside the F1a eight): per-day crawl
+    # failures are honest skips (fill-gaps-next-run), but a window where EVERY
+    # business-day index failed is a TOTAL EDGAR outage, not a skip — exit
+    # nonzero so the lane records a soft-fail. A window that crawled fine but
+    # parsed zero 13D rows (holiday stretch or a genuinely filing-free window)
+    # is a legitimate no-data window and stays exit 0. Same criterion and
+    # shape as stakes13g_fetch (F1a).
+    n_days, n_ok = stats.get("days", 0), stats.get("ok", 0)
+    if n_days > 0 and n_ok == 0:
+        print(
+            f"[13d-daily] TOTAL-FAILURE: 0/{n_days} business-day crawler "
+            f"indexes fetched ({stats.get('failed', 0)} failed) — EDGAR "
+            "outage. Exiting nonzero so the lane records a soft-fail; the "
+            "prior aggregate is retained.",
+            file=sys.stderr,
+            flush=True,
+        )
+        return 1
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(rows, indent=2))
     print(f"[13d-daily] wrote {len(rows)} SC 13D rows to {OUT}", flush=True)
@@ -80,8 +101,17 @@ def main() -> None:
             by_year[r["date"][:4]] = by_year.get(r["date"][:4], 0) + 1
         print(f"[13d-daily] by year: {dict(sorted(by_year.items()))}", flush=True)
         print(f"[13d-daily] latest: {rows[0]['date']}  {rows[0]['target'][:40]}", flush=True)
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        sys.exit(main())
+    except Exception as e:  # one-line honest attribution (INV-05)
+        print(
+            f"[13d-daily] FAIL: {type(e).__name__}: {e}",
+            file=sys.stderr,
+            flush=True,
+        )
+        raise SystemExit(1) from e
 
