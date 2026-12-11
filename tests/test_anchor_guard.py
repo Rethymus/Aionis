@@ -12,6 +12,13 @@ as reported debt, never edited away. Any NEW drifted/lost anchor — or a
 baseline anchor changing state — fails the pin: that is the contract
 「新提交移动行号时测试红」. Hard-gating beyond this pin stays an owner
 decision (fail-soft red line); --fix refusing to write is pinned too.
+
+G-02 hardening (2026-12-11, design reports/design/2026-12-11-guard-semantics-
+hardening.md): the v3 judge (L1 uniqueness + L2 token-class binding) adds the
+P5-P8 pins below — the three G-02 counterexamples (prose shadow / span swap /
+same-lexical mis-pin) become DETECTABLE (red under the pre-L substring judge,
+green under v3), P8 pins numeric-repin verdict preservation under the full
+criteria (round-172 repair shape stays clear).
 """
 from __future__ import annotations
 
@@ -264,3 +271,159 @@ def test_repo_anchor_baseline() -> None:
     # measured 84 on 2026-11-14; 129 on 2026-11-15 after runbook batch-1
     # migration (29 bare -> explicit, all hit); 142 after batch-2 (13 more).
     assert summary["anchors"] >= len(KNOWN_BAD) + 138
+
+
+# ------------------ G-02 hardening v3 (L1 uniqueness + L2 token binding) --
+# Design: reports/design/2026-12-11-guard-semantics-hardening.md §5. The
+# counterexample arms (P5 comment / P6 swap / P7 duplicate) were RED under
+# the pre-L substring judge and are pinned green under v3; P8 pins verdict
+# preservation across numeric re-pins under the full criteria.
+
+
+def _tool_repo(tmp_path: Path, body: str) -> None:
+    (tmp_path / "scripts").mkdir(exist_ok=True)
+    (tmp_path / "scripts" / "tool.py").write_text(body, encoding="utf-8")
+
+
+def test_p7_same_lexeme_multi_occurrence_downgrades(tmp_path, monkeypatch):
+    """P7 (L1): a hint must occur exactly once (word-boundary-aware) in the
+    window; a second same-lexeme code occurrence downgrades to semantic with
+    an ``ambiguous`` detail (distinct from the absent-kind), and narrowing
+    the window back to one occurrence restores hit."""
+    _tool_repo(
+        tmp_path,
+        "def run_propose(rows):\n"
+        "    run_propose(rows)\n" + "\n" * 10,
+    )
+    src = tmp_path / "ledger.md"
+    src.write_text(
+        "dup scripts/tool.py:1-2(run_propose)\n"
+        "uniq scripts/tool.py:1(run_propose)\n",
+        encoding="utf-8",
+    )
+    monkeypatch.setattr(
+        ag, "SEMANTIC_SCOPE", frozenset({("ledger.md", "scripts/tool.py")})
+    )
+    summary, rows = ag.run(("ledger.md",), tmp_path)
+    by_span = {r.anchor.span: r for r in rows}
+    dup = by_span["scripts/tool.py:1-2"]
+    assert dup.status == ag.STATUS_SEMANTIC
+    assert "ambiguous" in dup.detail
+    assert by_span["scripts/tool.py:1"].status == ag.STATUS_HIT
+    assert summary[ag.STATUS_SEMANTIC] == 1
+    assert summary[ag.STATUS_HIT] == 1
+
+
+def test_p5_comment_shadow_never_counts_string_counts(tmp_path, monkeypatch):
+    """P5 (L2): a COMMENT-class occurrence of the hint lexeme never counts
+    (prose shadow -> semantic even though the stale line carries the word);
+    the STRING contrast arm still counts (the 17 honest string-literal
+    anchors must not be mis-killed — pure-AST regression guard)."""
+    _tool_repo(
+        tmp_path,
+        "# see run_propose\n"
+        'tag = "run_propose"\n'
+        "def run_propose(rows):\n"
+        "    return rows\n" + "\n" * 8,
+    )
+    src = tmp_path / "ledger.md"
+    src.write_text(
+        "shadow scripts/tool.py:1(run_propose)\n"
+        "string-arm scripts/tool.py:2(run_propose)\n",
+        encoding="utf-8",
+    )
+    monkeypatch.setattr(
+        ag, "SEMANTIC_SCOPE", frozenset({("ledger.md", "scripts/tool.py")})
+    )
+    summary, rows = ag.run(("ledger.md",), tmp_path)
+    by_span = {r.anchor.span: r for r in rows}
+    assert by_span["scripts/tool.py:1"].status == ag.STATUS_SEMANTIC
+    assert by_span["scripts/tool.py:2"].status == ag.STATUS_HIT  # STRING counts
+    assert summary[ag.STATUS_SEMANTIC] == 1
+    assert summary[ag.STATUS_HIT] == 1
+
+
+def test_p6_span_swap_breaks_monotonic_binding(tmp_path, monkeypatch):
+    """P6 (L2): within a hinted span, binding lines must follow hint order
+    (non-decreasing, same-line allowed); swapping the two entities between
+    lines downgrades to semantic — a numeric re-pin CANNOT repair a swap.
+    Order-preserving displacement + numeric re-pin stays hit (P2 under v3)."""
+    ordered = (
+        "def alpha():\n    return 1\ndef beta():\n    return 2\n" + "\n" * 8
+    )
+    swapped = (
+        "def beta():\n    return 1\ndef alpha():\n    return 2\n" + "\n" * 8
+    )
+    displaced = (
+        "# pad\n"
+        "def alpha():\n    return 1\ndef beta():\n    return 2\n" + "\n" * 8
+    )
+    src = tmp_path / "ledger.md"
+    monkeypatch.setattr(
+        ag, "SEMANTIC_SCOPE", frozenset({("ledger.md", "scripts/tool.py")})
+    )
+
+    _tool_repo(tmp_path, ordered)
+    src.write_text("ok scripts/tool.py:1-4(def alpha, def beta)\n", encoding="utf-8")
+    _, rows = ag.run(("ledger.md",), tmp_path)
+    assert rows[0].status == ag.STATUS_HIT  # bindings (1, 3) monotone
+
+    _tool_repo(tmp_path, swapped)
+    src.write_text("swap scripts/tool.py:1-4(def alpha, def beta)\n", encoding="utf-8")
+    _, rows = ag.run(("ledger.md",), tmp_path)
+    assert rows[0].status == ag.STATUS_SEMANTIC  # bindings (3, 1) non-monotone
+    assert "non-monotonic" in rows[0].detail
+
+    _tool_repo(tmp_path, displaced)
+    src.write_text(
+        "repinned scripts/tool.py:2-5(def alpha, def beta)\n", encoding="utf-8"
+    )
+    _, rows = ag.run(("ledger.md",), tmp_path)
+    assert rows[0].status == ag.STATUS_HIT  # order kept, numbers re-pinned
+
+
+def test_p8_numeric_repin_preserves_verdict_full_criteria(tmp_path, monkeypatch):
+    """P8 (L1+L2): numeric re-pin preserves the verdict under the full v3
+    criteria. In-window operator insertions (comment shadow / string literal
+    / duplicate call) leave old vs re-pinned windows content-identical, so
+    verdicts are equal per operator; hint-free padding ahead of the window
+    keeps the round-172 repair shape: stale -> semantic, re-pin -> hit."""
+    src = tmp_path / "ledger.md"
+    monkeypatch.setattr(
+        ag, "SEMANTIC_SCOPE", frozenset({("ledger.md", "scripts/tool.py")})
+    )
+    base = "def run_propose(rows):\n    return total\n" + "\n" * 8
+    operators = [
+        ("# see run_propose", ag.STATUS_HIT),  # COMMENT never counts
+        ('note = "run_propose"', ag.STATUS_SEMANTIC),  # STRING counts -> 2
+        ("    run_propose(rows)", ag.STATUS_SEMANTIC),  # 2nd code occurrence
+    ]
+    for op_line, expected in operators:
+        _tool_repo(tmp_path, base)
+        lines = base.splitlines()
+        grown = "\n".join(lines[:1] + [op_line] + lines[1:]) + "\n"
+        _tool_repo(tmp_path, grown)
+        src.write_text(
+            "old scripts/tool.py:1-2(run_propose)\n"
+            "repin scripts/tool.py:1-3(run_propose)\n",
+            encoding="utf-8",
+        )
+        _, rows = ag.run(("ledger.md",), tmp_path)
+        by_span = {r.anchor.span: r for r in rows}
+        assert by_span["scripts/tool.py:1-2"].status == expected, op_line
+        assert by_span["scripts/tool.py:1-3"].status == expected, op_line
+
+    # repair shape: hint-free padding ahead of the window, numbers move only
+    _tool_repo(
+        tmp_path,
+        "# padding\n# padding\ndef run_propose(rows):\n    return total\n" + "\n" * 8,
+    )
+    src.write_text(
+        "stale scripts/tool.py:1-2(run_propose)\n"
+        "repaired scripts/tool.py:3-4(run_propose)\n",
+        encoding="utf-8",
+    )
+    _, rows = ag.run(("ledger.md",), tmp_path)
+    by_span = {r.anchor.span: r for r in rows}
+    assert by_span["scripts/tool.py:1-2"].status == ag.STATUS_SEMANTIC
+    assert by_span["scripts/tool.py:3-4"].status == ag.STATUS_HIT

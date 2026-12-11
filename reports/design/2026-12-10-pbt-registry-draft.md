@@ -304,11 +304,11 @@
 - **底线**：前置：任意对 state/*.md 的 staged diff。操作：pre-commit。保持性命题：删行数=0 或改仅限白名单形状（纯数字重钉/引用式标记），否则红。
 - **属性测试草案**：生成器=对合成 state 文件的 Edit 变异族（原位改写/删除/中插/EOF 追加/数字重钉）；被测面=pre-commit 第三 hook（G-01 修复切片）的性质测试；**机制落地前**先落「numstat 断言函数」纯函数版属性测试。**【无钉】**。
 
-### PBT-41 【半钉】重钉语义保持失效（G-02 三反例+42 锚 semantic 漂移+57 锚位移重钉）
+### PBT-41 【已钉（L1/L2 段）】重钉语义保持失效（G-02 三反例+42 锚 semantic 漂移+57 锚位移重钉）
 - **现象**：hint 验证=窗口内子串存在性——散文影子（:1 提及 `run_propose` 的注释让死锚判 hit）/跨行 span 颠倒双双 hit/窗口内同词面多出现重钉无差别，三轮反例全 `hit`（G-02 可执行复现）；轮 172（iterate 28）：月评 +28 行插入致 runbook 57 锚位移，提速后 42 锚 hit→semantic 实为 guard 按设计正确报红→ANCHOR_RE 驱动仅动数字重钉+28（33c1e875e6 scope-key 修复 short-form 装饰性失效先例、7e3a6bbc7b dead-anchor-hunt、ce52d11d06 runbook 勘误批、6fd4ebebf6 knowledge shelf 重钉同族）。
 - **根因**：V(anchor)=界内∧hints⊆window 是语义保持 S 的必要非充分条件；子串匹配对注释/字符串/docstring 无区分力。
 - **底线**：前置：任意目标文件变换族（移动实体/插散文/同词面多次出现/span 换位/纯数字行号变化）。操作：verify_anchor。保持性命题：变换后锚仍指同一逻辑实体 ⇔ 判 hit；词面多出现→semantic 待人审（非 hit）；纯数字重钉不改变判定。
-- **属性测试草案**：生成器=源文件变异算子族（insert/move/swap/shadow-prose）×锚参数族；被测面=`anchor_guard.verify_anchor`（真实 SEMANTIC_SCOPE 对上）。半钉：`test_anchor_guard.py` 11 用例钉判定函数既有行为；G-02 类「唯一性断言」（修复切片 S）无钉——PBT 即其验收面。
+- **属性测试草案**：生成器=源文件变异算子族（insert/move/swap/shadow-prose）×锚参数族；被测面=`anchor_guard.verify_anchor`（真实 SEMANTIC_SCOPE 对上）。**已钉（2026-12-11 G-02 语义强化批，设计稿 reports/design/2026-12-11-guard-semantics-hardening.md，时序 A 勘误先行）**：v3 判定内核（L1 词边界唯一性+L2 tokenize/AST 分类+单调绑定）落地后——`test_anchor_guard.py` 15 用例（11 既有钉逐条保绿+P5 影子/STRING 对照臂+P6 换位+P7 唯一性降级+P8 全判据重钉保持，三反例先红后绿实证）；`test_property_anchor_semantics.py` P1-P4 窄命题原样保绿+P5-P8 属性形态对齐。残差（标识符形 hint 的 string 影子/docstring 提及/跨行词面分裂/G-03-6 同形状重写）指向 L3 挂起项——业主明示才启动，不为迁而迁。
 
 ### PBT-42 【半钉】白名单位置豁免积垢与后门（G-07）
 - **现象**：豁免键=path:line 位置键：该行号未来落下的任何新违例静默豁免；market.py×4+extract.py:84 五条「临时」豁免在修复落地后未清偿成休眠雷；唯一守卫 `test_repo_whitelist_anchors_exist` 只钉文件存在。
@@ -428,7 +428,7 @@
 **【无钉】全清（属性测试直接落点）**：
 PBT-09（上游漂移探测收敛）、PBT-11（礼貌层进程级 host 互斥）、PBT-13（pass2 全局复位）、PBT-14（eq.OUT import 序）、PBT-15（monkeypatch 双指恒等）、PBT-17（run_ts 同秒唯一性，HEAD 态）、PBT-24（CV 覆盖完备）、PBT-25（embargo session 真值）、PBT-26（tie-break 置换不变）、PBT-29（exit-0→信号非绿三分性，HEAD 态）、PBT-32（指纹双写恒等）、PBT-40（state numstat）、PBT-43（双宪法字节恒等）、PBT-46（sig 代码身份/覆写拒）、PBT-47（环境指纹互异）、PBT-48（双跑位一致+hashseed 扰动）、PBT-49（API 层 ledger 锚）、PBT-50 之 use-time 唯一性/NaN 率分项。
 
-**【半钉】补钉面**：PBT-01（编码回潮面=A6 新导出器）、PBT-10（静态接线守卫缺）、PBT-11、PBT-16（双源推广）、PBT-20（弃行签名政策）、PBT-30（as_of null 禁令）、PBT-35（工作副本==HEAD 前置守卫）、PBT-36（workflow 触发链语义）、PBT-41（hint 唯一性断言）、PBT-42（snippet 断言）、PBT-44（写入几何静态守卫）、PBT-48（跨机边界成文）、PBT-50（NaN 率阈值）、PBT-53（lastModified 溯源）、PBT-55（axe CI 化）。
+**【半钉】补钉面**：PBT-01（编码回潮面=A6 新导出器）、PBT-10（静态接线守卫缺）、PBT-11、PBT-16（双源推广）、PBT-20（弃行签名政策）、PBT-30（as_of null 禁令）、PBT-35（工作副本==HEAD 前置守卫）、PBT-36（workflow 触发链语义）、PBT-42（snippet 断言）、PBT-44（写入几何静态守卫）、PBT-48（跨机边界成文）、PBT-50（NaN 率阈值）、PBT-53（lastModified 溯源）、PBT-55（axe CI 化）。（PBT-41 于 2026-12-11 G-02 语义强化批推进【已钉（L1/L2 段）】，移出本清单。）
 
 **【已钉】保留面（PBT 增值=域爆炸/组合谱系）**：PBT-02/03/04/05/06/07/08/12/18/19/21/22/23/27/28/31/33/34/37/38/39/45/51/54。
 
@@ -463,3 +463,63 @@ PBT-09（上游漂移探测收敛）、PBT-11（礼貌层进程级 host 互斥�
 - 三份隐藏底线报告的 37 条「已证」与 10 条「表面」不变量未逐条立坑（非历史 Bug）；其中已带修复切片建议者（INV-01/06/09/13/15/19b、G-01/02/04/05/06/07/11）按其切片并入对应坑的属性测试草案。
 - dashboard/streamlit 与 workers/prices 源码未逐行审（沿 ops 报告局限声明）；web 渲染层坑（L 类）以 lint/构建门+审计轮实录为据，行为层 pytest 缺位如实标注。
 - 本文件=本轮唯一产出；零代码改动、零 state 写入、零网络实发、runs/ledger.jsonl 零触碰。
+
+---
+
+## 十六、PBT 批 P2-C 追加（2026-12-11）——三新坑类登记 + 钉状态总更新
+
+- **性质**：**append-only 追加节**（红线：本节之前既有内容零回改；本节与 §〇/§十四 的钉状态冲突处，**以本节为准**——原节保留登记时点快照，不原地改写）。登记今日（2026-12-11）三新坑类 PBT-56/57/58 + 把 P1 批（2026-12-10 九个属性模块）与本批（P2-C 四个新模块）落地的钉状态一次性对账。
+- **证据源**：今日修复批 `ace844a68d`（fix(ops): record-once ledger 后随批+工件新鲜度链全链重渲染+theme 面板韧性补丁）；`scripts/export/panels_altdata.py` 现地 fix 注记（"2026-12-11: a corrupt cache entry … skip + disclose"）；五轮 whack-a-mole 实践图谱（今日 web lane 实录：面板刷新后 evidence HTML/matrix/shelf 逐工件补渲染才自洽）；EXP-5/INV-17 成文规则（`src/aionis/ingest/fundamentals.py` pit_align docstring）；轮 97 GBK 事故链既有登记（PBT-01）。
+
+### PBT-56 【已钉（P2-C，test_property_corrupt_cache_resilience.py）】损坏缓存韧性类——单文件字节级损坏炸全导出链
+- **现象**：`data/cache/theme_etfs/SOXX_20261209.csv` 落成 1 字节截断文件，`export_theme_etfs` 无 try 包裹 `parse_any(fp.read_text(encoding="utf-8"))`→异常沿 export_terminal_data→evidence_refresh→夜通道全链炸；一条缓存坏行=当日全部面板+证据链不刷新。
+- **根因**：「缓存文件字节完整」是导出链未成文的隐式前提；per-fund 故障隔离只做了 fetch 侧（`fetch_all` per-fund `except Exception`），export 侧无对应隔离——同一资金在 fetch 侧隔离、在 export 侧爆炸。
+- **修复**：`ace844a68d`（2026-12-11）——`export_theme_etfs` per-fund `try: parse_any(...) except (RuntimeError, ValueError)`→stderr 披露「corrupt cache entry skipped: <文件名>」+continue（面板省略该资金，永不猜补；新跑自动再生缓存）。同族先例：extract.py corrupt-cache 处理、SKIP-and-retain 族（PBT-33）。
+- **底线**：前置：缓存目录任意资金×任意损坏形态（截断[含 1 字节]/空文件/非 UTF-8 字节/半行/仅头无日期行）任意组合。操作：`export_theme_etfs`。保持性命题：全链**永不 raise**；每损坏资金→恰一条含其文件名的 stderr 披露；健康资金照常解析入面板（n_funds=健康数，值逐字段正确）；全损坏→SKIP 披露+面板文件**不落盘**（tracked JSON retain，非空壳 clobber）。
+- **属性测试草案**：per-fund 形态策略（healthy/empty/one_byte/half_line[随机截断点]/non_utf8/header_only）×3 资金宇宙（真解析器+假 FUND_DEFS，tmp 隔离）→断言 never-raise+披露计数=损坏数+面板=健康集+全坏 retain。附确定性锚：SOXX 1 字节+健康邻资金（今日事故最小复现）。**已钉（P2-C）**：`tests/test_property_corrupt_cache_resilience.py`。
+
+### PBT-57 【已钉（P2-C，test_property_lane_order_freshness.py）】已提交工件新鲜度链类——面板刷新后工件必须按 lane 序重渲染才自洽
+- **现象**：今日（2026-12-11）五轮 whack-a-mole：面板刷新后 atlas HTML/evidence matrix/knowledge shelf 的 sha 互锁（dossier 嵌 atlas sha；matrix/shelf 钉工件 sha256）只在「按 lane 序全链重渲染」后自洽；逐工件补渲染的任何乱序组合都要靠 contract 门逐轮抓红返工（ace844a68d 全链重渲染批的动因）。历史同族三伤：2026-09-09 license cascade、轮 182 镜像漏提交、轮 215（evidence_refresh docstring 在案）。
+- **根因**：工件链是 sha 有向无环（面板→atlas→dossier→matrix/shelf re-pin），只有拓扑序渲染收尾自洽；「从记忆乱序跑」无机制拦截，只能靠事后 contract 门检测——检测在环、序不在环。
+- **修复**：`scripts/evidence_refresh.py`（STEP_NAMES 单一有序入口，`--check` 收尾）+ ace844a68d（新鲜度链全链重渲染实操批）。既有静态钉：`test_evidence_refresh.py` 4 用例（序不变量+mock 执行序）；缺口=**新鲜度链语义**（乱序渲染必可检、按序渲染必自洽）无钉。
+- **底线**：前置：任意面板→工件变更子集族（0~全部工件）。操作：真 manifest 写入器 `export_evidence_matrix_manifest`（tmp 注入）。保持性命题：①按序（先工件后 re-pin）渲染→manifest 摘要=盘上工件新鲜重算，漂移集=∅；②乱序（re-pin 后再渲染子集 S）→漂移集**恰=S**（S 非空则必非空=永不静默；S 空则必空=永不假红）；③无变更重复 re-pin→字节恒等（幂等钉）。
+- **属性测试草案**：随机变更子集×fixture 树（ledger/differential/metrics 按契约形构造，工件内容随版本计数派生）→三分性断言+确定性锚（单工件迟渲染→漂移集大小 1，whack-a-mole 最小形态）。**已钉（P2-C）**：`tests/test_property_lane_order_freshness.py`——lane 序=唯一合法渲染序的语义化钉。
+
+### PBT-58 【已钉（P2-C，并入 test_property_corrupt_cache_resilience.py）】双解析器分歧类——fetch 侧与 export 侧解析器接受度分叉
+- **现象**：theme fetcher 解析器（`aionis.ingest.theme_etfs.parse_*`）与面板导出器解析器对新格式日期行/列布局接受度分叉：fetch OK 落缓存→export 炸（或反之），同一 CSV 两个消费面两种命运；exporter 曾持私有解析副本（A6 拆分前 monolith 内联形态）。
+- **根因**：解析逻辑双源复制无单源钉；「fetch 侧验收过的字节」与「export 侧可解析的字节」两个集合无恒等约束——缓存即契约，双解析即契约漂移面。
+- **修复**：exporter 重用 ingest 解析器（`panels_altdata.export_theme_etfs` 现地 `from aionis.ingest.theme_etfs import FUND_DEFS, parse_any`，docstring 明文 "the exporter reuses those parsers so cache and JSON can never disagree on row semantics"）；fetch 侧落盘文本与 export 侧读入文本同解析器闭环。
+- **底线**：前置：任意 CSV 文本 T（合法族+变异族）。操作：双消费路径。保持性命题：①**单源恒等**：exporter 的解析符号与 ingest.parse_any 对象恒同、exporter 源内无 `def parse_*` 私有副本（静态性质）；②**接受度纯函数**：accept(tick,T) 只依赖 (tick,T)，两次调用同判定；③exporter try-clause 覆盖域={RuntimeError, ValueError}与 T 的实raise类型对齐（PBT-56 never-raise 的解析器侧联合钉）。
+- **属性测试草案**：合法模板×行级/单元格级变异族喂真解析器→双路判定恒等+纯函数+静态单源断言。**已钉（P2-C）**：`tests/test_property_corrupt_cache_resilience.py`（PBT-58 三个子命题与 PBT-56 同模块同面）。
+
+### 钉状态总更新（本节为准，替代 §〇 总览列与 §十四 清单的相应行）
+
+**P1 批（2026-12-10，conftest hypothesis dev + 9 属性模块）已钉**——§十四【无钉】清单自本节起相应除名（原行不回改）：
+
+| 坑 | 属性模块（tests/） | 钉后状态 |
+|---|---|---|
+| PBT-46 | `test_property_sig_code_identity.py` | 【已钉（PBT）】sig 代码身份/覆写拒（record-once fe820b4835 落地面上） |
+| PBT-29 | `test_property_fetcher_exit_semantics.py` | 【已钉（PBT）】exit-0→信号非绿三分性 |
+| PBT-35 | `test_property_live_gate_clean_tree.py` | 【已钉（PBT）】幻钉/工作副本==HEAD 前置守卫 |
+| PBT-17 | `test_property_run_dir_uniqueness.py` | 【已钉（PBT）】run_ts 同秒唯一性（mkdir 原子 claim） |
+| PBT-47 | `test_property_env_fingerprint.py` | 【已钉（PBT）】环境指纹完备×互异敏感 |
+| PBT-24 | `test_property_cv_fold_coverage.py` | 【已钉（PBT）】CV 覆盖完备+披露对账 |
+| PBT-32 | `test_property_fingerprint_equivalence.py` | 【已钉（PBT）】指纹双写恒等 |
+| PBT-49 | `test_property_commit_before_result.py` | 【已钉（PBT）】API 层 ledger 锚 fail-closed |
+| PBT-41 | `test_property_anchor_semantics.py` | 【已钉（L1/L2 段）】（2026-12-11 G-02 语义强化批，见 §十 原条目追加注记） |
+
+**P2-C 批（2026-12-11，本节+四新模块）新钉**：
+
+| 坑 | 属性模块（tests/） | 钉后状态 |
+|---|---|---|
+| PBT-26 | `test_property_pit_tiebreak.py` | 【已钉（PBT）】tie-break 成文 oracle 合格+次序敏感特征化（见下方实施勘误注记） |
+| PBT-56 | `test_property_corrupt_cache_resilience.py` | 【已钉（PBT）】损坏缓存韧性（never-raise+披露+retain 三分性） |
+| PBT-57 | `test_property_lane_order_freshness.py` | 【已钉（PBT）】新鲜度链三分性（按序自洽/乱序必检/幂等钉） |
+| PBT-58 | 并入 `test_property_corrupt_cache_resilience.py` | 【已钉（PBT）】解析器单源恒等+接受度纯函数 |
+| PBT-01 | `test_property_utf8_export_contract.py` | 【半钉→强化钉】UTF-8 导出契约性质（locale 无关字节恒等+响亮失败）+全仓裸 `open()` 零新增 grep 钉（11 处冻结清单）；裸 `read_text/write_text` 167 处仍为登记态（JSON `ensure_ascii` ASCII 契约为其运行期防线，本批性质化） |
+
+**PBT-26 实施勘误注记（诚实边界）**：原条目草案命题「输出值与输入行序无关」与 INV-17 成文规则**不符**——成文规则（pit_align docstring）即「同 align_dt 时**末位输入行胜**，行序依赖是 BY DESIGN，由 data-sha 契约捕获」。本批钉的是成文 oracle 本身：①oracle 合格（末位行胜）；②**次序保持子置换不变性**（不改变各 tie 组末到行的置换⇒面板逐位不变——行序敏感性的唯一合法形状）；③win∈tie 组值域；④PIT backward 方向 NaN 前缀；⑤确定性重跑。另实测发现：`sort_values("align_dt")` **未显式 `kind="stable"`**——成文规则称 stable sort，实现在本机 wheel 上 200 试样×tie 组宽至 39 全部稳定（0 违例），但非契约稳定；一行修复（`kind="mergesort"`）属研究面改动，本批零触碰（红线），留 F-类切片候选并在此留档。
+
+### P2-C 后【无钉】残余清单（§十四 差分，本节为准）
+
+PBT-09、PBT-11、PBT-13、PBT-14、PBT-15、PBT-25、PBT-40、PBT-43、PBT-48、PBT-50 之 use-time 唯一性/NaN 率分项。（已移出：PBT-17/24/26/29/32/46/47/49→P1+P2-C；PBT-41→G-02 批；PBT-56/57/58 本批新登记即钉。）

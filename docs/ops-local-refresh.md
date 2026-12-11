@@ -359,7 +359,7 @@ af6e1af275（1/13 anchor-debt-cleanup）+53b8da4b2b（1/3）+9c498a54cb（1/4）
   strict json_schema 服务端强制——只保证返回可解析 JSON，字段结构靠
   system/prompt 描述约束（官方 Schema 示例亦以客户端 jsonschema 校验兜底）——
   故 `parse_bounded_answer` 的 format-miss 诚实降级兜底
-  （`scripts/monthly_review.py:1482-1505(def parse_bounded_answer, return)`：不可解析/越界均降级为诚实标记、
+  （`scripts/monthly_review.py:1482-1505(def parse_bounded_answer)`：不可解析/越界均降级为诚实标记、
   原文留档）**必须保留**，不因官方模式存在而移除。输出为单行 {answer,p}，
   约十 token 量级，落在既有月末单场 23:35 会话预算内；本注记零新增依赖、
   零新增调用面，仅描述既有 bounded question 子任务。
@@ -400,7 +400,7 @@ completion_tokens 记账。将来**运维面** LLM 记账文件（夜报/月末�
 调研已经 GitHub API 核实）。本注记不装包、不接线、不加进程，仅钉命名锚。
 
 **跨月累积 p 呈现护栏注记（p-trajectory-presentation，2026-11-13 append；纯文档、
-零依赖零服务零新进程）**：`reconcile_predictions`（`scripts/monthly_review.py:1051-1125(def reconcile_predictions, return)`，
+零依赖零服务零新进程）**：`reconcile_predictions`（`scripts/monthly_review.py:1051-1125(def reconcile_predictions)`，
 def/return 实测）现仅**单月**呈现——judgments/facts 分账 + p>0.6 高带挂固定呈现标签
 「仅自动进入对账候选呈现，无任何自动处置」（`monthly_review.py:1079(band)` 实测原文）；全仓
 `prediction_records` 唯一消费点=stats 计数（`monthly_review.py:834`，scripts/src/
@@ -866,7 +866,7 @@ uv run python scripts/monthly_review.py --month 2026-11 --lessons \
      `monthly_review.py:1079-1080(band)`）。
      **对账行形（解析契约）**：入册的 prediction 行须用紧凑契约形
      `- 甲（prediction: 断言（p=0.8）due=2026-11）`——解析器
-     `_collect_prediction_records` `monthly_review.py:1112-1113(prediction)`
+     `_collect_prediction_records` `monthly_review.py:1112(prediction)`
      要求行内**连串 `（p=` 子串**，
      卡面展示形 `（judgments: p=…` 不含该子串（flywheel-rehearsal 演练实测
      发现，2026-11-13 勘正），粘贴时须落契约形；outcome 行随后
@@ -928,7 +928,7 @@ uv run python scripts/monthly_review.py \
   明示 gate 时间，time-gated 评测与月末 outcome 对账同构）：y 按**due 月月末
   可得事实**裁定，outcome 行必须带**实际记录日期**——hindsight 不入 y（不用
   事后知识回改早月判断）；due 已过未记=pending 如实分列（对账呈现「due 已过」
-  标记，`monthly_review.py:1086-1090(overdue)` 一带），不虚构 y。
+  标记，`monthly_review.py:1086(overdue)` 一带），不虚构 y。
 - **检查点**：改前后 `grep -c "prediction:" state/backlog.md` /
   `grep -c "outcome:"` 计数对账（本节入册日基线 0/0）。
 - **失败处置**：outcome 行不进解析（缺日期/缺 `y=` 前缀/写错条目层级→该条

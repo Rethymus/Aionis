@@ -68,13 +68,75 @@ grep to :149 push_only_recovery; :1428-1451/:1002-1074/:986-987/:997/
 stays owner-gated per round-18 report sec.3; ops_local_refresh.py
 SEMANTIC_SCOPE pairing still awaits owner. The batch-1 hold note above
 (“Batch 2 ... stay unmigrated”) is superseded by this migration.
+
+G-02 hardening (2026-12-11, design reports/design/2026-12-11-guard-
+semantics-hardening.md; timing A — the 4-anchor hint errata landed FIRST,
+so the live pin's ``semantic==0`` assertion needed zero changes). The v2
+judge ``V = in-bounds ∧ hints ⊆ window`` was proven necessary-not-
+sufficient by three counterexamples (G-02): prose shadow, span swap,
+same-lexical mis-pin. The v3 judge inside SEMANTIC_SCOPE pairs:
+
+``V'(anchor) = in-bounds
+  ∧ ∀h∈hints: word-boundary code-class occurrences(h, window) == 1   (L1)
+  ∧ multi-hint anchors: binding line sequence non-decreasing in hint
+    order (same line allowed)                                        (L2)``
+
+Occurrence classification intersects each regex match position with the
+target file's ``tokenize`` token stream (position intersection, NEVER ast
+line-range apportioning — implicit multi-line string concatenation would
+otherwise smear one occurrence across every spanned line):
+COMMENT-class occurrences never count (prose shadow); STRING-class count
+(17 honest string-literal hints in the live ledger depend on this — pure
+AST identifier binding was measured to mis-kill them); NAME occurrences
+count only when cross-validated against a per-line ast symbol table
+(keywords and ``def X``-form hint prefixes pass via keyword/FunctionDef
+membership). Multi-line-token row coverage is handled, so docstrings and
+multi-line strings classify on the row the match actually sits on.
+Non-.py scoped targets fall back to plain word-boundary counting (no
+comment/string knowledge), and a file whose tokenize/ast fails falls
+back to counting every match (fail-soft).
+
+Downgrades stay ``semantic`` (five-state model unchanged; ``--strict``
+still exits only on drifted/lost). The detail string distinguishes the
+absent-kind (``hint(s) absent``) from the new ambiguity-kind
+(``ambiguous: hint 'x' occurs Nx in lines A-B``) and the L2 order-kind
+(``hint binding non-monotonic``), so human review can route each.
+
+4-anchor hint errata batch (2026-12-11, same ruling as numeric re-pins:
+anchor tokens are guard metadata, disclosed per item; runbook lines
+rewritten IN PLACE, zero line moves, handoff untouched):
+- runbook:362 ``...:1482-1505(def parse_bounded_answer, return)`` ->
+  ``(def parse_bounded_answer)`` — ``return`` occurred 4x in the window
+  (measured), ambiguity exposed by L1; the def phrase already pins it.
+- runbook:403 ``...:1051-1125(def reconcile_predictions, return)`` ->
+  ``(def reconcile_predictions)`` — ``return`` 2x (lines_out/records
+  >=2x too, unusable per design pre-verification).
+- runbook:869 ``monthly_review.py:1112-1113(prediction)`` ->
+  ``monthly_review.py:1112(prediction)`` — ``prediction`` 2x (both lines
+  carry the ``"prediction:"`` parse-marker string); narrowed span keeps
+  the contract line.
+- runbook:931 ``monthly_review.py:1086-1090(overdue)`` ->
+  ``monthly_review.py:1086(overdue)`` — ``overdue`` 2x (assignment +
+  f-string expression); narrowed span keeps the assignment line.
+All four candidates word-boundary+class pre-verified unique; the other
+41 scoped hinted anchors re-verified hit under v3 (measured).
+
+Residual blind spots (declared, L3 domain or G-03 meta-judgement):
+identifier-shaped hints shadowed by a string literal elsewhere in the
+window (STRING must count), docstring mentions (docstrings are STRING),
+cross-line lexeme splits, and G-03-6 same-shape whole-file rewrites
+(content baseline, owner-gated L3).
 """
 from __future__ import annotations
 
 import argparse
+import ast
+import io
+import keyword
 import os
 import re
 import sys
+import tokenize
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -232,11 +294,173 @@ def _norm_src(src: str, repo: Path) -> str:
         return p.as_posix()
 
 
+# ------------------------------------------------------------------ v3 ----
+# G-02 hardening kernel (L1 uniqueness + L2 token-class binding). Pure
+# stdlib: tokenize + ast. See the module docstring "G-02 hardening" section
+# for the judge definition, the two measured traps it avoids, and the
+# declared residual blind spots.
+
+# STRING-family tokenize types (3.12 splits f-strings into FSTRING_*; the
+# literal-text middle token is the string-class carrier there).
+_STR_TOKEN_TYPES = frozenset(
+    [tokenize.STRING]
+    + [
+        getattr(tokenize, _n)
+        for _n in ("FSTRING_START", "FSTRING_MIDDLE", "FSTRING_END")
+        if hasattr(tokenize, _n)
+    ]
+)
+
+_HINT_RE_CACHE: dict[str, re.Pattern[str]] = {}
+
+
+def _hint_re(hint: str) -> re.Pattern[str]:
+    """Word-boundary matcher for one hint lexeme (design §1.3: a bare
+    str.count would mis-count ``prediction`` inside ``reconcile_predictions``
+    as a second occurrence and blow the false-positive surface from 4 to 5
+    anchors)."""
+    pat = _HINT_RE_CACHE.get(hint)
+    if pat is None:
+        pat = re.compile(
+            r"(?<![A-Za-z0-9_])" + re.escape(hint) + r"(?![A-Za-z0-9_])"
+        )
+        _HINT_RE_CACHE[hint] = pat
+    return pat
+
+
+@dataclass
+class _PyFacts:
+    """Per-file tokenize + ast facts for occurrence classification (cached
+    alongside lines_cache; built once per distinct scoped .py target)."""
+
+    tokens: tuple | None  # (row0, col0, row1, col1, kind, text); kind in
+    # {comment, string, name}; None when tokenize failed (fail-soft)
+    symbols: dict  # 1-based line -> set of ast-known symbol names
+    ast_ok: bool
+
+
+_EMPTY_FACTS = _PyFacts(None, {}, False)
+
+
+def _node_names(node: ast.AST) -> list[str]:
+    """Identifier strings a node binds/uses (for per-line cross-validation)."""
+    if isinstance(node, ast.Name):
+        return [node.id]
+    if isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef, ast.ClassDef)):
+        return [node.name]
+    if isinstance(node, ast.arg):
+        return [node.arg]
+    if isinstance(node, ast.Attribute):
+        return [node.attr]
+    if isinstance(node, ast.alias):
+        return [node.name.split(".")[-1]]
+    if isinstance(node, ast.keyword) and node.arg:
+        return [node.arg]
+    if isinstance(node, (ast.Global, ast.Nonlocal)):
+        return list(node.names)
+    if isinstance(node, ast.ExceptHandler) and node.name:
+        return [node.name]
+    if isinstance(node, (ast.MatchAs, ast.MatchStar)) and node.name:
+        return [node.name]
+    if isinstance(node, ast.MatchMapping) and node.rest:
+        return [node.rest]
+    if isinstance(node, ast.TypeVar) and getattr(node, "name", None):
+        return [node.name]
+    return []
+
+
+def _py_facts(path: Path, lines: list[str]) -> _PyFacts:
+    """Build facts from the SAME line list the bounds check uses, so token
+    rows and window rows can never disagree (columns are character offsets,
+    identical between tokenize and per-line regex positions)."""
+    text = "\n".join(lines) + "\n"
+    toks: list[tuple[int, int, int, int, str, str]] = []
+    try:
+        for t in tokenize.generate_tokens(io.StringIO(text).readline):
+            if t.type == tokenize.COMMENT:
+                toks.append((*t.start, *t.end, "comment", t.string))
+            elif t.type in _STR_TOKEN_TYPES:
+                toks.append((*t.start, *t.end, "string", t.string))
+            elif t.type == tokenize.NAME:
+                toks.append((*t.start, *t.end, "name", t.string))
+    except Exception:  # noqa: BLE001 — fail-soft: exotic/unreadable target
+        return _EMPTY_FACTS  # files fall back to plain word-boundary counting
+    symbols: dict[int, set[str]] = {}
+    ast_ok = True
+    tree = None
+    try:
+        tree = ast.parse(text)
+    except Exception:  # noqa: BLE001 — unparsable target: skip NAME
+        ast_ok = False  # cross-validation, tokenize classes still apply
+    if tree is not None:
+        for node in ast.walk(tree):
+            names = _node_names(node)
+            if not names:
+                continue
+            rows = {node.lineno, getattr(node, "end_lineno", node.lineno)}
+            for row in rows:
+                symbols.setdefault(row, set()).update(names)
+    return _PyFacts(
+        tuple(toks), {k: frozenset(v) for k, v in symbols.items()}, ast_ok
+    )
+
+
+def _classify_match(facts: _PyFacts, row: int, s: int, e: int) -> str:
+    """Classify one word-boundary match [s,e) on 1-based ``row`` by
+    intersecting its position with the token stream (NEVER by ast node line
+    ranges — implicit string concatenation spanning lines would otherwise
+    smear one occurrence into one binding per spanned line; measured trap,
+    design §2 point 1). Returns comment / string / code / unvalidated."""
+    if facts.tokens is None:
+        return "code"  # tokenize failed: fail-soft to plain counting
+    kinds: list[str] = []
+    for t in facts.tokens:
+        if not (t[0] <= row <= t[2]):
+            continue
+        cs = t[1] if t[0] == row else -(1 << 60)
+        ce = t[3] if t[2] == row else (1 << 60)
+        if s < ce and cs < e:
+            kinds.append(t[4])
+    if "comment" in kinds:
+        return "comment"  # prose shadow: never a code occurrence
+    if "string" in kinds:
+        return "string"  # STRING counts (17 honest ledger hints live here)
+    if facts.ast_ok:
+        for t in facts.tokens:
+            if t[4] != "name" or not (t[0] <= row <= t[2]):
+                continue
+            cs = t[1] if t[0] == row else -(1 << 60)
+            ce = t[3] if t[2] == row else (1 << 60)
+            if s < ce and cs < e:
+                nm = t[5]
+                if not (
+                    keyword.iskeyword(nm)
+                    or keyword.issoftkeyword(nm)
+                    or nm in facts.symbols.get(row, ())
+                ):
+                    return "unvalidated"
+    return "code"
+
+
+def _hint_occurrences(
+    hint: str, lines: list[str], start: int, upper: int, facts: _PyFacts
+) -> list[tuple[int, str]]:
+    """All word-boundary occurrences of ``hint`` in the window rows with
+    their class: [(1-based row, comment|string|code|unvalidated)]."""
+    rx = _hint_re(hint)
+    out: list[tuple[int, str]] = []
+    for row in range(start, upper + 1):
+        for m in rx.finditer(lines[row - 1]):
+            out.append((row, _classify_match(facts, row, m.start(), m.end())))
+    return out
+
+
 def verify_anchor(
     a: Anchor,
     repo: Path,
     index: dict[str, list[str]],
     lines_cache: dict[Path, list[str]] | None = None,
+    facts_cache: dict[Path, _PyFacts] | None = None,
 ) -> Row:
     """Classify one anchor: hit / drifted / lost / external / semantic."""
     if a.target in EXTERNAL_TARGETS:
@@ -260,29 +484,77 @@ def verify_anchor(
             STATUS_DRIFTED,
             f"{how}, expected through line {upper}, target has {n_lines} lines",
         )
-    # v2: in-bounds hint verification — semantic drift when an expected
-    # symbol literal is absent from the target line window. Scoped pairs
-    # only (SEMANTIC_SCOPE); everything else stays v1 "in bounds = hit".
-    # semantic-scope-key-fix: the pair keys on the RESOLVED target path
-    # (resolve_target basename resolution), not the anchor's written
-    # spelling — short-form "monthly_review.py:1204(run_propose)" anchors
-    # inside a scoped pair consume their hints (pre-fix the raw string was
-    # compared, so short-form hints were decorative: a wrong symbol on
-    # them still judged hit).
+    # v2/v3: in-bounds hint verification for scoped pairs (SEMANTIC_SCOPE);
+    # everything else keeps v1 "in bounds = hit" (hints parsed, then
+    # ignored). semantic-scope-key-fix: the pair keys on the RESOLVED
+    # target path (resolve_target basename resolution), not the anchor's
+    # written spelling — short-form "monthly_review.py:1204(run_propose)"
+    # anchors inside a scoped pair consume their hints.
+    #
+    # v3 judge (G-02 hardening): every hint must occur EXACTLY ONCE as a
+    # code-class (NAME cross-validated / STRING) word-boundary occurrence
+    # in the window (L1; COMMENT never counts, design §1.1), and multi-hint
+    # anchors additionally require the per-hint binding lines to follow the
+    # hint order non-strictly (L2 monotonic binding, design §1.2). All
+    # downgrade kinds stay STATUS_SEMANTIC (five-state model unchanged,
+    # fail-soft); the detail string routes absent / ambiguous / non-
+    # monotonic for human review.
     if a.hints:
         try:
             tgt_key = path.relative_to(repo).as_posix()
         except ValueError:  # resolved outside repo: fall back to spelling
             tgt_key = a.target
         if (_norm_src(a.src, repo), tgt_key) in SEMANTIC_SCOPE:
-            window = "\n".join(lines[a.start - 1:upper])
-            missing = [h for h in a.hints if h not in window]
-            if missing:
+            facts = _EMPTY_FACTS
+            if path.suffix == ".py":
+                if facts_cache is not None and path in facts_cache:
+                    facts = facts_cache[path]
+                else:
+                    facts = _py_facts(path, lines)
+                    if facts_cache is not None:
+                        facts_cache[path] = facts
+            absent: list[str] = []
+            ambiguous: list[tuple[str, int]] = []
+            binding: list[int] = []
+            for h in a.hints:
+                occ = _hint_occurrences(h, lines, a.start, upper, facts)
+                counted = [
+                    row for row, kind in occ if kind in ("code", "string")
+                ]
+                if not counted:
+                    absent.append(h)
+                elif len(counted) > 1:
+                    ambiguous.append((h, len(counted)))
+                else:
+                    binding.append(counted[0])
+            if absent:
                 return Row(
                     a,
                     STATUS_SEMANTIC,
                     f"{how}, in bounds but hint(s) absent from lines "
-                    f"{a.start}-{upper}: {', '.join(missing)}",
+                    f"{a.start}-{upper}: {', '.join(absent)}",
+                )
+            if ambiguous:
+                h0, n0 = ambiguous[0]
+                return Row(
+                    a,
+                    STATUS_SEMANTIC,
+                    f"{how}, ambiguous: hint '{h0}' occurs {n0}x in lines "
+                    f"{a.start}-{upper}",
+                )
+            if len(binding) >= 2 and any(
+                binding[i] > binding[i + 1]
+                for i in range(len(binding) - 1)
+            ):
+                shown = ", ".join(
+                    f"'{h}'@{row}"
+                    for h, row in zip(a.hints, binding, strict=True)
+                )
+                return Row(
+                    a,
+                    STATUS_SEMANTIC,
+                    f"{how}, in bounds but hint binding non-monotonic in "
+                    f"lines {a.start}-{upper}: {shown}",
                 )
     return Row(a, STATUS_HIT, f"{how}, within {n_lines} lines")
 
@@ -305,6 +577,7 @@ def run(sources: tuple[str, ...], repo: Path) -> tuple[dict[str, int], list[Row]
     }
     index = index_repo(repo)
     lines_cache: dict[Path, list[str]] = {}
+    facts_cache: dict[Path, _PyFacts] = {}
     for src in sources:
         p = Path(src) if Path(src).is_absolute() else repo / src
         if not p.is_file():
@@ -313,7 +586,7 @@ def run(sources: tuple[str, ...], repo: Path) -> tuple[dict[str, int], list[Row]
         text = p.read_text(encoding="utf-8", errors="replace")
         summary["bare"] += count_bare(text)
         for a in parse_anchors(text, src):
-            row = verify_anchor(a, repo, index, lines_cache)
+            row = verify_anchor(a, repo, index, lines_cache, facts_cache)
             rows.append(row)
             summary["anchors"] += 1
             summary[row.status] += 1
@@ -327,10 +600,9 @@ def _report(summary: dict[str, int], rows: list[Row]) -> None:
     print(
         "summary: explicit={anchors} hit={hit} drifted={drifted} lost={lost} "
         "external={external} semantic={semantic} bare-unverified={bare} "
-        "(v2: in-bounds hint mismatch -> semantic; hints verify only "
-        "SEMANTIC_SCOPE pairs; bare :N stays counted-not-verified)".format(
-            **summary
-        )
+        "(v3: hints verify only SEMANTIC_SCOPE pairs; unique word-boundary "
+        "code occurrence + token-class binding + monotonic multi-hint "
+        "order; bare :N stays counted-not-verified)".format(**summary)
     )
 
 
