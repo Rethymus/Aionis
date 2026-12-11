@@ -23,11 +23,13 @@ from __future__ import annotations
 import datetime
 import hashlib
 import json
+import platform
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
 
+from aionis.eval.ledger_anchor import assert_ledger_anchor
 from aionis.eval.metrics import diebold_mariano_mbb
 from aionis.eval.phase_c import (
     N_TRIALS_GRID,
@@ -38,6 +40,7 @@ from aionis.eval.phase_c import (
 )
 from aionis.eval.rank_ic import rank_ic_monthly, rank_ic_summary
 from aionis.eval.two_arm import compute_shared_folds, run_arm_oos
+from aionis.reporting.code_identity import code_identity
 
 HORIZON = 21
 N_SPLITS = 5
@@ -58,12 +61,24 @@ def _now() -> str:
 
 
 def _versions() -> dict:
+    # INV-04: full python + numeric-stack versions pinned into the config (see
+    # aionis.eval.phase_c._versions — the four phases keep the same shape).
     import arch
     import lightgbm
     import purgedcv
+    import scipy
+    import statsmodels
 
-    return {"lightgbm": lightgbm.__version__, "purgedcv": purgedcv.__version__,
-            "arch": arch.__version__}
+    return {
+        "lightgbm": lightgbm.__version__,
+        "purgedcv": purgedcv.__version__,
+        "arch": arch.__version__,
+        "python_full_version": platform.python_version(),
+        "numpy": np.__version__,
+        "pandas": pd.__version__,
+        "scipy": scipy.__version__,
+        "statsmodels": statsmodels.__version__,
+    }
 
 
 def _merge_extra(self_extra: pd.DataFrame, prop_extra: pd.DataFrame) -> pd.DataFrame:
@@ -92,6 +107,8 @@ def shuffle_prop_extra(prop_extra: pd.DataFrame, seed: int = 0) -> pd.DataFrame:
 
 
 def build_config(shas: dict, e1_meta: dict) -> dict:
+    """The complete frozen config. sig_schema 2 (record-once epoch): embeds the
+    workspace ``code_identity`` — a code edit is a NEW sig / NEW row / NEW dir."""
     cfg = {
         "phase": "E1",
         "feature_cols": FEATURE_COLS,
@@ -105,6 +122,8 @@ def build_config(shas: dict, e1_meta: dict) -> dict:
         "multiple_testing_family_n": 4,
         "n_trials_grid": list(N_TRIALS_GRID),
         "versions": _versions(),
+        "sig_schema": 2,
+        "code_identity": code_identity(),
     }
     cfg.update(shas)
     cfg.update(e1_meta)
@@ -163,12 +182,22 @@ def run_confirmatory(
     horizon: int = HORIZON, n_splits: int = N_SPLITS, embargo: int = EMBARGO,
     params: dict | None = None,
     ledger_path: str | Path | None = None, results_base: str | Path | None = None,
+    allow_unrecorded: bool = False, unrecorded_reason: str = "",
 ) -> dict:
     """Phase E1 pipeline on injected data + self/prop shock frames.
 
     arm_base_self (fundamentals + OWN shocks) vs arm_prop (+ propagated peer
-    shocks). The differential isolates propagation beyond self. No network."""
+    shocks). The differential isolates propagation beyond self. No network.
+    LEDGER ANCHOR first (INV-01, see aionis.eval.phase_c.run_confirmatory):
+    ``ledger_path=None`` refuses unless ``allow_unrecorded=True`` + non-empty
+    ``unrecorded_reason`` (disclosed in the run dir, zero ledger rows)."""
     from aionis.reporting import results
+
+    # record-once L3 (INV-01): commit-before-result assertion FIRST.
+    anchor = assert_ledger_anchor(
+        sig, config, ledger_path, phase="E1",
+        allow_unrecorded=allow_unrecorded, unrecorded_reason=unrecorded_reason,
+    )
 
     feature_cols = FEATURE_COLS if feature_cols is None else feature_cols
     self_cols = SELF_COLS if self_cols is None else self_cols
@@ -225,16 +254,22 @@ def run_confirmatory(
 
     controls = {"bundle_shuffle_placebo": placebo, "leave_one_out": loo}
     # save_run artifacts (base=None -> the default project runs dir; an explicit
-    # base hermetically redirects for tests).
+    # base hermetically redirects for tests). The record-once guard refuses any
+    # silent in-place overwrite (W1-W4).
     results.save_run(
         sig, ic_state=ic_p, ic_base=ic_bs, summary_state=sum_p, summary_base=sum_bs,
         differential=diff, controls=controls, config=config,
         h6_deterministic=h6, base=results_base,
         oos_state=pan_p, oos_base=pan_bs,
+        ledger_recorded=anchor.recorded,
+        unrecorded_reason=unrecorded_reason if not anchor.recorded else None,
+        phase="E1",
     )
 
     result = {
         "config_sig": sig,
+        "ledger_recorded": anchor.recorded,
+        "ledger_commit_ts": anchor.commit_ts,
         "arm_prop_cvproxy": sum_p,
         "arm_base_self_cvproxy": sum_bs,
         "differential_prop_minus_base_self": diff,

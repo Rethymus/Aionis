@@ -25,11 +25,13 @@ from __future__ import annotations
 import datetime
 import hashlib
 import json
+import platform
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
 
+from aionis.eval.ledger_anchor import assert_ledger_anchor
 from aionis.eval.metrics import diebold_mariano_mbb
 from aionis.eval.phase_c import (
     N_TRIALS_GRID,
@@ -40,6 +42,7 @@ from aionis.eval.phase_c import (
 )
 from aionis.eval.rank_ic import rank_ic_monthly, rank_ic_summary
 from aionis.eval.two_arm import compute_shared_folds, run_arm_oos
+from aionis.reporting.code_identity import code_identity
 
 HORIZON = 21
 N_SPLITS = 5
@@ -64,12 +67,24 @@ def _sha(path: Path) -> str:
 
 
 def _versions() -> dict:
+    # INV-04: full python + numeric-stack versions pinned into the config (see
+    # aionis.eval.phase_c._versions — the four phases keep the same shape).
     import arch
     import lightgbm
     import purgedcv
+    import scipy
+    import statsmodels
 
-    return {"lightgbm": lightgbm.__version__, "purgedcv": purgedcv.__version__,
-            "arch": arch.__version__}
+    return {
+        "lightgbm": lightgbm.__version__,
+        "purgedcv": purgedcv.__version__,
+        "arch": arch.__version__,
+        "python_full_version": platform.python_version(),
+        "numpy": np.__version__,
+        "pandas": pd.__version__,
+        "scipy": scipy.__version__,
+        "statsmodels": statsmodels.__version__,
+    }
 
 
 # --- bundle-shuffle placebo (perturb arm_rel ONLY) --------------------------
@@ -103,7 +118,11 @@ def shuffle_rel_extra(extra: pd.DataFrame, seed: int = 0) -> pd.DataFrame:
 
 
 def build_config(shas: dict, rel_meta: dict) -> dict:
-    """The complete frozen config (HIGH-4). Its sha256 is the durable anchor."""
+    """The complete frozen config (HIGH-4). Its sha256 is the durable anchor.
+
+    sig_schema 2 (record-once epoch): embeds the workspace ``code_identity`` —
+    a code edit is a NEW sig / NEW ledger row / NEW run dir (INV-03).
+    """
     cfg = {
         "phase": "D",
         "feature_cols": FEATURE_COLS,
@@ -116,6 +135,8 @@ def build_config(shas: dict, rel_meta: dict) -> dict:
         "multiple_testing_family_n": 3,
         "n_trials_grid": list(N_TRIALS_GRID),
         "versions": _versions(),
+        "sig_schema": 2,
+        "code_identity": code_identity(),
     }
     cfg.update(shas)
     cfg.update(rel_meta)
@@ -177,15 +198,27 @@ def run_confirmatory(
     horizon: int = HORIZON, n_splits: int = N_SPLITS, embargo: int = EMBARGO,
     params: dict | None = None,
     ledger_path: str | Path | None = None, results_base: str | Path | None = None,
+    allow_unrecorded: bool = False, unrecorded_reason: str = "",
 ) -> dict:
     """Run the full Phase D confirmatory pipeline on injected data + rel bundle.
 
     No network -- the rel bundle (peer_mom + stakes_13d_event) is pre-built by the
-    caller (the script's build step; synthetic in the hermetic test). Order: shared
-    folds -> arm_base + arm_rel -> differential -> H6 re-run -> bundle-shuffle
-    placebo + leave-one-out -> save_run -> (confirmatory:first ledger row if
-    ``ledger_path``, AFTER ``config_committed``)."""
+    caller (the script's build step; synthetic in the hermetic test). Order:
+    LEDGER ANCHOR (INV-01: sig==sha256(config) + a config_committed row must
+    already exist, BEFORE any metric is observed; ``ledger_path=None`` refuses
+    unless ``allow_unrecorded=True`` + non-empty ``unrecorded_reason`` — that
+    path writes ``disclosure.json`` + ``meta.ledger_recorded=false`` into the
+    run dir and ZERO ledger rows) -> shared folds -> arm_base + arm_rel ->
+    differential -> H6 re-run -> bundle-shuffle placebo + leave-one-out ->
+    save_run -> (``confirmatory:first`` ledger row if recorded, AFTER
+    ``config_committed``)."""
     from aionis.reporting import results
+
+    # record-once L3 (INV-01): commit-before-result assertion FIRST.
+    anchor = assert_ledger_anchor(
+        sig, config, ledger_path, phase="D",
+        allow_unrecorded=allow_unrecorded, unrecorded_reason=unrecorded_reason,
+    )
 
     feature_cols = FEATURE_COLS if feature_cols is None else feature_cols
     rel_cols = REL_COLS if rel_cols is None else rel_cols
@@ -233,16 +266,22 @@ def run_confirmatory(
     controls = {"bundle_shuffle_placebo": placebo, "leave_one_out": loo}
 
     # save_run artifacts (base=None -> the default project runs dir, matching
-    # Phase B/C; an explicit base hermetically redirects for tests).
+    # Phase B/C; an explicit base hermetically redirects for tests). The
+    # record-once guard refuses any silent in-place overwrite (W1-W4).
     results.save_run(
         sig, ic_state=ic_r, ic_base=ic_b, summary_state=sum_r, summary_base=sum_b,
         differential=diff, controls=controls, config=config,
         h6_deterministic=h6, base=results_base,
         oos_state=pan_r, oos_base=pan_b,
+        ledger_recorded=anchor.recorded,
+        unrecorded_reason=unrecorded_reason if not anchor.recorded else None,
+        phase="D",
     )
 
     result = {
         "config_sig": sig,
+        "ledger_recorded": anchor.recorded,
+        "ledger_commit_ts": anchor.commit_ts,
         "arm_rel_cvproxy": sum_r,
         "arm_base_cvproxy": sum_b,
         "differential_rel_minus_base": diff,

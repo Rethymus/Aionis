@@ -27,11 +27,13 @@ from __future__ import annotations
 import datetime
 import hashlib
 import json
+import platform
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
 
+from aionis.eval.ledger_anchor import assert_ledger_anchor
 from aionis.eval.metrics import diebold_mariano_mbb
 from aionis.eval.multiple_testing import harvey_liu_haircut
 from aionis.eval.phase_c_controls import (
@@ -47,6 +49,7 @@ from aionis.features.earnings_surprise import (
 from aionis.features.macro_surprise import macro_surprise_date_broadcast
 from aionis.features.selection_panel import fama_french_daily
 from aionis.features.vix_surprise import vix_surprise_panel
+from aionis.reporting.code_identity import code_identity
 
 # --- frozen protocol constants (mirror Phase B; pinned for H6 determinism) ----
 
@@ -79,14 +82,24 @@ def _sha(path: Path) -> str:
 
 
 def _versions() -> dict:
+    # INV-04: full python + numeric-stack versions pinned into the config so one
+    # sig corresponds to exactly one resolved numeric environment (uv.lock
+    # resolves numpy/pandas per python_full_version markers).
     import arch
     import lightgbm
     import purgedcv
+    import scipy
+    import statsmodels
 
     return {
         "lightgbm": lightgbm.__version__,
         "purgedcv": purgedcv.__version__,
         "arch": arch.__version__,
+        "python_full_version": platform.python_version(),
+        "numpy": np.__version__,
+        "pandas": pd.__version__,
+        "scipy": scipy.__version__,
+        "statsmodels": statsmodels.__version__,
     }
 
 
@@ -161,7 +174,11 @@ def build_sanity(px: pd.DataFrame) -> pd.DataFrame:
 
 
 def build_config(shas: dict, bundle_meta: dict) -> dict:
-    """The complete frozen config (HIGH-4). Its sha256 is the durable anchor."""
+    """The complete frozen config (HIGH-4). Its sha256 is the durable anchor.
+
+    sig_schema 2 (record-once epoch): embeds the workspace ``code_identity`` —
+    a code edit is a NEW sig / NEW ledger row / NEW run dir (INV-03).
+    """
     cfg = {
         "phase": "C",
         "feature_cols": FEATURE_COLS,
@@ -176,6 +193,8 @@ def build_config(shas: dict, bundle_meta: dict) -> dict:
         "multiple_testing_family_n": 2,
         "n_trials_grid": list(N_TRIALS_GRID),
         "versions": _versions(),
+        "sig_schema": 2,
+        "code_identity": code_identity(),
     }
     cfg.update(shas)
     cfg.update(bundle_meta)
@@ -286,17 +305,30 @@ def run_confirmatory(
     sanity_col: str = SANITY_COL, horizon: int = HORIZON,
     n_splits: int = N_SPLITS, embargo: int = EMBARGO, params: dict | None = None,
     ledger_path: str | Path | None = None, results_base: str | Path | None = None,
+    allow_unrecorded: bool = False, unrecorded_reason: str = "",
 ) -> dict:
     """Run the full Phase C confirmatory pipeline on injected data + bundle.
 
     No network — every fetchable (macro/VIX/earnings/FF) is pre-built by the
     caller (:func:`build_bundle` / :func:`build_sanity` in ``main``; synthetic
-    frames in the hermetic test). Order: shared folds -> arm_base + arm_macro ->
-    differential -> H6 re-run -> bundle-shuffle placebo + sanity + leave-one-out ->
-    multiple-testing haircut -> (``save_run`` if ``results_base``) ->
-    (``confirmatory:first`` ledger row if ``ledger_path``, AFTER ``config_committed``).
+    frames in the hermetic test). Order: LEDGER ANCHOR (INV-01: sig==sha256(config)
+    + a config_committed row must already exist, BEFORE any metric is observed;
+    ``ledger_path=None`` refuses unless ``allow_unrecorded=True`` + non-empty
+    ``unrecorded_reason`` — that path writes ``disclosure.json`` +
+    ``meta.ledger_recorded=false`` into the run dir and ZERO ledger rows) ->
+    shared folds -> arm_base + arm_macro -> differential -> H6 re-run ->
+    bundle-shuffle placebo + sanity + leave-one-out -> multiple-testing haircut ->
+    (``save_run`` if ``results_base``) -> (``confirmatory:first`` ledger row if
+    recorded, AFTER ``config_committed``).
     """
     from aionis.reporting import results
+
+    # record-once L3 (INV-01): commit-before-result assertion FIRST — nothing
+    # below (folds, arms, metrics, artifacts) runs until the anchor holds.
+    anchor = assert_ledger_anchor(
+        sig, config, ledger_path, phase="C",
+        allow_unrecorded=allow_unrecorded, unrecorded_reason=unrecorded_reason,
+    )
 
     feature_cols = FEATURE_COLS if feature_cols is None else feature_cols
     bundle_cols = BUNDLE_COLS if bundle_cols is None else bundle_cols
@@ -364,16 +396,23 @@ def run_confirmatory(
     }
 
     # save_run artifacts (base=None -> the default project runs dir, matching
-    # Phase B; passing an explicit base hermetically redirects for tests).
+    # Phase B; passing an explicit base hermetically redirects for tests). The
+    # record-once guard refuses any silent in-place overwrite of an existing
+    # run dir (W1-W4; see results.save_run).
     results.save_run(
         sig, ic_state=ic_m, ic_base=ic_b, summary_state=sum_m, summary_base=sum_b,
         differential=diff, controls=controls, config=config,
         h6_deterministic=h6, base=results_base,
         oos_state=pan_m, oos_base=pan_b,
+        ledger_recorded=anchor.recorded,
+        unrecorded_reason=unrecorded_reason if not anchor.recorded else None,
+        phase="C",
     )
 
     result = {
         "config_sig": sig,
+        "ledger_recorded": anchor.recorded,
+        "ledger_commit_ts": anchor.commit_ts,
         "arm_macro_cvproxy": sum_m,
         "arm_base_cvproxy": sum_b,
         "sanity_arm_cvproxy": sum_s,

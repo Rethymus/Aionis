@@ -19,6 +19,8 @@ from pathlib import Path
 import pandas as pd
 
 from aionis.config import settings
+from aionis.eval.frozen_sigs import FROZEN_E1
+from aionis.eval.ledger_anchor import assert_artifacts_only_anchor
 from aionis.eval.phase_e1 import (
     FEATURE_COLS,
     PROP_COLS,
@@ -129,6 +131,11 @@ def main() -> None:
     if artifacts_only:
         sig = hashlib.sha256(json.dumps(config, sort_keys=True).encode()).hexdigest()
         print(f"[E1] ARTIFACTS-ONLY rerun (no ledger write); sig={sig}", flush=True)
+        # Entrance gate (record-once, before ANY metric is observed): a dirty tree
+        # or any sig drift (data/uv.lock/python env/code_identity) aborts here.
+        assert_artifacts_only_anchor(sig, config, FROZEN_E1, phase="E1")
+        print("[E1] frozen sig matches; proceeding artifacts-only (unrecorded, "
+              "disclosed in run dir)", flush=True)
     else:
         sig = commit_config(config, LEDGER)
         print(f"[E1] config_committed sig={sig} (logged BEFORE result)", flush=True)
@@ -137,6 +144,12 @@ def main() -> None:
         fund, px, mem, self_extra=self_extra, prop_extra=prop_extra,
         config=config, sig=sig,
         ledger_path=None if artifacts_only else LEDGER, results_base=None,
+        allow_unrecorded=artifacts_only,
+        unrecorded_reason=(
+            "PHASE_E1_NO_LEDGER=1 artifacts-only reproducibility rerun "
+            "(frozen-sig guard passed; zero ledger writes; disclosed in run dir)"
+            if artifacts_only else ""
+        ),
     )
 
     d = result["differential_prop_minus_base_self"]

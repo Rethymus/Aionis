@@ -23,7 +23,11 @@ Artifact layout (``runs/results/<config_sig>/``)::
     differential.json     arm_state - arm_base differential + CI (pre-reg §1/§7)
     controls.json         lag_shift + placebo control differentials (pre-reg §5)
     config.json           the frozen config that produced this run
-    meta.json             ts, config_sig, h6_deterministic, aionis version, schema
+    meta.json             ts, config_sig, h6_deterministic, aionis version, schema,
+                          sig_schema (record-once epoch stamp; legacy dirs read as 1),
+                          ledger_recorded
+    disclosure.json       ONLY on the disclosed unrecorded path (allow_unrecorded
+                          reruns): {recorded: false, reason, ts, sig, phase}
 
 Optional (schema 2; written only when the run supplies them — dashboard v2 reads
 them for fit-scatter / quantile / turnover charts)::
@@ -34,13 +38,34 @@ them for fit-scatter / quantile / turnover charts)::
 
 The publishability gate (pre-reg §7) is a 95% CI half-width < 0.015; the
 dashboard draws that as a horizontal band — see ``dashboard/app.py``.
+
+Record-once overwrite guard (INV-03 remediation; design §2.5 W1-W4) —
+``save_run`` NEVER silently rewrites an existing run dir:
+
+* W1 dir absent -> normal first write.
+* W2 dir present, every compared artifact equal -> idempotent pass: nothing is
+  rewritten, ``meta.json`` (and its ts) is NOT refreshed, ``results_idempotent``
+  is logged (the E3 forward-commit I2 semantics ported to the artifacts face).
+* W3 dir present, any compared artifact differs -> ``ResultsOverwriteRefused``,
+  ZERO writes.
+* W4 = W3 + explicit ``overwrite_disclosure`` {non-empty ``reason``,
+  ``requested_by``} AND a ``ledger_path`` -> the rewrite happens AND a forced
+  ``results_rewrite_disclosed`` row is appended to that ledger (the ONLY ledger
+  write this module ever performs). No ledger path -> no overwrite permission.
+
+Comparison semantics: JSON artifacts by canonical bytes; parquet artifacts by
+loaded values (bit-exact floats, NaN==NaN, same index/columns — the
+``_scores_equal`` precedent); ``meta.json``/``disclosure.json`` are never
+compared (meta's ts is expected to change; disclosure is a path annotation).
 """
 from __future__ import annotations
 
+import hashlib
 import json
 from datetime import datetime, timezone
 from pathlib import Path
 
+import numpy as np
 import pandas as pd
 import structlog
 
@@ -105,6 +130,130 @@ def _read_ic(path: Path) -> pd.Series:
 
 
 # ----------------------------------------------------------------------------
+# record-once overwrite guard (INV-03) — compare, then write; never silently
+# ----------------------------------------------------------------------------
+
+
+class ResultsOverwriteRefused(RuntimeError):
+    """A rerun tried to silently mutate an existing run dir (record-once, W3).
+
+    ``.detail`` carries per-artifact old/new digests + the mismatch list for the
+    caller (and for the W4 ``results_rewrite_disclosed`` ledger row).
+    """
+
+    def __init__(self, message: str, detail: dict | None = None) -> None:
+        super().__init__(message)
+        self.detail = detail or {}
+
+
+def _canonical_json(obj: object) -> bytes:
+    return json.dumps(obj, sort_keys=True, default=str).encode("utf-8")
+
+
+def _sha_file(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest() if path.exists() else ""
+
+
+def _values_equal(a: np.ndarray, b: np.ndarray) -> bool:
+    """Bit-exact array equality with NaN==NaN (H6 reruns are bit-identical, so
+    equal-NaN payloads must compare equal, unlike bare ``np.array_equal``)."""
+    if a.shape != b.shape:
+        return False
+    if a.dtype.kind == "f" and b.dtype.kind == "f":
+        return bool(np.array_equal(a, b, equal_nan=True))
+    return bool(np.array_equal(a, b))
+
+
+def _ic_equal(disk_path: Path, new_ic: pd.Series) -> bool:
+    try:
+        old = _read_ic(disk_path)
+    except Exception:  # noqa: BLE001 — unreadable artifact counts as a mismatch
+        return False
+    if not old.index.equals(new_ic.index):
+        return False
+    return _values_equal(old.to_numpy(), new_ic.to_numpy())
+
+
+def _panel_equal(disk_path: Path, new_df: pd.DataFrame) -> bool:
+    """Compare an optional schema-2 panel by values (sorted on the key columns)."""
+    try:
+        old = pd.read_parquet(disk_path)
+    except Exception:  # noqa: BLE001 — unreadable artifact counts as a mismatch
+        return False
+    if list(old.columns) != list(new_df.columns) or old.shape != new_df.shape:
+        return False
+    keys = [c for c in ("date", "ticker") if c in old.columns]
+    if keys:
+        old = old.sort_values(keys).reset_index(drop=True)
+        new_df = new_df.sort_values(keys).reset_index(drop=True)
+    for col in old.columns:
+        a, b = old[col].to_numpy(), new_df[col].to_numpy()
+        if not _values_equal(a, b):
+            return False
+    return True
+
+
+def _artifact_equal(disk_path: Path, kind: str, new_obj: object) -> bool:
+    if not disk_path.exists():
+        return False
+    if kind == "json":
+        try:
+            return _canonical_json(_read_json(disk_path)) == _canonical_json(new_obj)
+        except (json.JSONDecodeError, OSError):
+            return False
+    if kind == "ic":
+        return _ic_equal(disk_path, new_obj)  # type: ignore[arg-type]
+    if kind == "panel":
+        return _panel_equal(disk_path, new_obj)  # type: ignore[arg-type]
+    raise ValueError(f"unknown artifact kind {kind!r}")
+
+
+_LEGACY_EPOCH_HINT = (
+    " NOTE (legacy sig, sig_schema=1): this run dir predates the record-once "
+    "epoch. Post-epoch, code_identity + the full python/numeric env live inside "
+    "the config, so any code/env/data drift yields a NEW sig (new config_committed "
+    "row, new run dir) and this legacy sig can never be reproduced again — "
+    "reconcile across the epoch by METRIC VALUES, never by sig equality."
+)
+
+
+def _validate_disclosure(
+    overwrite_disclosure: dict | None,
+    config: dict | None = None,
+    mismatches: list[dict] | None = None,
+    config_sig: str = "",
+) -> str:
+    """W4 gate: an explicit, non-empty reason. Returns the reason (stripped)."""
+    legacy_hint = (
+        _LEGACY_EPOCH_HINT if (config or {}).get("sig_schema", 1) != 2 else ""
+    )
+    detail = {"config_sig": config_sig, "mismatches": mismatches or []}
+    if not isinstance(overwrite_disclosure, dict):
+        raise ResultsOverwriteRefused(
+            "results overwrite refused (record-once W3): an existing run dir "
+            "differs from the tendered artifacts and NO overwrite disclosure was "
+            "provided. There is no silent-overwrite path. If the code/config "
+            "genuinely changed, rerun under a NEW sig (schema-2 configs embed "
+            "code_identity + python/numeric env — any drift lands as a new "
+            "config_committed ledger row and a fresh run dir). To rewrite this "
+            "dir deliberately, pass overwrite_disclosure={'reason': <non-empty>, "
+            "'requested_by': <who>} AND ledger_path (a forced "
+            "results_rewrite_disclosed row is then appended to that ledger)."
+            + legacy_hint,
+            detail=detail,
+        )
+    reason = str(overwrite_disclosure.get("reason", "")).strip()
+    if not reason:
+        raise ResultsOverwriteRefused(
+            "results overwrite refused (record-once W4): overwrite_disclosure was "
+            "passed but its 'reason' is empty — a disclosure without a reason is "
+            "not a disclosure.",
+            detail=detail,
+        )
+    return reason
+
+
+# ----------------------------------------------------------------------------
 # save / load — the stable interface the run script wires in
 # ----------------------------------------------------------------------------
 
@@ -124,8 +273,16 @@ def save_run(
     oos_state: pd.DataFrame | None = None,
     oos_base: pd.DataFrame | None = None,
     ls_returns: pd.Series | None = None,
+    ledger_path: Path | str | None = None,
+    overwrite_disclosure: dict | None = None,
+    ledger_recorded: bool = True,
+    unrecorded_reason: str | None = None,
+    phase: str | None = None,
 ) -> Path:
     """Persist ONE Phase B run to ``runs/results/<config_sig>/`` and return that dir.
+
+    Record-once (INV-03, design §2.5): the four W-branches in the module docstring.
+    Compare FIRST, write SECOND; ``meta.json`` stays LAST (crash-safety preserved).
 
     Args:
         config_sig: the frozen-config signature (matches ``ledger.jsonl`` rows).
@@ -136,7 +293,8 @@ def save_run(
             (``mean_diff``, ``ci_lo``, ``ci_hi``, ``n``, ...).
         controls: ``{lag_shift: {...}, placebo: {...}}`` control differentials
             (pre-reg §5). Each carries its own ``mean_diff`` + CI.
-        config: the frozen config that produced this run.
+        config: the frozen config that produced this run. ``config["sig_schema"]``
+            (default 1 for legacy configs) is stamped into ``meta.json``.
         h6_deterministic: the Phase-B determinism flag (bit-identical re-run).
         base: override the ``runs`` dir (hermetic tests).
         oos_state / oos_base: OPTIONAL per-ticker OOS score panels
@@ -146,45 +304,161 @@ def save_run(
             them. Omitting them leaves the run dir unchanged (schema-1 callers).
         ls_returns: OPTIONAL monthly long-short return series; persisted as
             ``ls_returns.parquet`` when not None.
+        ledger_path: only used by the W4 forced-disclosure path (the module's ONLY
+            ledger write — the ``results_rewrite_disclosed`` row).
+        overwrite_disclosure: W4 opt-in ``{"reason": <non-empty>, "requested_by":
+            <who>}``. Required (with ``ledger_path``) to rewrite a differing
+            existing dir; absent/empty -> ``ResultsOverwriteRefused``.
+        ledger_recorded: False on the disclosed artifacts-only path — stamps
+            ``meta.json["ledger_recorded"]=false`` and writes ``disclosure.json``
+            (requires a non-empty ``unrecorded_reason``).
+        unrecorded_reason: required non-empty when ``ledger_recorded=False``.
+        phase: optional phase label ("B"/"C"/"D"/"E1") for the disclosure surfaces;
+            falls back to ``config.get("phase")``.
 
     The ``config_sig`` (and thus the run's directory) depends ONLY on ``config``;
     these optional panels are additive artifacts and never feed the config sha256.
     """
+    if not ledger_recorded and not str(unrecorded_reason or "").strip():
+        raise ValueError(
+            "save_run: ledger_recorded=False requires a non-empty unrecorded_reason "
+            "— an unrecorded run without a written reason is not disclosable."
+        )
     d = run_dir(config_sig, base)
-    d.mkdir(parents=True, exist_ok=True)
-    _write_ic(d / "ic_state.parquet", ic_state)
-    _write_ic(d / "ic_base.parquet", ic_base)
-    _write_json(d / "summary_state.json", summary_state)
-    _write_json(d / "summary_base.json", summary_base)
-    _write_json(d / "differential.json", differential)
-    _write_json(d / "controls.json", controls)
-    _write_json(d / "config.json", config)
-    # schema-2 additive artifacts (dashboard v2 score panels); written only when
-    # the run supplies them, so schema-1 callers leave the dir untouched.
+    plan: list[tuple[str, str, object]] = [
+        ("ic_state.parquet", "ic", ic_state),
+        ("ic_base.parquet", "ic", ic_base),
+        ("summary_state.json", "json", summary_state),
+        ("summary_base.json", "json", summary_base),
+        ("differential.json", "json", differential),
+        ("controls.json", "json", controls),
+        ("config.json", "json", config),
+    ]
     if oos_state is not None:
-        oos_state.to_parquet(d / "oos_state.parquet")
+        plan.append(("oos_state.parquet", "panel", oos_state))
     if oos_base is not None:
-        oos_base.to_parquet(d / "oos_base.parquet")
+        plan.append(("oos_base.parquet", "panel", oos_base))
     if ls_returns is not None:
-        _write_ic(d / "ls_returns.parquet", ls_returns)
+        plan.append(("ls_returns.parquet", "ic", ls_returns))
+
+    if d.exists():
+        # --- W2 / W3 / W4: compare before ANY write -------------------------
+        mismatches: list[dict] = []
+        for name, kind, obj in plan:
+            if not _artifact_equal(d / name, kind, obj):
+                mismatches.append({
+                    "artifact": name,
+                    "old_sha256": _sha_file(d / name),
+                    "tendered": "missing-on-disk" if not (d / name).exists() else "differs",
+                })
+        if not mismatches:
+            # W2: idempotent H6 rerun — same code+data => same artifacts. Zero
+            # writes, meta ts NOT refreshed (E3 forward-commit I2 semantics).
+            log.info(
+                "results_idempotent", config_sig=config_sig, dir=str(d),
+                n_artifacts=len(plan),
+            )
+            return d
+        # W3/W4: refuse unless explicitly disclosed AND the disclosure row has a
+        # ledger to land in (no ledger path => no overwrite permission).
+        reason = _validate_disclosure(
+            overwrite_disclosure, config, mismatches, config_sig,
+        )
+        if ledger_path is None:
+            raise ResultsOverwriteRefused(
+                "results overwrite refused (record-once W4): overwrite_disclosure "
+                "was provided but ledger_path was not — the forced "
+                "results_rewrite_disclosed row has nowhere to land, so the "
+                "overwrite is not permitted.",
+                detail={"config_sig": config_sig, "mismatches": mismatches},
+            )
+        old_artifacts = {name: _sha_file(d / name) for name, _, _ in plan}
+        requested_by = str(
+            (overwrite_disclosure or {}).get("requested_by", "") or "unspecified"
+        )
+        _write_artifacts(d, plan)
+        new_artifacts = {name: _sha_file(d / name) for name, _, _ in plan}
+        _write_json(
+            d / "meta.json",
+            _meta_payload(config_sig, config, h6_deterministic, ledger_recorded),
+        )
+        row = {
+            "ts": datetime.now(tz=timezone.utc).isoformat(timespec="seconds"),
+            "event": "results_rewrite_disclosed",
+            "phase": phase or config.get("phase") or "unspecified",
+            "config_sig": config_sig,
+            "sig_schema": config.get("sig_schema", 1),
+            "reason": reason,
+            "requested_by": requested_by,
+            "old_artifacts": old_artifacts,
+            "new_artifacts": new_artifacts,
+        }
+        _append_ledger_row(Path(ledger_path), row)
+        log.warning(
+            "results_rewrite_disclosed", config_sig=config_sig, dir=str(d),
+            reason=reason, requested_by=requested_by, ledger=str(ledger_path),
+        )
+        return d
+
+    # --- W1: first write -----------------------------------------------------
+    d.mkdir(parents=True)
+    _write_artifacts(d, plan)
+    if not ledger_recorded:
+        _write_json(
+            d / "disclosure.json",
+            {
+                "recorded": False,
+                "reason": str(unrecorded_reason).strip(),
+                "ts": datetime.now(tz=timezone.utc).isoformat(timespec="seconds"),
+                "sig": config_sig,
+                "phase": phase or config.get("phase") or "unspecified",
+            },
+        )
     _write_json(
         d / "meta.json",
-        {
-            "ts": datetime.now(tz=timezone.utc).isoformat(timespec="seconds"),
-            "config_sig": config_sig,
-            "h6_deterministic": bool(h6_deterministic),
-            "aionis_version": _project_version(),
-            "schema": 2,
-        },
+        _meta_payload(config_sig, config, h6_deterministic, ledger_recorded),
     )
     log.info(
         "results_saved",
         config_sig=config_sig,
         n_ic_state=len(ic_state),
         n_ic_base=len(ic_base),
+        ledger_recorded=bool(ledger_recorded),
         dir=str(d),
     )
     return d
+
+
+def _write_artifacts(d: Path, plan: list[tuple[str, str, object]]) -> None:
+    for name, kind, obj in plan:
+        path = d / name
+        if kind == "json":
+            _write_json(path, obj)
+        elif kind == "ic":
+            _write_ic(path, obj)  # type: ignore[arg-type]
+        else:
+            obj.to_parquet(path)  # type: ignore[union-attr]
+
+
+def _meta_payload(
+    config_sig: str, config: dict, h6_deterministic: bool, ledger_recorded: bool,
+) -> dict:
+    return {
+        "ts": datetime.now(tz=timezone.utc).isoformat(timespec="seconds"),
+        "config_sig": config_sig,
+        "h6_deterministic": bool(h6_deterministic),
+        "aionis_version": _project_version(),
+        "schema": 2,
+        "sig_schema": config.get("sig_schema", 1),
+        "ledger_recorded": bool(ledger_recorded),
+    }
+
+
+def _append_ledger_row(ledger_path: Path, row: dict) -> None:
+    ledger_path = Path(ledger_path)
+    ledger_path.parent.mkdir(parents=True, exist_ok=True)
+    with open(ledger_path, "a", encoding="utf-8") as f:
+        f.write(json.dumps(row, ensure_ascii=False, default=str) + "\n")
 
 
 def load_run(config_sig: str, base: Path | str | None = None) -> dict:
@@ -258,6 +532,8 @@ def list_runs(
     """One summary dict per Phase B result dir, enriched with ledger reconciliation.
 
     Each entry: ``config_sig``, ``ts`` (artifact ts), ``h6_deterministic``,
+    ``sig_schema`` (the record-once epoch stamp from meta.json; legacy dirs that
+    predate it read as 1 — display default only, never rewritten on disk),
     ``mean_diff`` / ``ci_lo`` / ``ci_hi`` / ``n`` (from ``differential.json``),
     ``n_ic_state`` (months of IC), and ``ledger`` (``{"n_entries", "latest_ts",
     "latest_event"}`` or ``None`` if the sig is absent from the ledger).
@@ -306,6 +582,9 @@ def list_runs(
                 "config_sig": sig,
                 "ts": meta.get("ts"),
                 "h6_deterministic": bool(meta.get("h6_deterministic", False)),
+                # record-once epoch stamp: meta missing sig_schema => legacy run,
+                # displayed as schema 1 (read-side default; disk never rewritten).
+                "sig_schema": int(meta.get("sig_schema", 1)),
                 "mean_diff": diff.get("mean_diff"),
                 "ci_lo": diff.get("ci_lo"),
                 "ci_hi": diff.get("ci_hi"),

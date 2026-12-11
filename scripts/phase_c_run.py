@@ -17,6 +17,8 @@ from pathlib import Path
 import pandas as pd
 
 from aionis.config import settings
+from aionis.eval.frozen_sigs import FROZEN_C
+from aionis.eval.ledger_anchor import assert_artifacts_only_anchor
 from aionis.eval.phase_c import (
     BUNDLE_COLS,
     FEATURE_COLS,
@@ -107,6 +109,11 @@ def main() -> None:
     if artifacts_only:
         sig = hashlib.sha256(json.dumps(config, sort_keys=True).encode()).hexdigest()
         print(f"[C] ARTIFACTS-ONLY rerun (no ledger write); sig={sig}", flush=True)
+        # Entrance gate (record-once, before ANY metric is observed): a dirty tree
+        # or any sig drift (data/uv.lock/python env/code_identity) aborts here.
+        assert_artifacts_only_anchor(sig, config, FROZEN_C, phase="C")
+        print("[C] frozen sig matches; proceeding artifacts-only (unrecorded, "
+              "disclosed in run dir)", flush=True)
     else:
         sig = commit_config(config, LEDGER)  # HIGH-1: BEFORE any result
         print(f"[C] config_committed sig={sig}  (logged BEFORE result)", flush=True)
@@ -116,6 +123,12 @@ def main() -> None:
         bundle_broadcast=bundle_broadcast, earnings_long=earnings_long,
         sanity_broadcast=sanity_broadcast, config=config, sig=sig,
         ledger_path=None if artifacts_only else LEDGER, results_base=None,
+        allow_unrecorded=artifacts_only,
+        unrecorded_reason=(
+            "PHASE_C_NO_LEDGER=1 artifacts-only reproducibility rerun "
+            "(frozen-sig guard passed; zero ledger writes; disclosed in run dir)"
+            if artifacts_only else ""
+        ),
     )
 
     d = result["differential_macro_minus_base"]

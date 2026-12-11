@@ -24,13 +24,19 @@ from __future__ import annotations
 import datetime
 import hashlib
 import json
+import platform
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
 
 from aionis.config import settings
+from aionis.eval.frozen_sigs import FROZEN_B
 from aionis.eval.learner import FROZEN_PARAMS
+from aionis.eval.ledger_anchor import (
+    assert_artifacts_only_anchor,
+    assert_ledger_anchor,
+)
 from aionis.eval.metrics import diebold_mariano_mbb
 from aionis.eval.multiple_testing import harvey_liu_haircut
 from aionis.eval.phase_b_controls import lag_shift_filed, within_month_placebo
@@ -39,6 +45,7 @@ from aionis.eval.two_arm import compute_shared_folds, run_arm_oos
 from aionis.ingest.fundamentals import _DEFAULT_END_LAG
 from aionis.ingest.universe import load_pierrebrunelle_membership
 from aionis.reporting import results
+from aionis.reporting.code_identity import code_identity
 
 CACHE = settings.data_dir / "cache"
 HORIZON = 21
@@ -57,22 +64,48 @@ FEATURE_COLS = [
 # the true exploratory count; these bracket robustness).
 N_TRIALS_GRID = (1, 5, 20)
 
+# Disclosure reason for the artifacts-only (PHASE_B_NO_LEDGER=1) rerun path —
+# the non-empty reason required by the allow_unrecorded opt-in (record-once L3).
+NO_LEDGER_REASON = (
+    "PHASE_B_NO_LEDGER=1 artifacts-only reproducibility rerun "
+    "(frozen-sig guard passed; zero ledger writes; disclosed in run dir)"
+)
+
 
 def _sha(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest() if path.exists() else ""
 
 
 def _versions() -> dict:
+    # INV-04: the FULL python + numeric-stack versions are part of the frozen
+    # config, so one sig corresponds to exactly ONE resolved numeric environment
+    # (uv.lock resolves numpy/pandas per python_full_version markers). Full
+    # versions, not minors: wheel micro-versions can change numeric paths too.
     import arch
     import lightgbm
     import purgedcv
+    import scipy
+    import statsmodels
 
-    return {"lightgbm": lightgbm.__version__, "purgedcv": purgedcv.__version__,
-            "arch": arch.__version__}
+    return {
+        "lightgbm": lightgbm.__version__,
+        "purgedcv": purgedcv.__version__,
+        "arch": arch.__version__,
+        "python_full_version": platform.python_version(),
+        "numpy": np.__version__,
+        "pandas": pd.__version__,
+        "scipy": scipy.__version__,
+        "statsmodels": statsmodels.__version__,
+    }
 
 
 def _append(entry: dict) -> None:
-    with open("runs/ledger.jsonl", "a") as f:
+    # Absolute, settings-derived ledger path (record-once S4 companion fix): the
+    # previous CWD-relative "runs/ledger.jsonl" silently forked the ledger when
+    # the script ran from any other working directory.
+    ledger = results.DEFAULT_LEDGER
+    ledger.parent.mkdir(parents=True, exist_ok=True)
+    with open(ledger, "a") as f:
         f.write(json.dumps(entry, ensure_ascii=False) + "\n")
 
 
@@ -84,12 +117,19 @@ def load_cached() -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame]:
 
 
 def build_config() -> dict:
-    """The complete frozen config (HIGH-4). Its sha256 is the durable anchor."""
+    """The complete frozen config (HIGH-4). Its sha256 is the durable anchor.
+
+    sig_schema 2 (record-once epoch): the config now also embeds the workspace
+    ``code_identity`` (tracked src/aionis+scripts bytes) — a code edit is a NEW
+    sig, a NEW ledger row, a NEW run dir. Never a silent overwrite (INV-03).
+    """
     return {
         "feature_cols": FEATURE_COLS, "horizon": HORIZON, "n_splits": N_SPLITS,
         "embargo_sessions": EMBARGO, "cv_scheme": CV_SCHEME,
         "frozen_params": FROZEN_PARAMS, "end_lag_months": _DEFAULT_END_LAG,
         "versions": _versions(),
+        "sig_schema": 2,
+        "code_identity": code_identity(),
         "fund_sha256": _sha(CACHE / "phase_b_fundamentals.parquet"),
         "prices_sha256": _sha(CACHE / "phase_b_prices.parquet"),
         "membership_sha256": _sha(CACHE / "universe_pierrebrunelle.parquet"),
@@ -165,20 +205,26 @@ def main() -> None:
     if artifacts_only:
         sig = hashlib.sha256(json.dumps(config, sort_keys=True).encode()).hexdigest()
         print(f"[B] ARTIFACTS-ONLY rerun (no ledger write); sig={sig}", flush=True)
-        # sig-match guard: the rerun MUST be bit-identical (H6) to the frozen ledger
-        # row before any metric is observed / any artifact is written.
-        FROZEN = "17245a75d2d4cd17c68f36a9d0f4b4f7f3baf1db31b33b87be79e6e4a11400da"
-        if sig != FROZEN:
-            raise SystemExit(
-                f"[B] ABORT: rerun sig {sig} != frozen ledger sig {FROZEN} — "
-                "fund/prices/membership bytes, uv.lock, or lib versions drifted. "
-                "Do NOT write artifacts or a ledger row."
-            )
-        print(f"[B] sig matches frozen ledger sig ({sig}); proceeding artifacts-only",
-              flush=True)
+        # Entrance gate (record-once L3/L1, before ANY metric is observed): dirty
+        # tree cannot claim bit-identity to the frozen row; sig drift aborts.
+        assert_artifacts_only_anchor(sig, config, FROZEN_B, phase="B")
+        # Explicit allow_unrecorded opt-in + non-empty reason (the disclosure is
+        # written into the run dir — zero ledger writes, NO_LEDGER contract kept).
+        assert_ledger_anchor(
+            sig, config, None, phase="B",
+            allow_unrecorded=True, unrecorded_reason=NO_LEDGER_REASON,
+        )
+        print(
+            "[B] ARTIFACTS-ONLY (unrecorded, disclosed): disclosure.json + "
+            "meta.ledger_recorded=false will land in the run dir", flush=True,
+        )
     else:
         sig = commit_config(config)  # HIGH-1: BEFORE any result
         print(f"[5c] config_committed sig={sig}  (logged BEFORE result)", flush=True)
+        # commit-before-result assertion (INV-01): the row just appended MUST be
+        # reconcilable (sig + full config equality) before any metric is observed.
+        assert_ledger_anchor(sig, config, results.DEFAULT_LEDGER, phase="B")
+    recorded = not artifacts_only
 
     folds, ref = compute_shared_folds(px, mem, HORIZON, N_SPLITS, EMBARGO)
     print(f"[5c] shared folds={len(folds)}  ref rows={len(ref)}", flush=True)
@@ -225,6 +271,9 @@ def main() -> None:
         differential=diff, controls=ctrl, config=config,
         h6_deterministic=det_ok,
         oos_state=pan_s, oos_base=pan_b,
+        ledger_recorded=recorded,
+        unrecorded_reason=None if recorded else NO_LEDGER_REASON,
+        phase="B",
     )
     print(f"[5f] saved run artifacts -> {run_path}", flush=True)
 
