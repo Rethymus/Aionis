@@ -16,7 +16,9 @@ instead by the READ-ONLY reconciliation test T8 (``tests/test_record_once.py``),
 which asserts each constant equals the sig of the phase's LATEST
 ``config_committed`` row in the append-only ``runs/ledger.jsonl``. Any tampering
 with these constants — or any newer frozen row landing without a re-pin — trips
-T8 immediately.
+T8 immediately. (Note: the file is NOT excluded from the ``code_dirty`` flag, so
+between a constants edit and the commit that lands it, the tree reads dirty and
+the artifacts-only guards fail closed — the disclosed stage-freeze window.)
 
 sig_schema note (epoch boundary): these are schema-2 sigs
 (``config["sig_schema"] == 2``, config embeds ``code_identity`` + the full
@@ -26,17 +28,18 @@ the ledger — cross-epoch reconciliation compares METRIC VALUES, never sigs
 """
 from __future__ import annotations
 
-# Schema-2 frozen sigs, measured 2026-12-11 by the record-once implementation
-# batch (INV-03/01/04 remediation) via a canonical build_config() against the
-# frozen caches; each value is the config_sig of the phase's LATEST
-# config_committed ledger row (appended 2026-12-11, rows 72-75). workspace tree
-# at freeze: af54a32e84abfc9eebad63e2441982611c5adf6885108505e8a3fc73b938cc45,
-# code_dirty=True (the batch was uncommitted by dispatch order) — re-freeze
-# discipline: after any commit that moves the tracked src/aionis+scripts bytes,
-# re-measure and append a NEW config_committed row per phase, then update these
-# constants (a frozen_sigs edit is hash-neutral, so no cascade). T8 (read-only)
-# enforces hardcode == latest ledger row continuously.
-FROZEN_B = "609c3dae496efa79f149fa3e7f7afded254063cdd1a510b7ec46cd806b37892c"
-FROZEN_C = "0f574c9be80629edeb7980f98d2ed25017125040e643efc7dbc41cbb9d54394e"
-FROZEN_D = "6ca5732f2af1f10a87de642240dda2c9caddffd6d1ed5da7117d16563ea08aa3"
-FROZEN_E1 = "1a4c9d9cd48d24876136052d61abf118cca4f52bcb36ab1304329d1be798ec5f"
+# STAGE-2 clean freeze (D7 completion), measured 2026-12-11 on the post-fe820b4835
+# PRISTINE tree (code_dirty=False; workspace tree
+# 22b465b757b54c2138fb77fdd49afe4aaa4fa0f2b7bcaadc9b860d3878369c04) via canonical
+# build_config() per phase; each value is the config_sig of the phase's LATEST
+# config_committed ledger row (appended 2026-12-11, rows 76-79; the batch-1
+# dirty-epoch rows 72-75 remain valid history). Re-freeze discipline: after any
+# commit that moves the tracked src/aionis+scripts bytes (code edits OR an
+# autocrlf smudge from git restore/checkout), re-measure on the pristine tree and
+# append a NEW config_committed row per phase, then update these constants (a
+# frozen_sigs edit is hash-neutral — no cascade; it dirties the tree only until
+# the landing commit). T8 (read-only) enforces hardcode == latest ledger row.
+FROZEN_B = "47cfe30829618f2d9b23777a009f846276ba31959389edc113d4540c759358a9"
+FROZEN_C = "f90c6b94cd6e4e8406152845c050995031e75f8474dec8b33900abf1c25adc18"
+FROZEN_D = "db481662e69350a7d4aa5165039babed622c99b1be554ec4801314fb7e03f625"
+FROZEN_E1 = "d5056971fc9266130defcc98c2107484b96e064b3ab2f0c60c14da24360c6fb7"
