@@ -27,6 +27,7 @@ import { aionis, type ScoreDiagnosticsRow } from "@/data/aionis";
 import { useI18n } from "@/i18n/provider";
 import { fmtEmpty } from "@/lib/format";
 import { FrostedScrollArea } from "@/components/ui/frosted-scroll-area";
+import { fmtTpl } from "./atlas-divergence-prep";
 
 // Region order follows the panel's own sort (month asc, region lexicographic);
 // labels are literal locale-neutral tokens (force-camp precedent).
@@ -47,12 +48,6 @@ const M_L = 32;
 const M_R = 6;
 const PLOT_TOP = 8;
 const PLOT_BOTTOM = VB_H - 24;
-
-// The i18n provider's t() is a plain key lookup; dict values carry {var}
-// placeholders, so interpolation is applied here (divergence precedent).
-function fmtTpl(tpl: string, p: Record<string, string | number>): string {
-  return tpl.replace(/\{(\w+)\}/g, (m, k: string) => (k in p ? String(p[k]) : m));
-}
 
 // Deterministic ascending month order (byte compare — ISO-like keys sort
 // chronologically; no locale-dependent collation).

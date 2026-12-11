@@ -11,7 +11,8 @@ import { divergingColor, divergingIndex, divergingScale, diagram } from "@/compo
 import { niceTicks, scaleLinear } from "@/components/diagram/primitives";
 import { aionis } from "@/data/aionis";
 import { useI18n } from "@/i18n/provider";
-import { isNum, fmt, tf } from "./atlas-claims-prep";
+import { isNum, fmt } from "./atlas-claims-prep";
+import { fmtTpl } from "./atlas-divergence-prep";
 
 // --- pivot geometry + helpers (verbatim constants from the pre-split file) ---
 const SYM_MAX = 0.3; // |IC| that maps to the strongest diverging bucket
@@ -196,7 +197,7 @@ export function ClaimsForestChart() {
   const hasPoint = isNum(m.combined_ic);
   const hasCi = isNum(m.ci_lo) && isNum(m.ci_hi);
   const hasSesoi = isNum(m.sesoi);
-  const sesoiLabel = tf(t("atlas.forest.sesoi"), { v: fmt(m.sesoi, 2) });
+  const sesoiLabel = fmtTpl(t("atlas.forest.sesoi"), { v: fmt(m.sesoi, 2) });
   // TASK-DISP-G1 — display-derived t for the literature-context line (the
   // wrapper's verdict/caption math stays SSR in the parent).
   const se = hasCi ? (m.ci_hi - m.ci_lo) / (2 * 1.96) : null;
@@ -204,7 +205,7 @@ export function ClaimsForestChart() {
     se !== null && se > 0 && hasPoint ? m.combined_ic / se : null;
   const contextLine =
     derivedT !== null
-      ? tf(t("atlas.forest.context"), { t: fmt(derivedT, 2) })
+      ? fmtTpl(t("atlas.forest.context"), { t: fmt(derivedT, 2) })
       : null;
   return (
     <>

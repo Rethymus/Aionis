@@ -31,7 +31,8 @@ import {
 } from "@/components/ui/card";
 import { DiagramFigure } from "@/components/diagram/primitives";
 import dynamic from "next/dynamic";
-import { isNum, fmt, tf } from "./atlas-claims-prep";
+import { isNum, fmt } from "./atlas-claims-prep";
+import { fmtTpl } from "./atlas-divergence-prep";
 
 // Surgical split (round 119, divergence round-118 recipe): the two SVG bodies
 // hydrate from an async chunk; captions/tables/headers stay SSR above. The
@@ -66,7 +67,8 @@ const ClaimsForestChart = dynamic(
 // non-finite value as honestly missing — never coerce, never fabricate.
 // (`v is number` keeps the guard usable as a filter/narrower for the
 // number-or-null aggregates produced by the stability strip below.)
-// isNum/fmt/tf live in ./atlas-claims-prep (round-119 split).
+// isNum/fmt live in ./atlas-claims-prep (round-119 split); {var} interpolation
+// (fmtTpl) lives in ./atlas-divergence-prep (B2 single implementation).
 
 // Arithmetic mean over the finite values only; honestly null when a series
 // contributes nothing usable (renders as "—", never as 0).
@@ -101,7 +103,7 @@ function IcPivotFigure() {
   const rows = [...aionis.icMonthly].sort((a, b) =>
     a.month < b.month ? -1 : a.month > b.month ? 1 : 0,
   );
-  const countLine = tf(t("atlas.icpivot.n"), {
+  const countLine = fmtTpl(t("atlas.icpivot.n"), {
     n: String(rows.length),
     start: rows.length > 0 ? rows[0].month : "—",
     end: rows.length > 0 ? rows[rows.length - 1].month : "—",
@@ -202,7 +204,7 @@ function HalvesStabilityStrip() {
 
   const range = (h: (typeof firstHalf)[number][]): string =>
     h.length > 0 ? `${h[0].month} → ${h[h.length - 1].month}` : "—";
-  const noteLine = tf(t("atlas.icpivot.halves.note"), {
+  const noteLine = fmtTpl(t("atlas.icpivot.halves.note"), {
     n1: String(firstHalf.length),
     r1: range(firstHalf),
     n2: String(secondHalf.length),
@@ -262,8 +264,8 @@ function ForestFigure() {
   const m = aionis.metrics;
 
 
-  const sesoiLabel = tf(t("atlas.forest.sesoi"), { v: fmt(m.sesoi, 2) });
-  const verdictLine = tf(t("atlas.forest.verdict"), {
+  const sesoiLabel = fmtTpl(t("atlas.forest.sesoi"), { v: fmt(m.sesoi, 2) });
+  const verdictLine = fmtTpl(t("atlas.forest.verdict"), {
     v: m.verdict || "—",
     p: fmt(m.p, 3),
     n: isNum(m.n_months) ? String(m.n_months) : "—",

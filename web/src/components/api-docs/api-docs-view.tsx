@@ -11,6 +11,7 @@ import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
 import { useI18n } from "@/i18n/provider";
 import { aionis, type ApiCatalogEndpoint } from "@/data/aionis";
+import { PANEL_LABELS } from "@/lib/panel-labels";
 import { ProvenanceBadge } from "@/components/provenance-badge";
 import {
   TerminalIcon,
@@ -19,64 +20,6 @@ import {
   RssIcon,
   NetworkIcon,
 } from "lucide-react";
-
-// Literal-keyed panel names (shared with the data-health view).
-type PanelLabelKey =
-  | "datahealth.panel.metrics"
-  | "datahealth.panel.picks"
-  | "datahealth.panel.shorts"
-  | "datahealth.panel.picks_meta"
-  | "datahealth.panel.sector_breakdown"
-  | "datahealth.panel.picks_backtest"
-  | "datahealth.panel.ic_monthly"
-  | "datahealth.panel.pick_conviction"
-  | "datahealth.panel.model_health"
-  | "datahealth.panel.calibration_reliability"
-  | "datahealth.panel.power_floor"
-  | "datahealth.panel.sigma_survey"
-  | "datahealth.panel.bps_sweep"
-  | "datahealth.panel.evidence"
-  | "datahealth.panel.stock_universe"
-  | "datahealth.panel.themes"
-  | "datahealth.panel.theme_signals"
-  | "datahealth.panel.market_context"
-  | "datahealth.panel.macro_drivers"
-  | "datahealth.panel.taco"
-  | "datahealth.panel.form4"
-  | "datahealth.panel.reddit"
-  | "datahealth.panel.headline_provenance"
-  | "datahealth.panel.ledger_audit"
-  | "datahealth.panel.cot"
-  | "datahealth.panel.smart_money";
-
-const PANEL_LABELS: Record<string, PanelLabelKey> = {
-  metrics: "datahealth.panel.metrics",
-  picks: "datahealth.panel.picks",
-  shorts: "datahealth.panel.shorts",
-  picks_meta: "datahealth.panel.picks_meta",
-  sector_breakdown: "datahealth.panel.sector_breakdown",
-  picks_backtest: "datahealth.panel.picks_backtest",
-  ic_monthly: "datahealth.panel.ic_monthly",
-  pick_conviction: "datahealth.panel.pick_conviction",
-  model_health: "datahealth.panel.model_health",
-  calibration_reliability: "datahealth.panel.calibration_reliability",
-  power_floor: "datahealth.panel.power_floor",
-  sigma_survey: "datahealth.panel.sigma_survey",
-  bps_sweep: "datahealth.panel.bps_sweep",
-  evidence: "datahealth.panel.evidence",
-  stock_universe: "datahealth.panel.stock_universe",
-  themes: "datahealth.panel.themes",
-  theme_signals: "datahealth.panel.theme_signals",
-  market_context: "datahealth.panel.market_context",
-  macro_drivers: "datahealth.panel.macro_drivers",
-  taco: "datahealth.panel.taco",
-  form4: "datahealth.panel.form4",
-  reddit: "datahealth.panel.reddit",
-  headline_provenance: "datahealth.panel.headline_provenance",
-  ledger_audit: "datahealth.panel.ledger_audit",
-  cot: "datahealth.panel.cot",
-  smart_money: "datahealth.panel.smart_money",
-};
 
 type Freshness = "daily" | "cadence" | "frozen" | "planned";
 
