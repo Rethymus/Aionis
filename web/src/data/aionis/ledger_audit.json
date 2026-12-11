@@ -474,8 +474,8 @@
       "frozen_before_result": true
     }
   ],
-  "n_total_rows": 79,
+  "n_total_rows": 80,
   "n_claim_rows": 43,
   "identity_note": "config_committed rows always precede their matching result row in this timeline \u2014 that ordering is the anti-leakage contract: the frozen config's sha256 is logged before any OOS metric is observed.",
-  "snapshot_ts": "2026-12-11T04:03:39.048168+00:00"
+  "snapshot_ts": "2026-12-11T10:43:22.478403+00:00"
 }

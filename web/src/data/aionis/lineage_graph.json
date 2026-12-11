@@ -1,14 +1,14 @@
 {
  "status": "ok",
- "as_of": "2026-12-09",
+ "as_of": "2026-12-10",
  "source_panels": [
   "form13f",
   "def14a_persons",
   "stakes_13g",
   "smart_money"
  ],
- "n_nodes": 156,
- "n_edges": 824,
+ "n_nodes": 152,
+ "n_edges": 817,
  "nodes": [
   {
    "id": "i:0000807249",
@@ -700,6 +700,22 @@
    }
   },
   {
+   "id": "p:ADAM J. CHILL",
+   "type": "person",
+   "label": "Adam J. Chill",
+   "zh_label": null,
+   "lanes": [
+    "def14a"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 1,
+    "co_target": 0
+   }
+  },
+  {
    "id": "p:AL KAPOOR",
    "type": "person",
    "label": "Al Kapoor",
@@ -748,41 +764,9 @@
    }
   },
   {
-   "id": "p:ALAN M. GRAYSON",
-   "type": "person",
-   "label": "Alan M. Grayson",
-   "zh_label": null,
-   "lanes": [
-    "def14a"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 2,
-    "co_target": 0
-   }
-  },
-  {
    "id": "p:ALBERT A. MANZONE",
    "type": "person",
    "label": "Albert A. Manzone",
-   "zh_label": null,
-   "lanes": [
-    "def14a"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 1,
-    "co_target": 0
-   }
-  },
-  {
-   "id": "p:ALEX P. HAMILTON",
-   "type": "person",
-   "label": "Alex P. Hamilton",
    "zh_label": null,
    "lanes": [
     "def14a"
@@ -812,9 +796,25 @@
    }
   },
   {
-   "id": "p:ALLISON SURETTE",
+   "id": "p:ALLEN A. SPIZZO",
    "type": "person",
-   "label": "Allison Surette",
+   "label": "Allen A. Spizzo",
+   "zh_label": null,
+   "lanes": [
+    "def14a"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 1,
+    "co_target": 0
+   }
+  },
+  {
+   "id": "p:AMARDEEP SINGH",
+   "type": "person",
+   "label": "Amardeep Singh",
    "zh_label": null,
    "lanes": [
     "def14a"
@@ -860,22 +860,6 @@
    }
   },
   {
-   "id": "p:ANDRE SOKHN",
-   "type": "person",
-   "label": "Andre Sokhn",
-   "zh_label": null,
-   "lanes": [
-    "def14a"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 2,
-    "co_target": 0
-   }
-  },
-  {
    "id": "p:ANDREW AXELROD",
    "type": "person",
    "label": "Andrew Axelrod",
@@ -888,22 +872,6 @@
    "degree": {
     "co_hold": 0,
     "co_board": 1,
-    "co_target": 0
-   }
-  },
-  {
-   "id": "p:ANDREW M. KELLER",
-   "type": "person",
-   "label": "Andrew M. Keller",
-   "zh_label": null,
-   "lanes": [
-    "def14a"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 2,
     "co_target": 0
    }
   },
@@ -927,22 +895,6 @@
    "id": "p:ANTHONY D. EISENBERG FOR",
    "type": "person",
    "label": "Anthony D. Eisenberg For",
-   "zh_label": null,
-   "lanes": [
-    "def14a"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 1,
-    "co_target": 0
-   }
-  },
-  {
-   "id": "p:ANTHONY J. GAETA",
-   "type": "person",
-   "label": "Anthony J. Gaeta",
    "zh_label": null,
    "lanes": [
     "def14a"
@@ -1020,6 +972,22 @@
    }
   },
   {
+   "id": "p:ASHISH K. KULKARNI",
+   "type": "person",
+   "label": "Ashish K. Kulkarni",
+   "zh_label": null,
+   "lanes": [
+    "def14a"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 1,
+    "co_target": 0
+   }
+  },
+  {
    "id": "p:AVRAHAM SHEMESH",
    "type": "person",
    "label": "Avraham Shemesh",
@@ -1055,6 +1023,38 @@
    "id": "p:BENNETT KURTZ",
    "type": "person",
    "label": "Bennett Kurtz",
+   "zh_label": null,
+   "lanes": [
+    "def14a"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 1,
+    "co_target": 0
+   }
+  },
+  {
+   "id": "p:BENNETT WEINTRAUB",
+   "type": "person",
+   "label": "Bennett Weintraub",
+   "zh_label": null,
+   "lanes": [
+    "def14a"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 1,
+    "co_target": 0
+   }
+  },
+  {
+   "id": "p:BERNARD M. BARUCH COLLEGE",
+   "type": "person",
+   "label": "Bernard M. Baruch College",
    "zh_label": null,
    "lanes": [
     "def14a"
@@ -1111,22 +1111,6 @@
    "manager_routable": false,
    "degree": {
     "co_hold": 0,
-    "co_board": 4,
-    "co_target": 0
-   }
-  },
-  {
-   "id": "p:DONALD J. TRUMP",
-   "type": "person",
-   "label": "Donald J. Trump",
-   "zh_label": null,
-   "lanes": [
-    "def14a"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
     "co_board": 2,
     "co_target": 0
    }
@@ -1144,54 +1128,6 @@
    "degree": {
     "co_hold": 0,
     "co_board": 1,
-    "co_target": 0
-   }
-  },
-  {
-   "id": "p:EXECUTIVE OFFICER",
-   "type": "person",
-   "label": "Executive Officer",
-   "zh_label": null,
-   "lanes": [
-    "def14a"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 1,
-    "co_target": 0
-   }
-  },
-  {
-   "id": "p:HOWARD S. JONAS",
-   "type": "person",
-   "label": "Howard S. Jonas",
-   "zh_label": null,
-   "lanes": [
-    "def14a"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 3,
-    "co_target": 0
-   }
-  },
-  {
-   "id": "p:JOYCE J. MASON",
-   "type": "person",
-   "label": "Joyce J. Mason",
-   "zh_label": null,
-   "lanes": [
-    "def14a"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 3,
     "co_target": 0
    }
   },
@@ -2510,6 +2446,19 @@
  ],
  "edges": [
   {
+   "a": "p:ADAM J. CHILL",
+   "b": "p:BERNARD M. BARUCH COLLEGE",
+   "type": "co_board",
+   "w": 1,
+   "shared": [
+    {
+     "company": "MUSTANG BIO, INC.",
+     "tk": "MBIO"
+    }
+   ],
+   "truncated": false
+  },
+  {
    "a": "p:AL KAPOOR",
    "b": "p:ALBERT A. MANZONE",
    "type": "co_board",
@@ -2549,45 +2498,6 @@
    "truncated": false
   },
   {
-   "a": "p:ALAN M. GRAYSON",
-   "b": "p:HOWARD S. JONAS",
-   "type": "co_board",
-   "w": 1,
-   "shared": [
-    {
-     "company": "Rafael Holdings, Inc.",
-     "tk": "RFL"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "p:ALAN M. GRAYSON",
-   "b": "p:JOYCE J. MASON",
-   "type": "co_board",
-   "w": 1,
-   "shared": [
-    {
-     "company": "Rafael Holdings, Inc.",
-     "tk": "RFL"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "p:ALEX P. HAMILTON",
-   "b": "p:EXECUTIVE OFFICER",
-   "type": "co_board",
-   "w": 1,
-   "shared": [
-    {
-     "company": "MANGOCEUTICALS, INC.",
-     "tk": "MGRX"
-    }
-   ],
-   "truncated": false
-  },
-  {
    "a": "p:ALICIA K. HARRISON",
    "b": "p:AVRAHAM SHEMESH",
    "type": "co_board",
@@ -2601,14 +2511,27 @@
    "truncated": false
   },
   {
-   "a": "p:ALLISON SURETTE",
-   "b": "p:ANTHONY J. GAETA",
+   "a": "p:ALLEN A. SPIZZO",
+   "b": "p:ASHISH K. KULKARNI",
    "type": "co_board",
    "w": 1,
    "shared": [
     {
-     "company": "DESTINATION XL GROUP, INC.",
-     "tk": "DXLG"
+     "company": "ASHLAND INC.",
+     "tk": "ASH"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:AMARDEEP SINGH",
+   "b": "p:BENNETT WEINTRAUB",
+   "type": "co_board",
+   "w": 1,
+   "shared": [
+    {
+     "company": "Apimeds Pharmaceuticals US, Inc.",
+     "tk": "APUS"
     }
    ],
    "truncated": false
@@ -2635,45 +2558,6 @@
     {
      "company": "NEW JERSEY RESOURCES CORP",
      "tk": "NJR"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "p:ANDRE SOKHN",
-   "b": "p:ANDREW M. KELLER",
-   "type": "co_board",
-   "w": 1,
-   "shared": [
-    {
-     "company": "Sunshine Biopharma Inc.",
-     "tk": null
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "p:ANDRE SOKHN",
-   "b": "p:DAVID NATAN",
-   "type": "co_board",
-   "w": 1,
-   "shared": [
-    {
-     "company": "Sunshine Biopharma Inc.",
-     "tk": null
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "p:ANDREW M. KELLER",
-   "b": "p:DAVID NATAN",
-   "type": "co_board",
-   "w": 1,
-   "shared": [
-    {
-     "company": "Sunshine Biopharma Inc.",
-     "tk": null
     }
    ],
    "truncated": false
@@ -2757,32 +2641,6 @@
    "truncated": false
   },
   {
-   "a": "p:DONALD J. TRUMP",
-   "b": "p:HOWARD S. JONAS",
-   "type": "co_board",
-   "w": 1,
-   "shared": [
-    {
-     "company": "Zedge, Inc.",
-     "tk": "ZDGE"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "p:DONALD J. TRUMP",
-   "b": "p:JOYCE J. MASON",
-   "type": "co_board",
-   "w": 1,
-   "shared": [
-    {
-     "company": "Zedge, Inc.",
-     "tk": "ZDGE"
-    }
-   ],
-   "truncated": false
-  },
-  {
    "a": "p:EVAN M. GRAJ",
    "b": "p:WILLIAM W. SNYDER",
    "type": "co_board",
@@ -2795,23 +2653,6 @@
     {
      "company": "PANTAGES CAPITAL ACQUISITION Corp",
      "tk": null
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "p:HOWARD S. JONAS",
-   "b": "p:JOYCE J. MASON",
-   "type": "co_board",
-   "w": 2,
-   "shared": [
-    {
-     "company": "Rafael Holdings, Inc.",
-     "tk": "RFL"
-    },
-    {
-     "company": "Zedge, Inc.",
-     "tk": "ZDGE"
     }
    ],
    "truncated": false
@@ -24455,6 +24296,20 @@
    "stock_routable": false
   },
   {
+   "tk": "ASH",
+   "name": "ASHLAND INC.",
+   "in": [
+    "13f",
+    "def14a"
+   ],
+   "counts": {
+    "managers": 1,
+    "persons": 2,
+    "stakers": 0
+   },
+   "stock_routable": false
+  },
+  {
    "tk": "BGLC",
    "name": "BioNexus Gene Lab Corp",
    "in": [
@@ -24525,6 +24380,20 @@
    "stock_routable": false
   },
   {
+   "tk": "DE",
+   "name": "ACUITY INC.",
+   "in": [
+    "13f",
+    "def14a"
+   ],
+   "counts": {
+    "managers": 3,
+    "persons": 1,
+    "stakers": 0
+   },
+   "stock_routable": true
+  },
+  {
    "tk": "EQH",
    "name": "Equitable Holdings, Inc.",
    "in": [
@@ -24565,6 +24434,20 @@
     "stakers": 1
    },
    "stock_routable": true
+  },
+  {
+   "tk": "FPS",
+   "name": "Forgent Power Solutions, Inc.",
+   "in": [
+    "13f",
+    "def14a"
+   ],
+   "counts": {
+    "managers": 1,
+    "persons": 1,
+    "stakers": 0
+   },
+   "stock_routable": false
   },
   {
    "tk": "HGV",
@@ -24925,7 +24808,7 @@
    "isolated_managers": 0
   },
   "def14a": {
-   "basis": "top_persons export: 50 most-seated of 545 upstream persons; 102/150 filings with persons (68.0%)",
+   "basis": "top_persons export: 50 most-seated of 551 upstream persons; 98/150 filings with persons (65.3%)",
    "same_name_merges_possible": true
   },
   "13dg": {
@@ -24934,5 +24817,5 @@
   }
  },
  "methodology": "Force-camp relationship graph DERIVED at export time from four COMMITTED panels (form13f x def14a_persons x stakes_13g union smart_money) \u2014 zero new fetches, display-only. Edges are pairwise projections over as-filed disclosure facts: co_hold = two curated managers' VISIBLE BOOKS (latest quarter, up to 50 positions each; the full books are larger) share a position key (ticker, else CUSIP); co_board = two proxy-statement top persons seat the same company (exact company-name match resolves the ticker); co_target = two different filers INDEPENDENTLY SEPARATELY FILED stakes converging on the same target issuer within the visible SC 13D/13G windows. Identity rule: a window filer merges into an institution node ONLY when its trimmed-uppercase name equals a curated manager's name exactly \u2014 no fuzzy matching, no name list. The three overlaps are factual coincidences of separate filings: joint filings stay verbatim (members NOT DECOMPOSED), no COORDINATION is implied and no consortium claim is made. Weights are integer counts of shared items (lists capped at 8, truncated flag set beyond). Coverage is bounded by construction \u2014 see the coverage.basis strings (visible books, a 50-person proxy export over the newest filings, latest filing windows only). A restatement of public SEC EDGAR disclosures only: NO PRICES, NO RETURNS, no performance claims; never part of any OOS pipeline.",
- "snapshot_ts": "2026-12-11T04:03:45.485379+00:00"
+ "snapshot_ts": "2026-12-11T10:43:31.923589+00:00"
 }

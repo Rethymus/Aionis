@@ -2,8 +2,8 @@
   "status": "ok",
   "as_of": "2026-12-11",
   "n_tracked": 57,
-  "n_changed": 17,
-  "n_as_of_advanced": 3,
+  "n_changed": 21,
+  "n_as_of_advanced": 9,
   "changes": [
     {
       "file": "sigma_survey",
@@ -87,10 +87,10 @@
     },
     {
       "file": "taco",
-      "changed": true,
+      "changed": false,
       "as_of_before": null,
       "as_of_after": null,
-      "sha_before": "487d3f9c6ff0",
+      "sha_before": "496e27745252",
       "sha_after": "496e27745252"
     },
     {
@@ -127,11 +127,11 @@
     },
     {
       "file": "themes",
-      "changed": false,
+      "changed": true,
       "as_of_before": null,
       "as_of_after": null,
       "sha_before": "54a36f893c03",
-      "sha_after": "54a36f893c03"
+      "sha_after": "cd7792fa70b4"
     },
     {
       "file": "theme_signals",
@@ -167,27 +167,27 @@
     },
     {
       "file": "form4",
-      "changed": false,
+      "changed": true,
       "as_of_before": null,
       "as_of_after": null,
       "sha_before": "cc55bbff9103",
-      "sha_after": "cc55bbff9103"
+      "sha_after": "9c693222bc1b"
     },
     {
       "file": "form8k",
-      "changed": false,
+      "changed": true,
       "as_of_before": "2026-12-09",
-      "as_of_after": "2026-12-09",
+      "as_of_after": "2026-12-10",
       "sha_before": "e64a0bf76829",
-      "sha_after": "e64a0bf76829"
+      "sha_after": "e1f15ea68bfe"
     },
     {
       "file": "news_feed",
-      "changed": false,
+      "changed": true,
       "as_of_before": "2026-12-09T23:45:00Z",
-      "as_of_after": "2026-12-09T23:45:00Z",
+      "as_of_after": "2026-12-10T15:00:00Z",
       "sha_before": "2ab5a18577b1",
-      "sha_after": "2ab5a18577b1"
+      "sha_after": "70baecd6d4b8"
     },
     {
       "file": "form_ipo",
@@ -199,11 +199,11 @@
     },
     {
       "file": "form_d",
-      "changed": false,
+      "changed": true,
       "as_of_before": "2026-12-09",
-      "as_of_after": "2026-12-09",
+      "as_of_after": "2026-12-10",
       "sha_before": "9c0786b93fe9",
-      "sha_after": "9c0786b93fe9"
+      "sha_after": "4c68a08677fa"
     },
     {
       "file": "form_def14a",
@@ -215,19 +215,19 @@
     },
     {
       "file": "def14a_persons",
-      "changed": false,
+      "changed": true,
       "as_of_before": "2026-12-09",
-      "as_of_after": "2026-12-09",
+      "as_of_after": "2026-12-10",
       "sha_before": "022acabd2778",
-      "sha_after": "022acabd2778"
+      "sha_after": "4b05da76ec15"
     },
     {
       "file": "filing_stream",
-      "changed": false,
+      "changed": true,
       "as_of_before": "2026-12-09",
-      "as_of_after": "2026-12-09",
+      "as_of_after": "2026-12-10",
       "sha_before": "b4ab04241b07",
-      "sha_after": "b4ab04241b07"
+      "sha_after": "a2bde8c97ecc"
     },
     {
       "file": "politician_trades",
@@ -279,19 +279,19 @@
     },
     {
       "file": "market_context",
-      "changed": true,
+      "changed": false,
       "as_of_before": null,
       "as_of_after": null,
-      "sha_before": "877db35b281d",
+      "sha_before": "82bbc337245b",
       "sha_after": "82bbc337245b"
     },
     {
       "file": "macro_drivers",
-      "changed": false,
+      "changed": true,
       "as_of_before": null,
       "as_of_after": null,
       "sha_before": "47eeab0c0bae",
-      "sha_after": "47eeab0c0bae"
+      "sha_after": "b0639476eb50"
     },
     {
       "file": "smart_money",
@@ -303,27 +303,27 @@
     },
     {
       "file": "stakes_13g",
-      "changed": true,
+      "changed": false,
       "as_of_before": "2026-12-04",
       "as_of_after": "2026-12-04",
-      "sha_before": "50ca5b825b5b",
+      "sha_before": "4eab6ef4bbb1",
       "sha_after": "4eab6ef4bbb1"
     },
     {
       "file": "ark",
-      "changed": false,
+      "changed": true,
       "as_of_before": "2026-12-10",
-      "as_of_after": "2026-12-10",
+      "as_of_after": "2026-12-11",
       "sha_before": "df57e14a5c9d",
-      "sha_after": "df57e14a5c9d"
+      "sha_after": "15819a7d3eac"
     },
     {
       "file": "theme_etfs",
       "changed": true,
       "as_of_before": "2026-12-09",
-      "as_of_after": "2026-12-09",
-      "sha_before": "e328c122c2c9",
-      "sha_after": "7394054611be"
+      "as_of_after": "2026-12-10",
+      "sha_before": "7394054611be",
+      "sha_after": "e29c8161b795"
     },
     {
       "file": "reddit_meta",
@@ -336,18 +336,18 @@
     {
       "file": "reddit_trending",
       "changed": true,
-      "as_of_before": "2026-12-10T10:36:36+00:00",
-      "as_of_after": "2026-12-10T16:04:11+00:00",
-      "sha_before": "0872aa332cbe",
-      "sha_after": "f1c6e2349d94"
+      "as_of_before": "2026-12-10T16:04:11+00:00",
+      "as_of_after": "2026-12-11T10:37:08+00:00",
+      "sha_before": "f1c6e2349d94",
+      "sha_after": "76a82ec75c2d"
     },
     {
       "file": "ledger_audit",
       "changed": true,
       "as_of_before": null,
       "as_of_after": null,
-      "sha_before": "69a18cfc20ad",
-      "sha_after": "31af2ce799aa"
+      "sha_before": "31af2ce799aa",
+      "sha_after": "9317b70b99dd"
     },
     {
       "file": "horizon_robustness",
@@ -367,18 +367,18 @@
     },
     {
       "file": "model_card",
-      "changed": true,
+      "changed": false,
       "as_of_before": null,
       "as_of_after": null,
-      "sha_before": "f9044efd1fa5",
+      "sha_before": "5864b552f4a4",
       "sha_after": "5864b552f4a4"
     },
     {
       "file": "model_inventory",
-      "changed": true,
-      "as_of_before": "2026-08-08T19:23:40.669658+00:00",
+      "changed": false,
+      "as_of_before": "2026-12-11T03:04:58+00:00",
       "as_of_after": "2026-12-11T03:04:58+00:00",
-      "sha_before": "edd5a91b7e87",
+      "sha_before": "171a55d30e6e",
       "sha_after": "171a55d30e6e"
     },
     {
@@ -399,11 +399,11 @@
     },
     {
       "file": "stock_universe",
-      "changed": false,
+      "changed": true,
       "as_of_before": "{'us': '2026-06-30', 'cn': '2026-08-03'}",
       "as_of_after": "{'us': '2026-06-30', 'cn': '2026-08-03'}",
       "sha_before": "82f1e1e2a95a",
-      "sha_after": "82f1e1e2a95a"
+      "sha_after": "b364a43f6062"
     },
     {
       "file": "executives",
@@ -423,45 +423,45 @@
     },
     {
       "file": "knowledge_shelf",
-      "changed": true,
-      "as_of_before": "2026-12-10",
+      "changed": false,
+      "as_of_before": "2026-12-11",
       "as_of_after": "2026-12-11",
-      "sha_before": "c1dbbb553aff",
-      "sha_after": "87281473e51e"
+      "sha_before": "0ba858e79b17",
+      "sha_after": "0ba858e79b17"
     },
     {
       "file": "evidence_matrix",
-      "changed": true,
+      "changed": false,
       "as_of_before": "2026-08-05",
       "as_of_after": "2026-08-05",
-      "sha_before": "0d0086b01602",
-      "sha_after": "0983cb2b317d"
+      "sha_before": "83120e8167ae",
+      "sha_after": "83120e8167ae"
     },
     {
       "file": "lineage_graph",
-      "changed": false,
+      "changed": true,
       "as_of_before": "2026-12-09",
-      "as_of_after": "2026-12-09",
+      "as_of_after": "2026-12-10",
       "sha_before": "eb1ba484e531",
-      "sha_after": "eb1ba484e531"
+      "sha_after": "91899a0a3f8e"
     },
     {
       "file": "data_health",
       "changed": true,
       "as_of_before": null,
       "as_of_after": null,
-      "sha_before": "aae4d117d0eb",
-      "sha_after": "29eca88338a6"
+      "sha_before": "29eca88338a6",
+      "sha_after": "57f8bec1098e"
     },
     {
       "file": "api_catalog",
       "changed": true,
       "as_of_before": null,
       "as_of_after": null,
-      "sha_before": "c9e01fafc9cc",
-      "sha_after": "0e0cc14574c8"
+      "sha_before": "0e0cc14574c8",
+      "sha_after": "876f509922ea"
     }
   ],
   "methodology": "Per-panel committed-transition registry captured by the export wrapper (sha256[:12] + as_of before/after each exporter run). changed=false means byte-identical this run (honest no-op). Display-only view over git history; the audit trail of record is runs/ + the repository itself.",
-  "snapshot_ts": "2026-12-11T04:03:45.758847+00:00"
+  "snapshot_ts": "2026-12-11T10:43:32.274161+00:00"
 }
