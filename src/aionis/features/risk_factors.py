@@ -17,8 +17,6 @@ log = structlog.get_logger()
 
 # Constants
 _EPS = 1e-9
-_DAYS_PER_MONTH = 21
-_DAYS_PER_YEAR = 252
 _DOWNSIDE_BETA_WINDOW = 252  # ~1 year for downside beta
 _IDIO_VOL_WINDOW = 63  # ~3 months for idiosyncratic vol
 _TAIL_RISK_WINDOW = 63  # ~3 months for tail risk metrics

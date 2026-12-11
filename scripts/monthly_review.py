@@ -1405,20 +1405,6 @@ def active_lessons_view(handoff_text: str) -> tuple[str, list[str]] | None:
     return latest_month, lines
 
 
-def latest_lessons_block(handoff_text: str) -> tuple[str, str] | None:
-    """(month, block) of the most recent lessons block in the handoff, or
-    None. A block runs from its header to the next header (or EOF)."""
-    matches = list(LESSON_HEADER_RE.finditer(handoff_text))
-    if not matches:
-        return None
-    last = matches[-1]
-    end = matches[-1].end()
-    nxt = LESSON_HEADER_RE.search(handoff_text, end)
-    block = handoff_text[last.start(): nxt.start() if nxt
-                         else len(handoff_text)].rstrip()
-    return last.group(1), block
-
-
 def append_lessons(text: str, month: str, handoff_path: Path) -> int:
     """Reflexion step-4 writeback: append this month's lesson block to
     state/handoff.md. APPEND-ONLY by construction — existing bytes are never

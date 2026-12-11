@@ -211,24 +211,6 @@ def _differential_forest(runs: list[dict]) -> go.Figure:
     return fig
 
 
-def _score_vs_return_scatter(oos: pd.DataFrame) -> go.Figure:
-    """Fit: score vs forward-return (subsampled) + the full-data Spearman rank-corr."""
-    df = oos.dropna(subset=["score", "y_fwd_ret"])
-    rho = df["score"].corr(df["y_fwd_ret"], method="spearman")
-    n = len(df)
-    sub = df.sample(min(10_000, n), random_state=0) if n else df
-    fig = go.Figure(go.Scatter(x=sub["score"], y=sub["y_fwd_ret"], mode="markers",
-                               marker={"size": 3, "opacity": 0.2, "color": COLOR_TREATMENT},
-                               showlegend=False))
-    fig.add_hline(y=0, line_dash="dot", line_color="grey")
-    fig.add_vline(x=0, line_dash="dot", line_color="grey")
-    fig.update_layout(xaxis_title="OOS score", yaxis_title="forward return",
-                      height=340, margin=dict(l=10, r=10, t=40, b=10),
-                      title=f"score vs forward-return (Spearman {rho:+.4f}; n={n}; "
-                            f"{len(sub)} plotted)")
-    return fig
-
-
 def _score_vs_return_scatter_with_fit(oos: pd.DataFrame) -> go.Figure:
     """Fit: score vs forward-return with regression line + R² annotation."""
     from dashboard.views.helpers import _regression_line_coords

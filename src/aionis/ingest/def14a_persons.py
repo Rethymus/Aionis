@@ -111,7 +111,6 @@ _ROLE_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
 )
 ROLE_ORDER: tuple[str, ...] = tuple(k for k, _ in _ROLE_PATTERNS)
 _CHIEF_ROLES = frozenset({"ceo", "cfo", "coo", "cto"})
-_DIRECTOR_ROLES = frozenset({"director", "chairman"})
 
 # "Advisor to the Chief Executive Officer" is NOT a CEO — a chief-role match
 # whose immediate prefix reads advisor/consultant/assistant/deputy/reports-to

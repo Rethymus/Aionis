@@ -48,7 +48,6 @@ log = structlog.get_logger()
 # BTS Socrata (first-party programmatic distribution; www.bts.gov is Akamai-gated).
 _BTS_RESOURCE_URL = "https://data.bts.gov/resource/bw6n-ddqk.json"
 _BTS_QUERY = "?$select=obs_date,tsi_freight&$order=obs_date%20ASC&$limit=2000"
-_BTS_SOURCE_URL = "https://data.bts.gov/Research-and-Statistics/Transportation-Services-Index-and-Seasonally-Adjus/bw6n-ddqk"
 
 # FRED auxiliary: BLS CES truck-transportation employment (NAICS 484).
 TRUCK_EMP_SERIES = "CES4348400001"

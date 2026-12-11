@@ -52,7 +52,6 @@ MARKETS: dict[str, tuple[str, ...]] = {
 # Historical years 2016-2025 are immutable/frozen once cached in OUT.
 # Incremental runs only fetch the current year (and skip entirely on non-Friday
 # days when current-year rows are already present in OUT).
-FROZEN_HISTORY_END = 2025
 YEARS: tuple[int, ...] = tuple(range(2016, 2027))
 LONG_C = "Noncommercial Positions-Long (All)"
 SHORT_C = "Noncommercial Positions-Short (All)"

@@ -35,6 +35,12 @@ schema 2 without writing any new ledger row.
 - Dashboard: `dashboard/app.py` `view_fit_quality` (line 531) reads
   `run.get("oos_state")` (line 544); when present it renders
   `_score_vs_return_scatter` + `_quantile_spread_chart`, else `st.info(...)`.
+  - **批注 (2026-12-11, A 批减码)**: plain 变体 `_score_vs_return_scatter` 已按
+    `reports/design/2026-12-11-deletion-plan-python.md` A-2 删除（删前终核全仓
+    rg -w 零引用；本任务自 2026-07-30 BLOCKED 且自荐 DROP，其渲染描述实指
+    `_score_vs_return_scatter_with_fit` 行为，该 with_fit 变体仍存活并被
+    `dashboard/views/fit.py` 消费）。若本任务复活，请消费 with_fit 变体，
+    plain 版不再恢复。
 - **CRITICAL — Phase B has NO no-ledger gate today.** `scripts/phase_b_run.py`
   `main()` ALWAYS calls `commit_config(...)` (line 153, writes `config_committed`)
   AND ALWAYS appends `confirmatory:first` (line 204). Phase C/D/E1 all have an

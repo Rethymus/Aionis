@@ -84,12 +84,6 @@ def _clean_number(num_str: str | None) -> float | None:
         return None
 
 
-def _find_text(parent: ET.Element, tag: str, namespace: dict[str, str] | None = None) -> str | None:
-    """Find direct child element and return its text, or None."""
-    elem = parent.find(tag, namespace)
-    return elem.text if elem is not None and elem.text else None
-
-
 def parse_form4_xml(xml_text: str) -> list[Form4Transaction]:
     """Parse Form 4 XML content and extract non-derivative transactions.
 

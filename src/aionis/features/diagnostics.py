@@ -32,14 +32,6 @@ VERDICT_ALL_MISSING = "ALL_MISSING"    # Coverage 0 (no valid values)
 VERDICT_FEW_VALID = "FEW_VALID"        # Non-missing count below minimum
 VERDICT_VARIATION = "VARIATION"        # Real cross-sectional spread
 
-_ALL_VERDICTS = (
-    VERDICT_CONSTANT,
-    VERDICT_NEAR_CONSTANT,
-    VERDICT_ALL_MISSING,
-    VERDICT_FEW_VALID,
-    VERDICT_VARIATION,
-)
-
 
 def feature_variation_diagnostics(
     features: pd.DataFrame,

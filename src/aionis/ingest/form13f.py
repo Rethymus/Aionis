@@ -67,10 +67,6 @@ _HOLDING_COLUMNS = [
     "issuer", "title_class", "cusip", "value_usd", "shares", "option_type",
 ]
 
-# Change directions for the quarter-over-quarter frame diff (display enum;
-# mirrored in web/src/data/aionis/index.ts Form13fChange.direction).
-_DIRECTIONS = ("new", "increased", "reduced", "exited")
-
 
 @dataclass(frozen=True)
 class Form13fHolding:

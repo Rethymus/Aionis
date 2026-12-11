@@ -47,7 +47,6 @@ import numpy as np
 import pandas as pd
 
 _MIN_HISTORY_DAYS = 14  # minimum trailing window for stable velocity
-_SENTIMENT_RANGE = (-1.0, 1.0)  # valid sentiment bounds (for validation, not enforcement)
 
 
 @dataclass(frozen=True)

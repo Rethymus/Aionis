@@ -707,9 +707,7 @@ _CLAIMS: tuple[dict, ...] = (
         "prereg_doc": "docs/phase-e-preregistration.md",
     },
 )
-_TRACK_C_LEDGER_ROW = 49
 _TRACK_C_PREREG = "docs/track-c-preregistration.md"
-_WEB_PANEL_PATH = ROOT / "web/src/data/aionis/evidence_matrix.json"
 _MATRIX_ARTIFACTS = (
     "atlas-claim-v1.html",
     "research-dossier-v1.html",

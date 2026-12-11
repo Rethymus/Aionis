@@ -29,8 +29,6 @@ DEFAULT_JUMP_THRESHOLD = 0.50
 # delisted feeding stale data). 10 sessions ≈ two trading weeks unchanged.
 DEFAULT_STALE_RUN = 10
 
-_ANOMALY_KINDS = ("nonpositive", "interior_gap", "jump", "stale")
-
 
 def price_anomalies(
     prices: pd.DataFrame,
