@@ -58,10 +58,6 @@ def _cache_dir(cache_dir: Path | None = None) -> Path:
     return d
 
 
-def _daily_index_url(d: date) -> str:
-    return _DAILY_INDEX.format(year=d.year, q=(d.month - 1) // 3 + 1, yyyymmdd=d.strftime("%Y%m%d"))
-
-
 def _daily_index_cache_path(d: date, cache_dir: Path | None) -> Path:
     return _cache_dir(cache_dir) / f"daily_idx_{d.strftime('%Y%m%d')}.txt"
 
@@ -153,7 +149,7 @@ def fetch_daily_crawler_index(
     fp = _daily_index_cache_path(d, cache_dir)
     if fp.exists() and not force:
         return fp.read_text()
-    url = _daily_index_url(d)
+    url = _DAILY_INDEX.format(year=d.year, q=(d.month - 1) // 3 + 1, yyyymmdd=d.strftime("%Y%m%d"))
     r = _policy_get(
         url, total_attempts=4, backoff_base=4, headers={"User-Agent": _UA}, timeout=60
     )

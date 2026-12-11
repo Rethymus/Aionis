@@ -468,10 +468,6 @@ def fetch_13f_filings(cik: int, cache_dir: Path | None = None) -> pd.DataFrame:
     return df.sort_values("filing_date").reset_index(drop=True)
 
 
-def _accession_no_dash(accession: str) -> str:
-    return accession.replace("-", "")
-
-
 def fetch_infotable_xml(
     cik: int, accession: str, cache_dir: Path | None = None
 ) -> str:
@@ -481,7 +477,7 @@ def fetch_infotable_xml(
     the picked XML document (cached). Returns ``""`` when the filing has no
     XML infotable variant (HTML-only) — the caller skips that filing honestly.
     """
-    nd = _accession_no_dash(accession)
+    nd = accession.replace("-", "")
     xml_fp = _cache_dir(cache_dir) / f"form13f_xml_{int(cik):010d}_{nd}.xml"
     if xml_fp.exists():
         return xml_fp.read_text()

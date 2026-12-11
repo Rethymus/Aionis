@@ -34,10 +34,6 @@ STRICT_EMPTY_FOLDS_ENV = "AIONIS_CV_STRICT_EMPTY_FOLDS"
 _STRICT_TRUTHY = {"1", "true", "yes", "on"}
 
 
-def _strict_empty_folds() -> bool:
-    return os.environ.get(STRICT_EMPTY_FOLDS_ENV, "").strip().lower() in _STRICT_TRUTHY
-
-
 @dataclass(frozen=True)
 class CVSplit:
     train_idx: np.ndarray
@@ -80,11 +76,6 @@ def assert_chronological_split(
         )
 
 
-def _safe_test_size(n_samples: int, n_splits: int) -> int:
-    """Largest per-fold test size satisfying purgedcv's n_splits*test_size < n."""
-    return max(1, (n_samples - 1) // n_splits)
-
-
 def purged_walk_forward_splits(
     prediction_times: pd.Series,
     evaluation_times: pd.Series,
@@ -104,7 +95,8 @@ def purged_walk_forward_splits(
     if len(pt) != len(et):
         raise ValueError("prediction_times / evaluation_times length mismatch")
     n = len(pt)
-    test_size = _safe_test_size(n, n_splits)
+    # Largest per-fold test size satisfying purgedcv's n_splits*test_size < n.
+    test_size = max(1, (n - 1) // n_splits)
     if n_splits * test_size >= n:
         raise ValueError("too few samples for walk-forward CV")
 
@@ -185,7 +177,7 @@ def purged_group_kfold_splits(
             # a hard error instead of a silent drop.
             dropped_folds.append(fold)
             dropped_rows += len(train_idx) + len(test_idx)
-            if _strict_empty_folds():
+            if os.environ.get(STRICT_EMPTY_FOLDS_ENV, "").strip().lower() in _STRICT_TRUTHY:
                 raise ValueError(
                     f"fold {fold} has an empty train or test partition "
                     f"(strict mode {STRICT_EMPTY_FOLDS_ENV}=1; "

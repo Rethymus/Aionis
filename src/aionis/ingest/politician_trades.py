@@ -638,10 +638,6 @@ def _direction(tx_code: str, qualifier: str | None) -> str:
     return "sell_partial" if qualifier == "partial" else "sell_full"
 
 
-def _raw_type(tx_code: str, qualifier: str | None) -> str:
-    return f"{tx_code} ({qualifier})" if qualifier else tx_code
-
-
 def _line_kind(line: str) -> str:
     """Classify one extracted cell-line for the backward asset walk."""
     s = line.strip()
@@ -769,7 +765,7 @@ def parse_ptr_transactions(text: str) -> PtrParseResult:
             ticker=ticker,
             asset_class=aclass,
             direction=_direction(tcode, qual),
-            raw_type=_raw_type(tcode, qual),
+            raw_type=f"{tcode} ({qual})" if qual else tcode,
             date_transacted=dt,
             date_notified=dn,
             range_min=lo_v,

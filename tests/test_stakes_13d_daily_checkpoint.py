@@ -7,7 +7,7 @@ production. The fakes are labeled unit-test fixtures only (never used in the
 research pipeline).
 
 Premise check (task §0, recorded): EDGAR daily crawler indexes are date-keyed
-immutable archives — ``_daily_index_url`` builds
+immutable archives — the ``_DAILY_INDEX`` template builds
 ``daily-index/{year}/QTR{q}/crawler.{yyyymmdd}.idx``, a per-date file under
 EDGAR's /Archives/ tree that pins its own "Last Data Received" header, and the
 module's raw-text cache already treats each day as permanent — so per-day

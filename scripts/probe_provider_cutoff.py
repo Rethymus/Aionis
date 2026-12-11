@@ -25,41 +25,28 @@ never described (see state/handoff.md round-112 correction).
 
 Politeness: 1.5s between calls (model APIs are exempt from the 2s host
 spacing rule; bounded to <=20 calls total). Security: the endpoint host is
-a module CONSTANT (pinned vendor host, https only, DNS resolved and checked
-public, redirects disabled) — the request target is never built from
-user-controlled input; only the API key/model come from project settings.
+a module CONSTANT (pinned vendor host, https, redirects disabled) — the
+request target is never built from user-controlled input; only the API
+key/model come from project settings. SSRF hardening is the shared guard
+(aionis.ingest._url_guard.assert_safe_url: host allowlist + resolved-IP
+deny table; the 198.18/15 fake-IP range used by local proxy DNS mode is
+allowed by deny-table omission — the deletion-plan B-1 twin unification).
 """
 from __future__ import annotations
 
 import argparse
-import ipaddress
 import json
 import re
-import socket
 import time
-import urllib.parse
 import urllib.request
 from pathlib import Path
 
 from aionis.config import settings
+from aionis.ingest._url_guard import assert_safe_url
 
 # Pinned vendor endpoint (protocol + host are constants, never dynamic).
 _ENDPOINT = "https://open.bigmodel.cn/api/paas/v4/chat/completions"
 _VENDOR_HOST = "open.bigmodel.cn"
-
-
-def _guard(url: str) -> None:
-    """SSRF guard: https-only, pinned vendor host, public resolved IPs only."""
-    parts = urllib.parse.urlparse(url)
-    if parts.scheme != "https" or parts.hostname != _VENDOR_HOST:
-        raise ValueError(f"blocked non-vendor endpoint: {url!r}")
-    fake_ip_net = ipaddress.ip_network("198.18.0.0/15")  # local proxy fake-IP DNS mode
-    for _fam, _typ, _proto, _canon, sa in socket.getaddrinfo(parts.hostname, 443):
-        ip = ipaddress.ip_address(sa[0])
-        proxy_artifact = ip in fake_ip_net  # local proxy DNS mode: routing is by SNI
-        if (proxy_artifact or ip.is_global):
-            continue  # public, or the local proxy's fake-IP for the pinned host
-        raise ValueError(f"blocked non-public resolved address: {ip}")
 
 
 class _NoRedirect(urllib.request.HTTPRedirectHandler):
@@ -117,7 +104,7 @@ def _ask(api_key: str, model: str, question: str) -> str:
     )
     last_err: Exception | None = None
     for attempt in range(3):
-        _guard(_ENDPOINT)  # re-validated immediately before every call
+        assert_safe_url(_ENDPOINT, (_VENDOR_HOST,))  # re-validated before every call
         try:
             with _OPENER.open(req, timeout=60) as r:
                 d = json.load(r)
