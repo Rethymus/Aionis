@@ -56,6 +56,8 @@ from __future__ import annotations
 
 import json
 import re
+from collections.abc import Callable, Iterable
+from functools import partial
 from pathlib import Path
 
 import pandas as pd
@@ -136,10 +138,9 @@ def _fetch_efts_hits(
     The union of immutable single-day shards; per-accession dedup happens in
     :func:`fetch_ipo_filings` (day shards never overlap, the dedup is
     defense-in-depth)."""
-    hits: list[dict] = []
-    for day in day_shards(start, end):
-        hits.extend(_fetch_day_hits(root_form, day, cache_dir))
-    return hits
+    return _shard_window_hits(
+        start, end, cache_dir, partial(_fetch_day_hits, root_form),
+    )
 
 
 def _parse_company(display_names: list | str | None) -> str:
@@ -208,6 +209,66 @@ def _issuer_cik(source: dict) -> int:
     return 0
 
 
+def _shard_window_hits(
+    start: str, end: str, cache_dir: Path | None,
+    day_hits: Callable[[str, Path | None], list[dict]],
+) -> list[dict]:
+    """Union of per-day shard hit lists over [start, end] — the B2 window walk
+    shared by the whole-market EFTS lanes. ``day_hits(day, cache_dir)`` is each
+    lane's own single-day fetcher (the per-lane cache prefix and pagination
+    stay in the lane modules; this is only the shard walk)."""
+    hits: list[dict] = []
+    for day in day_shards(start, end):
+        hits.extend(day_hits(day, cache_dir))
+    return hits
+
+
+def _whole_market_filing_frame(
+    hits: Iterable[dict], *, start: str, end: str, status: Callable[[str], str],
+) -> pd.DataFrame:
+    """Per-ACCESSION whole-market EFTS filing frame — the row machine shared by
+    the form-level display streams (``fetch_ipo_filings``,
+    ``form_d.fetch_form_d_filings``, ``form_def14a.fetch_form_def14a_filings``);
+    each caller binds its own hit source and status function.
+
+    Rows are per-accession (an amendment is a new row), deduplicated across
+    pages/shards, window-guarded on ``filed_date``, and rendered as
+    ``[issuer_cik, company, ticker, filed_date, form, status, accession,
+    doc_url]`` sorted by ``filed_date`` descending. PIT anchor is ``filed_date``
+    (immutable)."""
+    rows: list[dict] = []
+    seen: set[str] = set()
+    for s in hits:
+        d = str(s.get("file_date", ""))
+        accession = str(s.get("adsh", ""))
+        if not d or not accession or not (start <= d <= end):
+            continue
+        if accession in seen:
+            continue
+        seen.add(accession)
+        cik = _issuer_cik(s)
+        rows.append({
+            "issuer_cik": cik,
+            "company": _parse_company(s.get("display_names")),
+            "ticker": parse_ticker(s.get("display_names")),
+            "filed_date": d,
+            "form": str(s.get("form", "")),
+            "status": status(s.get("form", "")),
+            "accession": accession,
+            "doc_url": _filing_index_url(cik, accession) if cik else "",
+        })
+    df = pd.DataFrame(
+        rows,
+        columns=[
+            "issuer_cik", "company", "ticker", "filed_date",
+            "form", "status", "accession", "doc_url",
+        ],
+    )
+    if df.empty:
+        return df
+    return df.sort_values("filed_date", ascending=False).reset_index(drop=True)
+
+
 def fetch_ipo_filings(
     *, start: str, end: str, cache_dir: Path | None = None,
 ) -> pd.DataFrame:
@@ -220,35 +281,13 @@ def fetch_ipo_filings(
     ``ticker`` is empty when the filer carries no symbol yet (honest, never
     guessed). PIT anchor is ``filed_date`` (immutable).
     """
-    rows: list[dict] = []
-    seen: set[str] = set()
-    for root_form in _ROOT_FORMS:
-        for s in _fetch_efts_hits(root_form, start, end, cache_dir):
-            d = str(s.get("file_date", ""))
-            accession = str(s.get("adsh", ""))
-            if not d or not accession or not (start <= d <= end):
-                continue
-            if accession in seen:
-                continue
-            seen.add(accession)
-            cik = _issuer_cik(s)
-            rows.append({
-                "issuer_cik": cik,
-                "company": _parse_company(s.get("display_names")),
-                "ticker": parse_ticker(s.get("display_names")),
-                "filed_date": d,
-                "form": str(s.get("form", "")),
-                "status": ipo_status(s.get("form", "")),
-                "accession": accession,
-                "doc_url": _filing_index_url(cik, accession) if cik else "",
-            })
-    df = pd.DataFrame(
-        rows,
-        columns=[
-            "issuer_cik", "company", "ticker", "filed_date",
-            "form", "status", "accession", "doc_url",
-        ],
+    return _whole_market_filing_frame(
+        (
+            s
+            for root_form in _ROOT_FORMS
+            for s in _fetch_efts_hits(root_form, start, end, cache_dir)
+        ),
+        start=start,
+        end=end,
+        status=ipo_status,
     )
-    if df.empty:
-        return df
-    return df.sort_values("filed_date", ascending=False).reset_index(drop=True)

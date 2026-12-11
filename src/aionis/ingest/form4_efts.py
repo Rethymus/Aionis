@@ -61,11 +61,18 @@ def _efts_cache_path(issuer_cik: int, start: str, end: str, cache_dir: Path | No
     return _cache_dir(cache_dir) / f"efts_form4_{int(issuer_cik):010d}_{start}_{end}.json"
 
 
-def _get_json(url: str, fp: Path | None = None, *, retries: int = 4, backoff: int = 4) -> dict:
+def _get_json(
+    url: str, fp: Path | None = None, *, retries: int = 4, backoff: int = 4,
+    ua: str = _UA,
+) -> dict:
     """Fetch ``url`` -> JSON. If ``fp`` is given and exists, return cached (no
     call). Exp-backoff retries on TRANSIENT failures only (SEC drops connections
     under burst -> ``SSL: UNEXPECTED_EOF_WHILE_READING``; 5xx / 429 rate-limit).
-    A PERMANENT 4xx (bad CIK / URL — e.g. 404) fails fast without retrying."""
+    A PERMANENT 4xx (bad CIK / URL — e.g. 404) fails fast without retrying.
+
+    Single source for the EFTS mirror chain (form4_efts / stakes_13d_efts);
+    ``ua`` binds each mirror module's registered research UA (default: this
+    module's) so no wire-visible header drifts across the chain."""
     if fp is not None and fp.exists():
         return json.loads(fp.read_text())
     try:
@@ -74,7 +81,7 @@ def _get_json(url: str, fp: Path | None = None, *, retries: int = 4, backoff: in
             total_attempts=retries,
             backoff_base=backoff,
             backoff_mode="linear",
-            headers={"User-Agent": _UA},
+            headers={"User-Agent": ua},
             timeout=60,
         )
     except HTTPStatusError as exc:

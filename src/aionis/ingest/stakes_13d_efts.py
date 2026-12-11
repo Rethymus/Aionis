@@ -52,9 +52,8 @@ from pathlib import Path
 import pandas as pd
 import structlog
 
-from aionis.config import settings
-from aionis.ingest.http_policy import HTTPStatusError
-from aionis.ingest.universe import _policy_get
+from aionis.ingest.form4_efts import _cache_dir
+from aionis.ingest.form4_efts import _get_json as _efts_get_json
 
 log = structlog.get_logger()
 
@@ -62,12 +61,6 @@ _UA = "Aionis research 13d-efts contact@example.com"
 _EFTS_URL = "https://efts.sec.gov/LATEST/search-index"
 _13D_ROOT_FORM = "SC 13D"  # root form; efts expands to SC 13D + SC 13D/A (NOT the comma list)
 _PAGE_SIZE = 100  # efts default + max per request; paginate via from= beyond this
-
-
-def _cache_dir(cache_dir: Path | None = None) -> Path:
-    d = cache_dir or settings.data_dir / "cache"
-    d.mkdir(parents=True, exist_ok=True)
-    return d
 
 
 def _efts_url(issuer_cik: int, start: str, end: str, from_: int) -> str:
@@ -87,35 +80,13 @@ def _efts_cache_path(issuer_cik: int, start: str, end: str, cache_dir: Path | No
 
 
 def _get_json(url: str, fp: Path | None = None, *, retries: int = 4, backoff: int = 4) -> dict:
-    """Fetch ``url`` -> JSON. If ``fp`` is given and exists, return cached (no
-    call). Exp-backoff retries on TRANSIENT failures only (SEC drops connections
-    under burst -> ``SSL: UNEXPECTED_EOF_WHILE_READING``; 5xx / 429 rate-limit).
-    A PERMANENT 4xx (bad CIK / URL — e.g. 404) fails fast without retrying.
-    Mirrors :func:`aionis.ingest.stakes_13d._get_json`; ``fp=None`` skips the
-    per-call file cache (efts pages are cached as one assembled hit list instead)."""
-    if fp is not None and fp.exists():
-        return json.loads(fp.read_text())
-    try:
-        r = _policy_get(
-            url,
-            total_attempts=retries,
-            backoff_base=backoff,
-            backoff_mode="linear",
-            headers={"User-Agent": _UA},
-            timeout=60,
-        )
-    except HTTPStatusError as exc:
-        if 400 <= exc.status_code < 500 and exc.status_code != 429:
-            raise RuntimeError(
-                f"{exc.status_code} Client Error for {url} (permanent; not retried)"
-            ) from exc
-        raise RuntimeError(f"fetch failed for {url}: {exc}") from exc
-    except Exception as exc:
-        raise RuntimeError(f"fetch failed for {url}: {exc}") from exc
-    data = r.json()
-    if fp is not None:
-        fp.write_text(json.dumps(data))
-    return data
+    """Fetch ``url`` -> JSON (single source: :func:`aionis.ingest.form4_efts._get_json`
+    with THIS module's registered research UA bound — the wire-visible
+    ``User-Agent`` must not drift across the mirror chain). If ``fp`` is given
+    and exists, return cached (no call). ``fp=None`` skips the per-call file
+    cache (efts pages are cached as one assembled hit list instead); retries are
+    TRANSIENT-only with linear backoff, PERMANENT 4xx fails fast."""
+    return _efts_get_json(url, fp, retries=retries, backoff=backoff, ua=_UA)
 
 
 def _fetch_efts_hits(

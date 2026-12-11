@@ -46,14 +46,19 @@ Usage::
 from __future__ import annotations
 
 import hashlib
-import html
 import json
 import math
 import re
 from dataclasses import dataclass, field
 from pathlib import Path
 
-from export_evidence_html import archive_if_changed  # R2-full M3 (move-don't-delete)
+from export_evidence_html import (  # R2-full M3 (move-don't-delete): shared single source
+    _esc,
+    _px,
+    archive_if_changed,
+    f4,
+    plain,
+)
 from ks_sources import RESEARCH_SOURCES
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -484,33 +489,11 @@ def assemble() -> Assembly:
 
 
 # ---------------------------------------------------------------------------
-# Deterministic formatting helpers (same conventions as G2)
+# Deterministic formatting helpers (same conventions as G2) — _esc/_px/f4/plain
+# are the SINGLE SOURCE in export_evidence_html.py (byte-identical copies
+# merged 2026-12-11, B'-3); _na stays local: its degraded-render prose wording
+# is dossier-specific ("来源缺失", not the evidence panel's "面板缺失").
 # ---------------------------------------------------------------------------
-
-
-def _esc(v: object) -> str:
-    return html.escape(str(v), quote=True)
-
-
-def plain(x: object) -> str:
-    """Minimal deterministic numeric literal, verbatim-equal to the panel value."""
-    if isinstance(x, bool):
-        return str(x)
-    if isinstance(x, int):
-        return str(x)
-    f = float(x)
-    if f.is_integer() and abs(f) < 1e16:
-        return str(int(f))
-    return repr(f)
-
-
-def f4(x: object) -> str:
-    return f"{float(x):.4f}"
-
-
-def _px(v: float) -> str:
-    s = f"{v:.2f}"
-    return "0.00" if s == "-0.00" else s
 
 
 def _na(label: str) -> str:

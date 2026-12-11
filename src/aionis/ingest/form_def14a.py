@@ -58,9 +58,9 @@ from pathlib import Path
 
 import pandas as pd
 
-from aionis.ingest.efts_day_cache import day_is_closed, day_shard_path, day_shards
+from aionis.ingest.efts_day_cache import day_is_closed, day_shard_path
 from aionis.ingest.form4_efts import _cache_dir, _get_json
-from aionis.ingest.form_ipo import _filing_index_url, _issuer_cik, _parse_company, parse_ticker
+from aionis.ingest.form_ipo import _shard_window_hits, _whole_market_filing_frame
 
 _EFTS_URL = "https://efts.sec.gov/LATEST/search-index"
 _PAGE_SIZE = 100
@@ -122,16 +122,6 @@ def _fetch_day_hits(
     return out
 
 
-def fetch_def14a_window(
-    start: str, end: str, cache_dir: Path | None = None,
-) -> list[dict]:
-    """Full hit list for [start, end] as the union of immutable day shards."""
-    hits: list[dict] = []
-    for day in day_shards(start, end):
-        hits.extend(_fetch_day_hits(day, cache_dir))
-    return hits
-
-
 def def14a_status(form: str) -> str:
     """Filing-level status from the (immutable) form type: DEF 14A -> new,
     DEF 14A/A -> amendment; anything else -> "" (dropped, defense-in-depth)."""
@@ -153,34 +143,9 @@ def fetch_form_def14a_filings(
     filed_date, form, status, accession, doc_url]`` sorted by ``filed_date``
     descending. ``ticker`` is empty when the display name carries none
     (honest, never guessed). PIT anchor is ``filed_date`` (immutable)."""
-    rows: list[dict] = []
-    seen: set[str] = set()
-    for s in fetch_def14a_window(start, end, cache_dir):
-        d = str(s.get("file_date", ""))
-        accession = str(s.get("adsh", ""))
-        if not d or not accession or not (start <= d <= end):
-            continue
-        if accession in seen:
-            continue
-        seen.add(accession)
-        cik = _issuer_cik(s)
-        rows.append({
-            "issuer_cik": cik,
-            "company": _parse_company(s.get("display_names")),
-            "ticker": parse_ticker(s.get("display_names")),
-            "filed_date": d,
-            "form": str(s.get("form", "")),
-            "status": def14a_status(s.get("form", "")),
-            "accession": accession,
-            "doc_url": _filing_index_url(cik, accession) if cik else "",
-        })
-    df = pd.DataFrame(
-        rows,
-        columns=[
-            "issuer_cik", "company", "ticker", "filed_date",
-            "form", "status", "accession", "doc_url",
-        ],
+    return _whole_market_filing_frame(
+        _shard_window_hits(start, end, cache_dir, _fetch_day_hits),
+        start=start,
+        end=end,
+        status=def14a_status,
     )
-    if df.empty:
-        return df
-    return df.sort_values("filed_date", ascending=False).reset_index(drop=True)
