@@ -25,7 +25,6 @@ from __future__ import annotations
 
 import json
 
-import pytest
 import requests
 
 from aionis.ingest import form_ipo, universe
@@ -347,20 +346,9 @@ def test_legacy_window_cache_is_never_read(monkeypatch, tmp_path):
     assert df.empty, "legacy window cache must not leak rows"
 
 
-def test_permanent_4xx_fails_fast(monkeypatch, tmp_path):
-    sleeps: list[float] = []
-    calls = {"n": 0}
-
-    def responder(_url: str) -> _Resp:
-        calls["n"] += 1
-        return _Resp(None, status_code=404)
-
-    _no_network(monkeypatch, responder, sleeps)
-
-    with pytest.raises(RuntimeError, match="404"):
-        _fetch(tmp_path)
-    assert calls["n"] == 1
-    assert sleeps == []
+# The permanent-4xx fail-fast (RuntimeError exit conversion) for this fetcher
+# is pinned by test_stakes_13d_efts.py::test_fetcher_retry_wiring_via_shared_policy
+# (B'-2 single source).
 
 
 # --- empty is safe ------------------------------------------------------------

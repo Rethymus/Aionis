@@ -52,32 +52,6 @@ def _make_simple_panel() -> tuple[pd.Series, pd.Series]:
     return prediction_times, evaluation_times
 
 
-def _make_unresolved_label_panel() -> tuple[pd.Series, pd.Series]:
-    """Panel where test label is NOT available at evaluation time (future).
-
-    Row 3 (test) has evaluation_time in the future relative to prediction_time.
-    This simulates a forward-looking label that hasn't resolved yet.
-    """
-    prediction_times = pd.Series(
-        pd.to_datetime([
-            "2024-01-02",  # train
-            "2024-01-03",  # train
-            "2024-01-04",  # test
-            "2024-01-05",  # test
-        ])
-    )
-    # Test row 3 has evaluation_time far in future (unresolved)
-    evaluation_times = pd.Series(
-        pd.to_datetime([
-            "2024-01-03",  # train label available
-            "2024-01-04",  # train label available
-            "2024-01-05",  # test label available
-            "2024-02-01",  # test label NOT available (future) - unresolved
-        ])
-    )
-    return prediction_times, evaluation_times
-
-
 def _make_overlap_panel() -> tuple[pd.Series, pd.Series]:
     """Panel with train/test index overlap (same index in both partitions).
 
@@ -155,26 +129,6 @@ def _make_future_train_sample_panel() -> tuple[pd.Series, pd.Series]:
     )
     evaluation_times = prediction_times + pd.Timedelta(days=1)
     return prediction_times, evaluation_times
-
-
-def _make_monthly_group_panel() -> tuple[pd.Series, pd.Series, pd.Series]:
-    """Panel with month groups for same-month group handling tests.
-
-    Returns (prediction_times, evaluation_times, groups) where groups are month IDs.
-    """
-    prediction_times = pd.Series(
-        pd.to_datetime([
-            "2024-01-02",  # January
-            "2024-01-15",  # January
-            "2024-02-01",  # February
-            "2024-02-15",  # February
-            "2024-03-01",  # March
-            "2024-03-15",  # March
-        ])
-    )
-    evaluation_times = prediction_times + pd.Timedelta(days=21)  # labels resolve 21 days later
-    groups = prediction_times.dt.to_period("M").astype(str)
-    return prediction_times, evaluation_times, groups
 
 
 # ---------------------------------------------------------------------------

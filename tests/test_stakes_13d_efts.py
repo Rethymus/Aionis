@@ -4,9 +4,13 @@ Pins :mod:`aionis.ingest.stakes_13d_efts`: the filer CIK is resolved from the
 efts ``ciks[]`` array independent of array ORDER (the live probe showed the
 issuer sits at index 0 for some issuers, index 1 for others); self-filings
 (``filer_cik == issuer_cik``) are dropped; the verified query carries a 10-digit
-zero-padded CIK + the root form ``SC 13D``; cache hits make no call; a permanent
-4xx fails fast; transient 5xx / SSL retries with backoff; and ``from=`` paginates
-issuers with >100 hits. Mirrors the offline pattern of ``test_stakes_13d``.
+zero-padded CIK + the root form ``SC 13D``; cache hits make no call; and
+``from=`` paginates issuers with >100 hits. This file also hosts the B'-2
+SINGLE-SOURCE shared-policy retry wiring proof for all three EDGAR fetchers
+(stakes_13d / stakes_13d_efts / form_ipo): linear backoff args + permanent-4xx
+exit conversion per fetcher — the shared retry machine itself is direct-tested
+in ``test_http_policy.py`` (:93/:132/:151). Mirrors the offline pattern of
+``test_stakes_13d``.
 """
 from __future__ import annotations
 
@@ -16,7 +20,7 @@ import pandas as pd
 import pytest
 import requests
 
-from aionis.ingest import stakes_13d_efts, universe
+from aionis.ingest import form_ipo, stakes_13d, stakes_13d_efts, universe
 from aionis.ingest.http_policy import HttpRequestPolicy
 
 ISSUER = 320193  # AAPL
@@ -218,7 +222,20 @@ def test_paginates_across_from_pages(monkeypatch, tmp_path):
     assert stakes_13d_efts._efts_url(ISSUER, START, END, 2) in calls
 
 
-# --- cache + backoff --------------------------------------------------------
+# --- cache + shared-policy retry wiring (B'-2 single source) -----------------
+#
+# All three EDGAR fetchers (stakes_13d / stakes_13d_efts / form_ipo — the last
+# via ``form4_efts._get_json``) reach the network only through
+# ``universe._policy_get`` -> ``HttpRequestPolicy``. The shared retry machine
+# is pinned directly in ``test_http_policy.py`` (:93 retryable-status backoff,
+# :132 permanent-4xx zero-sleep, :151 retry-count upper bound), so the
+# per-file backoff / 5xx / 4xx triplicates are folded into ONE parameterized
+# wiring proof. Each case keeps its fetcher's own judgment surface:
+# (1) the fetcher's own ``retries=4 / backoff=4 / linear`` args reach the
+# policy — two transient failures then success cost exactly sleeps
+# [4.0, 8.0] and the payload is recovered; (2) the fetcher-side permanent-4xx
+# EXIT conversion stays intact — RuntimeError naming the status, one call,
+# zero sleep.
 
 
 def test_cache_hit_makes_no_call(monkeypatch, tmp_path):
@@ -233,63 +250,106 @@ def test_cache_hit_makes_no_call(monkeypatch, tmp_path):
     assert list(df["accession"]) == ["CACHED"]
 
 
-def test_backoff_retries_then_succeeds(monkeypatch, tmp_path):
-    sleeps: list[float] = []
-    payload = _efts([_hit([f"{FILER:010d}", f"{ISSUER:010d}"], "X", "2018-01-01")])
+_IPO_HIT = {
+    "ciks": ["0001786471"],
+    "display_names": ["Aptera Motors Corp  (SEV)  (CIK 0001786471)"],
+    "display_symbols": None,  # null on every live-probed hit
+    "file_date": "2026-08-20",
+    "form": "S-1",
+    "adsh": "0001493152-26-000001",
+    "root_forms": ["S-1"],
+}
+
+
+@pytest.mark.parametrize("fetcher", ["stakes_13d", "stakes_13d_efts", "form_ipo"])
+def test_fetcher_retry_wiring_via_shared_policy(monkeypatch, tmp_path, fetcher):
+    """Per-fetcher ``_policy_get`` wiring proof (see the section comment)."""
+    if fetcher == "stakes_13d":
+        payload = {"cik": "0000001098"}  # fetch_submissions returns the JSON verbatim
+        expected_calls = 3  # one logical request: 2 failures + 1 success
+        expected_sleeps = [4.0, 8.0]
+
+        def entry(cache_dir):
+            return stakes_13d.fetch_submissions(1098, cache_dir=cache_dir)
+
+        def serve(url: str) -> _Resp:
+            return _Resp(payload)
+
+        def check(result) -> None:
+            assert result == payload
+    elif fetcher == "stakes_13d_efts":
+        hits = [_hit([f"{FILER:010d}", f"{ISSUER:010d}"], "X", "2018-01-01")]
+        expected_calls = 3  # one logical request: 2 failures + 1 success
+        expected_sleeps = [4.0, 8.0]
+
+        def entry(cache_dir):
+            return stakes_13d_efts.fetch_13d_filings_with_filer(
+                ISSUER, start=START, end=END, cache_dir=cache_dir,
+            )
+
+        def serve(url: str) -> _Resp:
+            return _Resp(_efts(hits))
+
+        def check(result) -> None:
+            assert list(result["accession"]) == ["X"]
+    else:  # form_ipo: one closed day -> one query per root form
+        expected_calls = 4  # S-1 query: 2 failures + 1 success; then 424B4: 1
+        # linear backoff for the two S-1 failures, then the policy's >=2s
+        # host-spacing sleep before the second same-host query (424B4)
+        expected_sleeps = [4.0, 8.0, 2.0]
+
+        def entry(cache_dir):
+            return form_ipo.fetch_ipo_filings(
+                start="2026-08-20", end="2026-08-20", cache_dir=cache_dir,
+            )
+
+        def serve(url: str) -> _Resp:
+            if "forms=S-1" in url:
+                return _Resp(_efts([{"_source": _IPO_HIT}]))
+            return _Resp(_efts([]))
+
+        def check(result) -> None:
+            assert list(result["accession"]) == ["0001493152-26-000001"]
+
+    # Distinct cache dirs per scenario: a successful scenario-A fetch writes
+    # real cache files, which would silently satisfy scenario B's entry (cache
+    # hit -> no HTTP -> no raise) if they shared one directory.
+    wiring_dir = tmp_path / "wiring"
+    exit_dir = tmp_path / "exit"
+
+    # (1) transient wiring: 2 ConnectionErrors then success == linear [4.0, 8.0]
     state = {"n": 0}
+    sleeps: list[float] = []
 
     def flaky(url, headers=None, timeout=None):
         state["n"] += 1
         if state["n"] < 3:
             raise requests.ConnectionError("SSL: UNEXPECTED_EOF_WHILE_READING")
-        return _Resp(payload)
+        return serve(url)
 
     monkeypatch.setattr(requests, "get", flaky)
     _install_policy(monkeypatch, sleeps)
 
-    df = _fetch(tmp_path)
+    check(entry(wiring_dir))
 
-    assert list(df["accession"]) == ["X"]
-    assert state["n"] == 3                 # 2 failures then success
-    assert sleeps == [4.0, 8.0]
+    assert state["n"] == expected_calls
+    assert sleeps == expected_sleeps
 
-
-def test_server_5xx_is_retried(monkeypatch, tmp_path):
-    """A transient 5xx is retried (then succeeds) -- not treated as permanent."""
-    sleeps: list[float] = []
-    state = {"n": 0}
-    payload = _efts([_hit([f"{FILER:010d}", f"{ISSUER:010d}"], "X", "2018-01-01")])
-
-    def flaky(url, headers=None, timeout=None):
-        state["n"] += 1
-        return _Resp(payload, status_code=503 if state["n"] < 2 else 200)
-
-    monkeypatch.setattr(requests, "get", flaky)
-    _install_policy(monkeypatch, sleeps)
-
-    df = _fetch(tmp_path)
-
-    assert state["n"] == 2
-    assert sleeps == [4.0]
-    assert list(df["accession"]) == ["X"]
-
-
-def test_permanent_4xx_fails_fast_without_retry(monkeypatch, tmp_path):
-    """A permanent 4xx must raise immediately without burning the backoff retries."""
-    sleeps: list[float] = []
+    # (2) permanent-4xx exit conversion: RuntimeError, one call, zero sleep
     calls = {"n": 0}
+    sleeps_4xx: list[float] = []
 
-    def fake(url, headers=None, timeout=None):
+    def permanent(url, headers=None, timeout=None):
         calls["n"] += 1
         return _Resp(None, status_code=404)
 
-    monkeypatch.setattr(requests, "get", fake)
-    _install_policy(monkeypatch, sleeps)
+    monkeypatch.setattr(requests, "get", permanent)
+    _install_policy(monkeypatch, sleeps_4xx)
 
     with pytest.raises(RuntimeError, match="404"):
-        _fetch(tmp_path)
-    assert calls["n"] == 1      # no retry on a permanent client error
-    assert sleeps == []
+        entry(exit_dir)
+    assert calls["n"] == 1
+    assert sleeps_4xx == []
 
 
 # --- empty is safe ----------------------------------------------------------

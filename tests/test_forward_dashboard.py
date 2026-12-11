@@ -27,23 +27,6 @@ def sample_summary_forward() -> dict:
     }
 
 
-@pytest.fixture
-def sample_summary_unpublishable() -> dict:
-    """Sample summary with ci_half >= 0.015 (not publishable)."""
-    return {
-        "mean_diff": 0.015,
-        "se_hac": 0.009,
-        "ci_half": 0.016,
-        "ci_lo": -0.007,
-        "ci_hi": 0.037,
-        "dm_stat": 1.67,
-        "dm_p_mbb": 0.09,
-        "dm_flag": "insignificant",
-        "n_months": 18,
-        "publishable_ci_half": False,
-    }
-
-
 # Test 1: _forward_kpi extracts correct fields
 def test_forward_kpi_extracts_fields(sample_summary_forward: dict) -> None:
     """_forward_kpi extracts all required fields from summary_forward."""

@@ -3,14 +3,15 @@
 Pins :mod:`aionis.ingest.stakes_13d`: the SC 13D / 13D/A event stream is filtered
 out of the full submissions history (10-K / SC 13G / 8-K dropped), paginated
 across the ``files[]`` archive blocks, date-ranged, filed-date PIT-anchored; SIC
-rides the same fetch; cache hits make no call; and the SEC-burst backoff retries
-on transient errors. Mirrors the offline-vintage pattern of ``test_fundamentals``.
+rides the same fetch; cache hits make no call. The shared-policy retry wiring
+proof (linear backoff + permanent-4xx exit conversion) for this fetcher lives in
+``test_stakes_13d_efts.py`` (B'-2 single source). Mirrors the offline pattern of
+``test_fundamentals``.
 """
 from __future__ import annotations
 
 import json
 
-import pytest
 import requests
 
 from aionis.ingest import stakes_13d, universe
@@ -170,7 +171,7 @@ def test_sic_for_cik_returns_code_and_description(monkeypatch, tmp_path):
     assert desc == "SIC 7372 desc"
 
 
-# --- cache + backoff --------------------------------------------------------
+# --- cache (retry wiring proof: test_stakes_13d_efts.py, B'-2 single source) -
 
 
 def test_cache_hit_makes_no_call(monkeypatch, tmp_path):
@@ -185,70 +186,9 @@ def test_cache_hit_makes_no_call(monkeypatch, tmp_path):
     assert list(df["accession"]) == ["X"]
 
 
-def test_backoff_retries_then_succeeds(monkeypatch, tmp_path):
-    sleeps: list[float] = []
-    payload = _submissions([("SC 13D", "2020-01-01", "X")])
-
-    state = {"n": 0}
-
-    def flaky(url, headers=None, timeout=None):
-        state["n"] += 1
-        if state["n"] < 3:
-            raise requests.ConnectionError("SSL: UNEXPECTED_EOF_WHILE_READING")
-        return _Resp(payload)
-
-    monkeypatch.setattr(requests, "get", flaky)
-    _install_policy(monkeypatch, sleeps)
-
-    sub = stakes_13d.fetch_submissions(CIK, cache_dir=tmp_path)
-
-    assert sub == payload
-    assert state["n"] == 3            # 2 failures then success
-    assert sleeps == [4.0, 8.0]
-
-
 def test_filings_13d_empty_is_safe(monkeypatch, tmp_path):
     url = stakes_13d._SUBMISSIONS_URL.format(cik=CIK)
     _no_network(monkeypatch, {url: _submissions([])})
     df = stakes_13d.filings_13d(CIK, cache_dir=tmp_path)
     assert df.empty
     assert list(df.columns) == ["form", "filing_date", "accession", "primary_doc"]
-
-
-def test_permanent_4xx_fails_fast_without_retry(monkeypatch, tmp_path):
-    """A permanent 4xx (e.g. a 404 on an invalid CIK) must raise immediately
-    without burning the 4 exp-backoff retries (which are for transient SSL/5xx)."""
-    sleeps: list[float] = []
-    calls = {"n": 0}
-
-    def fake(url, headers=None, timeout=None):
-        calls["n"] += 1
-        return _Resp(None, status_code=404)
-
-    monkeypatch.setattr(requests, "get", fake)
-    _install_policy(monkeypatch, sleeps)
-
-    with pytest.raises(RuntimeError, match="404"):
-        stakes_13d.fetch_submissions(CIK, cache_dir=tmp_path)
-    assert calls["n"] == 1  # no retry on a permanent client error
-    assert sleeps == []
-
-
-def test_server_5xx_is_retried(monkeypatch, tmp_path):
-    """A transient 5xx is retried (then succeeds) -- not treated as permanent."""
-    sleeps: list[float] = []
-    state = {"n": 0}
-    payload = _submissions([("SC 13D", "2020-01-01", "X")])
-
-    def flaky(url, headers=None, timeout=None):
-        state["n"] += 1
-        return _Resp(payload, status_code=503 if state["n"] < 2 else 200)
-
-    monkeypatch.setattr(requests, "get", flaky)
-    _install_policy(monkeypatch, sleeps)
-
-    df = stakes_13d.filings_13d(CIK, cache_dir=tmp_path)
-
-    assert state["n"] == 2          # 1 retry (503) then success (200)
-    assert sleeps == [4.0]
-    assert list(df["accession"]) == ["X"]

@@ -262,9 +262,6 @@ class TestFrozenContractValues:
     def test_config_has_frozen_marker(self):
         """Verify the actual config file is marked FROZEN (owner ratified)."""
         config_path = Path("config/e3_live_contracts.yaml")
-        if not config_path.exists():
-            pytest.skip("Config file not found (not created yet)")
-
         content = config_path.read_text()
 
         # Should be marked FROZEN (owner ratified 2026-08-03, D2)
@@ -274,9 +271,6 @@ class TestFrozenContractValues:
     def test_config_has_required_contracts(self):
         """Verify the actual config has both required contracts."""
         config_path = Path("config/e3_live_contracts.yaml")
-        if not config_path.exists():
-            pytest.skip("Config file not found (not created yet)")
-
         contracts = _load_contracts(config_path)
 
         # Verify both contracts are present
