@@ -683,7 +683,12 @@ def test_committed_inventory_shape_and_ledger_reconcile() -> None:
     assert inv["model_inventory_version"] == "v3"
     assert inv["status"] == "ok"
     assert inv["summary"]["n_confirmatory_runs"] == 5
-    assert inv["summary"]["n_config_only"] == 11
+    # 2026-12-11 (record-once schema-2 stage-1+2): 11 → 19 — exactly EIGHT
+    # appended config_committed rows (B/C/D/E1 × dirty stage-1 + clean
+    # stage-2 freeze; ledger rows 72-79, commits fe820b4835 + 7a25133ef9).
+    # n_confirmatory_runs stays 5: no new result rows — config-only growth
+    # only, re-derived by the pairing rule from the tracked ledger.
+    assert inv["summary"]["n_config_only"] == 19
     assert [r["phase"] for r in inv["runs"]] == ["B", "C", "D", "E1", "track_c"]
     for r in inv["runs"]:
         assert r["freeze_row"] < r["result_row"], "config_committed BEFORE result"
@@ -743,9 +748,12 @@ def test_committed_inventory_shape_and_ledger_reconcile() -> None:
             {"phase": d.get("phase"), "config_sig": sig, "row": i, "ts": d.get("ts")}
         )
     assert inv["config_only"] == expect_co
-    assert len(inv["config_only"]) == 11
+    assert len(inv["config_only"]) == 19
     # phases measured on 2026-08-29: track_b×3, baseline_ff5×1, baseline_rank×2,
     # track_c×2 (superseded), track_adaptive×3.
+    # 2026-12-11 (record-once schema-2 stage-1+2): eight more config-only
+    # rows — B/C/D/E1 × dirty stage-1 + clean stage-2 freeze (ledger rows
+    # 72-79, commits fe820b4835 + 7a25133ef9); no new result rows.
     co_phases = [c["phase"] for c in inv["config_only"]]
     assert co_phases == [
         "track_b",
@@ -759,6 +767,14 @@ def test_committed_inventory_shape_and_ledger_reconcile() -> None:
         "track_adaptive",
         "track_adaptive",
         "track_adaptive",
+        "B",
+        "C",
+        "D",
+        "E1",
+        "B",
+        "C",
+        "D",
+        "E1",
     ]
 
     # as_of = the newest covered ledger ts, recomputed.

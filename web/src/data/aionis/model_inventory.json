@@ -1,7 +1,7 @@
 {
   "model_inventory_version": "v3",
   "status": "ok",
-  "as_of": "2026-08-08T19:23:40.669658+00:00",
+  "as_of": "2026-12-11T03:04:58+00:00",
   "runs": [
     {
       "phase": "B",
@@ -159,6 +159,54 @@
       "config_sig": "b7621e6b089bb8c3d0a692d671c8446eec23b16e48b709efc51dc9b97a632116",
       "row": 53,
       "ts": "2026-08-08T19:23:40.669658+00:00"
+    },
+    {
+      "phase": "B",
+      "config_sig": "609c3dae496efa79f149fa3e7f7afded254063cdd1a510b7ec46cd806b37892c",
+      "row": 72,
+      "ts": "2026-12-11T02:36:54+00:00"
+    },
+    {
+      "phase": "C",
+      "config_sig": "0f574c9be80629edeb7980f98d2ed25017125040e643efc7dbc41cbb9d54394e",
+      "row": 73,
+      "ts": "2026-12-11T02:36:56+00:00"
+    },
+    {
+      "phase": "D",
+      "config_sig": "6ca5732f2af1f10a87de642240dda2c9caddffd6d1ed5da7117d16563ea08aa3",
+      "row": 74,
+      "ts": "2026-12-11T02:36:56+00:00"
+    },
+    {
+      "phase": "E1",
+      "config_sig": "1a4c9d9cd48d24876136052d61abf118cca4f52bcb36ab1304329d1be798ec5f",
+      "row": 75,
+      "ts": "2026-12-11T02:36:57+00:00"
+    },
+    {
+      "phase": "B",
+      "config_sig": "47cfe30829618f2d9b23777a009f846276ba31959389edc113d4540c759358a9",
+      "row": 76,
+      "ts": "2026-12-11T03:04:56+00:00"
+    },
+    {
+      "phase": "C",
+      "config_sig": "f90c6b94cd6e4e8406152845c050995031e75f8474dec8b33900abf1c25adc18",
+      "row": 77,
+      "ts": "2026-12-11T03:04:58+00:00"
+    },
+    {
+      "phase": "D",
+      "config_sig": "db481662e69350a7d4aa5165039babed622c99b1be554ec4801314fb7e03f625",
+      "row": 78,
+      "ts": "2026-12-11T03:04:58+00:00"
+    },
+    {
+      "phase": "E1",
+      "config_sig": "d5056971fc9266130defcc98c2107484b96e064b3ab2f0c60c14da24360c6fb7",
+      "row": 79,
+      "ts": "2026-12-11T03:04:58+00:00"
     }
   ],
   "chains": [
@@ -233,7 +281,7 @@
   "summary": {
     "n_confirmatory_runs": 5,
     "n_local_dirs": 4,
-    "n_config_only": 11,
+    "n_config_only": 19,
     "all_null_holds": null
   },
   "notes": "SR 11-7 style model inventory: every confirmatory:first run in the tracked ledger reconciled against its frozen run directory (freeze→result row chain, H6 flag, differential), with config-only commits listed honestly. runs/ is read-only; a missing local directory is honest unknown, not absence — the ledger row still proves the config was committed before any result was observed.",

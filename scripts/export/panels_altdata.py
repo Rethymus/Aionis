@@ -10,6 +10,7 @@ from __future__ import annotations
 import itertools
 import json
 import re
+import sys
 from pathlib import Path
 
 import pandas as pd
@@ -1213,7 +1214,20 @@ def export_theme_etfs() -> None:
         if tick not in latest:
             continue  # a fund's fetch failed once — omitted, never guessed
         ymd, fp = latest[tick]
-        as_of, rows, skipped = parse_any(tick, fp.read_text(encoding="utf-8"))
+        try:
+            as_of, rows, skipped = parse_any(tick, fp.read_text(encoding="utf-8"))
+        except (RuntimeError, ValueError) as exc:
+            # 2026-12-11: a corrupt cache entry (e.g. a truncated 1-byte
+            # SOXX_20261209.csv) must not abort the whole export chain — the
+            # honest downgrade is skip + disclose, same contract as
+            # extract.py's corrupt-cache handling; the panel omits this fund
+            # (never guesses) and newer runs regenerate the cache.
+            print(
+                f"[theme-etfs-export] corrupt cache entry skipped: "
+                f"{fp.name} ({type(exc).__name__}: {exc})",
+                file=sys.stderr,
+            )
+            continue
         rows = sorted(rows, key=lambda r: (-r["weight_pct"], r["ticker"]))
         funds.append({
             "ticker": tick,

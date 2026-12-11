@@ -267,8 +267,13 @@ def test_real_pin_test_still_carries_the_protocol() -> None:
     """The mirror kernel above only stays honest while the REAL pin test
     (tests/test_web_terminal_data.py) still carries the codified protocol.
     Tripwire on the load-bearing tokens: fail-closed missing branch, numstat
-    clean-tree precondition, LF normalization, live pin value — and the
-    ABSENCE of the old fail-open ``return`` shape."""
+    clean-tree precondition, LF normalization, a live 64-hex pin assertion —
+    and the ABSENCE of the old fail-open ``return`` shape.
+
+    Note (2026-12-11): the tripwire deliberately does NOT pin the literal
+    digest VALUE — the pin value legitimately changes on every protocol-
+    compliant re-pin (see the re-pin history in test_web_terminal_data.py).
+    What must never change is the assert shape itself."""
     src = (_TESTS_DIR / "test_web_terminal_data.py").read_text(encoding="utf-8")
     for token in (
         "runs/ledger.jsonl",
@@ -276,9 +281,13 @@ def test_real_pin_test_still_carries_the_protocol() -> None:
         "raise AssertionError",
         "--numstat",
         'replace(b"\\r\\n", b"\\n")',
-        "ec6d28921a68f377d79f8f78151311b9382bf69abc75e5d58b5cb706516cca10",
     ):
         assert token in src, f"pin protocol token went missing: {token!r}"
+    # the pin assert must still exist in its canonical 64-hex shape; the
+    # concrete value is owned by the re-pin protocol, not by this tripwire
+    assert re.search(
+        r'assert digest == "[0-9a-f]{64}"', src
+    ), "live pin assert (assert digest == <64-hex>) went missing"
     # the pre-F1b fail-open shapes must never come back
     assert "return  # fresh CI checkout may lack" not in src
     assert re.search(r"if not ledger\.exists\(\):\s*\n\s*return\b", src) is None, (

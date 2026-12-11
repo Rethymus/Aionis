@@ -1599,7 +1599,16 @@ def test_ledger_append_only_not_mutated_by_export() -> None:
     # pinned a parallel session's uncommitted row; the writing session never
     # committed it, the row later vanished, and the pin went red again —
     # corrected 2026-11-17 back to the committed truth (see the note above).
-    assert digest == "ec6d28921a68f377d79f8f78151311b9382bf69abc75e5d58b5cb706516cca10", (
+    # Re-pinned 2026-12-11 (record-once schema-2 stage-2 freeze): vs the
+    # 2026-11-17 pin (ec6d2892), growth is exactly EIGHT appended
+    # config_committed rows (72-75 stage-1 dirty sigs riding commit
+    # fe820b4835 + 76-79 stage-2 clean sigs riding 7a25133ef9; sig_schema=2,
+    # D7 two-stage freeze per the record-once design a91113187e). numstat
+    # 8/0 verified across both batches; zero deletions; the committed
+    # audit chain is intact and the pin was re-computed only after the
+    # rows landed in commits (numstat empty at re-pin time, per the
+    # protocol above).
+    assert digest == "b991e5603d269860d84e562319d6ea6cd1843626c8eb4e874093cdce0c27ed75", (
         f"ledger sha256 changed to {digest}; re-verify append-only then re-pin"
     )
 

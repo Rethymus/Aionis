@@ -39,7 +39,7 @@
 | A-11 | `scripts/cot_fetch.py:55` | `FROZEN_HISTORY_END` | 1 | 零引用；`YEARS` 元组（:56）硬编码 2016-2027 自行维护，该常量是写 `YEARS` 时的语义注脚残留。 |
 | A-12 | `scripts/export_evidence_html.py:710` | `_TRACK_C_LEDGER_ROW` | 1 | 零引用；同区 `_TRACK_C_PREREG`（:711）活性（反证同区常量会被正常计数），此项是 ledger 行号易变后遗留。 |
 | A-13 | `scripts/export_evidence_html.py:712` | `_WEB_PANEL_PATH` | 1 | 零引用路径常量（web/src/data/.../evidence_matrix.json）；evidence matrix 产物路径已在别处解析。 |
-| A-14 | `scripts/def14a_persons_repair_names.py`（整文件） | — | 149 | **孤儿脚本**：rg 全仓提及面扫描（docs/state/tasks/tests/scripts/reports/evals/config/justfile/pyproject/根 md）零命中。用途已完成的一次性修复仪器（TASK-DISP-D，commit `ab64360840`）：修复 pre-fix 解析缓存中「Age 粘连」姓名；根因修复已落在 `aionis.ingest.def14a_persons`（capture 期剥离），现行缓存（data/cache/def14a_persons_parsed.json，2026-12-10 重跑）不含 repair_log 块=修复仪器已无对象。处置建议：直接删（git 历史保留）或按轮 171 先例对象层归档（四 blob BYTE-EXACT + refs 记录），业主二选一。 |
+| A-14 | `scripts/def14a_persons_repair_names.py`（整文件） | — | 149 | **孤儿脚本**：rg 全仓提及面扫描（docs/state/tasks/tests/scripts/reports/evals/config/justfile/pyproject/根 md）零命中。**跨扫描对账**：一次更宽语料（含 gitignored 目录）的复扫曾报 0 孤儿——溯源实证其「提及」全部来自 `.mimosa/hook-state/sess_*.json` 代理会话运行时状态（记录的是代理自己读过该脚本，非消费者）+ 本方案文件自指；rg 默认排除 gitignored 路径故权威。此即轮 28 anchor_guard「扫入 .mimosa 19.4 万垃圾文件」同款陷阱的减码版复现，已绕开。用途已完成的一次性修复仪器（TASK-DISP-D，commit `ab64360840`）：修复 pre-fix 解析缓存中「Age 粘连」姓名；根因修复已落在 `aionis.ingest.def14a_persons`（capture 期剥离），现行缓存（data/cache/def14a_persons_parsed.json，2026-12-10 重跑）不含 repair_log 块=修复仪器已无对象。处置建议：直接删（git 历史保留）或按轮 171 先例对象层归档（四 blob BYTE-EXACT + refs 记录），业主二选一。 |
 
 ### A 批验证协议
 1. 逐项定向套件：A-1 → `uv run pytest tests/test_monthly_review.py tests/test_monthly_review_propose.py tests/test_monthly_review_watchdog.py -q`（lessons 三套件）；A-2 → dashboard 导入冒烟 `uv run python -c "import dashboard.app"` + `streamlit` 手测 Fit Quality 标签页一次（或既有 dashboard 测试面）；A-4/A-9/A-10 → 对应 ingest 套件（test_form4*/test_def14a*/test_form13f*）；A-14 → `tests/` 无引用已实证，删后全量即可。
@@ -130,5 +130,5 @@
 - 符号清单：`ast.parse` 遍历 module-level FunctionDef/AsyncFunctionDef/ClassDef/Assign/AnnAssign（482 文件 6,161 符号，含 end_lineno 行数）。
 - 引用计数：全仓 live .py（排除 `__pycache__/.venv/node_modules/.git/data/site/.zcode/archive`）`[A-Za-z_][A-Za-z0-9_]*` token Counter；`计数==1` = 仅定义行（字符串内出现也计入——保守方向，天然覆盖 `__all__`/monkeypatch 字符串目标）。
 - 方法级：class 体一层 FunctionDef 同法 + decorator 逐个核验（pydantic validator 豁免）。
-- 孤儿脚本：rg -w `<stem>` over docs state tasks tests scripts reports dashboard src evals examples config justfile pyproject.toml 根 md。
+- 孤儿脚本：rg -w `<stem>` over docs state tasks tests scripts reports dashboard src evals examples config justfile pyproject.toml 根 md。**注意 rg 默认排除 gitignored 路径——此为本普查的权威口径**：含 gitignored 目录（`.mimosa/` 会话状态等）的宽语料扫描会把「代理自己读过该文件」误计为消费者提及（实证：对 A-14 的复扫差异全部溯源到 `.mimosa/hook-state/sess_*.json`），故 0 孤儿的宽扫结论不采信、以 rg 排除态结果为准。
 - 扫描局限（如实）：①位置实参恒值未成批检出；②动态 `getattr(x, name_var)` 间接引用理论上可漏检（本仓 grep 无此模式命中）；③`archive/` 引用不计为活性（符合其语义）。

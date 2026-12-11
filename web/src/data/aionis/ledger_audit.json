@@ -384,10 +384,98 @@
       "metric": "",
       "h6": null,
       "frozen_before_result": false
+    },
+    {
+      "row": 72,
+      "ts": "2026-12-11",
+      "event": "config_committed",
+      "phase": "B",
+      "config_sig_short": "609c3dae",
+      "verdict": "",
+      "metric": "",
+      "h6": null,
+      "frozen_before_result": true
+    },
+    {
+      "row": 73,
+      "ts": "2026-12-11",
+      "event": "config_committed",
+      "phase": "C",
+      "config_sig_short": "0f574c9b",
+      "verdict": "",
+      "metric": "",
+      "h6": null,
+      "frozen_before_result": true
+    },
+    {
+      "row": 74,
+      "ts": "2026-12-11",
+      "event": "config_committed",
+      "phase": "D",
+      "config_sig_short": "6ca5732f",
+      "verdict": "",
+      "metric": "",
+      "h6": null,
+      "frozen_before_result": true
+    },
+    {
+      "row": 75,
+      "ts": "2026-12-11",
+      "event": "config_committed",
+      "phase": "E1",
+      "config_sig_short": "1a4c9d9c",
+      "verdict": "",
+      "metric": "",
+      "h6": null,
+      "frozen_before_result": true
+    },
+    {
+      "row": 76,
+      "ts": "2026-12-11",
+      "event": "config_committed",
+      "phase": "B",
+      "config_sig_short": "47cfe308",
+      "verdict": "",
+      "metric": "",
+      "h6": null,
+      "frozen_before_result": true
+    },
+    {
+      "row": 77,
+      "ts": "2026-12-11",
+      "event": "config_committed",
+      "phase": "C",
+      "config_sig_short": "f90c6b94",
+      "verdict": "",
+      "metric": "",
+      "h6": null,
+      "frozen_before_result": true
+    },
+    {
+      "row": 78,
+      "ts": "2026-12-11",
+      "event": "config_committed",
+      "phase": "D",
+      "config_sig_short": "db481662",
+      "verdict": "",
+      "metric": "",
+      "h6": null,
+      "frozen_before_result": true
+    },
+    {
+      "row": 79,
+      "ts": "2026-12-11",
+      "event": "config_committed",
+      "phase": "E1",
+      "config_sig_short": "d5056971",
+      "verdict": "",
+      "metric": "",
+      "h6": null,
+      "frozen_before_result": true
     }
   ],
-  "n_total_rows": 72,
-  "n_claim_rows": 35,
+  "n_total_rows": 79,
+  "n_claim_rows": 43,
   "identity_note": "config_committed rows always precede their matching result row in this timeline \u2014 that ordering is the anti-leakage contract: the frozen config's sha256 is logged before any OOS metric is observed.",
-  "snapshot_ts": "2026-12-10T10:42:36.509934+00:00"
+  "snapshot_ts": "2026-12-11T04:03:39.048168+00:00"
 }
