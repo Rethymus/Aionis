@@ -512,13 +512,13 @@ PBT-09（上游漂移探测收敛）、PBT-11（礼貌层进程级 host 互斥�
 
 | 坑 | 属性模块（tests/） | 钉后状态 |
 |---|---|---|
-| PBT-26 | `test_property_pit_tiebreak.py` | 【已钉（PBT）】tie-break 成文 oracle 合格+次序敏感特征化（见下方实施勘误注记） |
+| PBT-26 | `test_property_pit_tiebreak.py` | 【已钉（PBT，范围化）】tie-break 契约钉+稳定缺口记录（见下方实施勘误注记） |
 | PBT-56 | `test_property_corrupt_cache_resilience.py` | 【已钉（PBT）】损坏缓存韧性（never-raise+披露+retain 三分性） |
 | PBT-57 | `test_property_lane_order_freshness.py` | 【已钉（PBT）】新鲜度链三分性（按序自洽/乱序必检/幂等钉） |
 | PBT-58 | 并入 `test_property_corrupt_cache_resilience.py` | 【已钉（PBT）】解析器单源恒等+接受度纯函数 |
 | PBT-01 | `test_property_utf8_export_contract.py` | 【半钉→强化钉】UTF-8 导出契约性质（locale 无关字节恒等+响亮失败）+全仓裸 `open()` 零新增 grep 钉（11 处冻结清单）；裸 `read_text/write_text` 167 处仍为登记态（JSON `ensure_ascii` ASCII 契约为其运行期防线，本批性质化） |
 
-**PBT-26 实施勘误注记（诚实边界）**：原条目草案命题「输出值与输入行序无关」与 INV-17 成文规则**不符**——成文规则（pit_align docstring）即「同 align_dt 时**末位输入行胜**，行序依赖是 BY DESIGN，由 data-sha 契约捕获」。本批钉的是成文 oracle 本身：①oracle 合格（末位行胜）；②**次序保持子置换不变性**（不改变各 tie 组末到行的置换⇒面板逐位不变——行序敏感性的唯一合法形状）；③win∈tie 组值域；④PIT backward 方向 NaN 前缀；⑤确定性重跑。另实测发现：`sort_values("align_dt")` **未显式 `kind="stable"`**——成文规则称 stable sort，实现在本机 wheel 上 200 试样×tie 组宽至 39 全部稳定（0 违例），但非契约稳定；一行修复（`kind="mergesort"`）属研究面改动，本批零触碰（红线），留 F-类切片候选并在此留档。
+**PBT-26 实施勘误注记（诚实边界，本批 PBT 的实质发现）**：①原条目草案命题「输出值与输入行序无关」与 INV-17 成文规则**不符**——成文规则（pit_align docstring）即「同 align_dt 时**末位输入行胜**，行序依赖是 BY DESIGN，由 data-sha 契约捕获」，故钉的是成文 oracle 而非置换不变。②**性质测试当场抓到 doc-实现缺口**：docstring 声称 keep="last" 前是「stable `sort_values("align_dt")`」，实现**未传 `kind=`**——pandas 默认 quicksort 非稳定，hypothesis 缩到 17 行实测反例（2024-01-23 tie 组输入序 [114..119]，排序后 […118,117,119,115,114,116]，面板得 116 而成文规则应为 119；机制直证=sort 后 tie 组顺序可见打乱）。初版探针（全同键 200 试样×宽至 39 稳定）被证伪为「全同键侥幸」，嵌入他行即翻。结论：成文规则仅在 sort 不可打乱的域**可靠成立**——唯一 align_dt 行（无 tie 可破）与整帧单 tie 组（全同键→恒等 argsort，EXP-5 伤域）。故本钉**范围化**：普遍不变量（untied 精确映射/tie 塌缩+胜者∈tie 值域/NaN 前缀/确定性）全域钉；成文 oracle 全合格钉于稳定域（整帧 tie 组×全排列）；缺口以**前瞻自升级记录钉**留档（`test_tie_stability_contract_gap_record`：今日断言缺口仍在；一行修复 `kind="mergesort"` 落地的同一刻，该测试自动翻转为端到端成文 oracle 验证并保绿——修复不可无声落地）。修复属研究面改动，本批零触碰（红线），留 F-类切片候选并在此留档。
 
 ### P2-C 后【无钉】残余清单（§十四 差分，本节为准）
 
