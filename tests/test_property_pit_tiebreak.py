@@ -299,24 +299,29 @@ def test_exp5_anchor_same_day_pair_flips_by_design() -> None:
 
 
 def test_tie_stability_contract_gap_record() -> None:
-    """P6, deterministic, future-proof gap record for the PBT finding of this
-    batch: the docstring promises a STABLE ``sort_values("align_dt")`` before
-    ``drop_duplicates(keep='last')``, but the implementation passes no
-    ``kind=`` — pandas' default quicksort demonstrably scrambles embedded
-    wide tie groups on this wheel (hypothesis-shrunk shape below: input ties
-    [114..119] => winner 116, not the documented 119; registry appendix §16
-    has the full write-up; the one-token fix ``kind="mergesort"`` is the
-    recorded F-slice candidate, NOT applied here — research surface frozen).
+    """P6, deterministic — FLIPPED (2026-12-12 F-slice) to full end-to-end
+    documented-oracle verification: the one-token ``kind="mergesort"`` fix
+    has landed in ``pit_align``, so the docstring's stability contract
+    (stable ``sort_values("align_dt")`` before ``drop_duplicates(keep='last')``
+    — INV-17 last-input-row-wins) is now implementation behavior, and the
+    P4 documented oracle qualifies across the FULL permutation domain of the
+    embedded tie group, not only the whole-frame provably-stable regime.
+    Fixture = the recorded hypothesis-shrunk counterexample shape (17-row
+    frame, embedded width-6 tie group [114..119] at filed 2024-01-23; under
+    default quicksort this wheel served 116 instead of the documented 119 —
+    registry appendix §16 has the full write-up).
 
-    Behavior:
-      * ALWAYS: on the recorded shape, the winner is a member of the tie set
-        and reruns are bit-identical (the contract floor, even mid-gap).
-      * GAP STATE (today): asserts the sort call still lacks an explicit
-        stable ``kind`` — the defect stays on the mechanical record.
-      * FIXED STATE (after the one-token fix lands): the same test flips to
-        FULL end-to-end documented-oracle verification on the recorded shape
-        and stays green — the fix can never land without this record
-        verifying the rule it restores.
+    Behavior (post-flip):
+      * END-TO-END, recorded input order: the panel winner is 119.0 — the
+        LAST input row of the tie group. (Pre-fix this was RED with the
+        quicksort-scrambled 116.0, proving the oracle is not vacuous.)
+      * END-TO-END, full permutation domain: under EVERY permutation of the
+        tie group across its input positions, the winner is the
+        last-arriving tie row.
+      * DETERMINISM: reruns are bit-identical.
+      * MECHANICAL: the tie-break sort call still carries an explicit stable
+        ``kind`` — a silent revert to default quicksort is caught here even
+        on wheels where the scramble above happens not to reproduce.
     """
     rows = []
     for filed, end, val in [
@@ -340,27 +345,40 @@ def test_tie_stability_contract_gap_record() -> None:
         "metrics": ["m"], "align_on": "filed",
     }
     wide = _run(board, rows)["m"]
-    got = wide.loc[pd.Timestamp("2024-01-24"), "T"]
-    tie_set = [114.0, 115.0, 116.0, 117.0, 118.0, 119.0]
-    assert got in tie_set, "winner escaped the tie set even in the gap regime"
+    as_of = pd.Timestamp("2024-01-24")
+
+    tie_positions = [i for i, r in enumerate(rows) if r["filed"] == "2024-01-23"]
+    assert tie_positions == [3, 4, 5, 6, 7, 8], "recorded counterexample shape changed"
+    tie_vals = [float(rows[i]["value"]) for i in tie_positions]
+
+    # ---- END-TO-END, recorded input order: the last tie row wins ------------
+    got = wide.loc[as_of, "T"]
+    assert got == 119.0, (
+        f"documented INV-17 oracle violated on the recorded shape: winner "
+        f"{got}, the stable-sort contract says the last tie row (119.0)"
+    )
+
+    # ---- END-TO-END, full permutation domain of the tie group ---------------
+    for pi, perm in enumerate(itertools.permutations(range(len(tie_positions)))):
+        permuted = list(rows)
+        for pos, which in zip(tie_positions, perm, strict=True):
+            permuted[pos] = rows[tie_positions[which]]
+        pw = _run(board, permuted)["m"]
+        want = tie_vals[perm[-1]]  # documented rule: last-arriving tie row wins
+        assert pw.loc[as_of, "T"] == want, (
+            f"perm#{pi}: winner {pw.loc[as_of, 'T']} != documented "
+            f"last-arrival {want}"
+        )
+
+    # ---- DETERMINISM (H6 floor) ---------------------------------------------
     assert _panels_equal(_run(board, rows)["m"], wide), "rerun must be bit-identical"
 
+    # ---- MECHANICAL: the stability contract stays pinned in code ------------
     src = inspect.getsource(pit_align)
-    explicit_stable = re.search(
+    assert re.search(
         r'sort_values\("align_dt",\s*kind="(mergesort|stable)"\)', src
+    ), (
+        'tie-break sort lost its explicit stable "kind" — the documented '
+        "oracle above is wheel-dependent under default quicksort; re-audit "
+        "against registry appendix §16 (PBT-26)"
     )
-    if explicit_stable:
-        # FIXED STATE: verify the restored rule end-to-end on this shape.
-        assert got == 119.0, (
-            "stable sort landed but the winner is still not the last input row "
-            f"(got {got}, documented rule says 119.0)"
-        )
-    else:
-        # GAP STATE (documented in registry appendix §16): the docstring
-        # promises stability the implementation does not pin. The exact
-        # scrambled winner is a wheel-dependent artifact and is therefore NOT
-        # asserted as contract — only membership and determinism above are.
-        assert 'sort_values("align_dt")' in src, (
-            "tie-break sort call changed shape — re-audit the stability "
-            "contract against registry appendix §16 (PBT-26)"
-        )

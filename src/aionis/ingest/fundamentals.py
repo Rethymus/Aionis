@@ -209,7 +209,7 @@ def pit_align(
         wide = pd.DataFrame(index=left["d"], columns=tickers, dtype=float)
         sub = df[df["metric"] == metric]
         for t in tickers:
-            s = sub[sub["ticker"] == t].sort_values("align_dt")
+            s = sub[sub["ticker"] == t].sort_values("align_dt", kind="mergesort")
             # Tie-break per the docstring (INV-17): same align_dt → last input
             # row wins (stable sort keeps input order within equal align_dt).
             s = s.drop_duplicates("align_dt", keep="last")[["align_dt", "value"]]
