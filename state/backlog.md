@@ -1300,6 +1300,39 @@ google/sre-book/accelerating-sre-on-call/，ch.9 页内交叉引用所指）—�
   （system1-agents 描述提及第三模型名，无独立仓一手，Hypothesis 级留扫描线）；
   十词预检两标识符（NandhaKishorM/ollaya）写入前全仓 rc=1 零命中；guard 双跑
   六值恒定（backlog 非扫描面）；十词终验三短语写入后仅自身命中。
+  延伸索引109（2026-12-12 append，frontier-citation-anchors；仅引用零接入；**MED**；
+  **二波列案升格裁决**）：arXiv:2611.39712「Rules of Thumb for Decision Models:
+  What Makes Performance Better (or Worse)」（2026-11-29，abs 页本日一手）——**60
+  技法筛选×12 数据集（8 公开 4 私有）×8 决策模型+4 本地模型实证汇编**（TypeSafe
+  Jev 上初筛再跨模型重测）；摘要首发现逐字「Adding nearest-neighbour labelled
+  examples similar to the input added 6 to 11 points on Jev」+「However, wording
+  chang[es]」（措辞变更方向待全文）——**kNN 相似标注例注入上下文 +6-11pp=本仓
+  replay bounded context 组成轴的外源实证数据点**（月度 bounded context 由已答
+  月档案构成，注入相似标注例的形态边界=禁再校准纪律内只读对照，不构成改动依据）。
+  **不采部分**：TypeSafe Jev 闭源模型读数不外推；基准域≠研究域；**不构成
+  bounded context 改动依据**（禁再校准）。**边界注记**：仅引用零接入；零新依赖
+  零 SDK 零框架；研究面零改动。
+  延伸索引110（2026-12-12 append，frontier-citation-anchors；仅引用零接入；
+  **MED-HIGH**）：arXiv:2611.12521v2「Can the Confidence and Decisions of
+  System 1 Models Be Trusted? An Explainability and Perturbation Audit」（2026-
+  11-09 v2，abs 页本日一手）——**七开放权重决策模型×三架构族扰动/可解释性审计
+  vs 同底座生成式基线**（104 单模型校准审计的跨模型扩展面）；摘要「easy to
+  over-trust」表述与本仓「自信≠校准」铁律同向（107 Laya 自称-审计并列的跨模型
+  泛化证据）。轴价值：扰动审计法+跨架构覆盖=校准张力轴的模型族间可比面。
+  **不采部分**：基准域≠研究域读数不外推。**边界注记**：仅引用零接入；零新依赖
+  零 SDK 零框架；研究面零改动。
+  ——104 补注（append-only，2026-12-12 前台三波）：审计可复现工件锁定——
+  github.com/Gjusev/laya-evals（**Apache-2.0**/1★——gh api 一手本日复核；描述
+  逐字「LLM-as-judge and calibration auditing for System 1 decision models」）
+  =2612.00235 审计论文的代码面伴生（1★ 小社区沿 81 口径不外推；工件身份随 104
+  论文 standing 继承不独立设锚）。
+  ——本批辨明（延伸索引109-110+104 补注 前台四波升格裁决，2026-12-12）：业主令
+  前台续推；二波五篇列案的升格裁决落地=两升格（39712→109/12521→110）一维持
+  （2612.01182 数据选择轴边缘维持列案）两域外维持（EEG/malware）；laya-evals
+  审计工件随 104 补注（独立设锚拒绝=继承 standing）；预检=新短语「60 技法筛选/
+  七模型三架构族/配对队列」家族 rc=1 起步（两 ID 已在二波批尾列案行=升格非首登
+  如实注记）；guard 双跑六值恒定（backlog 非扫描面）；十词终验三新短语写入后
+  仅自身命中。
 
 ## 前沿吸收（轮 127，2026-11-11；来源=reports/audits/2026-11-11-env-testpipeline-round.md §6b——两路前沿调研中 high 但 L 规模/存疑/触红线者，逐条含来源 URL）
 
