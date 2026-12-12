@@ -1,5 +1,8 @@
 # state/current.md — read first each session
 
+- **active (12-12，handoff 轮 183)【INV-05 十二家全覆盖+PBT Top10/回注波+G-02 v3+减码三轮+史上最净夜】**：①INV-05 十二家闭环（缺口四家 exit 判据补齐；12-11 晚 lane soft_fails:[] 生产背书）。②PBT 闭环成熟——Top10 全钉入（P2B K 类三连 300 例）+§十六 回注三新坑类即钉（损坏缓存/新鲜度链/双解析器）+四新模块（PBT-26/56/57/58/01）；**实质发现：pit_align stable 排序 docstring 与实现不符（hypothesis 缩得 17 行反例），一行 mergesort 修复列研究面 F 切片留档**；累计 13 属性模块/58+3 坑登记册。③B' mirror 五对字节恒等合并净 −72+七豁免证据化。④G-02 v3 语义强化（设计稿+L1→L2 落地：唯一性/tokenize+AST 混合/单调绑定；三反例先红后绿可检出；4 锚勘误；语义面 0.24s；L3 挂起）。⑤减码累计净 ~2,590 行。待办：F 切片（pit_align mergesort 一行+研究面 sig 联动）+L3 opt-in 业主门+epoch-2 约 1月4日。
+  验证实跑：每批独立门禁+soft_fails:[] 生产背书+guard 判据四值恒定（explicit 154 自然增长）。详见 handoff 轮 183。
+
 - **active (12-11，handoff 轮 182)【PBT 固化+record-once 闭环+减码 A 批双面+工件新鲜度链五轮实践】**：①PBT 固化——hypothesis 基建（dev 6.170.40+derandomize 双 profile）+6 属性模块（指纹双写/CV 覆盖/fetcher exit 语义/run_dir 唯一/净树前置/重钉语义保持）共 21 测试 975+ hypothesis 例+55 坑登记册（390 fix commit 全量归类 12 坑类）。②record-once 闭环——下方 record-once 条目的「业主 commit 后须二段再冻结」**已履行**：D7 批（7a25133ef9）clean sig 四值落账 76-79 行+frozen_sigs 已更新+stash 纯净窗口双层实测+真守卫四 PASS；后随批（ace844a68d）钉重钉 ec6d2892→b991e560+形状钉随行（n_config_only 19+co_phases 八行）+证据链 lane 序全链重渲染。③减码 A 批双面——Python −232（孤儿文件 149L+13 符号+26 锚重钉）/Web −1,371（shadcn 模板残留 14 文件+死 CSS；同快照 build 1511==1511）；「删一半」诚实裁定不可达（Python 0.15%/Web 6.4%，12 轮事实减码已尽）；**A5 撤销=跨面契约假阳性第一例**（bpsSweep accessor 被 data_health 覆盖契约文本扫描消费——D 批存疑不删纪律实证）。④工件新鲜度链五轮全量逐红逐修实践图谱（钉→形状→级联→时序→后置）+theme 面板韧性补丁（损坏缓存跳过+披露替代全链炸）。待办：PBT-P2B（K 类三连：sig 代码身份/版本指纹/ledger 锚——record-once 已落地可建）+G-02 guard 语义强化设计项。
   验证实跑：第五次全量 PYTEST_RC=0（前四轮逐红逐修全归因入档）+同快照 build 恒等+guard 判据四值恒定 153/151/0/2/0/0。详见 handoff 轮 182。
 
