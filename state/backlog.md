@@ -1007,6 +1007,12 @@ google/sre-book/accelerating-sre-on-call/，ch.9 页内交叉引用所指）—�
   位一致）；0.8B-27B 决策模型谱系=训练面规模轴外源参照。**不采部分**：不下载权重；
   不训练；零接线零装包（HF 权重下载面零接触）。**边界注记**：仅引用零接入；零新依赖
   零 SDK 零框架；研究面零改动。
+  ——93 补注（append-only，2026-12-12 前台扫描批）：kev 12-09/12-10 双提交新增
+  「paired cohort for NLL floor sensitivity」敏感性分析方法步（#305 8a7112ba+钉
+  KEV_REF 的 #307 799b730a，gh api commits 一手本日复核）——**配对队列 NLL 地板
+  敏感性=与本仓 holdout 配对协议（轮 170 pre/post paired |Δp|/BS 配对差）同族的
+  外源方法佐证新点**；原判（冻结纪律=佐证非增量）维持，read-once/revision pin
+  零变化。
   延伸索引94（2026-12-09 append，frontier-citation-anchors；仅引用零接入；**MED-HIGH**；
   双仓同批登记）：github.com/TianyuCodings/NanoJev（**MIT**/2636★/pushed 2026-10-16）+
   github.com/TianyuCodings/S1-Arena（**Apache-2.0**/8★/pushed 2026-10-16——均调研员本日
@@ -1173,6 +1179,44 @@ google/sre-book/accelerating-sre-on-call/，ch.9 页内交叉引用所指）—�
   git grep rc=1 零命中、写入后命中仅本批新增行；guard 双跑六值恒定（backlog 非扫描
   面沿轮 175/176 先例；写入前实测 152/150/0/2/0/0/591，较交办备忘 590 差 1 系轮
   173-176 handoff 散文自然增长预存漂移如实注记）。
+  延伸索引101（2026-12-12 append，frontier-citation-anchors；仅引用零接入；**MED**；
+  **0★/创建次日=小社区读数不外推沿 81 口径+自报读数未核如实注记**）：
+  github.com/nordicnode/trisketch（**Apache-2.0**/0★/created 2026-12-12——gh api 一手
+  本日复核）——**非 transformer System-One 决策引擎**（Rust；typed 词表 choice/
+  score/noul 与 Jev/AnyJev 同族；三加性 sketch[稠密静态嵌入查找+稀疏哈希 n-gram+
+  结构化 per-field] 融合原型打分对编译 per-schema Decision Packs；README 自报
+  p50 0.6ms/typed-decisions 75% 未核）——轴价值五点并列不偏引：①**conformal
+  abstention**=WATCHDOG defer 门的原理化外源对照形（AJ-1 auto-decidable@risk 阈值
+  法的替代家族）②**结构化 option-order invariance**（构造保证序不变）=AnyJev 旋转
+  平均统计缓解与 AJ-2 序翻转探针测量对象的工程上限参照③非 transformer 路径=概率
+  （分布）质量张力轴新数据点④typed 消费形态 {answer,p} 同构⑤Decision Pack 编译
+  产物=冻结纪律新形态（编译面冻结，沿 kev/L2 冻结物谱系）。**不采部分**：0★/次日
+  龄读数零外推；自报性能未核；不装包（Rust 构建面）；基准域≠研究域。**边界注记**：
+  仅引用零接入；零新依赖零 SDK 零框架；研究面零改动。
+  延伸索引102（2026-12-12 append，frontier-citation-anchors；仅引用零接入；**MED-HIGH**；
+  **训练结构面=零接触纯引用沿 94 口径**）：arXiv:2610.07730v2「SanSi: A Looped
+  Typed Decision Model for System 1.5 Thinking」（2026-10-06 v2，abs 页本日一手）——
+  **looped typed decision=System 1 与生成式推理之间的第三态**：同一层递归施加多次后
+  才做 typed readout，每 loop 修订隐状态而不生成 token（System 1.5）；**每 loop 以
+  proper scoring rule 训练=单模型服务 1..8 loop 全预算档**（anytime 读出族）；
+  10,027 测试决策×59 源 72.0% 准确率（同形非 loop +13.5pp/同尺新模型 +5.3pp/3×
+  参数模型 −1.8pp，abs 页摘要逐字）；loop 外推训练未见深度（深度可控任务）。轴
+  价值：①anytime 预算分档读出=本仓 anytime 监控/promotion gate 预算轴外源同族
+  ②per-loop proper scoring=概率（分布）质量张力轴（61↔69↔70）训练粒度新数据点
+  （SelfJev RLCD 采样粒度的 loop 粒度姊妹形）③System 1→1.5→2 阶梯=typed 消费
+  形态谱系新级。**不采部分**：训练面/权重/结构零接触（94 原判）；评测域≠研究域
+  读数不外推（84 口径）；2610.07730 与在册 2610.21244/2610.00831 无关联辨明（同
+  月不同工作）。**边界注记**：仅引用零接入；零新依赖零 SDK 零框架；研究面零改动。
+  ——本批辨明（backlog-93-补注+延伸索引101-102 前台扫描批，2026-12-12）：前台执行
+  （业主令暂不启用 subagent）三源扫描=已知七锚增量复核（gh api 七路 ≥2.5s 间隔：
+  唯 kev 12-10 新推送实质，余星标自然增长）+新建仓搜索（gh api search created:
+  >2026-11-01 十结果七噪音）+arXiv 直查（export.arxiv.org 双查询）；十词预检三
+  标识符（TriSketch/SanSi/「NLL floor」）写入前全仓 rc=1 零命中真增量；sentien-io/
+  decider 拒收辨明（0★/薄描述「local Jev-style scoring」无轴机制细节，同日一线索
+  弃登）；「A First Look at System One Decision Models for Malware Detection」未
+  登记（安全演示域≠研究域读数不外推沿 84 口径，类别增长一句话注记留此）；本批
+  纯 append（93 补注插入致 94-100 条目顺移零回改）；guard 双跑六值恒定（backlog
+  非扫描面沿轮 175/176 先例）；十词终验三短语写入后仅自身命中。
 
 ## 前沿吸收（轮 127，2026-11-11；来源=reports/audits/2026-11-11-env-testpipeline-round.md §6b——两路前沿调研中 high 但 L 规模/存疑/触红线者，逐条含来源 URL）
 
