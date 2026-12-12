@@ -1217,6 +1217,60 @@ google/sre-book/accelerating-sre-on-call/，ch.9 页内交叉引用所指）—�
   登记（安全演示域≠研究域读数不外推沿 84 口径，类别增长一句话注记留此）；本批
   纯 append（93 补注插入致 94-100 条目顺移零回改）；guard 双跑六值恒定（backlog
   非扫描面沿轮 175/176 先例）；十词终验三短语写入后仅自身命中。
+  延伸索引103（2026-12-12 append，frontier-citation-anchors；仅引用零接入；
+  **MED-HIGH**；**训练目标面=零接触纯引用沿 94 口径**）：arXiv:2612.07552「When
+  Can You Trust a Jev Probability? Typed Decision Models as Measurements」
+  （2026-12-04，abs 页本日一手）——**「Jev 概率当测量仪器」测量论框架**：逐记录
+  提问=概率语义谓词、其均值估计概念成立频率（前提=该集合上已校准）；研究哪些
+  SFT/RL 目标产生校准概率（cross-entropy 训练致过自信方向如实注记于摘要首段）。
+  轴价值：①训练目标→校准映射=概率（分布）质量张力轴（61↔69↔70）测量论新面
+  ②「校准是该用法的前提」=本仓校准先行纪律（打分只作记录性对账）外源同构。
+  **不采部分**：训练面/权重零接触；分类基准域≠研究域读数不外推。**边界注记**：
+  仅引用零接入；零新依赖零 SDK 零框架；研究面零改动。
+  延伸索引104（2026-12-12 append，frontier-citation-anchors；仅引用零接入；
+  **HIGH**）：arXiv:2612.00235「Confident, Not Calibrated: Auditing System-One
+  Decision Models and LLMs for Automated Triage」（2026-11-30，abs 页本日一手）
+  ——**独立审计方法论=本仓校准桶摘要/Brier/Wilson 审计法外源同形**：对开放
+  System-One 模型 Laya 做 CLINC150/Banking77/MASSIVE×11 语言×35 配置置信审计+
+  Qwen3-8B 同题对照；发现逐字「confident but not calibrated, and in no consistent
+  direction」（一基准概率过低余基准过高=方向不一致）+其自带 temp-scaling 不足以
+  修复——**与本仓「校准拟合而非方向命中」铁律族同向**（自信≠校准+方向不一致=
+  先校准后用的实证）。轴价值：①审计方法论外源同形佐证 ②校准先行纪律实证背书。
+  **不采部分**：分类基准域≠研究域读数不外推（84 口径）。**边界注记**：仅引用
+  零接入；零新依赖零 SDK 零框架；研究面零改动。
+  延伸索引105（2026-12-12 append，frontier-citation-anchors；仅引用零接入；
+  **HIGH**；**训练对策面=零接触纯引用沿 94 口径**）：arXiv:2611.39947「Clone-
+  Invariant Choice Heads: Eliminating Option-Splitting Bias in Single-Pass
+  Typed Decision Models」（2026-11-29，abs 页本日一手）——**选项拆分偏置轴**：
+  m=5 同义克隆稀释目标置信（准确率 96.0%→57.0%、Decision Flip Rate 至 47.0%）、
+  标量 Temperature Scaling 不能逆转 IIA 秩反转、两级失败层级（L1 Softmax 分区
+  拥挤/L2 跨选项注意力）——**序不变轴第三机制家族**（AnyJev 旋转平均=统计缓解/
+  TriSketch 结构保证=101（本批）/本篇 clone-invariant heads=训练对策）；AJ-2 序
+  翻转探针（业主门控待点）测量对象的姊妹轴（克隆注入 vs 序置换）。**不采部分**：
+  训练面/权重零接触；基准域≠研究域。**边界注记**：仅引用零接入；零新依赖零 SDK
+  零框架；研究面零改动。
+  延伸索引106（2026-12-12 append，frontier-citation-anchors；仅引用零接入；
+  **HIGH**）：arXiv:2611.21393「Train After You Measure: a Pre-Registered
+  Learning Curve for Fine-Tuning Typed Decision Models on One User's Labels」
+  （2026-11-16，abs 页本日一手）——**预注册纪律外源同构最强佐证**：主研究
+  「registered before any fine-tuning run」（摘要逐字）+固定 135 封测试集从未
+  用于选择+margin 预注册；**诚实零结果入账**（首个 registered 研究各预算档全负
+  −1.8..−7.3pp 如实报零+小模型微调未过 TF-IDF logistic regression 预注册
+  margin）——**「预注册+固定 holdout+margin 先行+诚实零结果」=本仓宪法四件
+  （config_committed 先于结果/双尾预注册/null 结果为预期产出/固定验证窗）在
+  typed-decision 域的完整镜像**。轴价值：预注册纪律轴+零结果文化双佐证。
+  **不采部分**：训练面/权重零接触；个人邮箱域≠研究域。**边界注记**：仅引用
+  零接入；零新依赖零 SDK 零框架；研究面零改动。
+  ——本批辨明（延伸索引103-106 前台扫描二波，2026-12-12）：前台执行业主令续推
+  （暂不启用 subagent）；arXiv 类目系统扫描（cat:cs.LG×三关键词近 60 天 12 篇=
+  **类别爆发实录**：System-One/typed-decision 月产 6 篇级）；四篇 HIGH 轴价值
+  即登记（信任测量论/独立审计/克隆序不变/预注册镜像）；其余五篇未登记一句话
+  列案（2612.01182 Jev-style eval vs LLM judges 数据选择/2611.39712 rules-of-
+  thumb/2611.12521 信任扰动审计/2611.08439 label 措辞增广/2611.07736 looping
+  扩展=SanSi 前作——轴相近但单篇增量薄于已登四篇，后续扫描可升格）+两域外
+  （2611.32100 EEG/2611.20699 malware）84 口径不登记；十词预检四标识符写入前
+  全仓 rc=1 零命中；guard 双跑六值恒定（backlog 非扫描面）；十词终验四短语
+  写入后仅自身命中。
 
 ## 前沿吸收（轮 127，2026-11-11；来源=reports/audits/2026-11-11-env-testpipeline-round.md §6b——两路前沿调研中 high 但 L 规模/存疑/触红线者，逐条含来源 URL）
 
