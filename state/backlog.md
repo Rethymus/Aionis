@@ -1271,6 +1271,35 @@ google/sre-book/accelerating-sre-on-call/，ch.9 页内交叉引用所指）—�
   （2611.32100 EEG/2611.20699 malware）84 口径不登记；十词预检四标识符写入前
   全仓 rc=1 零命中；guard 双跑六值恒定（backlog 非扫描面）；十词终验四短语
   写入后仅自身命中。
+  延伸索引107（2026-12-12 append，frontier-citation-anchors；仅引用零接入；**HIGH**；
+  **权重/装包面零接触**）：github.com/NandhaKishorM/laya（**Apache-2.0**/**36307★**
+  ——本登记册最大锚， pushed 2026-12-09/archived false——gh api 一手本日复核）——
+  **类目旗舰**：「Non-autoregressive System 1 decision engine」，typed choice/score/
+  yes-no 对任意文本**双向单前向**出概率（readout 机制谱系第三点：AnyJev next-token
+  限制/NanoJev 并行头/本篇双向编码式）+「calibrated probabilities」自称——**与 104
+  独立审计（confident-but-not-calibrated 方向不一致）构成同一模型两陈述并列登记
+  不择优偏引=「自信≠校准」铁律最强活例**；生态群=laya-mlx（mizorewww，7154★，
+  MLX Apple Silicon 运行时 13.4/7.4ms 自报）+ollaya（108）+receptron/laya（1127★
+  Node.js）+laya-server（113★ 自托管）+playground/system1-agents/arena（194/192/32★）
+  ——**生态规模=类目生产级数据点**。轴价值：①readout 机制谱系第三点 ②校准张力
+  轴活例（自称 vs 独立审计并列）③生态规模佐证 ④104 审计被审主体交叉引用。
+  **不采部分**：权重/HF 下载面零接触；装包/运行时零接触；两陈述不择优；基准域
+  ≠研究域。**边界注记**：仅引用零接入；零新依赖零 SDK 零框架；研究面零改动。
+  延伸索引108（2026-12-12 append，frontier-citation-anchors；仅引用零接入；**MED**；
+  **装包/部署面零接触**）：github.com/ollaya-dev/ollaya（**Apache-2.0**/1517★/
+  pushed 2026-12-05——gh api 一手本日复核）——**「决策模型的 Ollama」**：Jev-
+  compatible API server 拉取并服务 29 个开放决策模型（描述逐字前段）——部署标准化
+  面（open 决策模型统一服务接口）生态数据点=107 生态群基础设施件。**不采部分**：
+  装包/部署/服务面零接触；模型面读数不外推。**边界注记**：仅引用零接入；零新
+  依赖零 SDK 零框架；研究面零改动。
+  ——本批辨明（延伸索引107-108 Laya 生态前台扫描三波，2026-12-12）：业主令前台
+  续推；扫描线=104 审计论文被审主体 Laya 追溯（gh api search「Laya decision
+  model」503 结果）；核心=107（36307★ 本册最大）+运行时伴生 laya-mlx 7154★ 与
+  ollaya 1517★ 升格双登记（94 双仓同批先例扩展为三实体）；receptron/laya-server/
+  playground/system1-agents/arena 五件生态尾注一句话列案；「Cua-S1」未登记
+  （system1-agents 描述提及第三模型名，无独立仓一手，Hypothesis 级留扫描线）；
+  十词预检两标识符（NandhaKishorM/ollaya）写入前全仓 rc=1 零命中；guard 双跑
+  六值恒定（backlog 非扫描面）；十词终验三短语写入后仅自身命中。
 
 ## 前沿吸收（轮 127，2026-11-11；来源=reports/audits/2026-11-11-env-testpipeline-round.md §6b——两路前沿调研中 high 但 L 规模/存疑/触红线者，逐条含来源 URL）
 
