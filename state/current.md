@@ -1,6 +1,6 @@
 # state/current.md — read first each session
 
-- **active (12-12，handoff 轮 184)【前台双波扫描——延伸索引 101-106+kev 补注+类别爆发实录】**：业主令前台执行（暂不启用 subagent）——七锚增量复核（唯 kev 实质=paired cohort NLL 敏感性配对协议佐证→93 补注）+TriSketch 101（conformal abstention+结构化序不变）+SanSi 102（System 1.5 looped typed，anytime 预算轴）+arXiv 类目爆发四 HIGH 登记（103 测量论/104 独立审计=校准桶摘要外源同形/105 克隆序不变第三家族/106 预注册+诚实零结果=宪法完整镜像）；累计延伸索引 106 锚。待办不变（F 切片已闭/epoch-2 约 1月4日/L3 opt-in 业主门）。
+- **active (12-12，handoff 轮 184)【前台双波扫描——延伸索引 101-106+kev 补注+类别爆发实录】**：业主令前台执行（暂不启用 subagent）——七锚增量复核（唯 kev 实质=paired cohort NLL 敏感性配对协议佐证→93 补注）+TriSketch 101（conformal abstention+结构化序不变）+SanSi 102（System 1.5 looped typed，anytime 预算轴）+arXiv 类目爆发四 HIGH 登记（103 测量论/104 独立审计=校准桶摘要外源同形/105 克隆序不变第三家族/106 预注册+诚实零结果=宪法完整镜像）；累计延伸索引 **108 锚**（三波：kev 补注/101-102/103-106 四 HIGH/107-108 Laya 生态群——107 旗舰 36307★ 本册最大锚+「自信≠校准」铁律最强活例）。待办不变（F 切片已闭/epoch-2 约 1月4日/L3 opt-in 业主门）。
   验证实跑：十词预检七标识符 rc=1+guard 判据四值恒定+arXiv/gh api 一手。详见 handoff 轮 184。
 
 - **active (12-12，handoff 轮 183)【INV-05 十二家全覆盖+PBT Top10/回注波+G-02 v3+减码三轮+史上最净夜】**：①INV-05 十二家闭环（缺口四家 exit 判据补齐；12-11 晚 lane soft_fails:[] 生产背书）。②PBT 闭环成熟——Top10 全钉入（P2B K 类三连 300 例）+§十六 回注三新坑类即钉（损坏缓存/新鲜度链/双解析器）+四新模块（PBT-26/56/57/58/01）；**实质发现：pit_align stable 排序 docstring 与实现不符（hypothesis 缩得 17 行反例），一行 mergesort 修复列研究面 F 切片留档**；累计 13 属性模块/58+3 坑登记册。③B' mirror 五对字节恒等合并净 −72+七豁免证据化。④G-02 v3 语义强化（设计稿+L1→L2 落地：唯一性/tokenize+AST 混合/单调绑定；三反例先红后绿可检出；4 锚勘误；语义面 0.24s；L3 挂起）。⑤减码累计净 ~2,590 行。待办：F 切片（pit_align mergesort 一行+研究面 sig 联动）+L3 opt-in 业主门+epoch-2 约 1月4日。
