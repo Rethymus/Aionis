@@ -1,0 +1,1516 @@
+{
+  "generated": "2026-12-13",
+  "algorithm": "simulated deletion: candidate leaves S iff its name/file is referenced by non-S (surviving) code; refs inside current-S candidate units do not count; iterate to fixpoint",
+  "referenceUniverse": {
+    "python": "git ls-files under src/scripts/tests/dashboard/examples (.py) + .github/workflows + pyproject.toml + justfile + config/*",
+    "web": "git ls-files web/src web/scripts + web configs + .github/workflows",
+    "excluded": "docs/ prose and runs/ artifacts are not executable consumers and are not reference evidence"
+  },
+  "S0Size": 123,
+  "iterations": 2,
+  "converged": true,
+  "rounds": [
+    {
+      "round": 1,
+      "removedCount": 2,
+      "removals": [
+        {
+          "id": "web-056",
+          "evidence": [
+            {
+              "file": ".github/workflows/ci.yml",
+              "line": 16,
+              "text": "# web/package.json web/pnpm-lock.yaml; pnpm install + scripts/i18n-audit.mjs"
+            },
+            {
+              "file": ".github/workflows/ci.yml",
+              "line": 87,
+              "text": "node scripts/i18n-audit.mjs --ci"
+            },
+            {
+              "file": "web/scripts/i18n-audit.mjs",
+              "line": 5,
+              "text": "* Usage:  node scripts/i18n-audit.mjs            # stdout summary + writes i18n-audit-report.json"
+            }
+          ],
+          "refCount": 4
+        },
+        {
+          "id": "web-057",
+          "evidence": [
+            {
+              "file": ".github/workflows/publish-site.yml",
+              "line": 68,
+              "text": "run: node scripts/sitemap-parity.mjs"
+            },
+            {
+              "file": "web/scripts/sitemap-parity.mjs",
+              "line": 11,
+              "text": "// Usage: node scripts/sitemap-parity.mjs   (from web/, with out/ present)"
+            }
+          ],
+          "refCount": 2
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "removedCount": 0,
+      "removals": []
+    }
+  ],
+  "finalSet": [
+    {
+      "id": "py-000",
+      "face": "python-scripts",
+      "kind": "unreachable_code",
+      "file": "scripts/build_static_site.py",
+      "line": 95,
+      "name": null,
+      "unitLines": [
+        95
+      ],
+      "residualRisk": "never-executed fragment; deleting cannot change runtime behavior; keep the jump statement itself"
+    },
+    {
+      "id": "web-058",
+      "face": "web-src",
+      "kind": "unused_dependency",
+      "file": "web/package.json",
+      "line": 19,
+      "name": "motion",
+      "unitLines": [
+        19
+      ],
+      "residualRisk": "remove from web/package.json; rebuild to confirm"
+    },
+    {
+      "id": "web-059",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/atlas/atlas-divergence-prep.ts",
+      "line": 15,
+      "name": "byMonthAsc",
+      "unitLines": [
+        15
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-060",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/force-camp/islands-card.tsx",
+      "line": 25,
+      "name": "ISLAND_MIN_NODES",
+      "unitLines": [
+        25
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-061",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/force-camp/url-state.ts",
+      "line": 32,
+      "name": "FORCE_CAMP_EDGE_TYPES",
+      "unitLines": [
+        32
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-062",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/institutions/manager-book.tsx",
+      "line": 70,
+      "name": "fmtShares",
+      "unitLines": [
+        70
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-063",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/stream/avatar-initials.tsx",
+      "line": 15,
+      "name": "nameInitials",
+      "unitLines": [
+        15
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-064",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/stream/stream-kit.tsx",
+      "line": 14,
+      "name": "pillCls",
+      "unitLines": [
+        14
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-065",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/ui/badge.tsx",
+      "line": 52,
+      "name": "badgeVariants",
+      "unitLines": [
+        52
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-066",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/ui/button.tsx",
+      "line": 58,
+      "name": "buttonVariants",
+      "unitLines": [
+        58
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-067",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/ui/card.tsx",
+      "line": 112,
+      "name": "CardFooter",
+      "unitLines": [
+        112
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-068",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/ui/card.tsx",
+      "line": 114,
+      "name": "CardAction",
+      "unitLines": [
+        114
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-069",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/ui/command.tsx",
+      "line": 201,
+      "name": "Command",
+      "unitLines": [
+        201
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-070",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/ui/command.tsx",
+      "line": 205,
+      "name": "CommandEmpty",
+      "unitLines": [
+        205
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-071",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/ui/command.tsx",
+      "line": 208,
+      "name": "CommandShortcut",
+      "unitLines": [
+        208
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-072",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/ui/dialog.tsx",
+      "line": 151,
+      "name": "DialogClose",
+      "unitLines": [
+        151
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-073",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/ui/dialog.tsx",
+      "line": 154,
+      "name": "DialogFooter",
+      "unitLines": [
+        154
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-074",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/ui/dialog.tsx",
+      "line": 156,
+      "name": "DialogOverlay",
+      "unitLines": [
+        156
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-075",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/ui/dialog.tsx",
+      "line": 157,
+      "name": "DialogPortal",
+      "unitLines": [
+        157
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-076",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/ui/dialog.tsx",
+      "line": 159,
+      "name": "DialogTrigger",
+      "unitLines": [
+        159
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-077",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/ui/dropdown-menu.tsx",
+      "line": 254,
+      "name": "DropdownMenuPortal",
+      "unitLines": [
+        254
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-078",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/ui/dropdown-menu.tsx",
+      "line": 257,
+      "name": "DropdownMenuGroup",
+      "unitLines": [
+        257
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-079",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/ui/dropdown-menu.tsx",
+      "line": 258,
+      "name": "DropdownMenuLabel",
+      "unitLines": [
+        258
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-080",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/ui/dropdown-menu.tsx",
+      "line": 260,
+      "name": "DropdownMenuCheckboxItem",
+      "unitLines": [
+        260
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-081",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/ui/dropdown-menu.tsx",
+      "line": 261,
+      "name": "DropdownMenuRadioGroup",
+      "unitLines": [
+        261
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-082",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/ui/dropdown-menu.tsx",
+      "line": 262,
+      "name": "DropdownMenuRadioItem",
+      "unitLines": [
+        262
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-083",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/ui/dropdown-menu.tsx",
+      "line": 263,
+      "name": "DropdownMenuSeparator",
+      "unitLines": [
+        263
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-084",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/ui/dropdown-menu.tsx",
+      "line": 264,
+      "name": "DropdownMenuShortcut",
+      "unitLines": [
+        264
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-085",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/ui/dropdown-menu.tsx",
+      "line": 265,
+      "name": "DropdownMenuSub",
+      "unitLines": [
+        265
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-086",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/ui/dropdown-menu.tsx",
+      "line": 266,
+      "name": "DropdownMenuSubTrigger",
+      "unitLines": [
+        266
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-087",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/ui/dropdown-menu.tsx",
+      "line": 267,
+      "name": "DropdownMenuSubContent",
+      "unitLines": [
+        267
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-088",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/ui/input-group.tsx",
+      "line": 154,
+      "name": "InputGroupButton",
+      "unitLines": [
+        154
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-089",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/ui/input-group.tsx",
+      "line": 155,
+      "name": "InputGroupText",
+      "unitLines": [
+        155
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-090",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/ui/input-group.tsx",
+      "line": 156,
+      "name": "InputGroupInput",
+      "unitLines": [
+        156
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-091",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/ui/input-group.tsx",
+      "line": 157,
+      "name": "InputGroupTextarea",
+      "unitLines": [
+        157
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-092",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/ui/sheet.tsx",
+      "line": 132,
+      "name": "SheetClose",
+      "unitLines": [
+        132
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-093",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/ui/sheet.tsx",
+      "line": 134,
+      "name": "SheetHeader",
+      "unitLines": [
+        134
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-094",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/ui/sheet.tsx",
+      "line": 135,
+      "name": "SheetFooter",
+      "unitLines": [
+        135
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-095",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/ui/sheet.tsx",
+      "line": 137,
+      "name": "SheetDescription",
+      "unitLines": [
+        137
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-096",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/ui/table.tsx",
+      "line": 111,
+      "name": "TableFooter",
+      "unitLines": [
+        111
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-097",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/ui/table.tsx",
+      "line": 115,
+      "name": "TableCaption",
+      "unitLines": [
+        115
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-098",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/ui/tabs.tsx",
+      "line": 82,
+      "name": "tabsListVariants",
+      "unitLines": [
+        82
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-099",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/ui/tooltip.tsx",
+      "line": 66,
+      "name": "Tooltip",
+      "unitLines": [
+        66
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-100",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/ui/tooltip.tsx",
+      "line": 66,
+      "name": "TooltipTrigger",
+      "unitLines": [
+        66
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-101",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/components/ui/tooltip.tsx",
+      "line": 66,
+      "name": "TooltipContent",
+      "unitLines": [
+        66
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-102",
+      "face": "web-src",
+      "kind": "unused_export",
+      "file": "web/src/lib/search-index.ts",
+      "line": 79,
+      "name": "STOCK_MATCH_CAP",
+      "unitLines": [
+        79
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-103",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/components/atlas/atlas-divergence-prep.ts",
+      "line": 7,
+      "name": "CalSeries",
+      "unitLines": [
+        7
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-104",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/companies-dir.ts",
+      "line": 9,
+      "name": "CompaniesDirRow",
+      "unitLines": [
+        9
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-105",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/def14a.ts",
+      "line": 10,
+      "name": "Def14aFiling",
+      "unitLines": [
+        10
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-106",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/filers13f.ts",
+      "line": 11,
+      "name": "Filer13fRow",
+      "unitLines": [
+        11
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-107",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/filing-stream.ts",
+      "line": 11,
+      "name": "FilingStreamRow",
+      "unitLines": [
+        11
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-108",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/form-d.ts",
+      "line": 10,
+      "name": "FormDFiling",
+      "unitLines": [
+        10
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-109",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/form-ipo.ts",
+      "line": 10,
+      "name": "FormIpoFiling",
+      "unitLines": [
+        10
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-110",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/form-ipo.ts",
+      "line": 29,
+      "name": "FormIpoOfferPriceMeta",
+      "unitLines": [
+        29
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-111",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/form13f-stars.ts",
+      "line": 8,
+      "name": "Form13fStar",
+      "unitLines": [
+        8
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-112",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/form13f.ts",
+      "line": 12,
+      "name": "Form13fHolding",
+      "unitLines": [
+        12
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-113",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/form13f.ts",
+      "line": 25,
+      "name": "Form13fChange",
+      "unitLines": [
+        25
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-114",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/form8k.ts",
+      "line": 12,
+      "name": "Form8kEvent",
+      "unitLines": [
+        12
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-115",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/form8k.ts",
+      "line": 27,
+      "name": "Form8k",
+      "unitLines": [
+        27
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-116",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 72,
+      "name": "CalibrationMeta",
+      "unitLines": [
+        72
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-117",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 138,
+      "name": "MarketEvent",
+      "unitLines": [
+        138
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-118",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 247,
+      "name": "RedditPick",
+      "unitLines": [
+        247
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-119",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 257,
+      "name": "RedditPressureEntry",
+      "unitLines": [
+        257
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-120",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 320,
+      "name": "ConvictionPoint",
+      "unitLines": [
+        320
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-121",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 371,
+      "name": "ModelHealthRegion",
+      "unitLines": [
+        371
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-122",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 503,
+      "name": "LedgerAuditEntry",
+      "unitLines": [
+        503
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-123",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 611,
+      "name": "PanelChangeEntry",
+      "unitLines": [
+        611
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-124",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 633,
+      "name": "ApiCatalogSiteResource",
+      "unitLines": [
+        633
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-125",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 678,
+      "name": "BacktestPick",
+      "unitLines": [
+        678
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-126",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 678,
+      "name": "BacktestMonth",
+      "unitLines": [
+        678
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-127",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 678,
+      "name": "PicksBacktest",
+      "unitLines": [
+        678
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-128",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 679,
+      "name": "Stakes13GFiling",
+      "unitLines": [
+        679
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-129",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 679,
+      "name": "Stakes13G",
+      "unitLines": [
+        679
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-130",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 683,
+      "name": "Def14a",
+      "unitLines": [
+        683
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-131",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 683,
+      "name": "Def14aFiling",
+      "unitLines": [
+        683
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-132",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 687,
+      "name": "FormD",
+      "unitLines": [
+        687
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-133",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 687,
+      "name": "FormDFiling",
+      "unitLines": [
+        687
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-134",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 691,
+      "name": "FilingStream",
+      "unitLines": [
+        691
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-135",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 691,
+      "name": "FilingStreamRow",
+      "unitLines": [
+        691
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-136",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 697,
+      "name": "FormIpo",
+      "unitLines": [
+        697
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-137",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 697,
+      "name": "FormIpoFiling",
+      "unitLines": [
+        697
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-138",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 697,
+      "name": "FormIpoOfferPriceMeta",
+      "unitLines": [
+        697
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-139",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 698,
+      "name": "PoliticianFiling",
+      "unitLines": [
+        698
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-140",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 698,
+      "name": "PoliticianTopMember",
+      "unitLines": [
+        698
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-141",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 698,
+      "name": "PoliticianTrades",
+      "unitLines": [
+        698
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-142",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 704,
+      "name": "PoliticianTx",
+      "unitLines": [
+        704
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-143",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 704,
+      "name": "PoliticianTradesTx",
+      "unitLines": [
+        704
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-144",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 706,
+      "name": "PartyIndexMonth",
+      "unitLines": [
+        706
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-145",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 721,
+      "name": "PartyIndexTicker",
+      "unitLines": [
+        721
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-146",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 730,
+      "name": "PartyIndexHolding",
+      "unitLines": [
+        730
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-147",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 761,
+      "name": "ArkPosition",
+      "unitLines": [
+        761
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-148",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 769,
+      "name": "ArkFund",
+      "unitLines": [
+        769
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-149",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 779,
+      "name": "ArkOverlap",
+      "unitLines": [
+        779
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-150",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 797,
+      "name": "ThemeEtfPosition",
+      "unitLines": [
+        797
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-151",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 806,
+      "name": "ThemeEtfFund",
+      "unitLines": [
+        806
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-152",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 818,
+      "name": "ThemeEtfOverlap",
+      "unitLines": [
+        818
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-153",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 836,
+      "name": "RedditTrendingRow",
+      "unitLines": [
+        836
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-154",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 870,
+      "name": "Def14aPersonsBoard",
+      "unitLines": [
+        870
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-155",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 886,
+      "name": "Def14aPersonsTop",
+      "unitLines": [
+        886
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-156",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 924,
+      "name": "Form8k",
+      "unitLines": [
+        924
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-157",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 924,
+      "name": "Form8kEvent",
+      "unitLines": [
+        924
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-158",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 926,
+      "name": "ExecutivesEvent",
+      "unitLines": [
+        926
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-159",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 951,
+      "name": "NewsFeedItem",
+      "unitLines": [
+        951
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-160",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 1013,
+      "name": "KnowledgeShelfSource",
+      "unitLines": [
+        1013
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-161",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 1023,
+      "name": "KnowledgeShelfArtifact",
+      "unitLines": [
+        1023
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-162",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 1062,
+      "name": "EvidenceMatrixClaim",
+      "unitLines": [
+        1062
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-163",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 1083,
+      "name": "EvidenceMatrixArtifact",
+      "unitLines": [
+        1083
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-164",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 1104,
+      "name": "ProviderVintageProbe",
+      "unitLines": [
+        1104
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-165",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 1114,
+      "name": "ProviderVintageDrift",
+      "unitLines": [
+        1114
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-166",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 1209,
+      "name": "ModelCardIdentity",
+      "unitLines": [
+        1209
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-167",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 1300,
+      "name": "ModelInventoryRun",
+      "unitLines": [
+        1300
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-168",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/index.ts",
+      "line": 1320,
+      "name": "ModelInventoryChainLink",
+      "unitLines": [
+        1320
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-169",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/lineage-graph.ts",
+      "line": 18,
+      "name": "LineageLane",
+      "unitLines": [
+        18
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-170",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/lineage-graph.ts",
+      "line": 19,
+      "name": "LineageNodeType",
+      "unitLines": [
+        19
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-171",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/lineage-graph.ts",
+      "line": 35,
+      "name": "LineageSharedItem",
+      "unitLines": [
+        35
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-172",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/lineage-graph.ts",
+      "line": 50,
+      "name": "LineageBridge",
+      "unitLines": [
+        50
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-173",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/picks-backtest.ts",
+      "line": 10,
+      "name": "BacktestPick",
+      "unitLines": [
+        10
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-174",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/picks-backtest.ts",
+      "line": 18,
+      "name": "BacktestMonth",
+      "unitLines": [
+        18
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-175",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/politician-trades.ts",
+      "line": 10,
+      "name": "PoliticianFiling",
+      "unitLines": [
+        10
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-176",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/politician-trades.ts",
+      "line": 25,
+      "name": "PoliticianTopMember",
+      "unitLines": [
+        25
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    },
+    {
+      "id": "web-177",
+      "face": "web-src",
+      "kind": "unused_exported_type",
+      "file": "web/src/data/aionis/stakes-13g.ts",
+      "line": 19,
+      "name": "Stakes13GFiling",
+      "unitLines": [
+        19
+      ],
+      "residualRisk": "deletable unit is the export keyword (the binding may still be used within its own module); remove the export, not the symbol"
+    }
+  ]
+}

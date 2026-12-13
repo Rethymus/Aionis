@@ -1,0 +1,25 @@
+{
+  "generated": "2026-12-13",
+  "publishedHead": "e36dd85407d16f9085e9edd283b9be75580ebef8",
+  "totalPublishedPaths": 9305,
+  "apiV1Published": 112,
+  "apiV1Sample": [
+    "api/v1/README.md",
+    "api/v1/catalog.json",
+    "api/v1/csv-manifest.json",
+    "api/v1/health.json",
+    "api/v1/openapi.json",
+    "api/v1/panels/api_catalog.csv",
+    "api/v1/panels/api_catalog.json",
+    "api/v1/panels/ark.csv",
+    "api/v1/panels/ark.json",
+    "api/v1/panels/bps_sweep.csv",
+    "api/v1/panels/bps_sweep.json",
+    "api/v1/panels/calibration_reliability.json"
+  ],
+  "consumptionFindings": {
+    "panelsServed": "107 panel payloads under api/v1/panels/",
+    "indexHtmlPresent": true,
+    "note": "gh-pages ships the built Next.js export; TS-level symbols are build-time-erased, so symbol-level consumption is audited at the source layer (knip) and data/artifact layer (this audit)."
+  }
+}

@@ -1,0 +1,5248 @@
+{
+  "generated": "2026-12-13",
+  "method": "static candidates (vulture --min-confidence 80 / knip) -> minus contract-surface exemptions -> minus dynamically-reachable (pytest-cov executed lines) = S0; then simulated-deletion closure to fixpoint = high-confidence set.",
+  "conventions": {
+    "candidateLine": "one vulture finding = its deletable unit lines; knip export/type = its export line; unused file = the file's full line count; dependency = 1 line",
+    "unreachableCodeUnit": "vulture points at the jump statement; the deletable unit is the orphan statement(s) after it (ast-verified)",
+    "dynamicReachabilityRule": "candidate removed iff its file has >0 executed lines AND any unit line is executed; uncovered file keeps its candidates; when the exact candidate line is not an instrumentable statement (parameter default inside a def), the enclosing ast statement's executed status decides"
+  },
+  "rawStatic": {
+    "vulture_src_scripts": [
+      {
+        "file": "scripts/build_static_site.py",
+        "line": 95,
+        "message": "unreachable code after 'return'",
+        "name": null,
+        "confidence": 100,
+        "kind": "unreachable_code",
+        "face": "python-scripts",
+        "unit_lines": [
+          95
+        ],
+        "unit_end": 95,
+        "unit_note": "deletable unit = orphan statement(s) after the jump",
+        "id": "py-000",
+        "exemptReason": null,
+        "dynamicallyReachable": false,
+        "reachabilityEvidence": "file never executed (0% coverage / not imported by any test)"
+      },
+      {
+        "file": "scripts/probe_provider_cutoff.py",
+        "line": 53,
+        "message": "unused variable 'newurl'",
+        "name": "newurl",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "python-scripts",
+        "unit_lines": [
+          53
+        ],
+        "unit_end": 53,
+        "id": "py-001",
+        "exemptReason": null,
+        "dynamicallyReachable": true,
+        "reachabilityEvidence": "lines [53] executed at runtime"
+      },
+      {
+        "file": "src/aionis/eval/execution_costs.py",
+        "line": 21,
+        "message": "unused variable 'on'",
+        "name": "on",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "python-src",
+        "unit_lines": [
+          21
+        ],
+        "unit_end": 21,
+        "id": "py-002",
+        "exemptReason": null,
+        "dynamicallyReachable": true,
+        "reachabilityEvidence": "candidate line 21 not an instrumentable statement; enclosing statement lines [18, 54, 55, 58, 59, 62, 65, 66, 67, 68, 69, 72, 79, 80, 81, 94, 97, 98, 99, 104] executed at runtime"
+      }
+    ],
+    "knip": [
+      {
+        "kind": "unused_file",
+        "file": "scripts/i18n-audit.mjs",
+        "web_rel": "scripts/i18n-audit.mjs",
+        "unit_lines": [
+          1
+        ],
+        "unit_end": 1,
+        "face": "web-src",
+        "id": "web-056",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_file",
+        "file": "scripts/sitemap-parity.mjs",
+        "web_rel": "scripts/sitemap-parity.mjs",
+        "unit_lines": [
+          1
+        ],
+        "unit_end": 1,
+        "face": "web-src",
+        "id": "web-057",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_dependency",
+        "name": "motion",
+        "file": "web/package.json",
+        "line": 19,
+        "web_rel": "package.json:19:6",
+        "unit_lines": [
+          19
+        ],
+        "unit_end": 19,
+        "face": "web-src",
+        "id": "web-058",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "byMonthAsc",
+        "file": "web/src/components/atlas/atlas-divergence-prep.ts",
+        "web_rel": "src/components/atlas/atlas-divergence-prep.ts",
+        "line": 15,
+        "col": 14,
+        "symbol_kind": "value",
+        "unit_lines": [
+          15
+        ],
+        "unit_end": 15,
+        "face": "web-src",
+        "id": "web-059",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "ISLAND_MIN_NODES",
+        "file": "web/src/components/force-camp/islands-card.tsx",
+        "web_rel": "src/components/force-camp/islands-card.tsx",
+        "line": 25,
+        "col": 14,
+        "symbol_kind": "value",
+        "unit_lines": [
+          25
+        ],
+        "unit_end": 25,
+        "face": "web-src",
+        "id": "web-060",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "FORCE_CAMP_EDGE_TYPES",
+        "file": "web/src/components/force-camp/url-state.ts",
+        "web_rel": "src/components/force-camp/url-state.ts",
+        "line": 32,
+        "col": 14,
+        "symbol_kind": "value",
+        "unit_lines": [
+          32
+        ],
+        "unit_end": 32,
+        "face": "web-src",
+        "id": "web-061",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "fmtShares",
+        "file": "web/src/components/institutions/manager-book.tsx",
+        "web_rel": "src/components/institutions/manager-book.tsx",
+        "line": 70,
+        "col": 10,
+        "symbol_kind": "value",
+        "unit_lines": [
+          70
+        ],
+        "unit_end": 70,
+        "face": "web-src",
+        "id": "web-062",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "nameInitials",
+        "file": "web/src/components/stream/avatar-initials.tsx",
+        "web_rel": "src/components/stream/avatar-initials.tsx",
+        "line": 15,
+        "col": 17,
+        "symbol_kind": "function",
+        "unit_lines": [
+          15
+        ],
+        "unit_end": 15,
+        "face": "web-src",
+        "id": "web-063",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "pillCls",
+        "file": "web/src/components/stream/stream-kit.tsx",
+        "web_rel": "src/components/stream/stream-kit.tsx",
+        "line": 14,
+        "col": 14,
+        "symbol_kind": "value",
+        "unit_lines": [
+          14
+        ],
+        "unit_end": 14,
+        "face": "web-src",
+        "id": "web-064",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "badgeVariants",
+        "file": "web/src/components/ui/badge.tsx",
+        "web_rel": "src/components/ui/badge.tsx",
+        "line": 52,
+        "col": 17,
+        "symbol_kind": "value",
+        "unit_lines": [
+          52
+        ],
+        "unit_end": 52,
+        "face": "web-src",
+        "id": "web-065",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "buttonVariants",
+        "file": "web/src/components/ui/button.tsx",
+        "web_rel": "src/components/ui/button.tsx",
+        "line": 58,
+        "col": 18,
+        "symbol_kind": "value",
+        "unit_lines": [
+          58
+        ],
+        "unit_end": 58,
+        "face": "web-src",
+        "id": "web-066",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "CardFooter",
+        "file": "web/src/components/ui/card.tsx",
+        "web_rel": "src/components/ui/card.tsx",
+        "line": 112,
+        "col": 3,
+        "symbol_kind": "value",
+        "unit_lines": [
+          112
+        ],
+        "unit_end": 112,
+        "face": "web-src",
+        "id": "web-067",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "CardAction",
+        "file": "web/src/components/ui/card.tsx",
+        "web_rel": "src/components/ui/card.tsx",
+        "line": 114,
+        "col": 3,
+        "symbol_kind": "value",
+        "unit_lines": [
+          114
+        ],
+        "unit_end": 114,
+        "face": "web-src",
+        "id": "web-068",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "Command",
+        "file": "web/src/components/ui/command.tsx",
+        "web_rel": "src/components/ui/command.tsx",
+        "line": 201,
+        "col": 3,
+        "symbol_kind": "value",
+        "unit_lines": [
+          201
+        ],
+        "unit_end": 201,
+        "face": "web-src",
+        "id": "web-069",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "CommandEmpty",
+        "file": "web/src/components/ui/command.tsx",
+        "web_rel": "src/components/ui/command.tsx",
+        "line": 205,
+        "col": 3,
+        "symbol_kind": "value",
+        "unit_lines": [
+          205
+        ],
+        "unit_end": 205,
+        "face": "web-src",
+        "id": "web-070",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "CommandShortcut",
+        "file": "web/src/components/ui/command.tsx",
+        "web_rel": "src/components/ui/command.tsx",
+        "line": 208,
+        "col": 3,
+        "symbol_kind": "value",
+        "unit_lines": [
+          208
+        ],
+        "unit_end": 208,
+        "face": "web-src",
+        "id": "web-071",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "DialogClose",
+        "file": "web/src/components/ui/dialog.tsx",
+        "web_rel": "src/components/ui/dialog.tsx",
+        "line": 151,
+        "col": 3,
+        "symbol_kind": "value",
+        "unit_lines": [
+          151
+        ],
+        "unit_end": 151,
+        "face": "web-src",
+        "id": "web-072",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "DialogFooter",
+        "file": "web/src/components/ui/dialog.tsx",
+        "web_rel": "src/components/ui/dialog.tsx",
+        "line": 154,
+        "col": 3,
+        "symbol_kind": "value",
+        "unit_lines": [
+          154
+        ],
+        "unit_end": 154,
+        "face": "web-src",
+        "id": "web-073",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "DialogOverlay",
+        "file": "web/src/components/ui/dialog.tsx",
+        "web_rel": "src/components/ui/dialog.tsx",
+        "line": 156,
+        "col": 3,
+        "symbol_kind": "value",
+        "unit_lines": [
+          156
+        ],
+        "unit_end": 156,
+        "face": "web-src",
+        "id": "web-074",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "DialogPortal",
+        "file": "web/src/components/ui/dialog.tsx",
+        "web_rel": "src/components/ui/dialog.tsx",
+        "line": 157,
+        "col": 3,
+        "symbol_kind": "value",
+        "unit_lines": [
+          157
+        ],
+        "unit_end": 157,
+        "face": "web-src",
+        "id": "web-075",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "DialogTrigger",
+        "file": "web/src/components/ui/dialog.tsx",
+        "web_rel": "src/components/ui/dialog.tsx",
+        "line": 159,
+        "col": 3,
+        "symbol_kind": "value",
+        "unit_lines": [
+          159
+        ],
+        "unit_end": 159,
+        "face": "web-src",
+        "id": "web-076",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "DropdownMenuPortal",
+        "file": "web/src/components/ui/dropdown-menu.tsx",
+        "web_rel": "src/components/ui/dropdown-menu.tsx",
+        "line": 254,
+        "col": 3,
+        "symbol_kind": "value",
+        "unit_lines": [
+          254
+        ],
+        "unit_end": 254,
+        "face": "web-src",
+        "id": "web-077",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "DropdownMenuGroup",
+        "file": "web/src/components/ui/dropdown-menu.tsx",
+        "web_rel": "src/components/ui/dropdown-menu.tsx",
+        "line": 257,
+        "col": 3,
+        "symbol_kind": "value",
+        "unit_lines": [
+          257
+        ],
+        "unit_end": 257,
+        "face": "web-src",
+        "id": "web-078",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "DropdownMenuLabel",
+        "file": "web/src/components/ui/dropdown-menu.tsx",
+        "web_rel": "src/components/ui/dropdown-menu.tsx",
+        "line": 258,
+        "col": 3,
+        "symbol_kind": "value",
+        "unit_lines": [
+          258
+        ],
+        "unit_end": 258,
+        "face": "web-src",
+        "id": "web-079",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "DropdownMenuCheckboxItem",
+        "file": "web/src/components/ui/dropdown-menu.tsx",
+        "web_rel": "src/components/ui/dropdown-menu.tsx",
+        "line": 260,
+        "col": 3,
+        "symbol_kind": "value",
+        "unit_lines": [
+          260
+        ],
+        "unit_end": 260,
+        "face": "web-src",
+        "id": "web-080",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "DropdownMenuRadioGroup",
+        "file": "web/src/components/ui/dropdown-menu.tsx",
+        "web_rel": "src/components/ui/dropdown-menu.tsx",
+        "line": 261,
+        "col": 3,
+        "symbol_kind": "value",
+        "unit_lines": [
+          261
+        ],
+        "unit_end": 261,
+        "face": "web-src",
+        "id": "web-081",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "DropdownMenuRadioItem",
+        "file": "web/src/components/ui/dropdown-menu.tsx",
+        "web_rel": "src/components/ui/dropdown-menu.tsx",
+        "line": 262,
+        "col": 3,
+        "symbol_kind": "value",
+        "unit_lines": [
+          262
+        ],
+        "unit_end": 262,
+        "face": "web-src",
+        "id": "web-082",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "DropdownMenuSeparator",
+        "file": "web/src/components/ui/dropdown-menu.tsx",
+        "web_rel": "src/components/ui/dropdown-menu.tsx",
+        "line": 263,
+        "col": 3,
+        "symbol_kind": "value",
+        "unit_lines": [
+          263
+        ],
+        "unit_end": 263,
+        "face": "web-src",
+        "id": "web-083",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "DropdownMenuShortcut",
+        "file": "web/src/components/ui/dropdown-menu.tsx",
+        "web_rel": "src/components/ui/dropdown-menu.tsx",
+        "line": 264,
+        "col": 3,
+        "symbol_kind": "value",
+        "unit_lines": [
+          264
+        ],
+        "unit_end": 264,
+        "face": "web-src",
+        "id": "web-084",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "DropdownMenuSub",
+        "file": "web/src/components/ui/dropdown-menu.tsx",
+        "web_rel": "src/components/ui/dropdown-menu.tsx",
+        "line": 265,
+        "col": 3,
+        "symbol_kind": "value",
+        "unit_lines": [
+          265
+        ],
+        "unit_end": 265,
+        "face": "web-src",
+        "id": "web-085",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "DropdownMenuSubTrigger",
+        "file": "web/src/components/ui/dropdown-menu.tsx",
+        "web_rel": "src/components/ui/dropdown-menu.tsx",
+        "line": 266,
+        "col": 3,
+        "symbol_kind": "value",
+        "unit_lines": [
+          266
+        ],
+        "unit_end": 266,
+        "face": "web-src",
+        "id": "web-086",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "DropdownMenuSubContent",
+        "file": "web/src/components/ui/dropdown-menu.tsx",
+        "web_rel": "src/components/ui/dropdown-menu.tsx",
+        "line": 267,
+        "col": 3,
+        "symbol_kind": "value",
+        "unit_lines": [
+          267
+        ],
+        "unit_end": 267,
+        "face": "web-src",
+        "id": "web-087",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "InputGroupButton",
+        "file": "web/src/components/ui/input-group.tsx",
+        "web_rel": "src/components/ui/input-group.tsx",
+        "line": 154,
+        "col": 3,
+        "symbol_kind": "value",
+        "unit_lines": [
+          154
+        ],
+        "unit_end": 154,
+        "face": "web-src",
+        "id": "web-088",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "InputGroupText",
+        "file": "web/src/components/ui/input-group.tsx",
+        "web_rel": "src/components/ui/input-group.tsx",
+        "line": 155,
+        "col": 3,
+        "symbol_kind": "value",
+        "unit_lines": [
+          155
+        ],
+        "unit_end": 155,
+        "face": "web-src",
+        "id": "web-089",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "InputGroupInput",
+        "file": "web/src/components/ui/input-group.tsx",
+        "web_rel": "src/components/ui/input-group.tsx",
+        "line": 156,
+        "col": 3,
+        "symbol_kind": "value",
+        "unit_lines": [
+          156
+        ],
+        "unit_end": 156,
+        "face": "web-src",
+        "id": "web-090",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "InputGroupTextarea",
+        "file": "web/src/components/ui/input-group.tsx",
+        "web_rel": "src/components/ui/input-group.tsx",
+        "line": 157,
+        "col": 3,
+        "symbol_kind": "value",
+        "unit_lines": [
+          157
+        ],
+        "unit_end": 157,
+        "face": "web-src",
+        "id": "web-091",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "SheetClose",
+        "file": "web/src/components/ui/sheet.tsx",
+        "web_rel": "src/components/ui/sheet.tsx",
+        "line": 132,
+        "col": 3,
+        "symbol_kind": "value",
+        "unit_lines": [
+          132
+        ],
+        "unit_end": 132,
+        "face": "web-src",
+        "id": "web-092",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "SheetHeader",
+        "file": "web/src/components/ui/sheet.tsx",
+        "web_rel": "src/components/ui/sheet.tsx",
+        "line": 134,
+        "col": 3,
+        "symbol_kind": "value",
+        "unit_lines": [
+          134
+        ],
+        "unit_end": 134,
+        "face": "web-src",
+        "id": "web-093",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "SheetFooter",
+        "file": "web/src/components/ui/sheet.tsx",
+        "web_rel": "src/components/ui/sheet.tsx",
+        "line": 135,
+        "col": 3,
+        "symbol_kind": "value",
+        "unit_lines": [
+          135
+        ],
+        "unit_end": 135,
+        "face": "web-src",
+        "id": "web-094",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "SheetDescription",
+        "file": "web/src/components/ui/sheet.tsx",
+        "web_rel": "src/components/ui/sheet.tsx",
+        "line": 137,
+        "col": 3,
+        "symbol_kind": "value",
+        "unit_lines": [
+          137
+        ],
+        "unit_end": 137,
+        "face": "web-src",
+        "id": "web-095",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "TableFooter",
+        "file": "web/src/components/ui/table.tsx",
+        "web_rel": "src/components/ui/table.tsx",
+        "line": 111,
+        "col": 3,
+        "symbol_kind": "value",
+        "unit_lines": [
+          111
+        ],
+        "unit_end": 111,
+        "face": "web-src",
+        "id": "web-096",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "TableCaption",
+        "file": "web/src/components/ui/table.tsx",
+        "web_rel": "src/components/ui/table.tsx",
+        "line": 115,
+        "col": 3,
+        "symbol_kind": "value",
+        "unit_lines": [
+          115
+        ],
+        "unit_end": 115,
+        "face": "web-src",
+        "id": "web-097",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "tabsListVariants",
+        "file": "web/src/components/ui/tabs.tsx",
+        "web_rel": "src/components/ui/tabs.tsx",
+        "line": 82,
+        "col": 52,
+        "symbol_kind": "value",
+        "unit_lines": [
+          82
+        ],
+        "unit_end": 82,
+        "face": "web-src",
+        "id": "web-098",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "Tooltip",
+        "file": "web/src/components/ui/tooltip.tsx",
+        "web_rel": "src/components/ui/tooltip.tsx",
+        "line": 66,
+        "col": 10,
+        "symbol_kind": "value",
+        "unit_lines": [
+          66
+        ],
+        "unit_end": 66,
+        "face": "web-src",
+        "id": "web-099",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "TooltipTrigger",
+        "file": "web/src/components/ui/tooltip.tsx",
+        "web_rel": "src/components/ui/tooltip.tsx",
+        "line": 66,
+        "col": 19,
+        "symbol_kind": "value",
+        "unit_lines": [
+          66
+        ],
+        "unit_end": 66,
+        "face": "web-src",
+        "id": "web-100",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "TooltipContent",
+        "file": "web/src/components/ui/tooltip.tsx",
+        "web_rel": "src/components/ui/tooltip.tsx",
+        "line": 66,
+        "col": 35,
+        "symbol_kind": "value",
+        "unit_lines": [
+          66
+        ],
+        "unit_end": 66,
+        "face": "web-src",
+        "id": "web-101",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_export",
+        "name": "STOCK_MATCH_CAP",
+        "file": "web/src/lib/search-index.ts",
+        "web_rel": "src/lib/search-index.ts",
+        "line": 79,
+        "col": 14,
+        "symbol_kind": "value",
+        "unit_lines": [
+          79
+        ],
+        "unit_end": 79,
+        "face": "web-src",
+        "id": "web-102",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "CalSeries",
+        "file": "web/src/components/atlas/atlas-divergence-prep.ts",
+        "web_rel": "src/components/atlas/atlas-divergence-prep.ts",
+        "line": 7,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          7
+        ],
+        "unit_end": 7,
+        "face": "web-src",
+        "id": "web-103",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "CompaniesDirRow",
+        "file": "web/src/data/aionis/companies-dir.ts",
+        "web_rel": "src/data/aionis/companies-dir.ts",
+        "line": 9,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          9
+        ],
+        "unit_end": 9,
+        "face": "web-src",
+        "id": "web-104",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "Def14aFiling",
+        "file": "web/src/data/aionis/def14a.ts",
+        "web_rel": "src/data/aionis/def14a.ts",
+        "line": 10,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          10
+        ],
+        "unit_end": 10,
+        "face": "web-src",
+        "id": "web-105",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "Filer13fRow",
+        "file": "web/src/data/aionis/filers13f.ts",
+        "web_rel": "src/data/aionis/filers13f.ts",
+        "line": 11,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          11
+        ],
+        "unit_end": 11,
+        "face": "web-src",
+        "id": "web-106",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "FilingStreamRow",
+        "file": "web/src/data/aionis/filing-stream.ts",
+        "web_rel": "src/data/aionis/filing-stream.ts",
+        "line": 11,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          11
+        ],
+        "unit_end": 11,
+        "face": "web-src",
+        "id": "web-107",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "FormDFiling",
+        "file": "web/src/data/aionis/form-d.ts",
+        "web_rel": "src/data/aionis/form-d.ts",
+        "line": 10,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          10
+        ],
+        "unit_end": 10,
+        "face": "web-src",
+        "id": "web-108",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "FormIpoFiling",
+        "file": "web/src/data/aionis/form-ipo.ts",
+        "web_rel": "src/data/aionis/form-ipo.ts",
+        "line": 10,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          10
+        ],
+        "unit_end": 10,
+        "face": "web-src",
+        "id": "web-109",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "FormIpoOfferPriceMeta",
+        "file": "web/src/data/aionis/form-ipo.ts",
+        "web_rel": "src/data/aionis/form-ipo.ts",
+        "line": 29,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          29
+        ],
+        "unit_end": 29,
+        "face": "web-src",
+        "id": "web-110",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "Form13fStar",
+        "file": "web/src/data/aionis/form13f-stars.ts",
+        "web_rel": "src/data/aionis/form13f-stars.ts",
+        "line": 8,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          8
+        ],
+        "unit_end": 8,
+        "face": "web-src",
+        "id": "web-111",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "Form13fHolding",
+        "file": "web/src/data/aionis/form13f.ts",
+        "web_rel": "src/data/aionis/form13f.ts",
+        "line": 12,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          12
+        ],
+        "unit_end": 12,
+        "face": "web-src",
+        "id": "web-112",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "Form13fChange",
+        "file": "web/src/data/aionis/form13f.ts",
+        "web_rel": "src/data/aionis/form13f.ts",
+        "line": 25,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          25
+        ],
+        "unit_end": 25,
+        "face": "web-src",
+        "id": "web-113",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "Form8kEvent",
+        "file": "web/src/data/aionis/form8k.ts",
+        "web_rel": "src/data/aionis/form8k.ts",
+        "line": 12,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          12
+        ],
+        "unit_end": 12,
+        "face": "web-src",
+        "id": "web-114",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "Form8k",
+        "file": "web/src/data/aionis/form8k.ts",
+        "web_rel": "src/data/aionis/form8k.ts",
+        "line": 27,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          27
+        ],
+        "unit_end": 27,
+        "face": "web-src",
+        "id": "web-115",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "CalibrationMeta",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 72,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          72
+        ],
+        "unit_end": 72,
+        "face": "web-src",
+        "id": "web-116",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "MarketEvent",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 138,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          138
+        ],
+        "unit_end": 138,
+        "face": "web-src",
+        "id": "web-117",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "RedditPick",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 247,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          247
+        ],
+        "unit_end": 247,
+        "face": "web-src",
+        "id": "web-118",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "RedditPressureEntry",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 257,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          257
+        ],
+        "unit_end": 257,
+        "face": "web-src",
+        "id": "web-119",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "ConvictionPoint",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 320,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          320
+        ],
+        "unit_end": 320,
+        "face": "web-src",
+        "id": "web-120",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "ModelHealthRegion",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 371,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          371
+        ],
+        "unit_end": 371,
+        "face": "web-src",
+        "id": "web-121",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "LedgerAuditEntry",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 503,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          503
+        ],
+        "unit_end": 503,
+        "face": "web-src",
+        "id": "web-122",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "PanelChangeEntry",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 611,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          611
+        ],
+        "unit_end": 611,
+        "face": "web-src",
+        "id": "web-123",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "ApiCatalogSiteResource",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 633,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          633
+        ],
+        "unit_end": 633,
+        "face": "web-src",
+        "id": "web-124",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "BacktestPick",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 678,
+        "col": 15,
+        "symbol_kind": "type",
+        "unit_lines": [
+          678
+        ],
+        "unit_end": 678,
+        "face": "web-src",
+        "id": "web-125",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "BacktestMonth",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 678,
+        "col": 29,
+        "symbol_kind": "type",
+        "unit_lines": [
+          678
+        ],
+        "unit_end": 678,
+        "face": "web-src",
+        "id": "web-126",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "PicksBacktest",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 678,
+        "col": 44,
+        "symbol_kind": "type",
+        "unit_lines": [
+          678
+        ],
+        "unit_end": 678,
+        "face": "web-src",
+        "id": "web-127",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "Stakes13GFiling",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 679,
+        "col": 26,
+        "symbol_kind": "type",
+        "unit_lines": [
+          679
+        ],
+        "unit_end": 679,
+        "face": "web-src",
+        "id": "web-128",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "Stakes13G",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 679,
+        "col": 43,
+        "symbol_kind": "type",
+        "unit_lines": [
+          679
+        ],
+        "unit_end": 679,
+        "face": "web-src",
+        "id": "web-129",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "Def14a",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 683,
+        "col": 15,
+        "symbol_kind": "type",
+        "unit_lines": [
+          683
+        ],
+        "unit_end": 683,
+        "face": "web-src",
+        "id": "web-130",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "Def14aFiling",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 683,
+        "col": 23,
+        "symbol_kind": "type",
+        "unit_lines": [
+          683
+        ],
+        "unit_end": 683,
+        "face": "web-src",
+        "id": "web-131",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "FormD",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 687,
+        "col": 15,
+        "symbol_kind": "type",
+        "unit_lines": [
+          687
+        ],
+        "unit_end": 687,
+        "face": "web-src",
+        "id": "web-132",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "FormDFiling",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 687,
+        "col": 22,
+        "symbol_kind": "type",
+        "unit_lines": [
+          687
+        ],
+        "unit_end": 687,
+        "face": "web-src",
+        "id": "web-133",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "FilingStream",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 691,
+        "col": 15,
+        "symbol_kind": "type",
+        "unit_lines": [
+          691
+        ],
+        "unit_end": 691,
+        "face": "web-src",
+        "id": "web-134",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "FilingStreamRow",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 691,
+        "col": 29,
+        "symbol_kind": "type",
+        "unit_lines": [
+          691
+        ],
+        "unit_end": 691,
+        "face": "web-src",
+        "id": "web-135",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "FormIpo",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 697,
+        "col": 15,
+        "symbol_kind": "type",
+        "unit_lines": [
+          697
+        ],
+        "unit_end": 697,
+        "face": "web-src",
+        "id": "web-136",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "FormIpoFiling",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 697,
+        "col": 24,
+        "symbol_kind": "type",
+        "unit_lines": [
+          697
+        ],
+        "unit_end": 697,
+        "face": "web-src",
+        "id": "web-137",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "FormIpoOfferPriceMeta",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 697,
+        "col": 39,
+        "symbol_kind": "type",
+        "unit_lines": [
+          697
+        ],
+        "unit_end": 697,
+        "face": "web-src",
+        "id": "web-138",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "PoliticianFiling",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 698,
+        "col": 15,
+        "symbol_kind": "type",
+        "unit_lines": [
+          698
+        ],
+        "unit_end": 698,
+        "face": "web-src",
+        "id": "web-139",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "PoliticianTopMember",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 698,
+        "col": 33,
+        "symbol_kind": "type",
+        "unit_lines": [
+          698
+        ],
+        "unit_end": 698,
+        "face": "web-src",
+        "id": "web-140",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "PoliticianTrades",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 698,
+        "col": 54,
+        "symbol_kind": "type",
+        "unit_lines": [
+          698
+        ],
+        "unit_end": 698,
+        "face": "web-src",
+        "id": "web-141",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "PoliticianTx",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 704,
+        "col": 15,
+        "symbol_kind": "type",
+        "unit_lines": [
+          704
+        ],
+        "unit_end": 704,
+        "face": "web-src",
+        "id": "web-142",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "PoliticianTradesTx",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 704,
+        "col": 29,
+        "symbol_kind": "type",
+        "unit_lines": [
+          704
+        ],
+        "unit_end": 704,
+        "face": "web-src",
+        "id": "web-143",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "PartyIndexMonth",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 706,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          706
+        ],
+        "unit_end": 706,
+        "face": "web-src",
+        "id": "web-144",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "PartyIndexTicker",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 721,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          721
+        ],
+        "unit_end": 721,
+        "face": "web-src",
+        "id": "web-145",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "PartyIndexHolding",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 730,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          730
+        ],
+        "unit_end": 730,
+        "face": "web-src",
+        "id": "web-146",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "ArkPosition",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 761,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          761
+        ],
+        "unit_end": 761,
+        "face": "web-src",
+        "id": "web-147",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "ArkFund",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 769,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          769
+        ],
+        "unit_end": 769,
+        "face": "web-src",
+        "id": "web-148",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "ArkOverlap",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 779,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          779
+        ],
+        "unit_end": 779,
+        "face": "web-src",
+        "id": "web-149",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "ThemeEtfPosition",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 797,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          797
+        ],
+        "unit_end": 797,
+        "face": "web-src",
+        "id": "web-150",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "ThemeEtfFund",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 806,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          806
+        ],
+        "unit_end": 806,
+        "face": "web-src",
+        "id": "web-151",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "ThemeEtfOverlap",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 818,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          818
+        ],
+        "unit_end": 818,
+        "face": "web-src",
+        "id": "web-152",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "RedditTrendingRow",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 836,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          836
+        ],
+        "unit_end": 836,
+        "face": "web-src",
+        "id": "web-153",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "Def14aPersonsBoard",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 870,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          870
+        ],
+        "unit_end": 870,
+        "face": "web-src",
+        "id": "web-154",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "Def14aPersonsTop",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 886,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          886
+        ],
+        "unit_end": 886,
+        "face": "web-src",
+        "id": "web-155",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "Form8k",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 924,
+        "col": 15,
+        "symbol_kind": "type",
+        "unit_lines": [
+          924
+        ],
+        "unit_end": 924,
+        "face": "web-src",
+        "id": "web-156",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "Form8kEvent",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 924,
+        "col": 23,
+        "symbol_kind": "type",
+        "unit_lines": [
+          924
+        ],
+        "unit_end": 924,
+        "face": "web-src",
+        "id": "web-157",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "ExecutivesEvent",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 926,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          926
+        ],
+        "unit_end": 926,
+        "face": "web-src",
+        "id": "web-158",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "NewsFeedItem",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 951,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          951
+        ],
+        "unit_end": 951,
+        "face": "web-src",
+        "id": "web-159",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "KnowledgeShelfSource",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 1013,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          1013
+        ],
+        "unit_end": 1013,
+        "face": "web-src",
+        "id": "web-160",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "KnowledgeShelfArtifact",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 1023,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          1023
+        ],
+        "unit_end": 1023,
+        "face": "web-src",
+        "id": "web-161",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "EvidenceMatrixClaim",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 1062,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          1062
+        ],
+        "unit_end": 1062,
+        "face": "web-src",
+        "id": "web-162",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "EvidenceMatrixArtifact",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 1083,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          1083
+        ],
+        "unit_end": 1083,
+        "face": "web-src",
+        "id": "web-163",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "ProviderVintageProbe",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 1104,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          1104
+        ],
+        "unit_end": 1104,
+        "face": "web-src",
+        "id": "web-164",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "ProviderVintageDrift",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 1114,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          1114
+        ],
+        "unit_end": 1114,
+        "face": "web-src",
+        "id": "web-165",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "ModelCardIdentity",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 1209,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          1209
+        ],
+        "unit_end": 1209,
+        "face": "web-src",
+        "id": "web-166",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "ModelInventoryRun",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 1300,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          1300
+        ],
+        "unit_end": 1300,
+        "face": "web-src",
+        "id": "web-167",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "ModelInventoryChainLink",
+        "file": "web/src/data/aionis/index.ts",
+        "web_rel": "src/data/aionis/index.ts",
+        "line": 1320,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          1320
+        ],
+        "unit_end": 1320,
+        "face": "web-src",
+        "id": "web-168",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "LineageLane",
+        "file": "web/src/data/aionis/lineage-graph.ts",
+        "web_rel": "src/data/aionis/lineage-graph.ts",
+        "line": 18,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          18
+        ],
+        "unit_end": 18,
+        "face": "web-src",
+        "id": "web-169",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "LineageNodeType",
+        "file": "web/src/data/aionis/lineage-graph.ts",
+        "web_rel": "src/data/aionis/lineage-graph.ts",
+        "line": 19,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          19
+        ],
+        "unit_end": 19,
+        "face": "web-src",
+        "id": "web-170",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "LineageSharedItem",
+        "file": "web/src/data/aionis/lineage-graph.ts",
+        "web_rel": "src/data/aionis/lineage-graph.ts",
+        "line": 35,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          35
+        ],
+        "unit_end": 35,
+        "face": "web-src",
+        "id": "web-171",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "LineageBridge",
+        "file": "web/src/data/aionis/lineage-graph.ts",
+        "web_rel": "src/data/aionis/lineage-graph.ts",
+        "line": 50,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          50
+        ],
+        "unit_end": 50,
+        "face": "web-src",
+        "id": "web-172",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "BacktestPick",
+        "file": "web/src/data/aionis/picks-backtest.ts",
+        "web_rel": "src/data/aionis/picks-backtest.ts",
+        "line": 10,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          10
+        ],
+        "unit_end": 10,
+        "face": "web-src",
+        "id": "web-173",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "BacktestMonth",
+        "file": "web/src/data/aionis/picks-backtest.ts",
+        "web_rel": "src/data/aionis/picks-backtest.ts",
+        "line": 18,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          18
+        ],
+        "unit_end": 18,
+        "face": "web-src",
+        "id": "web-174",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "PoliticianFiling",
+        "file": "web/src/data/aionis/politician-trades.ts",
+        "web_rel": "src/data/aionis/politician-trades.ts",
+        "line": 10,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          10
+        ],
+        "unit_end": 10,
+        "face": "web-src",
+        "id": "web-175",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "PoliticianTopMember",
+        "file": "web/src/data/aionis/politician-trades.ts",
+        "web_rel": "src/data/aionis/politician-trades.ts",
+        "line": 25,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          25
+        ],
+        "unit_end": 25,
+        "face": "web-src",
+        "id": "web-176",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      },
+      {
+        "kind": "unused_exported_type",
+        "name": "Stakes13GFiling",
+        "file": "web/src/data/aionis/stakes-13g.ts",
+        "web_rel": "src/data/aionis/stakes-13g.ts",
+        "line": 19,
+        "col": 13,
+        "symbol_kind": "type",
+        "unit_lines": [
+          19
+        ],
+        "unit_end": 19,
+        "face": "web-src",
+        "id": "web-177",
+        "exemptReason": null,
+        "dynamicallyReachable": null,
+        "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+      }
+    ],
+    "vulture_tests_supplementary": [
+      {
+        "file": "tests/test_chronological_oracle.py",
+        "line": 687,
+        "message": "unused variable 'is_legal'",
+        "name": "is_legal",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          687
+        ],
+        "unit_end": 687,
+        "id": "pyt-003"
+      },
+      {
+        "file": "tests/test_chronological_oracle.py",
+        "line": 687,
+        "message": "unused variable 'reason_pattern'",
+        "name": "reason_pattern",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          687
+        ],
+        "unit_end": 687,
+        "id": "pyt-004"
+      },
+      {
+        "file": "tests/test_efts_day_cache.py",
+        "line": 129,
+        "message": "unused variable 'timeout'",
+        "name": "timeout",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          129
+        ],
+        "unit_end": 129,
+        "id": "pyt-005"
+      },
+      {
+        "file": "tests/test_form_ipo.py",
+        "line": 93,
+        "message": "unused variable 'timeout'",
+        "name": "timeout",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          93
+        ],
+        "unit_end": 93,
+        "id": "pyt-006"
+      },
+      {
+        "file": "tests/test_form_ipo_price.py",
+        "line": 77,
+        "message": "unused variable 'timeout'",
+        "name": "timeout",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          77
+        ],
+        "unit_end": 77,
+        "id": "pyt-007"
+      },
+      {
+        "file": "tests/test_form_ipo_price.py",
+        "line": 273,
+        "message": "unused variable 'timeout'",
+        "name": "timeout",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          273
+        ],
+        "unit_end": 273,
+        "id": "pyt-008"
+      },
+      {
+        "file": "tests/test_form_ipo_price.py",
+        "line": 285,
+        "message": "unused variable 'timeout'",
+        "name": "timeout",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          285
+        ],
+        "unit_end": 285,
+        "id": "pyt-009"
+      },
+      {
+        "file": "tests/test_forward_commit_core.py",
+        "line": 494,
+        "message": "unused variable 'only_enabled'",
+        "name": "only_enabled",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          494
+        ],
+        "unit_end": 494,
+        "id": "pyt-010"
+      },
+      {
+        "file": "tests/test_forward_commit_core.py",
+        "line": 505,
+        "message": "unused variable 'only_enabled'",
+        "name": "only_enabled",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          505
+        ],
+        "unit_end": 505,
+        "id": "pyt-011"
+      },
+      {
+        "file": "tests/test_forward_commit_invariants.py",
+        "line": 156,
+        "message": "unused variable 'only_enabled'",
+        "name": "only_enabled",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          156
+        ],
+        "unit_end": 156,
+        "id": "pyt-012"
+      },
+      {
+        "file": "tests/test_forward_commit_invariants.py",
+        "line": 213,
+        "message": "unused variable 'fred_api_key'",
+        "name": "fred_api_key",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          213
+        ],
+        "unit_end": 213,
+        "id": "pyt-013"
+      },
+      {
+        "file": "tests/test_forward_commit_runner.py",
+        "line": 112,
+        "message": "unused variable 'only_enabled'",
+        "name": "only_enabled",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          112
+        ],
+        "unit_end": 112,
+        "id": "pyt-014"
+      },
+      {
+        "file": "tests/test_forward_commit_runner.py",
+        "line": 120,
+        "message": "unused variable 'fred_api_key'",
+        "name": "fred_api_key",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          120
+        ],
+        "unit_end": 120,
+        "id": "pyt-015"
+      },
+      {
+        "file": "tests/test_forward_freeze.py",
+        "line": 100,
+        "message": "unused variable 'cache_dir_arg'",
+        "name": "cache_dir_arg",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          100
+        ],
+        "unit_end": 100,
+        "id": "pyt-016"
+      },
+      {
+        "file": "tests/test_forward_freeze.py",
+        "line": 104,
+        "message": "unused variable 'fred_api_key'",
+        "name": "fred_api_key",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          104
+        ],
+        "unit_end": 104,
+        "id": "pyt-017"
+      },
+      {
+        "file": "tests/test_forward_live_readiness.py",
+        "line": 767,
+        "message": "unused variable 'only_enabled'",
+        "name": "only_enabled",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          767
+        ],
+        "unit_end": 767,
+        "id": "pyt-018"
+      },
+      {
+        "file": "tests/test_forward_live_readiness.py",
+        "line": 779,
+        "message": "unused variable 'fred_api_key'",
+        "name": "fred_api_key",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          779
+        ],
+        "unit_end": 779,
+        "id": "pyt-019"
+      },
+      {
+        "file": "tests/test_forward_live_readiness.py",
+        "line": 860,
+        "message": "unused variable 'only_enabled'",
+        "name": "only_enabled",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          860
+        ],
+        "unit_end": 860,
+        "id": "pyt-020"
+      },
+      {
+        "file": "tests/test_forward_live_readiness.py",
+        "line": 872,
+        "message": "unused variable 'fred_api_key'",
+        "name": "fred_api_key",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          872
+        ],
+        "unit_end": 872,
+        "id": "pyt-021"
+      },
+      {
+        "file": "tests/test_forward_score_runner.py",
+        "line": 135,
+        "message": "unused variable 'three_month_ledger'",
+        "name": "three_month_ledger",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          135
+        ],
+        "unit_end": 135,
+        "id": "pyt-022"
+      },
+      {
+        "file": "tests/test_forward_score_runner.py",
+        "line": 170,
+        "message": "unused variable 'three_month_ledger'",
+        "name": "three_month_ledger",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          170
+        ],
+        "unit_end": 170,
+        "id": "pyt-023"
+      },
+      {
+        "file": "tests/test_forward_score_runner.py",
+        "line": 206,
+        "message": "unused variable 'three_month_ledger'",
+        "name": "three_month_ledger",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          206
+        ],
+        "unit_end": 206,
+        "id": "pyt-024"
+      },
+      {
+        "file": "tests/test_forward_score_runner.py",
+        "line": 234,
+        "message": "unused variable 'three_month_ledger'",
+        "name": "three_month_ledger",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          234
+        ],
+        "unit_end": 234,
+        "id": "pyt-025"
+      },
+      {
+        "file": "tests/test_guard_twin_equivalence.py",
+        "line": 123,
+        "message": "unused variable 'why'",
+        "name": "why",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          123
+        ],
+        "unit_end": 123,
+        "id": "pyt-026"
+      },
+      {
+        "file": "tests/test_health_check.py",
+        "line": 79,
+        "message": "unused variable 'mock_get'",
+        "name": "mock_get",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          79
+        ],
+        "unit_end": 79,
+        "id": "pyt-027"
+      },
+      {
+        "file": "tests/test_macro_headline.py",
+        "line": 371,
+        "message": "unused variable 'fred_api_key'",
+        "name": "fred_api_key",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          371
+        ],
+        "unit_end": 371,
+        "id": "pyt-028"
+      },
+      {
+        "file": "tests/test_news_feed.py",
+        "line": 317,
+        "message": "unused variable 'timespan'",
+        "name": "timespan",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          317
+        ],
+        "unit_end": 317,
+        "id": "pyt-029"
+      },
+      {
+        "file": "tests/test_news_feed.py",
+        "line": 368,
+        "message": "unused variable 'timespan'",
+        "name": "timespan",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          368
+        ],
+        "unit_end": 368,
+        "id": "pyt-030"
+      },
+      {
+        "file": "tests/test_ops_local_refresh.py",
+        "line": 298,
+        "message": "unused variable 'timeout'",
+        "name": "timeout",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          298
+        ],
+        "unit_end": 298,
+        "id": "pyt-031"
+      },
+      {
+        "file": "tests/test_ops_local_refresh.py",
+        "line": 469,
+        "message": "unused variable 'cls'",
+        "name": "cls",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          469
+        ],
+        "unit_end": 469,
+        "id": "pyt-032"
+      },
+      {
+        "file": "tests/test_ops_local_refresh.py",
+        "line": 469,
+        "message": "unused variable 'tz'",
+        "name": "tz",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          469
+        ],
+        "unit_end": 469,
+        "id": "pyt-033"
+      },
+      {
+        "file": "tests/test_phase_b_display_tail.py",
+        "line": 232,
+        "message": "unused variable 'kid'",
+        "name": "kid",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          232
+        ],
+        "unit_end": 232,
+        "id": "pyt-034"
+      },
+      {
+        "file": "tests/test_phase_b_display_tail.py",
+        "line": 232,
+        "message": "unused variable 'sk'",
+        "name": "sk",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          232
+        ],
+        "unit_end": 232,
+        "id": "pyt-035"
+      },
+      {
+        "file": "tests/test_phase_b_display_tail.py",
+        "line": 278,
+        "message": "unused variable 'kid'",
+        "name": "kid",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          278
+        ],
+        "unit_end": 278,
+        "id": "pyt-036"
+      },
+      {
+        "file": "tests/test_phase_b_display_tail.py",
+        "line": 278,
+        "message": "unused variable 'sk'",
+        "name": "sk",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          278
+        ],
+        "unit_end": 278,
+        "id": "pyt-037"
+      },
+      {
+        "file": "tests/test_property_fetcher_exit_semantics.py",
+        "line": 228,
+        "message": "unused variable 'cot_report_type'",
+        "name": "cot_report_type",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          228
+        ],
+        "unit_end": 228,
+        "id": "pyt-038"
+      },
+      {
+        "file": "tests/test_property_fetcher_exit_semantics.py",
+        "line": 307,
+        "message": "unused variable 'api_key'",
+        "name": "api_key",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          307
+        ],
+        "unit_end": 307,
+        "id": "pyt-039"
+      },
+      {
+        "file": "tests/test_property_fetcher_exit_semantics.py",
+        "line": 370,
+        "message": "unused variable 'force'",
+        "name": "force",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          370
+        ],
+        "unit_end": 370,
+        "id": "pyt-040"
+      },
+      {
+        "file": "tests/test_property_fetcher_exit_semantics.py",
+        "line": 437,
+        "message": "unused variable 'quarters'",
+        "name": "quarters",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          437
+        ],
+        "unit_end": 437,
+        "id": "pyt-041"
+      },
+      {
+        "file": "tests/test_property_fetcher_exit_semantics.py",
+        "line": 477,
+        "message": "unused variable 'quarters'",
+        "name": "quarters",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          477
+        ],
+        "unit_end": 477,
+        "id": "pyt-042"
+      },
+      {
+        "file": "tests/test_provider_vintage.py",
+        "line": 35,
+        "message": "unused variable 'api_key'",
+        "name": "api_key",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          35
+        ],
+        "unit_end": 35,
+        "id": "pyt-043"
+      },
+      {
+        "file": "tests/test_publish_site_local.py",
+        "line": 29,
+        "message": "unused variable 'timeout'",
+        "name": "timeout",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          29
+        ],
+        "unit_end": 29,
+        "id": "pyt-044"
+      },
+      {
+        "file": "tests/test_reddit_sentiment.py",
+        "line": 520,
+        "message": "unused variable 'user_agent'",
+        "name": "user_agent",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          520
+        ],
+        "unit_end": 520,
+        "id": "pyt-045"
+      },
+      {
+        "file": "tests/test_reddit_sentiment.py",
+        "line": 610,
+        "message": "unused variable 'user_agent'",
+        "name": "user_agent",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          610
+        ],
+        "unit_end": 610,
+        "id": "pyt-046"
+      },
+      {
+        "file": "tests/test_reddit_sentiment.py",
+        "line": 630,
+        "message": "unused variable 'user_agent'",
+        "name": "user_agent",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          630
+        ],
+        "unit_end": 630,
+        "id": "pyt-047"
+      },
+      {
+        "file": "tests/test_stakes_13d.py",
+        "line": 78,
+        "message": "unused variable 'timeout'",
+        "name": "timeout",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          78
+        ],
+        "unit_end": 78,
+        "id": "pyt-048"
+      },
+      {
+        "file": "tests/test_stakes_13d_daily_index.py",
+        "line": 84,
+        "message": "unused variable 'force'",
+        "name": "force",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          84
+        ],
+        "unit_end": 84,
+        "id": "pyt-049"
+      },
+      {
+        "file": "tests/test_stakes_13d_efts.py",
+        "line": 78,
+        "message": "unused variable 'timeout'",
+        "name": "timeout",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          78
+        ],
+        "unit_end": 78,
+        "id": "pyt-050"
+      },
+      {
+        "file": "tests/test_stakes_13d_efts.py",
+        "line": 324,
+        "message": "unused variable 'timeout'",
+        "name": "timeout",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          324
+        ],
+        "unit_end": 324,
+        "id": "pyt-051"
+      },
+      {
+        "file": "tests/test_stakes_13d_efts.py",
+        "line": 342,
+        "message": "unused variable 'timeout'",
+        "name": "timeout",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          342
+        ],
+        "unit_end": 342,
+        "id": "pyt-052"
+      },
+      {
+        "file": "tests/test_stakes_13g.py",
+        "line": 110,
+        "message": "unused variable 'force'",
+        "name": "force",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          110
+        ],
+        "unit_end": 110,
+        "id": "pyt-053"
+      },
+      {
+        "file": "tests/test_stakes_13g.py",
+        "line": 129,
+        "message": "unused variable 'force'",
+        "name": "force",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          129
+        ],
+        "unit_end": 129,
+        "id": "pyt-054"
+      },
+      {
+        "file": "tests/test_universe_ext.py",
+        "line": 96,
+        "message": "unused variable 'force'",
+        "name": "force",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "tests",
+        "unit_lines": [
+          96
+        ],
+        "unit_end": 96,
+        "id": "pyt-055"
+      }
+    ]
+  },
+  "stages": {
+    "rawCount": 125,
+    "afterExemptions": 125,
+    "exempted": [],
+    "afterReachability_S0": 123,
+    "dynamicallyReachableRemoved": [
+      {
+        "file": "scripts/probe_provider_cutoff.py",
+        "line": 53,
+        "message": "unused variable 'newurl'",
+        "name": "newurl",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "python-scripts",
+        "unit_lines": [
+          53
+        ],
+        "unit_end": 53,
+        "id": "py-001",
+        "exemptReason": null,
+        "dynamicallyReachable": true,
+        "reachabilityEvidence": "lines [53] executed at runtime"
+      },
+      {
+        "file": "src/aionis/eval/execution_costs.py",
+        "line": 21,
+        "message": "unused variable 'on'",
+        "name": "on",
+        "confidence": 100,
+        "kind": "unused_variable",
+        "face": "python-src",
+        "unit_lines": [
+          21
+        ],
+        "unit_end": 21,
+        "id": "py-002",
+        "exemptReason": null,
+        "dynamicallyReachable": true,
+        "reachabilityEvidence": "candidate line 21 not an instrumentable statement; enclosing statement lines [18, 54, 55, 58, 59, 62, 65, 66, 67, 68, 69, 72, 79, 80, 81, 94, 97, 98, 99, 104] executed at runtime"
+      }
+    ]
+  },
+  "highConfidenceFinal": [
+    {
+      "file": "scripts/build_static_site.py",
+      "line": 95,
+      "message": "unreachable code after 'return'",
+      "name": null,
+      "confidence": 100,
+      "kind": "unreachable_code",
+      "face": "python-scripts",
+      "unit_lines": [
+        95
+      ],
+      "unit_end": 95,
+      "unit_note": "deletable unit = orphan statement(s) after the jump",
+      "id": "py-000",
+      "exemptReason": null,
+      "dynamicallyReachable": false,
+      "reachabilityEvidence": "file never executed (0% coverage / not imported by any test)"
+    },
+    {
+      "kind": "unused_dependency",
+      "name": "motion",
+      "file": "web/package.json",
+      "line": 19,
+      "web_rel": "package.json:19:6",
+      "unit_lines": [
+        19
+      ],
+      "unit_end": 19,
+      "face": "web-src",
+      "id": "web-058",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "byMonthAsc",
+      "file": "web/src/components/atlas/atlas-divergence-prep.ts",
+      "web_rel": "src/components/atlas/atlas-divergence-prep.ts",
+      "line": 15,
+      "col": 14,
+      "symbol_kind": "value",
+      "unit_lines": [
+        15
+      ],
+      "unit_end": 15,
+      "face": "web-src",
+      "id": "web-059",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "ISLAND_MIN_NODES",
+      "file": "web/src/components/force-camp/islands-card.tsx",
+      "web_rel": "src/components/force-camp/islands-card.tsx",
+      "line": 25,
+      "col": 14,
+      "symbol_kind": "value",
+      "unit_lines": [
+        25
+      ],
+      "unit_end": 25,
+      "face": "web-src",
+      "id": "web-060",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "FORCE_CAMP_EDGE_TYPES",
+      "file": "web/src/components/force-camp/url-state.ts",
+      "web_rel": "src/components/force-camp/url-state.ts",
+      "line": 32,
+      "col": 14,
+      "symbol_kind": "value",
+      "unit_lines": [
+        32
+      ],
+      "unit_end": 32,
+      "face": "web-src",
+      "id": "web-061",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "fmtShares",
+      "file": "web/src/components/institutions/manager-book.tsx",
+      "web_rel": "src/components/institutions/manager-book.tsx",
+      "line": 70,
+      "col": 10,
+      "symbol_kind": "value",
+      "unit_lines": [
+        70
+      ],
+      "unit_end": 70,
+      "face": "web-src",
+      "id": "web-062",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "nameInitials",
+      "file": "web/src/components/stream/avatar-initials.tsx",
+      "web_rel": "src/components/stream/avatar-initials.tsx",
+      "line": 15,
+      "col": 17,
+      "symbol_kind": "function",
+      "unit_lines": [
+        15
+      ],
+      "unit_end": 15,
+      "face": "web-src",
+      "id": "web-063",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "pillCls",
+      "file": "web/src/components/stream/stream-kit.tsx",
+      "web_rel": "src/components/stream/stream-kit.tsx",
+      "line": 14,
+      "col": 14,
+      "symbol_kind": "value",
+      "unit_lines": [
+        14
+      ],
+      "unit_end": 14,
+      "face": "web-src",
+      "id": "web-064",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "badgeVariants",
+      "file": "web/src/components/ui/badge.tsx",
+      "web_rel": "src/components/ui/badge.tsx",
+      "line": 52,
+      "col": 17,
+      "symbol_kind": "value",
+      "unit_lines": [
+        52
+      ],
+      "unit_end": 52,
+      "face": "web-src",
+      "id": "web-065",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "buttonVariants",
+      "file": "web/src/components/ui/button.tsx",
+      "web_rel": "src/components/ui/button.tsx",
+      "line": 58,
+      "col": 18,
+      "symbol_kind": "value",
+      "unit_lines": [
+        58
+      ],
+      "unit_end": 58,
+      "face": "web-src",
+      "id": "web-066",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "CardFooter",
+      "file": "web/src/components/ui/card.tsx",
+      "web_rel": "src/components/ui/card.tsx",
+      "line": 112,
+      "col": 3,
+      "symbol_kind": "value",
+      "unit_lines": [
+        112
+      ],
+      "unit_end": 112,
+      "face": "web-src",
+      "id": "web-067",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "CardAction",
+      "file": "web/src/components/ui/card.tsx",
+      "web_rel": "src/components/ui/card.tsx",
+      "line": 114,
+      "col": 3,
+      "symbol_kind": "value",
+      "unit_lines": [
+        114
+      ],
+      "unit_end": 114,
+      "face": "web-src",
+      "id": "web-068",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "Command",
+      "file": "web/src/components/ui/command.tsx",
+      "web_rel": "src/components/ui/command.tsx",
+      "line": 201,
+      "col": 3,
+      "symbol_kind": "value",
+      "unit_lines": [
+        201
+      ],
+      "unit_end": 201,
+      "face": "web-src",
+      "id": "web-069",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "CommandEmpty",
+      "file": "web/src/components/ui/command.tsx",
+      "web_rel": "src/components/ui/command.tsx",
+      "line": 205,
+      "col": 3,
+      "symbol_kind": "value",
+      "unit_lines": [
+        205
+      ],
+      "unit_end": 205,
+      "face": "web-src",
+      "id": "web-070",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "CommandShortcut",
+      "file": "web/src/components/ui/command.tsx",
+      "web_rel": "src/components/ui/command.tsx",
+      "line": 208,
+      "col": 3,
+      "symbol_kind": "value",
+      "unit_lines": [
+        208
+      ],
+      "unit_end": 208,
+      "face": "web-src",
+      "id": "web-071",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "DialogClose",
+      "file": "web/src/components/ui/dialog.tsx",
+      "web_rel": "src/components/ui/dialog.tsx",
+      "line": 151,
+      "col": 3,
+      "symbol_kind": "value",
+      "unit_lines": [
+        151
+      ],
+      "unit_end": 151,
+      "face": "web-src",
+      "id": "web-072",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "DialogFooter",
+      "file": "web/src/components/ui/dialog.tsx",
+      "web_rel": "src/components/ui/dialog.tsx",
+      "line": 154,
+      "col": 3,
+      "symbol_kind": "value",
+      "unit_lines": [
+        154
+      ],
+      "unit_end": 154,
+      "face": "web-src",
+      "id": "web-073",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "DialogOverlay",
+      "file": "web/src/components/ui/dialog.tsx",
+      "web_rel": "src/components/ui/dialog.tsx",
+      "line": 156,
+      "col": 3,
+      "symbol_kind": "value",
+      "unit_lines": [
+        156
+      ],
+      "unit_end": 156,
+      "face": "web-src",
+      "id": "web-074",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "DialogPortal",
+      "file": "web/src/components/ui/dialog.tsx",
+      "web_rel": "src/components/ui/dialog.tsx",
+      "line": 157,
+      "col": 3,
+      "symbol_kind": "value",
+      "unit_lines": [
+        157
+      ],
+      "unit_end": 157,
+      "face": "web-src",
+      "id": "web-075",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "DialogTrigger",
+      "file": "web/src/components/ui/dialog.tsx",
+      "web_rel": "src/components/ui/dialog.tsx",
+      "line": 159,
+      "col": 3,
+      "symbol_kind": "value",
+      "unit_lines": [
+        159
+      ],
+      "unit_end": 159,
+      "face": "web-src",
+      "id": "web-076",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "DropdownMenuPortal",
+      "file": "web/src/components/ui/dropdown-menu.tsx",
+      "web_rel": "src/components/ui/dropdown-menu.tsx",
+      "line": 254,
+      "col": 3,
+      "symbol_kind": "value",
+      "unit_lines": [
+        254
+      ],
+      "unit_end": 254,
+      "face": "web-src",
+      "id": "web-077",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "DropdownMenuGroup",
+      "file": "web/src/components/ui/dropdown-menu.tsx",
+      "web_rel": "src/components/ui/dropdown-menu.tsx",
+      "line": 257,
+      "col": 3,
+      "symbol_kind": "value",
+      "unit_lines": [
+        257
+      ],
+      "unit_end": 257,
+      "face": "web-src",
+      "id": "web-078",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "DropdownMenuLabel",
+      "file": "web/src/components/ui/dropdown-menu.tsx",
+      "web_rel": "src/components/ui/dropdown-menu.tsx",
+      "line": 258,
+      "col": 3,
+      "symbol_kind": "value",
+      "unit_lines": [
+        258
+      ],
+      "unit_end": 258,
+      "face": "web-src",
+      "id": "web-079",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "DropdownMenuCheckboxItem",
+      "file": "web/src/components/ui/dropdown-menu.tsx",
+      "web_rel": "src/components/ui/dropdown-menu.tsx",
+      "line": 260,
+      "col": 3,
+      "symbol_kind": "value",
+      "unit_lines": [
+        260
+      ],
+      "unit_end": 260,
+      "face": "web-src",
+      "id": "web-080",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "DropdownMenuRadioGroup",
+      "file": "web/src/components/ui/dropdown-menu.tsx",
+      "web_rel": "src/components/ui/dropdown-menu.tsx",
+      "line": 261,
+      "col": 3,
+      "symbol_kind": "value",
+      "unit_lines": [
+        261
+      ],
+      "unit_end": 261,
+      "face": "web-src",
+      "id": "web-081",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "DropdownMenuRadioItem",
+      "file": "web/src/components/ui/dropdown-menu.tsx",
+      "web_rel": "src/components/ui/dropdown-menu.tsx",
+      "line": 262,
+      "col": 3,
+      "symbol_kind": "value",
+      "unit_lines": [
+        262
+      ],
+      "unit_end": 262,
+      "face": "web-src",
+      "id": "web-082",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "DropdownMenuSeparator",
+      "file": "web/src/components/ui/dropdown-menu.tsx",
+      "web_rel": "src/components/ui/dropdown-menu.tsx",
+      "line": 263,
+      "col": 3,
+      "symbol_kind": "value",
+      "unit_lines": [
+        263
+      ],
+      "unit_end": 263,
+      "face": "web-src",
+      "id": "web-083",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "DropdownMenuShortcut",
+      "file": "web/src/components/ui/dropdown-menu.tsx",
+      "web_rel": "src/components/ui/dropdown-menu.tsx",
+      "line": 264,
+      "col": 3,
+      "symbol_kind": "value",
+      "unit_lines": [
+        264
+      ],
+      "unit_end": 264,
+      "face": "web-src",
+      "id": "web-084",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "DropdownMenuSub",
+      "file": "web/src/components/ui/dropdown-menu.tsx",
+      "web_rel": "src/components/ui/dropdown-menu.tsx",
+      "line": 265,
+      "col": 3,
+      "symbol_kind": "value",
+      "unit_lines": [
+        265
+      ],
+      "unit_end": 265,
+      "face": "web-src",
+      "id": "web-085",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "DropdownMenuSubTrigger",
+      "file": "web/src/components/ui/dropdown-menu.tsx",
+      "web_rel": "src/components/ui/dropdown-menu.tsx",
+      "line": 266,
+      "col": 3,
+      "symbol_kind": "value",
+      "unit_lines": [
+        266
+      ],
+      "unit_end": 266,
+      "face": "web-src",
+      "id": "web-086",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "DropdownMenuSubContent",
+      "file": "web/src/components/ui/dropdown-menu.tsx",
+      "web_rel": "src/components/ui/dropdown-menu.tsx",
+      "line": 267,
+      "col": 3,
+      "symbol_kind": "value",
+      "unit_lines": [
+        267
+      ],
+      "unit_end": 267,
+      "face": "web-src",
+      "id": "web-087",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "InputGroupButton",
+      "file": "web/src/components/ui/input-group.tsx",
+      "web_rel": "src/components/ui/input-group.tsx",
+      "line": 154,
+      "col": 3,
+      "symbol_kind": "value",
+      "unit_lines": [
+        154
+      ],
+      "unit_end": 154,
+      "face": "web-src",
+      "id": "web-088",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "InputGroupText",
+      "file": "web/src/components/ui/input-group.tsx",
+      "web_rel": "src/components/ui/input-group.tsx",
+      "line": 155,
+      "col": 3,
+      "symbol_kind": "value",
+      "unit_lines": [
+        155
+      ],
+      "unit_end": 155,
+      "face": "web-src",
+      "id": "web-089",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "InputGroupInput",
+      "file": "web/src/components/ui/input-group.tsx",
+      "web_rel": "src/components/ui/input-group.tsx",
+      "line": 156,
+      "col": 3,
+      "symbol_kind": "value",
+      "unit_lines": [
+        156
+      ],
+      "unit_end": 156,
+      "face": "web-src",
+      "id": "web-090",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "InputGroupTextarea",
+      "file": "web/src/components/ui/input-group.tsx",
+      "web_rel": "src/components/ui/input-group.tsx",
+      "line": 157,
+      "col": 3,
+      "symbol_kind": "value",
+      "unit_lines": [
+        157
+      ],
+      "unit_end": 157,
+      "face": "web-src",
+      "id": "web-091",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "SheetClose",
+      "file": "web/src/components/ui/sheet.tsx",
+      "web_rel": "src/components/ui/sheet.tsx",
+      "line": 132,
+      "col": 3,
+      "symbol_kind": "value",
+      "unit_lines": [
+        132
+      ],
+      "unit_end": 132,
+      "face": "web-src",
+      "id": "web-092",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "SheetHeader",
+      "file": "web/src/components/ui/sheet.tsx",
+      "web_rel": "src/components/ui/sheet.tsx",
+      "line": 134,
+      "col": 3,
+      "symbol_kind": "value",
+      "unit_lines": [
+        134
+      ],
+      "unit_end": 134,
+      "face": "web-src",
+      "id": "web-093",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "SheetFooter",
+      "file": "web/src/components/ui/sheet.tsx",
+      "web_rel": "src/components/ui/sheet.tsx",
+      "line": 135,
+      "col": 3,
+      "symbol_kind": "value",
+      "unit_lines": [
+        135
+      ],
+      "unit_end": 135,
+      "face": "web-src",
+      "id": "web-094",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "SheetDescription",
+      "file": "web/src/components/ui/sheet.tsx",
+      "web_rel": "src/components/ui/sheet.tsx",
+      "line": 137,
+      "col": 3,
+      "symbol_kind": "value",
+      "unit_lines": [
+        137
+      ],
+      "unit_end": 137,
+      "face": "web-src",
+      "id": "web-095",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "TableFooter",
+      "file": "web/src/components/ui/table.tsx",
+      "web_rel": "src/components/ui/table.tsx",
+      "line": 111,
+      "col": 3,
+      "symbol_kind": "value",
+      "unit_lines": [
+        111
+      ],
+      "unit_end": 111,
+      "face": "web-src",
+      "id": "web-096",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "TableCaption",
+      "file": "web/src/components/ui/table.tsx",
+      "web_rel": "src/components/ui/table.tsx",
+      "line": 115,
+      "col": 3,
+      "symbol_kind": "value",
+      "unit_lines": [
+        115
+      ],
+      "unit_end": 115,
+      "face": "web-src",
+      "id": "web-097",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "tabsListVariants",
+      "file": "web/src/components/ui/tabs.tsx",
+      "web_rel": "src/components/ui/tabs.tsx",
+      "line": 82,
+      "col": 52,
+      "symbol_kind": "value",
+      "unit_lines": [
+        82
+      ],
+      "unit_end": 82,
+      "face": "web-src",
+      "id": "web-098",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "Tooltip",
+      "file": "web/src/components/ui/tooltip.tsx",
+      "web_rel": "src/components/ui/tooltip.tsx",
+      "line": 66,
+      "col": 10,
+      "symbol_kind": "value",
+      "unit_lines": [
+        66
+      ],
+      "unit_end": 66,
+      "face": "web-src",
+      "id": "web-099",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "TooltipTrigger",
+      "file": "web/src/components/ui/tooltip.tsx",
+      "web_rel": "src/components/ui/tooltip.tsx",
+      "line": 66,
+      "col": 19,
+      "symbol_kind": "value",
+      "unit_lines": [
+        66
+      ],
+      "unit_end": 66,
+      "face": "web-src",
+      "id": "web-100",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "TooltipContent",
+      "file": "web/src/components/ui/tooltip.tsx",
+      "web_rel": "src/components/ui/tooltip.tsx",
+      "line": 66,
+      "col": 35,
+      "symbol_kind": "value",
+      "unit_lines": [
+        66
+      ],
+      "unit_end": 66,
+      "face": "web-src",
+      "id": "web-101",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_export",
+      "name": "STOCK_MATCH_CAP",
+      "file": "web/src/lib/search-index.ts",
+      "web_rel": "src/lib/search-index.ts",
+      "line": 79,
+      "col": 14,
+      "symbol_kind": "value",
+      "unit_lines": [
+        79
+      ],
+      "unit_end": 79,
+      "face": "web-src",
+      "id": "web-102",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "CalSeries",
+      "file": "web/src/components/atlas/atlas-divergence-prep.ts",
+      "web_rel": "src/components/atlas/atlas-divergence-prep.ts",
+      "line": 7,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        7
+      ],
+      "unit_end": 7,
+      "face": "web-src",
+      "id": "web-103",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "CompaniesDirRow",
+      "file": "web/src/data/aionis/companies-dir.ts",
+      "web_rel": "src/data/aionis/companies-dir.ts",
+      "line": 9,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        9
+      ],
+      "unit_end": 9,
+      "face": "web-src",
+      "id": "web-104",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "Def14aFiling",
+      "file": "web/src/data/aionis/def14a.ts",
+      "web_rel": "src/data/aionis/def14a.ts",
+      "line": 10,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        10
+      ],
+      "unit_end": 10,
+      "face": "web-src",
+      "id": "web-105",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "Filer13fRow",
+      "file": "web/src/data/aionis/filers13f.ts",
+      "web_rel": "src/data/aionis/filers13f.ts",
+      "line": 11,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        11
+      ],
+      "unit_end": 11,
+      "face": "web-src",
+      "id": "web-106",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "FilingStreamRow",
+      "file": "web/src/data/aionis/filing-stream.ts",
+      "web_rel": "src/data/aionis/filing-stream.ts",
+      "line": 11,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        11
+      ],
+      "unit_end": 11,
+      "face": "web-src",
+      "id": "web-107",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "FormDFiling",
+      "file": "web/src/data/aionis/form-d.ts",
+      "web_rel": "src/data/aionis/form-d.ts",
+      "line": 10,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        10
+      ],
+      "unit_end": 10,
+      "face": "web-src",
+      "id": "web-108",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "FormIpoFiling",
+      "file": "web/src/data/aionis/form-ipo.ts",
+      "web_rel": "src/data/aionis/form-ipo.ts",
+      "line": 10,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        10
+      ],
+      "unit_end": 10,
+      "face": "web-src",
+      "id": "web-109",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "FormIpoOfferPriceMeta",
+      "file": "web/src/data/aionis/form-ipo.ts",
+      "web_rel": "src/data/aionis/form-ipo.ts",
+      "line": 29,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        29
+      ],
+      "unit_end": 29,
+      "face": "web-src",
+      "id": "web-110",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "Form13fStar",
+      "file": "web/src/data/aionis/form13f-stars.ts",
+      "web_rel": "src/data/aionis/form13f-stars.ts",
+      "line": 8,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        8
+      ],
+      "unit_end": 8,
+      "face": "web-src",
+      "id": "web-111",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "Form13fHolding",
+      "file": "web/src/data/aionis/form13f.ts",
+      "web_rel": "src/data/aionis/form13f.ts",
+      "line": 12,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        12
+      ],
+      "unit_end": 12,
+      "face": "web-src",
+      "id": "web-112",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "Form13fChange",
+      "file": "web/src/data/aionis/form13f.ts",
+      "web_rel": "src/data/aionis/form13f.ts",
+      "line": 25,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        25
+      ],
+      "unit_end": 25,
+      "face": "web-src",
+      "id": "web-113",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "Form8kEvent",
+      "file": "web/src/data/aionis/form8k.ts",
+      "web_rel": "src/data/aionis/form8k.ts",
+      "line": 12,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        12
+      ],
+      "unit_end": 12,
+      "face": "web-src",
+      "id": "web-114",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "Form8k",
+      "file": "web/src/data/aionis/form8k.ts",
+      "web_rel": "src/data/aionis/form8k.ts",
+      "line": 27,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        27
+      ],
+      "unit_end": 27,
+      "face": "web-src",
+      "id": "web-115",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "CalibrationMeta",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 72,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        72
+      ],
+      "unit_end": 72,
+      "face": "web-src",
+      "id": "web-116",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "MarketEvent",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 138,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        138
+      ],
+      "unit_end": 138,
+      "face": "web-src",
+      "id": "web-117",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "RedditPick",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 247,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        247
+      ],
+      "unit_end": 247,
+      "face": "web-src",
+      "id": "web-118",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "RedditPressureEntry",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 257,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        257
+      ],
+      "unit_end": 257,
+      "face": "web-src",
+      "id": "web-119",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "ConvictionPoint",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 320,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        320
+      ],
+      "unit_end": 320,
+      "face": "web-src",
+      "id": "web-120",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "ModelHealthRegion",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 371,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        371
+      ],
+      "unit_end": 371,
+      "face": "web-src",
+      "id": "web-121",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "LedgerAuditEntry",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 503,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        503
+      ],
+      "unit_end": 503,
+      "face": "web-src",
+      "id": "web-122",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "PanelChangeEntry",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 611,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        611
+      ],
+      "unit_end": 611,
+      "face": "web-src",
+      "id": "web-123",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "ApiCatalogSiteResource",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 633,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        633
+      ],
+      "unit_end": 633,
+      "face": "web-src",
+      "id": "web-124",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "BacktestPick",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 678,
+      "col": 15,
+      "symbol_kind": "type",
+      "unit_lines": [
+        678
+      ],
+      "unit_end": 678,
+      "face": "web-src",
+      "id": "web-125",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "BacktestMonth",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 678,
+      "col": 29,
+      "symbol_kind": "type",
+      "unit_lines": [
+        678
+      ],
+      "unit_end": 678,
+      "face": "web-src",
+      "id": "web-126",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "PicksBacktest",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 678,
+      "col": 44,
+      "symbol_kind": "type",
+      "unit_lines": [
+        678
+      ],
+      "unit_end": 678,
+      "face": "web-src",
+      "id": "web-127",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "Stakes13GFiling",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 679,
+      "col": 26,
+      "symbol_kind": "type",
+      "unit_lines": [
+        679
+      ],
+      "unit_end": 679,
+      "face": "web-src",
+      "id": "web-128",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "Stakes13G",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 679,
+      "col": 43,
+      "symbol_kind": "type",
+      "unit_lines": [
+        679
+      ],
+      "unit_end": 679,
+      "face": "web-src",
+      "id": "web-129",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "Def14a",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 683,
+      "col": 15,
+      "symbol_kind": "type",
+      "unit_lines": [
+        683
+      ],
+      "unit_end": 683,
+      "face": "web-src",
+      "id": "web-130",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "Def14aFiling",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 683,
+      "col": 23,
+      "symbol_kind": "type",
+      "unit_lines": [
+        683
+      ],
+      "unit_end": 683,
+      "face": "web-src",
+      "id": "web-131",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "FormD",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 687,
+      "col": 15,
+      "symbol_kind": "type",
+      "unit_lines": [
+        687
+      ],
+      "unit_end": 687,
+      "face": "web-src",
+      "id": "web-132",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "FormDFiling",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 687,
+      "col": 22,
+      "symbol_kind": "type",
+      "unit_lines": [
+        687
+      ],
+      "unit_end": 687,
+      "face": "web-src",
+      "id": "web-133",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "FilingStream",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 691,
+      "col": 15,
+      "symbol_kind": "type",
+      "unit_lines": [
+        691
+      ],
+      "unit_end": 691,
+      "face": "web-src",
+      "id": "web-134",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "FilingStreamRow",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 691,
+      "col": 29,
+      "symbol_kind": "type",
+      "unit_lines": [
+        691
+      ],
+      "unit_end": 691,
+      "face": "web-src",
+      "id": "web-135",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "FormIpo",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 697,
+      "col": 15,
+      "symbol_kind": "type",
+      "unit_lines": [
+        697
+      ],
+      "unit_end": 697,
+      "face": "web-src",
+      "id": "web-136",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "FormIpoFiling",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 697,
+      "col": 24,
+      "symbol_kind": "type",
+      "unit_lines": [
+        697
+      ],
+      "unit_end": 697,
+      "face": "web-src",
+      "id": "web-137",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "FormIpoOfferPriceMeta",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 697,
+      "col": 39,
+      "symbol_kind": "type",
+      "unit_lines": [
+        697
+      ],
+      "unit_end": 697,
+      "face": "web-src",
+      "id": "web-138",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "PoliticianFiling",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 698,
+      "col": 15,
+      "symbol_kind": "type",
+      "unit_lines": [
+        698
+      ],
+      "unit_end": 698,
+      "face": "web-src",
+      "id": "web-139",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "PoliticianTopMember",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 698,
+      "col": 33,
+      "symbol_kind": "type",
+      "unit_lines": [
+        698
+      ],
+      "unit_end": 698,
+      "face": "web-src",
+      "id": "web-140",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "PoliticianTrades",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 698,
+      "col": 54,
+      "symbol_kind": "type",
+      "unit_lines": [
+        698
+      ],
+      "unit_end": 698,
+      "face": "web-src",
+      "id": "web-141",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "PoliticianTx",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 704,
+      "col": 15,
+      "symbol_kind": "type",
+      "unit_lines": [
+        704
+      ],
+      "unit_end": 704,
+      "face": "web-src",
+      "id": "web-142",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "PoliticianTradesTx",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 704,
+      "col": 29,
+      "symbol_kind": "type",
+      "unit_lines": [
+        704
+      ],
+      "unit_end": 704,
+      "face": "web-src",
+      "id": "web-143",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "PartyIndexMonth",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 706,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        706
+      ],
+      "unit_end": 706,
+      "face": "web-src",
+      "id": "web-144",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "PartyIndexTicker",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 721,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        721
+      ],
+      "unit_end": 721,
+      "face": "web-src",
+      "id": "web-145",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "PartyIndexHolding",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 730,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        730
+      ],
+      "unit_end": 730,
+      "face": "web-src",
+      "id": "web-146",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "ArkPosition",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 761,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        761
+      ],
+      "unit_end": 761,
+      "face": "web-src",
+      "id": "web-147",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "ArkFund",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 769,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        769
+      ],
+      "unit_end": 769,
+      "face": "web-src",
+      "id": "web-148",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "ArkOverlap",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 779,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        779
+      ],
+      "unit_end": 779,
+      "face": "web-src",
+      "id": "web-149",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "ThemeEtfPosition",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 797,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        797
+      ],
+      "unit_end": 797,
+      "face": "web-src",
+      "id": "web-150",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "ThemeEtfFund",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 806,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        806
+      ],
+      "unit_end": 806,
+      "face": "web-src",
+      "id": "web-151",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "ThemeEtfOverlap",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 818,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        818
+      ],
+      "unit_end": 818,
+      "face": "web-src",
+      "id": "web-152",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "RedditTrendingRow",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 836,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        836
+      ],
+      "unit_end": 836,
+      "face": "web-src",
+      "id": "web-153",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "Def14aPersonsBoard",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 870,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        870
+      ],
+      "unit_end": 870,
+      "face": "web-src",
+      "id": "web-154",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "Def14aPersonsTop",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 886,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        886
+      ],
+      "unit_end": 886,
+      "face": "web-src",
+      "id": "web-155",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "Form8k",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 924,
+      "col": 15,
+      "symbol_kind": "type",
+      "unit_lines": [
+        924
+      ],
+      "unit_end": 924,
+      "face": "web-src",
+      "id": "web-156",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "Form8kEvent",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 924,
+      "col": 23,
+      "symbol_kind": "type",
+      "unit_lines": [
+        924
+      ],
+      "unit_end": 924,
+      "face": "web-src",
+      "id": "web-157",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "ExecutivesEvent",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 926,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        926
+      ],
+      "unit_end": 926,
+      "face": "web-src",
+      "id": "web-158",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "NewsFeedItem",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 951,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        951
+      ],
+      "unit_end": 951,
+      "face": "web-src",
+      "id": "web-159",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "KnowledgeShelfSource",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 1013,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        1013
+      ],
+      "unit_end": 1013,
+      "face": "web-src",
+      "id": "web-160",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "KnowledgeShelfArtifact",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 1023,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        1023
+      ],
+      "unit_end": 1023,
+      "face": "web-src",
+      "id": "web-161",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "EvidenceMatrixClaim",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 1062,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        1062
+      ],
+      "unit_end": 1062,
+      "face": "web-src",
+      "id": "web-162",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "EvidenceMatrixArtifact",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 1083,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        1083
+      ],
+      "unit_end": 1083,
+      "face": "web-src",
+      "id": "web-163",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "ProviderVintageProbe",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 1104,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        1104
+      ],
+      "unit_end": 1104,
+      "face": "web-src",
+      "id": "web-164",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "ProviderVintageDrift",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 1114,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        1114
+      ],
+      "unit_end": 1114,
+      "face": "web-src",
+      "id": "web-165",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "ModelCardIdentity",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 1209,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        1209
+      ],
+      "unit_end": 1209,
+      "face": "web-src",
+      "id": "web-166",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "ModelInventoryRun",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 1300,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        1300
+      ],
+      "unit_end": 1300,
+      "face": "web-src",
+      "id": "web-167",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "ModelInventoryChainLink",
+      "file": "web/src/data/aionis/index.ts",
+      "web_rel": "src/data/aionis/index.ts",
+      "line": 1320,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        1320
+      ],
+      "unit_end": 1320,
+      "face": "web-src",
+      "id": "web-168",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "LineageLane",
+      "file": "web/src/data/aionis/lineage-graph.ts",
+      "web_rel": "src/data/aionis/lineage-graph.ts",
+      "line": 18,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        18
+      ],
+      "unit_end": 18,
+      "face": "web-src",
+      "id": "web-169",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "LineageNodeType",
+      "file": "web/src/data/aionis/lineage-graph.ts",
+      "web_rel": "src/data/aionis/lineage-graph.ts",
+      "line": 19,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        19
+      ],
+      "unit_end": 19,
+      "face": "web-src",
+      "id": "web-170",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "LineageSharedItem",
+      "file": "web/src/data/aionis/lineage-graph.ts",
+      "web_rel": "src/data/aionis/lineage-graph.ts",
+      "line": 35,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        35
+      ],
+      "unit_end": 35,
+      "face": "web-src",
+      "id": "web-171",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "LineageBridge",
+      "file": "web/src/data/aionis/lineage-graph.ts",
+      "web_rel": "src/data/aionis/lineage-graph.ts",
+      "line": 50,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        50
+      ],
+      "unit_end": 50,
+      "face": "web-src",
+      "id": "web-172",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "BacktestPick",
+      "file": "web/src/data/aionis/picks-backtest.ts",
+      "web_rel": "src/data/aionis/picks-backtest.ts",
+      "line": 10,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        10
+      ],
+      "unit_end": 10,
+      "face": "web-src",
+      "id": "web-173",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "BacktestMonth",
+      "file": "web/src/data/aionis/picks-backtest.ts",
+      "web_rel": "src/data/aionis/picks-backtest.ts",
+      "line": 18,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        18
+      ],
+      "unit_end": 18,
+      "face": "web-src",
+      "id": "web-174",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "PoliticianFiling",
+      "file": "web/src/data/aionis/politician-trades.ts",
+      "web_rel": "src/data/aionis/politician-trades.ts",
+      "line": 10,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        10
+      ],
+      "unit_end": 10,
+      "face": "web-src",
+      "id": "web-175",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "PoliticianTopMember",
+      "file": "web/src/data/aionis/politician-trades.ts",
+      "web_rel": "src/data/aionis/politician-trades.ts",
+      "line": 25,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        25
+      ],
+      "unit_end": 25,
+      "face": "web-src",
+      "id": "web-176",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    },
+    {
+      "kind": "unused_exported_type",
+      "name": "Stakes13GFiling",
+      "file": "web/src/data/aionis/stakes-13g.ts",
+      "web_rel": "src/data/aionis/stakes-13g.ts",
+      "line": 19,
+      "col": 13,
+      "symbol_kind": "type",
+      "unit_lines": [
+        19
+      ],
+      "unit_end": 19,
+      "face": "web-src",
+      "id": "web-177",
+      "exemptReason": null,
+      "dynamicallyReachable": null,
+      "reachabilityEvidence": "notCovered: no runtime coverage evidence for web face"
+    }
+  ],
+  "testsFaceSupplementary": {
+    "staticCandidateLines": 49,
+    "findings": 53,
+    "caveat": "supplementary measurement only; not run through the exemption/reachability/closure pipeline (ask scopes the pipeline to src+scripts). Findings are dominated by test-double stub parameters (signature conformance) - a known vulture false-positive pattern."
+  },
+  "faceMetrics": [
+    {
+      "face": "python-src",
+      "totalLines": 36445,
+      "deadCandidates": 0,
+      "density": "0.0000%"
+    },
+    {
+      "face": "python-scripts",
+      "totalLines": 35701,
+      "deadCandidates": 1,
+      "density": "0.0028%"
+    },
+    {
+      "face": "tests",
+      "totalLines": 64946,
+      "deadCandidates": 0,
+      "density": "0.0000%"
+    },
+    {
+      "face": "web-src",
+      "totalLines": 31966,
+      "deadCandidates": 106,
+      "density": "0.3316%"
+    }
+  ]
+}
