@@ -1,5 +1,7 @@
 # state/current.md — read first each session
 
+- **active (12-13，handoff 轮 185)【证明级三任务 workflow 深挖（dwfrun-659334e3，8 agent 三轨）】**：不变量矩阵 58 条三分（26 机制/27 惯例/5 愿望；9 条裁决随 12 月修复波迁移）+反例语料库 32 条（惯例类 31 静默通过）+交互合取失败 3 例+变异杀灭率 55.0%（幸存 63）+红绿审计红率 4/11+回注杀灭 5/10+死密度四面（全≈0-0.33%，「删一半」数据终审）。**纯偏好五项留业主**：政策类机制化/愿望类废除/幸存缺口补法/删除批执行/nightly CI 升格——决策材料全在 reports/audits/2026-12-13-* 与 tests/counterexamples/。
+  验证实跑：workflow 终门全量 rc=0+主会话收集面/ruff/guard 复验。详见 handoff 轮 185+证据索引页工件。
 - **active (12-12，handoff 轮 184)【前台双波扫描——延伸索引 101-106+kev 补注+类别爆发实录】**：业主令前台执行（暂不启用 subagent）——七锚增量复核（唯 kev 实质=paired cohort NLL 敏感性配对协议佐证→93 补注）+TriSketch 101（conformal abstention+结构化序不变）+SanSi 102（System 1.5 looped typed，anytime 预算轴）+arXiv 类目爆发四 HIGH 登记（103 测量论/104 独立审计=校准桶摘要外源同形/105 克隆序不变第三家族/106 预注册+诚实零结果=宪法完整镜像）；累计延伸索引 **108 锚**（三波：kev 补注/101-102/103-106 四 HIGH/107-108 Laya 生态群——107 旗舰 36307★ 本册最大锚+「自信≠校准」铁律最强活例）。待办不变（F 切片已闭/epoch-2 约 1月4日/L3 opt-in 业主门）。
   验证实跑：十词预检七标识符 rc=1+guard 判据四值恒定+arXiv/gh api 一手。详见 handoff 轮 184。
 
