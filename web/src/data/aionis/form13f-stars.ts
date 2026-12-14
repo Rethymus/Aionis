@@ -5,7 +5,7 @@
 // scripts/export_terminal_data.py::export_form13f_stars).
 import json from "./form13f-stars.json";
 
-export type Form13fStar = {
+type Form13fStar = {
   cik: string;
   name: string;
   zh_name: string | null;

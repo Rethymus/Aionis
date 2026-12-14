@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "as_of_date": "2026-12-09",
+  "as_of_date": "2026-12-11",
   "groups": [
     "price",
     "fundamentals",
@@ -48,7 +48,7 @@
       ],
       "group": "fundamentals",
       "latest_mean": 0.1638,
-      "trailing_mean": 0.1208
+      "trailing_mean": 0.1243
     },
     "profit_margin": {
       "signal": "profit_margin",
@@ -91,7 +91,7 @@
       ],
       "group": "fundamentals",
       "latest_mean": 0.2758,
-      "trailing_mean": 0.2864
+      "trailing_mean": 0.2899
     },
     "revenue_growth_12m": {
       "signal": "revenue_growth_12m",
@@ -134,7 +134,7 @@
       ],
       "group": "fundamentals",
       "latest_mean": 0.0,
-      "trailing_mean": 0.0127
+      "trailing_mean": 0.0103
     },
     "leverage": {
       "signal": "leverage",
@@ -220,9 +220,9 @@
       ],
       "group": "fundamentals",
       "latest_mean": 1.6875,
-      "trailing_mean": 1.1655
+      "trailing_mean": 1.1644
     }
   },
   "methodology": "Theme-signal operationalization (display-only, NOT a research claim). Direction from a documented polarity heuristic (e.g. momentum/ROE high = bullish; volatility/leverage high = bearish). Strength = |mean cross-sectional z-score| clipped to [0,3]. Favored = top-5 tickers by the raw signal at the latest realized month. For 'bearish_high' signals, favored = most-exposed, NOT a buy recommendation. Reads only the frozen panel's latest cross-section; the model and OOS scores are untouched.",
-  "snapshot_ts": "2026-12-11T10:42:53.609955+00:00"
+  "snapshot_ts": "2026-12-14T10:34:20.153037+00:00"
 }

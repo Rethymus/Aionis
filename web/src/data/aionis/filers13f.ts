@@ -8,7 +8,7 @@
 
 import filers13fJson from "./filers13f.json";
 
-export type Filer13fRow = {
+type Filer13fRow = {
   // Zero-padded 10-digit CIK (the EDGAR browse key).
   cik: string;
   name: string;

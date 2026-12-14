@@ -16,7 +16,7 @@ export type StakesPct = {
   pct_status?: "exited" | "below_5" | null;
 };
 
-export type Stakes13GFiling = {
+type Stakes13GFiling = {
   filer: string;
   target: string;
   // Offline backfill from the cached SEC company_tickers snapshot (a

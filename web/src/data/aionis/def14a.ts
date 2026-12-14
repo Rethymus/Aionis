@@ -7,7 +7,7 @@
 
 import def14aJson from "./def14a.json";
 
-export type Def14aFiling = {
+type Def14aFiling = {
   company: string;
   // Empty for ~25% of filers (no symbol in the EDGAR display name) —
   // honest, never guessed.

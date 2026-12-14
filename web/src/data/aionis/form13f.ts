@@ -9,7 +9,7 @@
 
 import form13fJson from "./form13f.json";
 
-export type Form13fHolding = {
+type Form13fHolding = {
   issuer: string;
   cusip: string;
   title: string;
@@ -22,7 +22,7 @@ export type Form13fHolding = {
   ticker: string | null;
 };
 
-export type Form13fChange = {
+type Form13fChange = {
   issuer: string;
   cusip: string;
   title: string;

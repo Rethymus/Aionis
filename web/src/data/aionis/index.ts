@@ -69,7 +69,7 @@ export type Pick = {
 
 export type Short = Omit<Pick, "rank_change">;
 
-export type CalibrationMeta = {
+type CalibrationMeta = {
   region: string;
   n_pairs: number;
   base_rate: number;
@@ -135,7 +135,7 @@ export type SectorBreakdown = {
 
 
 
-export type MarketEvent = {
+type MarketEvent = {
   date: string;
   label: string;
   type: string;
@@ -244,7 +244,7 @@ export type FreightTaco = {
   snapshot_ts?: string;
 };
 
-export type RedditPick = {
+type RedditPick = {
   ticker: string;
   mentions: number;
   sentiment: number;
@@ -254,7 +254,7 @@ export type RedditPick = {
 
 // RedditPressureEntry — per-ticker retail-pressure reading
 // (aionis.eval.retail_pressure.pressure_summary_to_jsonable).
-export type RedditPressureEntry = {
+type RedditPressureEntry = {
   ticker: string;
   latest_mentions: number;
   velocity: number;
@@ -317,7 +317,7 @@ export type SmartMoney = {
 
 
 
-export type ConvictionPoint = {
+type ConvictionPoint = {
   date: string;
   n: number;
   std: number;
@@ -368,7 +368,7 @@ export type Cot = {
   snapshot_ts?: string;
 };
 
-export type ModelHealthRegion = {
+type ModelHealthRegion = {
   region: string;
   n_history: number;
   n_recent: number;
@@ -500,7 +500,7 @@ export type Themes = {
   snapshot_ts?: string;
 };
 
-export type LedgerAuditEntry = {
+type LedgerAuditEntry = {
   row: number;
   ts: string;
   event: string;
@@ -608,7 +608,7 @@ export type ApiCatalogEndpoint = {
 
 // Round 213: the what-changed registry (panel_changes.json, META panel —
 // registry-class like data_health, deliberately no data_health row).
-export type PanelChangeEntry = {
+type PanelChangeEntry = {
   file: string;
   changed: boolean;
   // Round 214: retain-skipped exporters appear as honest skipped entries.
@@ -630,7 +630,7 @@ export type PanelChanges = {
   snapshot_ts?: string;
 };
 
-export type ApiCatalogSiteResource = {
+type ApiCatalogSiteResource = {
   kind: string;
   path: string;
   method: string;
@@ -675,35 +675,28 @@ export type ApiCatalog = {
 // re-exported here.
 import type { StakesPct } from "./stakes-13g";
 
-export type { BacktestPick, BacktestMonth, PicksBacktest } from "./picks-backtest";
-export type { StakesPct, Stakes13GFiling, Stakes13G } from "./stakes-13g";
+export type { StakesPct } from "./stakes-13g";
 
 // Round 196: the DEF 14A proxy window moved to a dedicated module
 // (def14a.ts) — same barrel-diet pattern; types re-exported here.
-export type { Def14a, Def14aFiling } from "./def14a";
 
 // Round 195: the Form D rolling window moved to a dedicated module
 // (form-d.ts) — same barrel-diet pattern; types re-exported here.
-export type { FormD, FormDFiling } from "./form-d";
 
 // Round 194: the unified filing stream moved to a dedicated module
 // (filing-stream.ts) — same barrel-diet pattern; types re-exported here.
-export type { FilingStream, FilingStreamRow } from "./filing-stream";
 
 // Round 193: IPO window + PTR filing index moved to dedicated modules
 // (form-ipo.ts / politician-trades.ts) — their payloads no longer ride
 // the shared barrel chunk every route loads. Types re-exported for
 // existing type-importers; runtime data comes from the modules.
-export type { FormIpo, FormIpoFiling, FormIpoOfferPriceMeta } from "./form-ipo";
-export type { PoliticianFiling, PoliticianTopMember, PoliticianTrades } from "./politician-trades";
 
 // Round 192: the PTR transaction stream moved to a dedicated module
 // (politician-trades-tx.ts) — the ~1.3MB payload no longer rides the shared
 // barrel chunk every route loads. Types re-exported here for existing
 // type-importers; runtime data comes from the dedicated module.
-export type { PoliticianTx, PoliticianTradesTx } from "./politician-trades-tx";
 
-export type PartyIndexMonth = {
+type PartyIndexMonth = {
   month: string;
   d_tx: number;
   r_tx: number;
@@ -718,7 +711,7 @@ export type PartyIndexMonth = {
   opposition: number | null;
 };
 
-export type PartyIndexTicker = {
+type PartyIndexTicker = {
   ticker: string;
   // net = buys − sells per party that month (count-weighted).
   d_net: number;
@@ -727,7 +720,7 @@ export type PartyIndexTicker = {
   n_r: number;
 };
 
-export type PartyIndexHolding = {
+type PartyIndexHolding = {
   ticker: string;
   asset: string;
   n_buy: number;
@@ -758,7 +751,7 @@ export type PartyIndex = {
   snapshot_ts?: string;
 };
 
-export type ArkPosition = {
+type ArkPosition = {
   ticker: string;
   company: string;
   // Official published weight (%), e.g. 9.24 = 9.24%.
@@ -766,7 +759,7 @@ export type ArkPosition = {
   market_value: number;
 };
 
-export type ArkFund = {
+type ArkFund = {
   ticker: string;
   fund: string;
   as_of: string;
@@ -776,7 +769,7 @@ export type ArkFund = {
   top: ArkPosition[];
 };
 
-export type ArkOverlap = {
+type ArkOverlap = {
   ticker: string;
   company: string;
   funds: string[];
@@ -794,7 +787,7 @@ export type Ark = {
   snapshot_ts?: string;
 };
 
-export type ThemeEtfPosition = {
+type ThemeEtfPosition = {
   // Official ticker as published (may be a foreign listing, e.g. "6861 JP").
   ticker: string;
   company: string;
@@ -803,7 +796,7 @@ export type ThemeEtfPosition = {
   market_value: number;
 };
 
-export type ThemeEtfFund = {
+type ThemeEtfFund = {
   ticker: string;
   // Issuer of the official file (iShares/BlackRock, Global X/Mirae Asset).
   issuer: string;
@@ -815,7 +808,7 @@ export type ThemeEtfFund = {
   top: ThemeEtfPosition[];
 };
 
-export type ThemeEtfOverlap = {
+type ThemeEtfOverlap = {
   ticker: string;
   company: string;
   funds: string[];
@@ -833,7 +826,7 @@ export type ThemeEtfs = {
   snapshot_ts?: string;
 };
 
-export type RedditTrendingRow = {
+type RedditTrendingRow = {
   rank: number;
   ticker: string;
   name: string;
@@ -867,7 +860,7 @@ export type RedditTrending = {
 // One parsed DEF 14A filing = one board card (company + director/officer
 // sets). n_directors/n_officers are INDEPENDENT sets: a CEO who sits on the
 // board counts in both (sum may exceed n_persons — disclosed).
-export type Def14aPersonsBoard = {
+type Def14aPersonsBoard = {
   company: string;
   // Empty when the EDGAR display name carries no symbol (honest).
   ticker: string;
@@ -883,7 +876,7 @@ export type Def14aPersonsBoard = {
 // Cross-company person aggregate: the "board-seat intersection" cut. Identity
 // keys on the normalized full name — same-name merges may join namesakes and
 // some name shapes (initials-first, apostrophes) are conservatively missed.
-export type Def14aPersonsTop = {
+type Def14aPersonsTop = {
   name: string;
   // Canonical role words witnessed near the person's rows/bios (may include
   // past or external-company titles — text-witnessed hints, not employment
@@ -921,9 +914,7 @@ export type Def14aPersons = {
 
 
 
-export type { Form8k, Form8kEvent } from "./form8k";
-
-export type ExecutivesEvent = {
+type ExecutivesEvent = {
   company: string;
   ticker: string;
   filing_date: string;
@@ -948,7 +939,7 @@ export type Executives = {
   snapshot_ts?: string;
 };
 
-export type NewsFeedItem = {
+type NewsFeedItem = {
   // GDELT first-seen UTC stamp, "YYYY-MM-DDTHH:MM:SSZ" (15-min resolution) —
   // empty string when the source stamp failed to normalize (honest empty).
   seendate: string;
@@ -1010,7 +1001,7 @@ export type KnowledgeShelfDoc = {
   url: string;
 };
 
-export type KnowledgeShelfSource = {
+type KnowledgeShelfSource = {
   name: string;
   org: string;
   url: string;
@@ -1020,7 +1011,7 @@ export type KnowledgeShelfSource = {
 
 // Layer 3 — generated evidence artifacts (round-produced self-contained HTML
 // under reports/evidence/, tracked in the repo).
-export type KnowledgeShelfArtifact = {
+type KnowledgeShelfArtifact = {
   id: string;
   name_en: string;
   name_zh: string;
@@ -1059,7 +1050,7 @@ export type KnowledgeShelf = {
 // R2-full L5 — five-claim evidence matrix (S1 manifest mirrored as a display
 // panel). Every value is a verbatim machine-read copy of the frozen
 // confirmatory files (differential.json / ledger row / metrics panel).
-export type EvidenceMatrixClaim = {
+type EvidenceMatrixClaim = {
   phase: string;
   kind: string;
   ledger_row: number;
@@ -1080,7 +1071,7 @@ export type EvidenceMatrixClaim = {
   zero_llm?: boolean;
 };
 
-export type EvidenceMatrixArtifact = {
+type EvidenceMatrixArtifact = {
   id: string;
   path: string;
   sha256: string;
@@ -1101,7 +1092,7 @@ export type EvidenceMatrix = {
 
 // P1-5 — LLM provider knowledge vintage: frozen empirical cutoff + probe
 // boundary + drift-check verdicts (display-only discipline disclosure).
-export type ProviderVintageProbe = {
+type ProviderVintageProbe = {
   model?: string | null;
   boundary?: {
     latest_known?: string | null;
@@ -1111,7 +1102,7 @@ export type ProviderVintageProbe = {
   method?: string | null;
 };
 
-export type ProviderVintageDrift = {
+type ProviderVintageDrift = {
   status?: string | null;
   note?: string | null;
   frozen_cutoff_at_check?: string | null;
@@ -1206,7 +1197,7 @@ export type HorizonRobustness = {
 // Zero-clock by design (no snapshot_ts): the card changes only when the frozen
 // artifacts themselves do. Fields that may be absent in a frozen artifact are
 // honestly `| null` — never guessed.
-export type ModelCardIdentity = {
+type ModelCardIdentity = {
   phase: string | null;
   config_sig: string;
   config_sig_short: string;
@@ -1317,7 +1308,7 @@ export type ModelInventoryRun = {
   } | null;
 };
 
-export type ModelInventoryChainLink = {
+type ModelInventoryChainLink = {
   row: number;
   config_sig: string;
   ts: string | null;

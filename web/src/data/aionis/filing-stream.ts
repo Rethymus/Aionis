@@ -8,7 +8,7 @@
 
 import filingStreamJson from "./filing_stream.json";
 
-export type FilingStreamRow = {
+type FilingStreamRow = {
   // Source form type: 8-K(/A) / 10-K(/A) / 10-Q(/A) / S-1(/A) / 4(/A) /
   // D(/A) / SC 13D(/A) / SC 13G(/A).
   form: string;

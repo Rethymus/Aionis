@@ -15,8 +15,8 @@
 
 import lineageJson from "./lineage_graph.json";
 
-export type LineageLane = "13f" | "def14a" | "13dg";
-export type LineageNodeType = "institution" | "person" | "staker";
+type LineageLane = "13f" | "def14a" | "13dg";
+type LineageNodeType = "institution" | "person" | "staker";
 export type LineageEdgeType = "co_hold" | "co_board" | "co_target";
 
 export type LineageNode = {
@@ -32,7 +32,7 @@ export type LineageNode = {
 };
 
 /** Three shapes by edge type (pinned by the export contract). */
-export type LineageSharedItem =
+type LineageSharedItem =
   | { k: string; tk: string | null; issuer: string } // co_hold
   | { company: string; tk: string | null } // co_board
   | { target: string; tk: string | null; forms: string }; // co_target
@@ -47,7 +47,7 @@ export type LineageEdge = {
   truncated: boolean;
 };
 
-export type LineageBridge = {
+type LineageBridge = {
   tk: string;
   name: string | null;
   in: LineageLane[];

@@ -7,7 +7,7 @@
 
 import politicianTradesJson from "./politician_trades.json";
 
-export type PoliticianFiling = {
+type PoliticianFiling = {
   member: string;
   office: string;
   filing_type: string;
@@ -22,7 +22,7 @@ export type PoliticianFiling = {
   doc_url: string;
 };
 
-export type PoliticianTopMember = {
+type PoliticianTopMember = {
   member: string;
   office: string;
   count: number;

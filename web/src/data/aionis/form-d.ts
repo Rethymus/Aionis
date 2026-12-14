@@ -7,7 +7,7 @@
 
 import formDJson from "./form_d.json";
 
-export type FormDFiling = {
+type FormDFiling = {
   company: string;
   // Almost always empty — Form D filers are private companies by definition
   // (the EDGAR display name carries no symbol); honest, never guessed.

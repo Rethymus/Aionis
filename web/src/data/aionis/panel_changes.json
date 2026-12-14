@@ -1,9 +1,9 @@
 {
   "status": "ok",
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-14",
   "n_tracked": 57,
-  "n_changed": 21,
-  "n_as_of_advanced": 9,
+  "n_changed": 24,
+  "n_as_of_advanced": 7,
   "changes": [
     {
       "file": "sigma_survey",
@@ -87,11 +87,11 @@
     },
     {
       "file": "taco",
-      "changed": false,
+      "changed": true,
       "as_of_before": null,
       "as_of_after": null,
       "sha_before": "496e27745252",
-      "sha_after": "496e27745252"
+      "sha_after": "d9540b50c158"
     },
     {
       "file": "freight_taco",
@@ -130,16 +130,16 @@
       "changed": true,
       "as_of_before": null,
       "as_of_after": null,
-      "sha_before": "54a36f893c03",
-      "sha_after": "cd7792fa70b4"
+      "sha_before": "cd7792fa70b4",
+      "sha_after": "cf6d247c5dad"
     },
     {
       "file": "theme_signals",
-      "changed": false,
+      "changed": true,
       "as_of_before": null,
       "as_of_after": null,
       "sha_before": "9781284db8d9",
-      "sha_after": "9781284db8d9"
+      "sha_after": "27f406b4e97c"
     },
     {
       "file": "model_health",
@@ -170,23 +170,23 @@
       "changed": true,
       "as_of_before": null,
       "as_of_after": null,
-      "sha_before": "cc55bbff9103",
-      "sha_after": "9c693222bc1b"
+      "sha_before": "9c693222bc1b",
+      "sha_after": "52ac0744cd6e"
     },
     {
       "file": "form8k",
-      "changed": true,
-      "as_of_before": "2026-12-09",
+      "changed": false,
+      "as_of_before": "2026-12-10",
       "as_of_after": "2026-12-10",
-      "sha_before": "e64a0bf76829",
+      "sha_before": "e1f15ea68bfe",
       "sha_after": "e1f15ea68bfe"
     },
     {
       "file": "news_feed",
-      "changed": true,
-      "as_of_before": "2026-12-09T23:45:00Z",
+      "changed": false,
+      "as_of_before": "2026-12-10T15:00:00Z",
       "as_of_after": "2026-12-10T15:00:00Z",
-      "sha_before": "2ab5a18577b1",
+      "sha_before": "70baecd6d4b8",
       "sha_after": "70baecd6d4b8"
     },
     {
@@ -200,10 +200,10 @@
     {
       "file": "form_d",
       "changed": true,
-      "as_of_before": "2026-12-09",
-      "as_of_after": "2026-12-10",
-      "sha_before": "9c0786b93fe9",
-      "sha_after": "4c68a08677fa"
+      "as_of_before": "2026-12-10",
+      "as_of_after": "2026-12-11",
+      "sha_before": "4c68a08677fa",
+      "sha_after": "1270d1c2f16b"
     },
     {
       "file": "form_def14a",
@@ -216,18 +216,18 @@
     {
       "file": "def14a_persons",
       "changed": true,
-      "as_of_before": "2026-12-09",
-      "as_of_after": "2026-12-10",
-      "sha_before": "022acabd2778",
-      "sha_after": "4b05da76ec15"
+      "as_of_before": "2026-12-10",
+      "as_of_after": "2026-12-11",
+      "sha_before": "4b05da76ec15",
+      "sha_after": "b454b86aebd6"
     },
     {
       "file": "filing_stream",
       "changed": true,
-      "as_of_before": "2026-12-09",
-      "as_of_after": "2026-12-10",
-      "sha_before": "b4ab04241b07",
-      "sha_after": "a2bde8c97ecc"
+      "as_of_before": "2026-12-10",
+      "as_of_after": "2026-12-11",
+      "sha_before": "a2bde8c97ecc",
+      "sha_after": "86fcc1fca830"
     },
     {
       "file": "politician_trades",
@@ -279,19 +279,19 @@
     },
     {
       "file": "market_context",
-      "changed": false,
+      "changed": true,
       "as_of_before": null,
       "as_of_after": null,
       "sha_before": "82bbc337245b",
-      "sha_after": "82bbc337245b"
+      "sha_after": "173e84a0bc2b"
     },
     {
       "file": "macro_drivers",
       "changed": true,
       "as_of_before": null,
       "as_of_after": null,
-      "sha_before": "47eeab0c0bae",
-      "sha_after": "b0639476eb50"
+      "sha_before": "b0639476eb50",
+      "sha_after": "4db32d9bef60"
     },
     {
       "file": "smart_money",
@@ -303,27 +303,27 @@
     },
     {
       "file": "stakes_13g",
-      "changed": false,
+      "changed": true,
       "as_of_before": "2026-12-04",
       "as_of_after": "2026-12-04",
       "sha_before": "4eab6ef4bbb1",
-      "sha_after": "4eab6ef4bbb1"
+      "sha_after": "049de7a1e82c"
     },
     {
       "file": "ark",
       "changed": true,
-      "as_of_before": "2026-12-10",
-      "as_of_after": "2026-12-11",
-      "sha_before": "df57e14a5c9d",
-      "sha_after": "15819a7d3eac"
+      "as_of_before": "2026-12-11",
+      "as_of_after": "2026-12-14",
+      "sha_before": "15819a7d3eac",
+      "sha_after": "63e423c899bd"
     },
     {
       "file": "theme_etfs",
       "changed": true,
-      "as_of_before": "2026-12-09",
-      "as_of_after": "2026-12-10",
-      "sha_before": "7394054611be",
-      "sha_after": "e29c8161b795"
+      "as_of_before": "2026-12-10",
+      "as_of_after": "2026-12-11",
+      "sha_before": "e29c8161b795",
+      "sha_after": "bc4345c73528"
     },
     {
       "file": "reddit_meta",
@@ -336,17 +336,17 @@
     {
       "file": "reddit_trending",
       "changed": true,
-      "as_of_before": "2026-12-10T16:04:11+00:00",
-      "as_of_after": "2026-12-11T10:37:08+00:00",
-      "sha_before": "f1c6e2349d94",
-      "sha_after": "76a82ec75c2d"
+      "as_of_before": "2026-12-11T10:37:08+00:00",
+      "as_of_after": "2026-12-14T10:27:14+00:00",
+      "sha_before": "76a82ec75c2d",
+      "sha_after": "b326f7a93393"
     },
     {
       "file": "ledger_audit",
-      "changed": true,
+      "changed": false,
       "as_of_before": null,
       "as_of_after": null,
-      "sha_before": "31af2ce799aa",
+      "sha_before": "9317b70b99dd",
       "sha_after": "9317b70b99dd"
     },
     {
@@ -402,8 +402,8 @@
       "changed": true,
       "as_of_before": "{'us': '2026-06-30', 'cn': '2026-08-03'}",
       "as_of_after": "{'us': '2026-06-30', 'cn': '2026-08-03'}",
-      "sha_before": "82f1e1e2a95a",
-      "sha_after": "b364a43f6062"
+      "sha_before": "b364a43f6062",
+      "sha_after": "fd7352725ccf"
     },
     {
       "file": "executives",
@@ -423,45 +423,45 @@
     },
     {
       "file": "knowledge_shelf",
-      "changed": false,
+      "changed": true,
       "as_of_before": "2026-12-11",
       "as_of_after": "2026-12-11",
-      "sha_before": "0ba858e79b17",
-      "sha_after": "0ba858e79b17"
+      "sha_before": "f994dc2dd91a",
+      "sha_after": "3d7800edddab"
     },
     {
       "file": "evidence_matrix",
-      "changed": false,
+      "changed": true,
       "as_of_before": "2026-08-05",
       "as_of_after": "2026-08-05",
-      "sha_before": "83120e8167ae",
-      "sha_after": "83120e8167ae"
+      "sha_before": "80eb428b8252",
+      "sha_after": "75345a97b251"
     },
     {
       "file": "lineage_graph",
       "changed": true,
-      "as_of_before": "2026-12-09",
-      "as_of_after": "2026-12-10",
-      "sha_before": "eb1ba484e531",
-      "sha_after": "91899a0a3f8e"
+      "as_of_before": "2026-12-10",
+      "as_of_after": "2026-12-11",
+      "sha_before": "91899a0a3f8e",
+      "sha_after": "1c86916bb5ee"
     },
     {
       "file": "data_health",
       "changed": true,
       "as_of_before": null,
       "as_of_after": null,
-      "sha_before": "29eca88338a6",
-      "sha_after": "57f8bec1098e"
+      "sha_before": "57f8bec1098e",
+      "sha_after": "28a0b5ca3969"
     },
     {
       "file": "api_catalog",
       "changed": true,
       "as_of_before": null,
       "as_of_after": null,
-      "sha_before": "0e0cc14574c8",
-      "sha_after": "876f509922ea"
+      "sha_before": "876f509922ea",
+      "sha_after": "9bcacbda464c"
     }
   ],
   "methodology": "Per-panel committed-transition registry captured by the export wrapper (sha256[:12] + as_of before/after each exporter run). changed=false means byte-identical this run (honest no-op). Display-only view over git history; the audit trail of record is runs/ + the repository itself.",
-  "snapshot_ts": "2026-12-11T10:43:32.274161+00:00"
+  "snapshot_ts": "2026-12-14T10:34:53.860490+00:00"
 }

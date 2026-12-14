@@ -7,7 +7,7 @@
 
 import formIpoJson from "./ipo.json";
 
-export type FormIpoFiling = {
+type FormIpoFiling = {
   company: string;
   // Parsed from the EDGAR display name where the filer carries a symbol;
   // "" for pre-symbol S-1 filers (honest empty, never guessed).
@@ -26,7 +26,7 @@ export type FormIpoFiling = {
   offer_price: number | null;
 };
 
-export type FormIpoOfferPriceMeta = {
+type FormIpoOfferPriceMeta = {
   target_cap_docs: number;
   priced_filings: number;
   newest_targeted: number;

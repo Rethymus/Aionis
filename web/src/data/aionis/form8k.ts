@@ -9,7 +9,7 @@
 
 import form8kJson from "./form8k.json";
 
-export type Form8kEvent = {
+type Form8kEvent = {
   ticker: string;
   company: string;
   filing_date: string;
@@ -24,7 +24,7 @@ export type Form8kEvent = {
 };
 
 
-export type Form8k = {
+type Form8k = {
   status: string;
   as_of: string | null;
   window: { start: string; end: string };

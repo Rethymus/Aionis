@@ -6,7 +6,7 @@
 
 import companiesDirJson from "./companies_dir.json";
 
-export type CompaniesDirRow = {
+type CompaniesDirRow = {
   ticker: string;
   name: string;
 };

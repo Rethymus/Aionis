@@ -7,7 +7,7 @@
 
 import picksBacktestJson from "./picks_backtest.json";
 
-export type BacktestPick = {
+type BacktestPick = {
   ticker: string;
   name: string;
   score: number;
@@ -15,7 +15,7 @@ export type BacktestPick = {
   hit: boolean;
 };
 
-export type BacktestMonth = {
+type BacktestMonth = {
   month: string;
   region: "us" | "cn";
   picks: BacktestPick[];
