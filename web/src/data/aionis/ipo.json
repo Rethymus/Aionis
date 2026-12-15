@@ -1,20 +1,20 @@
 {
   "status": "ok",
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-14",
   "window": {
     "start": "2026-04-27",
-    "end": "2026-12-11"
+    "end": "2026-12-14"
   },
-  "issuers": 712,
-  "total": 1715,
+  "issuers": 715,
+  "total": 1721,
   "by_status": {
-    "filed": 1408,
+    "filed": 1414,
     "priced": 307
   },
   "by_form": {
     "424B4": 307,
-    "S-1": 604,
-    "S-1/A": 804
+    "S-1": 608,
+    "S-1/A": 806
   },
   "offer_price_parsed": 68,
   "offer_price_meta": {
@@ -39,6 +39,60 @@
     "target_as_of": "2026-12-09"
   },
   "filings": [
+    {
+      "company": "Game Foundry Ai Inc",
+      "ticker": "",
+      "filed_date": "2026-12-14",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2152849/000152013826000577/0001520138-26-000577-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Energia Acquisition Corp",
+      "ticker": "",
+      "filed_date": "2026-12-14",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2108275/000147793226007542/0001477932-26-007542-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Everli Global Holdings Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-14",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2016221/000121390026129058/0001213900-26-129058-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "iSpecimen Inc.",
+      "ticker": "ISPC",
+      "filed_date": "2026-12-14",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1558569/000121390026129030/0001213900-26-129030-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "ConnectM Technology Solutions, Inc.",
+      "ticker": "CNTM",
+      "filed_date": "2026-12-14",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1895249/000110465926137022/0001104659-26-137022-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Fairmount Biotech Opportunities Corp.",
+      "ticker": "FFM",
+      "filed_date": "2026-12-14",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926136906/0001104659-26-136906-index.htm",
+      "offer_price": null
+    },
     {
       "company": "AUDDIA INC.",
       "ticker": "AUUD",
@@ -10784,62 +10838,8 @@
       "status": "filed",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1035422/000117152026000144/0001171520-26-000144-index.htm",
       "offer_price": null
-    },
-    {
-      "company": "Csquare, Inc.",
-      "ticker": "",
-      "filed_date": "2026-06-16",
-      "form": "S-1",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2105398/000110465926074624/0001104659-26-074624-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Boumarang Inc.",
-      "ticker": "",
-      "filed_date": "2026-06-16",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2034161/000109690626000960/0001096906-26-000960-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Yorkville International Capital Corp.",
-      "ticker": "YICC",
-      "filed_date": "2026-06-16",
-      "form": "424B4",
-      "status": "priced",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2130386/000110465926074584/0001104659-26-074584-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "DarkPulse, Inc.",
-      "ticker": "DPLS",
-      "filed_date": "2026-06-15",
-      "form": "S-1",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/866439/000168316826004839/0001683168-26-004839-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Pattern Group Inc.",
-      "ticker": "PTRN",
-      "filed_date": "2026-06-15",
-      "form": "S-1",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1811935/000162828026043014/0001628280-26-043014-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "AMERICAN BATTERY MATERIALS, INC.",
-      "ticker": "BLTH",
-      "filed_date": "2026-06-15",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1487718/000149315226028620/0001493152-26-028620-index.htm",
-      "offer_price": null
     }
   ],
   "methodology": "US IPO registration/pricing stream \u2014 SEC EDGAR EFTS whole-market form-level queries (public domain, 17 U.S.C. \u00a7105), fixed ~120-day window, filed-date point-in-time, one row per accession (an S-1/A amendment is a new filing, never a silent overwrite). Status is derived from the immutable form type: S-1 / S-1/A = filed (registration statement on file); 424B4 = priced (the statutory final prospectus under Securities Act Rule 424(b)(4) is filed after pricing \u2014 its appearance marks a priced offering). Offer price is a BOUNDED second-stage extraction, not full coverage: only the newest \u226480 priced (424B4) filings are walked politely (\u22652.1 s spacing, hard request budget disclosed in offer_price_meta.requests), their EDGAR index + primary document fetched, and the cover page regex-parsed with graded confidence \u2014 EXACT (single final printed price \u2192 exported), LOW (draft/range wording near the label \u2192 value withheld, counted, never guessed) and NO-MATCH; every unparsed row stays offer_price=null with its EDGAR index link. Share count, proceeds, and expected listing date are NOT extracted at any tier. Honest scope disclosures: (2) the 424B4 form-level catch includes priced follow-on offerings by already-listed issuers (e.g. S-3 shelf takedowns), not only first-day IPOs \u2014 this panel is the registration/pricing STREAM, not a curated IPO list; (3) no company-level state machine is applied (rows are filing-level). Ticker is parsed from the EDGAR display name where present; pre-symbol S-1 filers carry none (empty, never guessed). Counts are FILING counts, not company counts. Display-only, exploratory, not a research claim; NOT part of any OOS pipeline.",
-  "snapshot_ts": "2026-12-14T10:34:24.742721+00:00"
+  "snapshot_ts": "2026-12-15T11:21:11.113139+00:00"
 }
