@@ -1,29 +1,29 @@
 {
   "status": "ok",
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "n_filings_target": 150,
   "n_filings_processed": 150,
-  "n_with_persons": 101,
-  "coverage_pct": 67.3,
-  "n_persons_distinct": 538,
+  "n_with_persons": 105,
+  "coverage_pct": 70.0,
+  "n_persons_distinct": 554,
   "by_role": {
-    "ceo": 161,
+    "ceo": 163,
     "cfo": 88,
     "coo": 31,
     "cto": 6,
-    "chairman": 111,
-    "president": 103,
-    "vice_president": 72,
+    "chairman": 113,
+    "president": 105,
+    "vice_president": 71,
     "treasurer": 12,
     "secretary": 25,
-    "director": 400,
-    "officer": 117
+    "director": 409,
+    "officer": 123
   },
   "confidence": {
-    "section_age_rows": 79,
-    "section_name_roles": 22,
-    "unparsed_no_persons": 46,
-    "fetch_or_doc_errors": 3
+    "section_age_rows": 82,
+    "section_name_roles": 23,
+    "unparsed_no_persons": 45,
+    "fetch_or_doc_errors": 0
   },
   "boards": [
     {
@@ -55,6 +55,16 @@
       "n_officers": 13,
       "filed_date": "2026-11-24",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/836157/000119312526475729/lnn-20261124.htm"
+    },
+    {
+      "company": "Golub Capital BDC 4, Inc.",
+      "ticker": "",
+      "issuer_cik": "1901612",
+      "n_persons": 14,
+      "n_directors": 14,
+      "n_officers": 10,
+      "filed_date": "2026-12-14",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1901612/000190161226000056/gbdc-20261214.htm"
     },
     {
       "company": "EVI INDUSTRIES, INC.",
@@ -217,6 +227,16 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1321834/000149315226056567/formdef14a.htm"
     },
     {
+      "company": "Hyperscale Data, Inc.",
+      "ticker": "",
+      "issuer_cik": "896493",
+      "n_persons": 8,
+      "n_directors": 8,
+      "n_officers": 5,
+      "filed_date": "2026-12-14",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/896493/000121465926015429/hdi121261def14a.htm"
+    },
+    {
       "company": "SIFCO INDUSTRIES INC",
       "ticker": "SIF",
       "issuer_cik": "90168",
@@ -245,6 +265,16 @@
       "n_officers": 5,
       "filed_date": "2026-11-24",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/22444/000119312526473186/cmc-20261123.htm"
+    },
+    {
+      "company": "BELLRING BRANDS, INC.",
+      "ticker": "BRBR",
+      "issuer_cik": "1772016",
+      "n_persons": 7,
+      "n_directors": 6,
+      "n_officers": 4,
+      "filed_date": "2026-12-15",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1772016/000119312526497633/d38226ddef14a.htm"
     },
     {
       "company": "Aterian, Inc.",
@@ -335,6 +365,16 @@
       "n_officers": 7,
       "filed_date": "2026-11-23",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038072/djt20261119_def14a.htm"
+    },
+    {
+      "company": "SPIRE INC",
+      "ticker": "",
+      "issuer_cik": "1126956",
+      "n_persons": 6,
+      "n_directors": 1,
+      "n_officers": 5,
+      "filed_date": "2026-12-15",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1126956/000119312526497597/sr-20261215.htm"
     },
     {
       "company": "AVENUE THERAPEUTICS, INC.",
@@ -605,16 +645,6 @@
       "n_officers": 4,
       "filed_date": "2026-11-20",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1490161/000182912626012702/sowgood_def14a.htm"
-    },
-    {
-      "company": "TherapeuticsMD, Inc.",
-      "ticker": "TXMD",
-      "issuer_cik": "25743",
-      "n_persons": 5,
-      "n_directors": 4,
-      "n_officers": 5,
-      "filed_date": "2026-11-20",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/25743/000121390026122695/ea0312323-01.htm"
     },
     {
       "company": "Brand Engagement Network Inc.",
@@ -917,6 +947,16 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1930147/000182912626012752/soundpoint_def14a.htm"
     },
     {
+      "company": "Lifeward Ltd.",
+      "ticker": "LFWD",
+      "issuer_cik": "1607962",
+      "n_persons": 1,
+      "n_directors": 1,
+      "n_officers": 1,
+      "filed_date": "2026-12-15",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1607962/000117891326005724/zk2636586.htm"
+    },
+    {
       "company": "Datavault AI Inc.",
       "ticker": "DVLT",
       "issuer_cik": "1682149",
@@ -1053,6 +1093,22 @@
       ]
     },
     {
+      "name": "Anita J. Rival",
+      "roles": [
+        "ceo",
+        "cfo",
+        "chairman",
+        "director",
+        "officer"
+      ],
+      "n_companies": 2,
+      "n_director_seats": 2,
+      "companies": [
+        "Golub Capital BDC 4, Inc.",
+        "GOLUB CAPITAL BDC, Inc."
+      ]
+    },
+    {
       "name": "Bruce T. Bernstein",
       "roles": [
         "ceo",
@@ -1065,6 +1121,37 @@
       "companies": [
         "TAO Synergies Inc.",
         "XWELL, Inc."
+      ]
+    },
+    {
+      "name": "Christopher C. Ericson",
+      "roles": [
+        "cfo",
+        "treasurer",
+        "director"
+      ],
+      "n_companies": 2,
+      "n_director_seats": 2,
+      "companies": [
+        "Golub Capital BDC 4, Inc.",
+        "GOLUB CAPITAL BDC, Inc."
+      ]
+    },
+    {
+      "name": "David B. Golub",
+      "roles": [
+        "ceo",
+        "chairman",
+        "president",
+        "secretary",
+        "director",
+        "officer"
+      ],
+      "n_companies": 2,
+      "n_director_seats": 2,
+      "companies": [
+        "Golub Capital BDC 4, Inc.",
+        "GOLUB CAPITAL BDC, Inc."
       ]
     },
     {
@@ -1114,6 +1201,19 @@
       ]
     },
     {
+      "name": "Employment Agreements",
+      "roles": [
+        "ceo",
+        "president"
+      ],
+      "n_companies": 2,
+      "n_director_seats": 0,
+      "companies": [
+        "BELLRING BRANDS, INC.",
+        "Post Holdings, Inc."
+      ]
+    },
+    {
       "name": "Evan M. Graj",
       "roles": [
         "director",
@@ -1124,6 +1224,34 @@
       "companies": [
         "ChampionsGate Acquisition Corp",
         "PANTAGES CAPITAL ACQUISITION Corp"
+      ]
+    },
+    {
+      "name": "Executive Officer",
+      "roles": [
+        "ceo",
+        "president",
+        "director"
+      ],
+      "n_companies": 2,
+      "n_director_seats": 2,
+      "companies": [
+        "BELLRING BRANDS, INC.",
+        "Forestar Group Inc."
+      ]
+    },
+    {
+      "name": "Gregory A. Robbins",
+      "roles": [
+        "vice_president",
+        "director",
+        "officer"
+      ],
+      "n_companies": 2,
+      "n_director_seats": 2,
+      "companies": [
+        "Golub Capital BDC 4, Inc.",
+        "GOLUB CAPITAL BDC, Inc."
       ]
     },
     {
@@ -1140,6 +1268,35 @@
       ]
     },
     {
+      "name": "John T. Baily",
+      "roles": [
+        "ceo",
+        "cfo",
+        "chairman",
+        "president",
+        "director"
+      ],
+      "n_companies": 2,
+      "n_director_seats": 2,
+      "companies": [
+        "Golub Capital BDC 4, Inc.",
+        "GOLUB CAPITAL BDC, Inc."
+      ]
+    },
+    {
+      "name": "Jonathan D. Simmons",
+      "roles": [
+        "director",
+        "officer"
+      ],
+      "n_companies": 2,
+      "n_director_seats": 2,
+      "companies": [
+        "Golub Capital BDC 4, Inc.",
+        "GOLUB CAPITAL BDC, Inc."
+      ]
+    },
+    {
       "name": "Joshua Silverman",
       "roles": [
         "chairman",
@@ -1150,6 +1307,23 @@
       "companies": [
         "Q/C TECHNOLOGIES, INC.",
         "TAO Synergies Inc."
+      ]
+    },
+    {
+      "name": "Kenneth F. Bernstein",
+      "roles": [
+        "ceo",
+        "cfo",
+        "coo",
+        "chairman",
+        "president",
+        "director"
+      ],
+      "n_companies": 2,
+      "n_director_seats": 2,
+      "companies": [
+        "Golub Capital BDC 4, Inc.",
+        "GOLUB CAPITAL BDC, Inc."
       ]
     },
     {
@@ -1165,6 +1339,21 @@
       ]
     },
     {
+      "name": "Lofton P. Holder",
+      "roles": [
+        "ceo",
+        "cfo",
+        "chairman",
+        "director"
+      ],
+      "n_companies": 2,
+      "n_director_seats": 2,
+      "companies": [
+        "Golub Capital BDC 4, Inc.",
+        "GOLUB CAPITAL BDC, Inc."
+      ]
+    },
+    {
       "name": "Luisa Ingargiola",
       "roles": [
         "cfo",
@@ -1176,6 +1365,21 @@
       "companies": [
         "Dragonfly Energy Holdings Corp.",
         "New America Acquisition I Corp."
+      ]
+    },
+    {
+      "name": "Michael J. Fox Foundation",
+      "roles": [
+        "ceo",
+        "chairman",
+        "president",
+        "director"
+      ],
+      "n_companies": 2,
+      "n_director_seats": 2,
+      "companies": [
+        "Golub Capital BDC 4, Inc.",
+        "GOLUB CAPITAL BDC, Inc."
       ]
     },
     {
@@ -1201,6 +1405,68 @@
       "companies": [
         "Forestar Group Inc.",
         "MICRON TECHNOLOGY INC"
+      ]
+    },
+    {
+      "name": "Robert G. Tuchscherer",
+      "roles": [
+        "vice_president",
+        "director",
+        "officer"
+      ],
+      "n_companies": 2,
+      "n_director_seats": 2,
+      "companies": [
+        "Golub Capital BDC 4, Inc.",
+        "GOLUB CAPITAL BDC, Inc."
+      ]
+    },
+    {
+      "name": "Robert V. Vitale",
+      "roles": [
+        "ceo",
+        "chairman",
+        "president",
+        "director"
+      ],
+      "n_companies": 2,
+      "n_director_seats": 2,
+      "companies": [
+        "BELLRING BRANDS, INC.",
+        "Post Holdings, Inc."
+      ]
+    },
+    {
+      "name": "Timothy J. Topicz",
+      "roles": [
+        "coo",
+        "vice_president",
+        "director"
+      ],
+      "n_companies": 2,
+      "n_director_seats": 2,
+      "companies": [
+        "Golub Capital BDC 4, Inc.",
+        "GOLUB CAPITAL BDC, Inc."
+      ]
+    },
+    {
+      "name": "William M. Webster IV",
+      "roles": [
+        "ceo",
+        "cfo",
+        "chairman",
+        "president",
+        "vice_president",
+        "secretary",
+        "director",
+        "officer"
+      ],
+      "n_companies": 2,
+      "n_director_seats": 2,
+      "companies": [
+        "Golub Capital BDC 4, Inc.",
+        "GOLUB CAPITAL BDC, Inc."
       ]
     },
     {
@@ -1265,6 +1531,17 @@
       "n_director_seats": 1,
       "companies": [
         "MUSTANG BIO, INC."
+      ]
+    },
+    {
+      "name": "Adam W. Woodard",
+      "roles": [
+        "officer"
+      ],
+      "n_companies": 1,
+      "n_director_seats": 0,
+      "companies": [
+        "SPIRE INC"
       ]
     },
     {
@@ -1453,21 +1730,6 @@
       ]
     },
     {
-      "name": "Anita J. Rival",
-      "roles": [
-        "ceo",
-        "cfo",
-        "chairman",
-        "director",
-        "officer"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 1,
-      "companies": [
-        "GOLUB CAPITAL BDC, Inc."
-      ]
-    },
-    {
       "name": "Anthony D. Eisenberg",
       "roles": [
         "director"
@@ -1488,187 +1750,14 @@
       "companies": [
         "Silver Pegasus Acquisition Corp."
       ]
-    },
-    {
-      "name": "Anthony L. Trunzo",
-      "roles": [
-        "director"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 1,
-      "companies": [
-        "Forgent Power Solutions, Inc."
-      ]
-    },
-    {
-      "name": "Anthony Lau",
-      "roles": [
-        "ceo",
-        "director"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 1,
-      "companies": [
-        "iSpecimen Inc."
-      ]
-    },
-    {
-      "name": "Anthony W. Oxley",
-      "roles": [
-        "ceo",
-        "chairman",
-        "president",
-        "vice_president",
-        "director"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 1,
-      "companies": [
-        "Forestar Group Inc."
-      ]
-    },
-    {
-      "name": "Arif Sarwat",
-      "roles": [
-        "cto"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 0,
-      "companies": [
-        "NEXTNRG, INC."
-      ]
-    },
-    {
-      "name": "Arturo Rodriguez",
-      "roles": [
-        "director"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 1,
-      "companies": [
-        "Aterian, Inc."
-      ]
-    },
-    {
-      "name": "Ashish K. Kulkarni",
-      "roles": [
-        "ceo",
-        "vice_president",
-        "director"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 1,
-      "companies": [
-        "ASHLAND INC."
-      ]
-    },
-    {
-      "name": "Avner Lushi",
-      "roles": [
-        "director"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 1,
-      "companies": [
-        "Silexion Therapeutics Corp"
-      ]
-    },
-    {
-      "name": "Avtar Dhaliwal",
-      "roles": [
-        "director"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 1,
-      "companies": [
-        "iSpecimen Inc."
-      ]
-    },
-    {
-      "name": "Benjamin S. Carson",
-      "roles": [
-        "director"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 1,
-      "companies": [
-        "HORTON D R INC /DE/"
-      ]
-    },
-    {
-      "name": "Bennett Kurtz",
-      "roles": [
-        "director"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 1,
-      "companies": [
-        "NEXTNRG, INC."
-      ]
-    },
-    {
-      "name": "Bernard M. Baruch College",
-      "roles": [
-        "president",
-        "director"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 1,
-      "companies": [
-        "MUSTANG BIO, INC."
-      ]
-    },
-    {
-      "name": "Best Practices",
-      "roles": [
-        "director"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 1,
-      "companies": [
-        "NORTHERN TECHNOLOGIES INTERNATIONAL CORP"
-      ]
-    },
-    {
-      "name": "Bhavesh V. Patel",
-      "roles": [
-        "director"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 1,
-      "companies": [
-        "Air Products & Chemicals, Inc."
-      ]
-    },
-    {
-      "name": "Bill J. White",
-      "roles": [
-        "director"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 1,
-      "companies": [
-        "Q/C TECHNOLOGIES, INC."
-      ]
-    },
-    {
-      "name": "Bini Zhu",
-      "roles": [
-        "director"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 1,
-      "companies": [
-        "AIRWA INC."
-      ]
     }
   ],
   "request_accounting": {
-    "n_http_requests_last_fetch": 18,
+    "n_http_requests_last_fetch": 11,
     "budget_seconds": 2700,
     "budget_hit": false,
-    "fetched_at": "2026-12-15T10:31:46.174115+00:00"
+    "fetched_at": "2026-12-16T10:16:13.917654+00:00"
   },
-  "methodology": "DEF 14A person-level panel (\u8463\u4e8b/\u9ad8\u7ba1\u4eba\u7ea7\u6863\u6848) over the NEWEST 150 proxy filings of the /executives DEF 14A stream \u2014 a bounded lane: each filing's primary document resolved from its EDGAR filing index (<= 2 GETs per filing, idempotent per-accession caches, >= 2.1s spacing, hard 45-minute wall-clock budget; the last fetch spent 18 HTTP requests and did not hit the budget). Parsing is CONSERVATIVE and TIERED: (1) section_age_rows (HIGH) \u2014 the classic 'Name (Age) Title Since' roster row in any spelling, a 2-4 token capitalized name with a standalone age bounded 30-99 and a role word witnessed on the same row, also reconstructed from word-fragmented inline-XBRL layouts by anchor-delimiting the joined stream; (2) section_name_roles (MEDIUM) \u2014 'First M. Last' (middle-initial) + a role word inside a located directors/executives section. Everything else yields persons=[] and parsed=false \u2014 an honest NULL, never a guessed name (\u5b81\u53ef null \u4e0d\u731c\u6d4b); coverage below counts only what was processed (101/150 filings with persons = 67.3%), never an extrapolation. Roles are canonical role WORDS witnessed near the person's row or bio \u2014 they may include past or external-company titles (e.g. a director who is CEO of another firm), displayed as text-witnessed hints not employment records; boards-card director/officer counts are independent sets (a CEO-director counts in both). Distinct-person identity keys on the normalized full name across filings \u2014 same-name merges may join namesakes and hyphenated/apostrophe/initials-first names (JW Roth) are conservatively MISSED, both disclosed. Display-only, exploratory, NOT a research claim.",
-  "snapshot_ts": "2026-12-15T11:21:11.388618+00:00"
+  "methodology": "DEF 14A person-level panel (\u8463\u4e8b/\u9ad8\u7ba1\u4eba\u7ea7\u6863\u6848) over the NEWEST 150 proxy filings of the /executives DEF 14A stream \u2014 a bounded lane: each filing's primary document resolved from its EDGAR filing index (<= 2 GETs per filing, idempotent per-accession caches, >= 2.1s spacing, hard 45-minute wall-clock budget; the last fetch spent 11 HTTP requests and did not hit the budget). Parsing is CONSERVATIVE and TIERED: (1) section_age_rows (HIGH) \u2014 the classic 'Name (Age) Title Since' roster row in any spelling, a 2-4 token capitalized name with a standalone age bounded 30-99 and a role word witnessed on the same row, also reconstructed from word-fragmented inline-XBRL layouts by anchor-delimiting the joined stream; (2) section_name_roles (MEDIUM) \u2014 'First M. Last' (middle-initial) + a role word inside a located directors/executives section. Everything else yields persons=[] and parsed=false \u2014 an honest NULL, never a guessed name (\u5b81\u53ef null \u4e0d\u731c\u6d4b); coverage below counts only what was processed (105/150 filings with persons = 70.0%), never an extrapolation. Roles are canonical role WORDS witnessed near the person's row or bio \u2014 they may include past or external-company titles (e.g. a director who is CEO of another firm), displayed as text-witnessed hints not employment records; boards-card director/officer counts are independent sets (a CEO-director counts in both). Distinct-person identity keys on the normalized full name across filings \u2014 same-name merges may join namesakes and hyphenated/apostrophe/initials-first names (JW Roth) are conservatively MISSED, both disclosed. Display-only, exploratory, NOT a research claim.",
+  "snapshot_ts": "2026-12-16T10:58:49.456559+00:00"
 }

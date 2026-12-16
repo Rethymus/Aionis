@@ -1,35 +1,15 @@
 {
   "status": "ok",
-  "as_of": "2026-12-10T15:00:00Z",
+  "as_of": "2026-12-16T07:30:00Z",
   "window": {
-    "start": "2026-11-11",
-    "end": "2026-12-10"
+    "start": "2026-11-16",
+    "end": "2026-12-16"
   },
   "query": "(\"stock market\" OR \"S&P 500\" OR \"Federal Reserve\") sourcelang:eng | sourcelang:zho domainis:wallstreetcn.com",
-  "total": 1724,
-  "n_sources": 576,
+  "total": 1558,
+  "n_sources": 546,
   "n_zho": 70,
   "by_day": [
-    {
-      "date": "2026-11-11",
-      "count": 45
-    },
-    {
-      "date": "2026-11-12",
-      "count": 155
-    },
-    {
-      "date": "2026-11-13",
-      "count": 25
-    },
-    {
-      "date": "2026-11-14",
-      "count": 9
-    },
-    {
-      "date": "2026-11-15",
-      "count": 4
-    },
     {
       "date": "2026-11-16",
       "count": 4
@@ -97,9 +77,677 @@
     {
       "date": "2026-12-10",
       "count": 62
+    },
+    {
+      "date": "2026-12-12",
+      "count": 12
+    },
+    {
+      "date": "2026-12-13",
+      "count": 12
+    },
+    {
+      "date": "2026-12-14",
+      "count": 22
+    },
+    {
+      "date": "2026-12-15",
+      "count": 15
+    },
+    {
+      "date": "2026-12-16",
+      "count": 11
     }
   ],
   "items": [
+    {
+      "seendate": "2026-12-16T07:30:00Z",
+      "title": "InCred Holdings , Veritas Finance make subdued stock market debut",
+      "url": "https://www.thehindubusinessline.com/markets/incred-holdings-veritas-finance-make-subdued-stock-market-debut/article71821002.ece",
+      "domain": "thehindubusinessline.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "India"
+    },
+    {
+      "seendate": "2026-12-16T07:30:00Z",
+      "title": "Turkey and ham go head - to - head for America favorite Christmas dinner",
+      "url": "http://www.greenevillesun.com/accent/turkey-and-ham-go-head-to-head-for-americas-favorite-christmas-dinner/article_215f448d-7974-4b1c-a564-dac3893b12c2.html",
+      "domain": "greenevillesun.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-16T07:30:00Z",
+      "title": "Sensex Plunges 689 Points as IT Stocks Drag Market ; Nifty Below 25 , 725",
+      "url": "https://dailypioneer.com/business/it-stocks-drag-sensex-down-689-points-in-early-trade-nifty-falls-below-25750",
+      "domain": "dailypioneer.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "India"
+    },
+    {
+      "seendate": "2026-12-16T05:30:00Z",
+      "title": "CoBank expects US economic growth to slow in 2027",
+      "url": "https://www.thepoultrysite.com/news/2026/12/cobank-expects-us-economic-growth-to-slow-in-2027",
+      "domain": "thepoultrysite.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-16T05:30:00Z",
+      "title": "Block deal effect : Sansera Engineering shares fall over 3 % in early deals",
+      "url": "https://www.businesstoday.in/markets/stocks/story/block-deal-effect-sansera-engineering-shares-fall-over-3-in-early-deals-573604-2026-12-16",
+      "domain": "businesstoday.in",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "India"
+    },
+    {
+      "seendate": "2026-12-16T05:30:00Z",
+      "title": "I Still See Problems With the Index Itself , Bank of America Savita Subramanian Just Warned . Here What Wall Street Lowest Target Means for a 66 - Year - Old $900 , 000 Index Fund",
+      "url": "https://247wallst.com/investing/2026/12/15/i-still-see-problems-with-the-index-itself-bank-of-americas-savita-subramanian-just-warned-heres-what-wall-streets-lowest-target-means-for-a-66-year-olds-900000-index-fund/",
+      "domain": "247wallst.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-16T05:30:00Z",
+      "title": "Asian stocks are mixed after losses in major technology stocks deepen on Wall St",
+      "url": "https://www.2news.com/news/national/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/article_f9f856ff-5c06-5353-a145-0f9e85cbc802.html",
+      "domain": "2news.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": ""
+    },
+    {
+      "seendate": "2026-12-16T05:30:00Z",
+      "title": "Gold Falls as Dollar Strength and Rate Expectations Pressure Bullion",
+      "url": "https://econotimes.com/Gold-Falls-as-Dollar-Strength-and-Rate-Expectations-Pressure-Bullion-1787196",
+      "domain": "econotimes.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-16T05:30:00Z",
+      "title": "DTU - StockGro partnership to bring stock market education to students from 2027 - 28 : What the MoU covers , certificates , internships and more",
+      "url": "https://www.educationtimes.com/news/dtu-stockgro-partnership-to-bring-stock-market-education-to-students-from-2027-28-what-the-mou-covers-certificates-internships-and-more/articleshow/136775547.cms",
+      "domain": "educationtimes.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "India"
+    },
+    {
+      "seendate": "2026-12-16T05:30:00Z",
+      "title": "Gold , silver slide as Fed rate hike bets hit bullion ; 82 % odds of January hike",
+      "url": "https://www.businesstoday.in/markets/stocks/story/gold-silver-slide-as-fed-rate-hike-bets-hit-bullion-82-odds-of-january-hike-573602-2026-12-16",
+      "domain": "businesstoday.in",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "India"
+    },
+    {
+      "seendate": "2026-12-16T05:30:00Z",
+      "title": "Underlying U . S . producer prices rise as energy shock lingers",
+      "url": "https://www.spokesman.com/stories/2026/dec/15/underlying-us-producer-prices-rise-as-energy-shock/",
+      "domain": "spokesman.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-15T15:30:00Z",
+      "title": "The next Congress inherits a looming Social Security crisis . And the clock is ticking",
+      "url": "https://www.nvdaily.com/associated_press_national/the-next-congress-inherits-a-looming-social-security-crisis-and-the-clock-is-ticking/article_b80db764-67d2-57c1-ba22-878701bf2326.html",
+      "domain": "nvdaily.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-15T04:30:00Z",
+      "title": "White House says Justice Department is not actively investigating Fed Gov Lisa Cook",
+      "url": "https://bakersfieldnow.com/news/nation-world/white-house-doj-not-actively-investigating-fed-gov-lisa-cook-reserve-kevin-hassett",
+      "domain": "bakersfieldnow.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-15T04:30:00Z",
+      "title": "White House says Justice Department is not actively investigating Fed Gov Lisa Cook",
+      "url": "https://cbs6albany.com/news/nation-world/white-house-doj-not-actively-investigating-fed-gov-lisa-cook-reserve-kevin-hassett",
+      "domain": "cbs6albany.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-15T04:30:00Z",
+      "title": "S & P 500 drops 1 . 2 % after an early gain evaporates",
+      "url": "https://www.ironmountaindailynews.com/news/business/2026/12/sp-500-drops-1-2-after-an-early-gain-evaporates/",
+      "domain": "ironmountaindailynews.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-15T04:30:00Z",
+      "title": "White House says Justice Department is not actively investigating Fed Gov Lisa Cook",
+      "url": "https://wgxa.tv/news/nation-world/white-house-doj-not-actively-investigating-fed-gov-lisa-cook-reserve-kevin-hassett",
+      "domain": "wgxa.tv",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-15T04:30:00Z",
+      "title": "White House holds unusual hearing on charges against Federal Reserve Governor Lisa Cook",
+      "url": "https://www.klcc.org/npr-politics/2026-12-14/white-house-holds-unusual-hearing-on-charges-against-federal-reserve-governor-lisa-cook",
+      "domain": "klcc.org",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-15T04:30:00Z",
+      "title": "Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ",
+      "url": "https://www.kten.com/news/business/billionaire-warren-buffett-leaves-money-for-his-family-and-all-the-longtime-employees-at-his/article_5a1c754e-0155-5194-998e-1302e8b7a01b.html",
+      "domain": "kten.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-15T04:30:00Z",
+      "title": "Bitcoin weakens as macro headwinds compound security concerns",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/cryptocurrency/bitcoin-weakens-as-macro-headwinds-compound-security-concerns/article71816408.ece",
+      "domain": "thehindubusinessline.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "India"
+    },
+    {
+      "seendate": "2026-12-15T04:30:00Z",
+      "title": "Asian stocks near three - week low amid AI worries",
+      "url": "https://www.dailyliberal.com.au/story/9409603/asian-stocks-near-three-week-low-amid-ai-worries/",
+      "domain": "dailyliberal.com.au",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Australia"
+    },
+    {
+      "seendate": "2026-12-15T04:30:00Z",
+      "title": "Asian stocks near 3 - week low as Oracle offers little relief to AI worries",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/15/asian-stocks-near-3-week-low-as-oracle-offers-little-relief-to-ai-worries",
+      "domain": "freemalaysiatoday.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Malaysia"
+    },
+    {
+      "seendate": "2026-12-15T03:30:00Z",
+      "title": "White House says Justice Department is not actively investigating Fed Gov Lisa Cook",
+      "url": "https://fox23maine.com/news/nation-world/white-house-doj-not-actively-investigating-fed-gov-lisa-cook-reserve-kevin-hassett",
+      "domain": "fox23maine.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-15T03:30:00Z",
+      "title": "Lower Open Called For Thai Stock Market",
+      "url": "https://www.rttnews.com/3723195/lower-open-called-for-thai-stock-market.aspx",
+      "domain": "rttnews.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-15T03:30:00Z",
+      "title": "Oracle next move could rattle more than its own stock",
+      "url": "https://www.aol.com/articles/oracles-next-move-could-rattle-000300000.html",
+      "domain": "aol.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-15T03:30:00Z",
+      "title": "Japanese Market Notably Lower",
+      "url": "https://www.rttnews.com/3723196/japanese-market-notably-lower.aspx",
+      "domain": "rttnews.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-15T03:30:00Z",
+      "title": "SentinelOne Is Among A Dozen On Best Stock Lists | Investor Business Daily",
+      "url": "https://www.investors.com/research/which-stocks-just-came-on-and-off-ibd-top-stock-screens-3/",
+      "domain": "investors.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-14T17:45:00Z",
+      "title": "FTSE 100 Closes Down 0 . 44 % While the DAX Ends in the Green",
+      "url": "https://247wallst.com/cards/london-lagged-the-continent-again-giving-back-0-44-while-f-ftse-market-bell-01m9tpeekp6bfhntxtnwybg0jv",
+      "domain": "247wallst.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-14T17:45:00Z",
+      "title": "Should You Buy Anthropic Stock Before the Year Ends ?",
+      "url": "https://www.fool.com/investing/2026/12/14/should-you-buy-anthropic-stock-before-the-year-ends/",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-14T17:45:00Z",
+      "title": "Rising retail credit and weak wages pose risks to India economic rebound",
+      "url": "https://www.business-standard.com/opinion/columns/rising-retail-credit-and-weak-wages-pose-risks-to-india-s-economic-rebound-126121401454_1.html",
+      "domain": "business-standard.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "India"
+    },
+    {
+      "seendate": "2026-12-14T17:45:00Z",
+      "title": "If a Stock Market Crash Is Coming , This Dividend King Could Be the Smartest Place to Park Your Money",
+      "url": "https://www.fool.com/investing/2026/12/14/if-a-stock-market-crash-is-coming-this-dividend-king-could-be-the-smartest-place-to-park-your-money/",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-14T17:45:00Z",
+      "title": "Egypt Plans US$50 Million Battery Factory",
+      "url": "https://www.riotimesonline.com/egypt-sokhna-battery-factory-50-million/",
+      "domain": "riotimesonline.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Brazil"
+    },
+    {
+      "seendate": "2026-12-14T17:45:00Z",
+      "title": "Rocket Lab Wont Set a Neutron Launch Date Until Testing Wraps Up in Early 2027 . Ill Make the Prediction for It .",
+      "url": "https://www.fool.com/investing/2026/12/14/rocket-lab-wont-set-a-neutron-launch-date-until-testing-wraps-up-in-early-2027-ill-make-the-prediction-for-it/",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-14T17:45:00Z",
+      "title": "The S & P 500 is Nearly 10 % Below Its Peak . Analysts Said There Could be More Pain Ahead .",
+      "url": "https://www.ibtimes.com/wall-street-strategists-warn-more-sp500-selling-3810857",
+      "domain": "ibtimes.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-14T17:45:00Z",
+      "title": "Is Nvidia Stock a Buy After Hitting Its Lowest Price Since May 2025 ?",
+      "url": "https://www.fool.com/investing/2026/12/14/is-nvidia-stock-a-buy-after-hitting-its-lowest-price-since-may-2025/",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-14T17:45:00Z",
+      "title": "Is Walmart Soaring Share Price Signaling a Recession Is Imminent ? Jim Paulsen Thinks It Might Be .",
+      "url": "https://www.fool.com/investing/2026/12/14/is-walmarts-soaring-share-price-signaling-a-recession-is-imminent-jim-paulsen-thinks-it-might-be/",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-14T17:45:00Z",
+      "title": "Is a Stock Market Crash Coming in 2027 ? Here What History Says .",
+      "url": "https://www.fool.com/investing/2026/12/14/is-a-stock-market-crash-coming-in-2027-heres-what-history-says/",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-14T17:45:00Z",
+      "title": "Technology Stocks Leading Upward Move On Wall Street",
+      "url": "https://www.rttnews.com/3723112/technology-stocks-leading-upward-move-on-wall-street.aspx",
+      "domain": "rttnews.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-14T17:45:00Z",
+      "title": "Micron Stock Has Become a Solid Buy After This Latest Development",
+      "url": "https://www.fool.com/investing/2026/12/14/micron-stock-has-become-a-solid-buy-after-this-latest-development/",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-14T17:45:00Z",
+      "title": "White House says there is no active criminal investigation of the Fed Cook before hearing",
+      "url": "https://www.wsls.com/news/politics/2026/12/14/white-house-says-there-is-no-criminal-investigation-of-the-feds-cook-before-hearing/",
+      "domain": "wsls.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-14T17:45:00Z",
+      "title": "Cybersecurity Stocks on Track for a Record Year on AI Hacking Fears",
+      "url": "https://www.businessinsider.com/cybersecurity-stocks-record-gains-ai-hacks-encryption-crwd-panw-2026-12",
+      "domain": "businessinsider.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-14T17:45:00Z",
+      "title": "Boeing Is Now Archer Aviation Biggest Shareholder . Here What Boeing Got -- and What Archer Gave Up .",
+      "url": "https://www.fool.com/investing/2026/12/14/boeing-is-now-archer-aviations-biggest-shareholder-heres-what-boeing-got-and-what-archer-gave-up/",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-14T17:45:00Z",
+      "title": "Stock Market Midday , Dec . 14 : Markets Edge Higher as Tech Steadies , Oracle Gains Ahead of Earnings",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-midday-dec-14-markets-edge-higher-as-tech-steadies-oracle-gains-ahead-of-earnings/",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-14T17:45:00Z",
+      "title": "Chewy vs . Booking : Here the Stock Id Choose",
+      "url": "https://www.fool.com/coverage/better-buy/2026/12/14/chewy-vs-booking-here-s-the-stock-i-d-choose/",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-14T17:45:00Z",
+      "title": "Why Im Buying Oracle While Others Sell",
+      "url": "https://www.fool.com/investing/2026/12/14/why-i-m-buying-oracle-while-others-sell/",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-14T17:45:00Z",
+      "title": "The Smartest Consumer Stocks to Buy While Tech Stocks Stumble",
+      "url": "https://www.fool.com/investing/2026/12/14/the-smartest-consumer-stocks-to-buy-while-tech-stocks-stumble/",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-14T17:45:00Z",
+      "title": "Today mortgage rates : 30 - year fixed 6 . 75 %\u2013 7 . 5 % as posted lender rates hold across the board",
+      "url": "https://www.aol.com/articles/today-mortgage-rates-30-fixed-171023000.html",
+      "domain": "aol.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-14T17:45:00Z",
+      "title": "Colombia Oil Pipelines Hit in Arauca Attacks",
+      "url": "https://www.riotimesonline.com/colombia-oil-pipelines-attacked-arauca-cenit-emergency-plan/",
+      "domain": "riotimesonline.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Brazil"
+    },
+    {
+      "seendate": "2026-12-14T17:45:00Z",
+      "title": "Chile Economists Urge December Rate Hold",
+      "url": "https://www.riotimesonline.com/chile-economists-urge-central-bank-rate-hold-4-5-percent-december-2026/",
+      "domain": "riotimesonline.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Brazil"
+    },
+    {
+      "seendate": "2026-12-13T16:45:00Z",
+      "title": "NVIDIA ROIC Hits 80 %: Why Its 2027 Growth Story Isnt Over",
+      "url": "https://www.ibtimes.com/nvidia-roic-hits-80-why-its-2027-growth-story-isnt-over-3810829",
+      "domain": "ibtimes.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-13T16:45:00Z",
+      "title": "How a cap on credit cards would impact borrowers and rewards programs",
+      "url": "https://www.yankton.net/news/national_ap/article_1dfeddf2-9990-53b2-b525-0663e7008597.html",
+      "domain": "yankton.net",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-13T16:45:00Z",
+      "title": "India 10 - year G - sec yield may ease to 7 . 1 % by December - end , 6 . 75 - 7 % by March 2027 : SBI",
+      "url": "http://www.bangladeshsun.com/news/279500836/india-10-year-g-sec-yield-may-ease-to-71-by-december-end-675-7-by-march-2027-sbi",
+      "domain": "bangladeshsun.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Bangladesh"
+    },
+    {
+      "seendate": "2026-12-13T16:45:00Z",
+      "title": "Value stocks beat growth by widest margin since 2000",
+      "url": "https://www.financial-news.co.uk/value-stocks-beat-growth-by-widest-margin-since-2000/",
+      "domain": "financial-news.co.uk",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United Kingdom"
+    },
+    {
+      "seendate": "2026-12-13T16:45:00Z",
+      "title": "How a cap on credit cards would impact borrowers and rewards programs",
+      "url": "https://www.dailygazette.com/hv360/ap/business/how-a-cap-on-credit-cards-would-impact-borrowers-and-rewards-programs/article_f8fdf8d1-69ec-59e3-b0c4-1d18dbf99e27.html",
+      "domain": "dailygazette.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-13T03:00:00Z",
+      "title": "Will 2027 Be the year of the global Euro ?",
+      "url": "https://www.interest.co.nz/currencies/141511/barry-eichengreen-says-while-donald-trump-has-opened-door-rival-us-dollar-europe",
+      "domain": "interest.co.nz",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "New Zealand"
+    },
+    {
+      "seendate": "2026-12-13T03:00:00Z",
+      "title": "Tesla and SpaceX Already Work Together . Does the Failed Merger Really Matter ?",
+      "url": "https://www.fool.com/investing/2026/12/12/tesla-and-spacex-already-work-together-does-the-failed-merger-really-matter/?source=iedfolrf0000001",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-13T03:00:00Z",
+      "title": "Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027 ?",
+      "url": "https://www.fool.com/investing/2026/12/12/could-nvidia-be-the-most-undervalued-stock-in-ai-right-now-and-ready-to-surge-in-2027/?source=iedfolrf0000001",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-13T03:00:00Z",
+      "title": "Bitcoin Bear Market Could Bottom Between $18 , 930 and $31 , 550 if History Repeats",
+      "url": "https://www.fool.com/investing/2026/12/12/bitcoin-bear-market-could-bottom-between-usd18-930-and-usd31-550-if-history-repeats/?source=iedfolrf0000001",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-13T03:00:00Z",
+      "title": "How Much Enterprise Products Stock Would It Take to Become a Millionaire ?",
+      "url": "https://www.fool.com/investing/2026/12/12/how-much-enterprise-products-stock-would-it-take-to-become-a-millionaire/?source=iedfolrf0000001",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-13T03:00:00Z",
+      "title": "Every Oil Shock Like This One Ended With Demand Breaking - And The Fed Just Hiked Into Another",
+      "url": "https://www.zerohedge.com/markets/every-oil-shock-one-ended-demand-breaking-and-fed-just-hiked-another",
+      "domain": "zerohedge.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-13T03:00:00Z",
+      "title": "Job numbers likely to further reflect weakening economy",
+      "url": "https://www.oberonreview.com.au/story/9408058/job-numbers-likely-to-further-reflect-weakening-economy/",
+      "domain": "oberonreview.com.au",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Australia"
+    },
+    {
+      "seendate": "2026-12-12T01:30:00Z",
+      "title": "Sangoma Technologies Corporation Obtains Final Court Approval and All Required Regulatory Approvals for Plan of Arrangement with BRC Group Holdings , Inc .",
+      "url": "https://nationalpost.com/press-releases/business-wire/sangoma-technologies-corporation-obtains-final-court-approval-and-all-required-regulatory-approvals-for-plan-of-arrangement-with-brc-group-holdings-inc/",
+      "domain": "nationalpost.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Canada"
+    },
+    {
+      "seendate": "2026-12-12T01:30:00Z",
+      "title": "Economic outlook still cloudy despite storms passing , UHERO forecasts",
+      "url": "https://www.hawaiinewsnow.com/2026/12/12/economic-outlook-still-cloudy-despite-storms-passing-uhero-forecasts/",
+      "domain": "hawaiinewsnow.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-12T01:30:00Z",
+      "title": "Tech stocks stage mild recovery Friday , Nasdaq notches up 254 points",
+      "url": "http://www.newyorktelegraph.com/news/279498587/tech-stocks-stage-mild-recovery-friday-nasdaq-notches-up-254-points",
+      "domain": "newyorktelegraph.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-12T01:30:00Z",
+      "title": "Tech stocks stage mild recovery Friday , Nasdaq notches up 254 points",
+      "url": "http://www.bostonstar.com/news/279498587/tech-stocks-stage-mild-recovery-friday-nasdaq-notches-up-254-points",
+      "domain": "bostonstar.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-12T01:30:00Z",
+      "title": "Montana woman reflects on pioneering America cashmere industry",
+      "url": "https://www.ktvh.com/news/montana-ag-network/from-goat-to-garment-montana-woman-reflects-on-pioneering-americas-cashmere-industry",
+      "domain": "ktvh.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-12T01:30:00Z",
+      "title": "Why Howmet Aerospace Soared Almost 6 % Skyward on Friday",
+      "url": "https://www.fool.com/investing/2026/12/11/why-howmet-aerospace-soared-almost-6-skyward-on-friday/?source=iedfolrf0000001",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-12T01:30:00Z",
+      "title": "Sangoma Technologies Corporation Obtains Final Court Approval and All Required Regulatory Approvals for Plan of Arrangement with BRC Group Holdings , Inc .",
+      "url": "https://www.stratfordbeaconherald.com/press-releases/business-wire/sangoma-technologies-corporation-obtains-final-court-approval-and-all-required-regulatory-approvals-for-plan-of-arrangement-with-brc-group-holdings-inc/",
+      "domain": "stratfordbeaconherald.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Canada"
+    },
+    {
+      "seendate": "2026-12-12T01:30:00Z",
+      "title": "Joe Scarborough Rips Trump Over Nvidia Stocks Claim",
+      "url": "https://radaronline.com/p/joe-scarborough-lashes-out-trump-nvidia-stocks-managed-independently/",
+      "domain": "radaronline.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-12T01:30:00Z",
+      "title": "Micron Is Down 36 % From Its High . History Suggests a $5 , 000 Investment Now Will Be Worth This Much by the End of 2027 .",
+      "url": "https://www.fool.com/investing/2026/12/11/micron-is-down-36-from-its-high-history-suggests-a-5000-investment-now-will-be-worth-this-much-by-the-end-of-2027/?source=iedfolrf0000001",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-12T01:30:00Z",
+      "title": "Elauwit Connection Announces Leadership Transition and Market Update",
+      "url": "https://www.stratfordbeaconherald.com/press-releases/newsfile/elauwit-connection-announces-leadership-transition-and-market-update/",
+      "domain": "stratfordbeaconherald.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Canada"
+    },
+    {
+      "seendate": "2026-12-12T01:30:00Z",
+      "title": "Why Fortinet Stock Bumped Higher Today | The Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/11/why-fortinet-stock-bumped-higher-today/?source=iedfolrf0000001",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-12T01:30:00Z",
+      "title": "C3 . ai vs . UiPath : Which Artificial Intelligence Stock Is a Better Buy for 2027 ?",
+      "url": "https://www.fool.com/coverage/better-buy/2026/12/11/c3-ai-vs-uipath-which-artificial-intelligence-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
+      "domain": "fool.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
     {
       "seendate": "2026-12-10T15:00:00Z",
       "title": "November Inflation Holds at 3 . 7 % as Cheaper Gas Pulls Prices Down",
@@ -801,656 +1449,8 @@
       "language": "English",
       "lang": "eng",
       "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
-      "url": "https://www.wfdd.org/national/2026-12-09/the-federal-reserve-raises-key-interest-rate-despite-pressure-from-trump-to-cut",
-      "domain": "wfdd.org",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "Insiders fret Trump repeating  adversarial  mistakes with Fed chief after rate hike",
-      "url": "https://www.rawstory.com/trump-federal-reserve-2678676659/",
-      "domain": "rawstory.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "Federal Reserve lifts key interest rate , signals more hikes to come",
-      "url": "https://www.1011now.com/2026/12/09/federal-reserve-lifts-key-interest-rate-signals-more-hikes-come/",
-      "domain": "1011now.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "What Next for Mortgage Rates in 2027 After Latest Fed Hike ? | News",
-      "url": "https://www.bryantimes.com/news/what-s-next-for-mortgage-rates-in-2027-after-latest-fed-hike/article_5b7d1bec-6202-5181-bc23-dc15cc2c68ec.html",
-      "domain": "bryantimes.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "CIDAN Market Research for the WE 03 - 12 - 26",
-      "url": "http://www.businessghana.com/site/news/business/361213/CIDAN-Market-Research-for-the-WE-03-12-26",
-      "domain": "businessghana.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Ghana"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "Brazil holds rates steady again , keeps cautious tone",
-      "url": "https://www.aol.com/articles/brazil-holds-rates-steady-again-221636000.html",
-      "domain": "aol.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "Dow Jones Futures : Nvidia Files 10 - Q , Broadcom Earnings Strong After Stocks Erase Fed Losses",
-      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-10-q-filing-broadcom-earnings-fed-rate-hikes/",
-      "domain": "investors.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "Fed Raises Rates Amid Inflation Concerns | News Radio 920 AM & 104 . 7 FM",
-      "url": "https://newsradiori.iheart.com/content/2026-12-09-fed-raises-rates-amid-inflation-concerns/",
-      "domain": "newsradiori.iheart.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "Warren Buffett Wrote That  Widespread Fear Is Your Friend as an Investor . History Says What the Stock Market Did After Its Other 24 Corrections Since 1950 .",
-      "url": "https://www.aol.com/articles/warren-buffett-wrote-widespread-fear-224301000.html",
-      "domain": "aol.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "Fed raises rates again as inflation concerns outweigh job market risks",
-      "url": "https://www.wxyz.com/life/money/fed-raises-rates-again-as-inflation-concerns-outweigh-job-market-risks",
-      "domain": "wxyz.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "\ud83c\udfa5Bad news for borrowers on interest rates",
-      "url": "https://greatbendpost.com/posts/b82c56d2-fe5f-458b-8230-6e376f60ddd4",
-      "domain": "greatbendpost.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "Update : U . S . Fed hikes interest rate to tame persistent inflation",
-      "url": "http://www.newzealandstar.com/news/279493907/update-us-fed-hikes-interest-rate-to-tame-persistent-inflation",
-      "domain": "newzealandstar.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "New Zealand"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "U . S . stocks volatile but end flat to slightly higher on FOMC interest rates move",
-      "url": "http://www.newzealandstar.com/news/279493569/u-s-stocks-volatile-but-end-flat-to-slightly-higher-on-fomc-interest-rates-move",
-      "domain": "newzealandstar.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "New Zealand"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "Fed Raises Rates Amid Inflation Concerns",
-      "url": "https://newstalk1230.iheart.com/content/2026-12-09-fed-raises-rates-amid-inflation-concerns/",
-      "domain": "newstalk1230.iheart.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "US Federal Reserve raises benchmark rate to 4 %\u2013 4 . 25 % as inflation stays high",
-      "url": "https://www.pakistantimes.com/us-federal-reserve-raises-benchmark-rate-to-4-4-25-as-inflation-stays-high-18255/",
-      "domain": "pakistantimes.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Pakistan"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "Fed Raises Rates Amid Inflation Concerns",
-      "url": "https://powertalk967.iheart.com/content/2026-12-09-fed-raises-rates-amid-inflation-concerns/",
-      "domain": "powertalk967.iheart.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "Here Are My Top ETFs to Buy in 2027 and Hold for Decades",
-      "url": "https://www.aol.com/articles/top-etfs-buy-2027-hold-224301000.html",
-      "domain": "aol.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "Fed Raises Rates Amid Inflation Concerns",
-      "url": "https://kprcradio.iheart.com/content/2026-12-09-fed-raises-rates-amid-inflation-concerns/",
-      "domain": "kprcradio.iheart.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "Federal Reserve raises interest rates",
-      "url": "https://www.kasu.org/business-economy/2026-12-09/federal-reserve-raises-interest-rates",
-      "domain": "kasu.org",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "Casey ( CASY ) Q2 2027 Earnings Call Transcript",
-      "url": "https://www.aol.com/articles/caseys-casy-q2-2027-earnings-222801000.html",
-      "domain": "aol.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "What the Fed interest rate hike really means for Black households",
-      "url": "https://thegrio.com/2026/12/09/what-the-feds-interest-rate-hike-really-means-for-black-households/",
-      "domain": "thegrio.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "Fed raises interest rates despite Trump pressure - Economy",
-      "url": "http://www.thejakartapost.com/business/2026/12/10/fed-raises-interest-rates-despite-trump-pressure",
-      "domain": "thejakartapost.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Indonesia"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "Americans expect inflation to ease , but worries about job security grow",
-      "url": "https://www.kktv.com/life/money/americans-expect-inflation-to-ease-but-worries-about-job-security-grow",
-      "domain": "kktv.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "Rebound on Wall Street dampened by Fed rate hike",
-      "url": "http://www.australiannews.net/news/279493569/rebound-on-wall-street-dampened-by-fed-rate-hike",
-      "domain": "australiannews.net",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Australia"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "Federal Reserve Raises Rates , Hints At More Rate Hikes In 2027 | NewsRadio 740 KTRH",
-      "url": "https://ktrh.iheart.com/featured/houston-texas-news/content/2026-12-09-federal-reserve-raises-rates-hints-at-more-rate-hikes-in-2027/",
-      "domain": "ktrh.iheart.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "Fed rate hike will impact credit card users , but you can get proactive",
-      "url": "https://www.orlandosentinel.com/2026/12/09/fed-rate-hike-credit-cards/",
-      "domain": "orlandosentinel.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
-      "url": "https://www.ypradio.org/npr-news/2026-12-09/the-federal-reserve-raises-key-interest-rate-despite-pressure-from-trump-to-cut",
-      "domain": "ypradio.org",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "Fed Raises Rates Amid Inflation Concerns | Sports Radio 800 KXIC",
-      "url": "https://kxic.iheart.com/content/2026-12-09-fed-raises-rates-amid-inflation-concerns/",
-      "domain": "kxic.iheart.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "Fed raises interest rates : What it could mean for your mortgage or car loan",
-      "url": "https://www.fox29.com/news/fed-rate-decision-interest-hike",
-      "domain": "fox29.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "The Federal Reserve Raises Interest Rates Again , With More Hikes Expected in 2027",
-      "url": "https://www.aol.com/articles/federal-raises-interest-rates-again-222701000.html",
-      "domain": "aol.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "Rebound on Wall Street dampened by Fed rate hike",
-      "url": "http://www.myanmarnews.net/news/279493569/rebound-on-wall-street-dampened-by-fed-rate-hike",
-      "domain": "myanmarnews.net",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Myanmar"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "Update : U . S . Fed hikes interest rate to tame persistent inflation",
-      "url": "http://www.myanmarnews.net/news/279493907/update-us-fed-hikes-interest-rate-to-tame-persistent-inflation",
-      "domain": "myanmarnews.net",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Myanmar"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "Yen hits 4 - month low against dollar after Fed rate hike",
-      "url": "https://asia.nikkei.com/business/markets/currencies/yen-hits-4-month-low-against-dollar-after-fed-rate-hike",
-      "domain": "asia.nikkei.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Japan"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "What Next for Mortgage Rates in 2027 After Latest Fed Hike ? | National",
-      "url": "https://www.rrdailyherald.com/news/national/what-s-next-for-mortgage-rates-in-2027-after-latest-fed-hike/article_ac33aefb-db67-5b26-820c-a1a88a9a043b.html",
-      "domain": "rrdailyherald.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "Fed Chair Warsh says he didnt get Trump email , but his colleagues did",
-      "url": "https://ktxs.com/news/nation-world/fed-chair-warsh-says-he-didnt-get-trump-email-but-his-colleagues-did-natalie-harp-rate-hikes",
-      "domain": "ktxs.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "Federal Reserve raises interest rates",
-      "url": "https://www.wfdd.org/economy/2026-12-09/federal-reserve-raises-interest-rates",
-      "domain": "wfdd.org",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "The Fed raised interest rates again . What it means for your finances",
-      "url": "https://www.aol.com/articles/fed-raised-interest-rates-again-224457000.html",
-      "domain": "aol.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "Nvidia faces new filing deadline after requesting time to address scandal",
-      "url": "https://www.orlandosentinel.com/2026/12/09/nvidia-filing-deadline/",
-      "domain": "orlandosentinel.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "Trump open to working with Democrats in the new year to cap credit card interest rates at 10 %",
-      "url": "https://www.fox29.com/news/trump-open-working-democrats-new-year-cap-credit-card-interest-rates-10",
-      "domain": "fox29.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "Fed rate hike will hit those with credit card debt hardest \u2013 NBC4 Washington",
-      "url": "https://www.nbcwashington.com/news/national-international/fed-rate-hike-will-hit-those-with-credit-card-debt-hardest/4193923/",
-      "domain": "nbcwashington.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
-      "url": "https://www.apr.org/business-education/2026-12-09/the-federal-reserve-raises-key-interest-rate-despite-pressure-from-trump-to-cut",
-      "domain": "apr.org",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "The Fed gears up for a longer fight against inflation",
-      "url": "https://www.aol.com/articles/fed-gears-longer-fight-against-230000000.html",
-      "domain": "aol.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "What higher fed rates mean for your wallet",
-      "url": "https://www.ypradio.org/2026-12-09/what-higher-fed-rates-mean-for-your-wallet",
-      "domain": "ypradio.org",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "LIVE : Fed raises interest rates , signals further hikes in 2027",
-      "url": "https://news.az/news/live-fed-raises-interest-rates-signals-further-hikes-in-2027",
-      "domain": "news.az",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Azerbaijan"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "Fed closes out year with quarter - point rate hike , projects further increases",
-      "url": "https://www.rrdailyherald.com/news/national/fed-closes-out-year-with-quarter-point-rate-hike-projects-further-increases/article_ef97ce2d-d979-5d37-9c95-4d2f8958ff86.html",
-      "domain": "rrdailyherald.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "Fed Raises Rates Amid Inflation Concerns | NewsRadio 1110 KFAB",
-      "url": "https://kfab.iheart.com/content/2026-12-09-fed-raises-rates-amid-inflation-concerns/",
-      "domain": "kfab.iheart.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "Fed Raises Rates Amid Inflation Concerns",
-      "url": "https://590kqnt.iheart.com/content/2026-12-09-fed-raises-rates-amid-inflation-concerns/",
-      "domain": "590kqnt.iheart.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "Could Trump Face a Third Impeachment ? What Would Have to Happen for Congress to Move Forward",
-      "url": "http://www.heraldglobe.com/news/279493901/could-trump-face-a-third-impeachment-what-would-have-to-happen-for-congress-to-move-forward",
-      "domain": "heraldglobe.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "Nvidia faces new filing deadline after requesting time to address scandal",
-      "url": "https://www.dailylocal.com/2026/12/09/nvidia-filing-deadline/",
-      "domain": "dailylocal.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "U . S . stocks volatile but end flat to slightly higher on FOMC interest rates move",
-      "url": "http://www.clevelandstar.com/news/279493569/u-s-stocks-volatile-but-end-flat-to-slightly-higher-on-fomc-interest-rates-move",
-      "domain": "clevelandstar.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "Fed rate hike will impact credit card users , but you can get proactive",
-      "url": "https://www.lowellsun.com/2026/12/09/fed-rate-hike-credit-cards/",
-      "domain": "lowellsun.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "What higher fed rates mean for your wallet",
-      "url": "https://www.redriverradio.org/2026-12-09/what-higher-fed-rates-mean-for-your-wallet",
-      "domain": "redriverradio.org",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "What the Fed interest rate hike really means for Black households",
-      "url": "https://www.aol.com/articles/fed-interest-rate-hike-really-222717000.html",
-      "domain": "aol.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "Trump official  walking a tightrope  as economic  wind keep shifting : analyst",
-      "url": "https://www.rawstory.com/trump-maga-2678676707/",
-      "domain": "rawstory.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "Fed Raises Rates Amid Inflation Concerns | NewsRadio 1360 KKTX",
-      "url": "https://1360kktx.iheart.com/content/2026-12-09-fed-raises-rates-amid-inflation-concerns/",
-      "domain": "1360kktx.iheart.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "Nvidia says it may owe large fines related to Taiwan deliveries as it reviews export compliance",
-      "url": "http://www.dailyadvance.com/news/national/nvidia-says-it-may-owe-large-fines-related-to-taiwan-deliveries-as-it-reviews-export/article_82a20bae-1ac4-54b0-851a-e9cc3e6e8ce1.html",
-      "domain": "dailyadvance.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "AP News Summary at 6 : 19 p . m . EST",
-      "url": "https://www.standard-journal.com/ap/national/ap-news-summary-at-6-19-p-m-est/article_dda2f280-b9b2-500c-affa-ef98b0845a60.html",
-      "domain": "standard-journal.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "Kevin Warsh Had to Sell More Than $100 Million of Investments to Run the Fed , and a Certificate Lets Him Put Off the Tax . A 69 - Year - Old Retiree Selling $1 Million of One Stock Owes About $190 , 000",
-      "url": "https://www.aol.com/articles/kevin-warsh-had-sell-more-222300000.html",
-      "domain": "aol.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "The Fed Signaled More Interest Rate Hikes Are Coming . Here What You Need to Know",
-      "url": "https://www.aol.com/articles/fed-signaled-more-interest-rate-230927000.html",
-      "domain": "aol.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T15:15:00Z",
-      "title": "President Reportedly Pressures Fed Over Interest Rates",
-      "url": "https://wjdx.iheart.com/content/2026-12-09-president-reportedly-pressures-fed-over-interest-rates/",
-      "domain": "wjdx.iheart.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T15:15:00Z",
-      "title": "The Latest : Rubio plans year - end news conference as the Trump administration juggles crises",
-      "url": "https://www.wgauradio.com/news/national/latest-rubio-plans/Y6MYWU7HSYYFVOEABBUVJHFIEA/",
-      "domain": "wgauradio.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T15:15:00Z",
-      "title": "Antalpha : 3 Key Takeaways for Long - Term Investors",
-      "url": "https://www.fool.com/earnings/takeaways/2026/12/09/antalpha-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T15:15:00Z",
-      "title": "President Reportedly Pressures Fed Over Interest Rates",
-      "url": "https://960weli.iheart.com/content/2026-12-09-president-reportedly-pressures-fed-over-interest-rates/",
-      "domain": "960weli.iheart.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T15:15:00Z",
-      "title": "CAC 40 Up Over 5 %; Safran Rises On New Orders",
-      "url": "https://www.rttnews.com/story.aspx?Id=3721721",
-      "domain": "rttnews.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T15:15:00Z",
-      "title": "Colgate - Palmolive vs . Wendy : Which Stock Comes Out Ahead ?",
-      "url": "https://www.fool.com/coverage/better-buy/2026/12/09/colgate-palmolive-vs-wendy-s-which-stock-comes-out-ahead/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T06:30:00Z",
-      "title": "Thai Stock Market Tipped To Open To The Upside",
-      "url": "https://www.rttnews.com/story.aspx?Id=3721545",
-      "domain": "rttnews.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T06:30:00Z",
-      "title": "Japanese Market Significantly Lower",
-      "url": "https://www.rttnews.com/story.aspx?Id=3721572",
-      "domain": "rttnews.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T06:30:00Z",
-      "title": "LatAm Expat & Nomad Daily Guide for Wednesday , December 9 , 2026",
-      "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-wednesday-december-9-2026/",
-      "domain": "riotimesonline.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Brazil"
-    },
-    {
-      "seendate": "2026-12-09T06:30:00Z",
-      "title": "Data Centre Firms Raise $1 . 6 Bn In 2026 , 60 Times 2025 Level",
-      "url": "https://www.businessworld.in/article/data-centre-firms-raise-1-6-bn-in-2026-60-times-2025-level-637367",
-      "domain": "businessworld.in",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "India"
-    },
-    {
-      "seendate": "2026-12-09T06:30:00Z",
-      "title": "India bonds bolted in place as Fed decision looms",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-bolted-in-place-as-fed-decision-looms/articleshow/136581489.cms",
-      "domain": "economictimes.indiatimes.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "India"
-    },
-    {
-      "seendate": "2026-12-09T06:30:00Z",
-      "title": "Sensex falls 450 pts from day high , Nifty near 25 , 900 : Key reasons behind sharp market reversal",
-      "url": "https://www.moneycontrol.com/news/business/markets/sensex-falls-400-pts-from-day-s-high-nifty-below-25-950-key-reasons-behind-markets-paring-gains-14099500.html",
-      "domain": "moneycontrol.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "India"
-    },
-    {
-      "seendate": "2026-12-09T06:30:00Z",
-      "title": "GSE to delist Aluworks on December 14 over compliance failures \u2013 Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/09/gse-to-delist-aluworks-on-december-14-over-compliance-failures/",
-      "domain": "ghanamma.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Ghana"
     }
   ],
   "methodology": "GDELT Doc 2.0 artlist \u2014 a machine index of worldwide news. TWO bounded requests per refresh (one per LANGUAGE LANE, the two fixed queries above, <=200 records each, >=15s host spacing; GDELT open data: URL/title/date/domain are facts, article copyright stays with the publishers), sort=datedesc (machine ordering, not editorial). The Chinese lane is domain-anchored on wallstreetcn.com (\u534e\u5c14\u8857\u89c1\u95fb \u2014 a \u8d22\u8054\u793e-style 7\u00d724 financial newswire): \u8d22\u8054\u793e itself has ZERO GDELT crawl coverage and CJK phrase queries are rejected by the API ('phrase too short'), so a domain seed is the only proven form (probe evidence in docs/data-intake-gdelt-news-feed.md). lang = the ingest-resolved lane (API language field first, request provenance fallback; never guessed from title bytes). seendate is GDELT's first-seen UTC stamp (15-min resolution) \u2014 the display freshness anchor. Rows are metadata + outbound links only: no article text is stored, summarized or fabricated; missing source fields are shown empty, never guessed. Dedup key = exact URL WITHIN a lane; the two languages are different articles and are never collapsed across lanes. Coverage = whatever GDELT's crawl saw; gaps are gaps. The payload caps the item list at 150 newest while by_day/total cover the full trailing 30-day cache window. Display-only, not a research claim; NOT part of any OOS pipeline.",
-  "snapshot_ts": "2026-12-15T11:21:10.951770+00:00"
+  "snapshot_ts": "2026-12-16T10:58:49.173220+00:00"
 }

@@ -1,14 +1,14 @@
 {
  "status": "ok",
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "source_panels": [
   "form13f",
   "def14a_persons",
   "stakes_13g",
   "smart_money"
  ],
- "n_nodes": 145,
- "n_edges": 806,
+ "n_nodes": 149,
+ "n_edges": 885,
  "nodes": [
   {
    "id": "i:0000807249",
@@ -232,7 +232,7 @@
    "degree": {
     "co_hold": 37,
     "co_board": 0,
-    "co_target": 1
+    "co_target": 7
    }
   },
   {
@@ -712,7 +712,7 @@
    "manager_routable": false,
    "degree": {
     "co_hold": 0,
-    "co_board": 3,
+    "co_board": 2,
     "co_target": 0
    }
   },
@@ -781,22 +781,6 @@
    }
   },
   {
-   "id": "p:ALLEN A. SPIZZO",
-   "type": "person",
-   "label": "Allen A. Spizzo",
-   "zh_label": null,
-   "lanes": [
-    "def14a"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 1,
-    "co_target": 0
-   }
-  },
-  {
    "id": "p:AMY B. MANSUE",
    "type": "person",
    "label": "Amy B. Mansue",
@@ -813,9 +797,9 @@
    }
   },
   {
-   "id": "p:ANDREW W. EVANS",
+   "id": "p:ANITA J. RIVAL",
    "type": "person",
-   "label": "Andrew W. Evans",
+   "label": "Anita J. Rival",
    "zh_label": null,
    "lanes": [
     "def14a"
@@ -824,7 +808,7 @@
    "manager_routable": false,
    "degree": {
     "co_hold": 0,
-    "co_board": 1,
+    "co_board": 11,
     "co_target": 0
    }
   },
@@ -861,166 +845,6 @@
    }
   },
   {
-   "id": "p:ANTHONY LAU",
-   "type": "person",
-   "label": "Anthony Lau",
-   "zh_label": null,
-   "lanes": [
-    "def14a"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 1,
-    "co_target": 0
-   }
-  },
-  {
-   "id": "p:ANTHONY W. OXLEY",
-   "type": "person",
-   "label": "Anthony W. Oxley",
-   "zh_label": null,
-   "lanes": [
-    "def14a"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 1,
-    "co_target": 0
-   }
-  },
-  {
-   "id": "p:ARIF SARWAT",
-   "type": "person",
-   "label": "Arif Sarwat",
-   "zh_label": null,
-   "lanes": [
-    "def14a"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 1,
-    "co_target": 0
-   }
-  },
-  {
-   "id": "p:ARTURO RODRIGUEZ",
-   "type": "person",
-   "label": "Arturo Rodriguez",
-   "zh_label": null,
-   "lanes": [
-    "def14a"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 2,
-    "co_target": 0
-   }
-  },
-  {
-   "id": "p:ASHISH K. KULKARNI",
-   "type": "person",
-   "label": "Ashish K. Kulkarni",
-   "zh_label": null,
-   "lanes": [
-    "def14a"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 1,
-    "co_target": 0
-   }
-  },
-  {
-   "id": "p:AVTAR DHALIWAL",
-   "type": "person",
-   "label": "Avtar Dhaliwal",
-   "zh_label": null,
-   "lanes": [
-    "def14a"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 1,
-    "co_target": 0
-   }
-  },
-  {
-   "id": "p:BENNETT KURTZ",
-   "type": "person",
-   "label": "Bennett Kurtz",
-   "zh_label": null,
-   "lanes": [
-    "def14a"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 1,
-    "co_target": 0
-   }
-  },
-  {
-   "id": "p:BERNARD M. BARUCH COLLEGE",
-   "type": "person",
-   "label": "Bernard M. Baruch College",
-   "zh_label": null,
-   "lanes": [
-    "def14a"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 3,
-    "co_target": 0
-   }
-  },
-  {
-   "id": "p:BHAVESH V. PATEL",
-   "type": "person",
-   "label": "Bhavesh V. Patel",
-   "zh_label": null,
-   "lanes": [
-    "def14a"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 1,
-    "co_target": 0
-   }
-  },
-  {
-   "id": "p:BILL J. WHITE",
-   "type": "person",
-   "label": "Bill J. White",
-   "zh_label": null,
-   "lanes": [
-    "def14a"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 1,
-    "co_target": 0
-   }
-  },
-  {
    "id": "p:BRUCE T. BERNSTEIN",
    "type": "person",
    "label": "Bruce T. Bernstein",
@@ -1037,6 +861,38 @@
    }
   },
   {
+   "id": "p:CHRISTOPHER C. ERICSON",
+   "type": "person",
+   "label": "Christopher C. Ericson",
+   "zh_label": null,
+   "lanes": [
+    "def14a"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 11,
+    "co_target": 0
+   }
+  },
+  {
+   "id": "p:DAVID B. GOLUB",
+   "type": "person",
+   "label": "David B. Golub",
+   "zh_label": null,
+   "lanes": [
+    "def14a"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 11,
+    "co_target": 0
+   }
+  },
+  {
    "id": "p:DAVID E. LAZAR",
    "type": "person",
    "label": "David E. Lazar",
@@ -1048,7 +904,7 @@
    "manager_routable": false,
    "degree": {
     "co_hold": 0,
-    "co_board": 2,
+    "co_board": 1,
     "co_target": 0
    }
   },
@@ -1064,7 +920,23 @@
    "manager_routable": false,
    "degree": {
     "co_hold": 0,
-    "co_board": 2,
+    "co_board": 1,
+    "co_target": 0
+   }
+  },
+  {
+   "id": "p:EMPLOYMENT AGREEMENTS",
+   "type": "person",
+   "label": "Employment Agreements",
+   "zh_label": null,
+   "lanes": [
+    "def14a"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 3,
     "co_target": 0
    }
   },
@@ -1085,6 +957,38 @@
    }
   },
   {
+   "id": "p:EXECUTIVE OFFICER",
+   "type": "person",
+   "label": "Executive Officer",
+   "zh_label": null,
+   "lanes": [
+    "def14a"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 3,
+    "co_target": 0
+   }
+  },
+  {
+   "id": "p:GREGORY A. ROBBINS",
+   "type": "person",
+   "label": "Gregory A. Robbins",
+   "zh_label": null,
+   "lanes": [
+    "def14a"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 11,
+    "co_target": 0
+   }
+  },
+  {
    "id": "p:INSIDER PARTICIPATION",
    "type": "person",
    "label": "Insider Participation",
@@ -1096,7 +1000,39 @@
    "manager_routable": false,
    "degree": {
     "co_hold": 0,
-    "co_board": 1,
+    "co_board": 3,
+    "co_target": 0
+   }
+  },
+  {
+   "id": "p:JOHN T. BAILY",
+   "type": "person",
+   "label": "John T. Baily",
+   "zh_label": null,
+   "lanes": [
+    "def14a"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 11,
+    "co_target": 0
+   }
+  },
+  {
+   "id": "p:JONATHAN D. SIMMONS",
+   "type": "person",
+   "label": "Jonathan D. Simmons",
+   "zh_label": null,
+   "lanes": [
+    "def14a"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 11,
     "co_target": 0
    }
   },
@@ -1112,7 +1048,23 @@
    "manager_routable": false,
    "degree": {
     "co_hold": 0,
-    "co_board": 3,
+    "co_board": 2,
+    "co_target": 0
+   }
+  },
+  {
+   "id": "p:KENNETH F. BERNSTEIN",
+   "type": "person",
+   "label": "Kenneth F. Bernstein",
+   "zh_label": null,
+   "lanes": [
+    "def14a"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 11,
     "co_target": 0
    }
   },
@@ -1128,7 +1080,39 @@
    "manager_routable": false,
    "degree": {
     "co_hold": 0,
-    "co_board": 3,
+    "co_board": 2,
+    "co_target": 0
+   }
+  },
+  {
+   "id": "p:LOFTON P. HOLDER",
+   "type": "person",
+   "label": "Lofton P. Holder",
+   "zh_label": null,
+   "lanes": [
+    "def14a"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 11,
+    "co_target": 0
+   }
+  },
+  {
+   "id": "p:MICHAEL J. FOX FOUNDATION",
+   "type": "person",
+   "label": "Michael J. Fox Foundation",
+   "zh_label": null,
+   "lanes": [
+    "def14a"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 11,
     "co_target": 0
    }
   },
@@ -1144,7 +1128,7 @@
    "manager_routable": false,
    "degree": {
     "co_hold": 0,
-    "co_board": 3,
+    "co_board": 2,
     "co_target": 0
    }
   },
@@ -1181,6 +1165,70 @@
    }
   },
   {
+   "id": "p:ROBERT G. TUCHSCHERER",
+   "type": "person",
+   "label": "Robert G. Tuchscherer",
+   "zh_label": null,
+   "lanes": [
+    "def14a"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 11,
+    "co_target": 0
+   }
+  },
+  {
+   "id": "p:ROBERT V. VITALE",
+   "type": "person",
+   "label": "Robert V. Vitale",
+   "zh_label": null,
+   "lanes": [
+    "def14a"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 3,
+    "co_target": 0
+   }
+  },
+  {
+   "id": "p:TIMOTHY J. TOPICZ",
+   "type": "person",
+   "label": "Timothy J. Topicz",
+   "zh_label": null,
+   "lanes": [
+    "def14a"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 11,
+    "co_target": 0
+   }
+  },
+  {
+   "id": "p:WILLIAM M. WEBSTER IV",
+   "type": "person",
+   "label": "William M. Webster IV",
+   "zh_label": null,
+   "lanes": [
+    "def14a"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 11,
+    "co_target": 0
+   }
+  },
+  {
    "id": "p:WILLIAM W. SNYDER",
    "type": "person",
    "label": "William W. Snyder",
@@ -1213,6 +1261,22 @@
    }
   },
   {
+   "id": "s:ACCESS INDUSTRIES MANAGEMENT, LLC",
+   "type": "staker",
+   "label": "ACCESS INDUSTRIES MANAGEMENT, LLC",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 7
+   }
+  },
+  {
    "id": "s:ADAR1 CAPITAL MANAGEMENT, LLC",
    "type": "staker",
    "label": "ADAR1 Capital Management, LLC",
@@ -1241,7 +1305,7 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 4
+    "co_target": 3
    }
   },
   {
@@ -1277,6 +1341,38 @@
    }
   },
   {
+   "id": "s:AMR RESOURCES SPONSOR LLC",
+   "type": "staker",
+   "label": "AMR Resources Sponsor LLC",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 1
+   }
+  },
+  {
+   "id": "s:ARCH VENTURE FUND XI, L.P.",
+   "type": "staker",
+   "label": "ARCH Venture Fund XI, L.P.",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 7
+   }
+  },
+  {
    "id": "s:ATLAS VENTURE FUND XI, L.P.",
    "type": "staker",
    "label": "Atlas Venture Fund XI, L.P.",
@@ -1290,6 +1386,22 @@
     "co_hold": 0,
     "co_board": 0,
     "co_target": 3
+   }
+  },
+  {
+   "id": "s:ATW SPAC MANAGEMENT LLC",
+   "type": "staker",
+   "label": "ATW SPAC MANAGEMENT LLC",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 1
    }
   },
   {
@@ -1357,6 +1469,22 @@
    }
   },
   {
+   "id": "s:BILENKER JOSHUA H.",
+   "type": "staker",
+   "label": "Bilenker Joshua H.",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 7
+   }
+  },
+  {
    "id": "s:BODFORD ALVIN M.",
    "type": "staker",
    "label": "Bodford Alvin M.",
@@ -1369,7 +1497,7 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 2
+    "co_target": 1
    }
   },
   {
@@ -1449,7 +1577,7 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 1
+    "co_target": 7
    }
   },
   {
@@ -1497,7 +1625,7 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 1
+    "co_target": 2
    }
   },
   {
@@ -1517,6 +1645,22 @@
    }
   },
   {
+   "id": "s:CONTROL EMPRESARIAL DE CAPITALES S.A. DE C.V.",
+   "type": "staker",
+   "label": "Control Empresarial de Capitales S.A. de C.V.",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 1
+   }
+  },
+  {
    "id": "s:DECHENG CAPITAL GLOBAL LIFE SCIENCES FUND V, L.P.",
    "type": "staker",
    "label": "Decheng Capital Global Life Sciences Fund V, L.P.",
@@ -1530,6 +1674,22 @@
     "co_hold": 0,
     "co_board": 0,
     "co_target": 3
+   }
+  },
+  {
+   "id": "s:DEEP TRACK CAPITAL, LP",
+   "type": "staker",
+   "label": "Deep Track Capital, LP",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 1
    }
   },
   {
@@ -1581,6 +1741,22 @@
    }
   },
   {
+   "id": "s:FITZGERALD MATTHEW LESLIE",
+   "type": "staker",
+   "label": "Fitzgerald Matthew Leslie",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 1
+   }
+  },
+  {
    "id": "s:FMR LLC",
    "type": "staker",
    "label": "FMR LLC",
@@ -1593,7 +1769,7 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 5
+    "co_target": 4
    }
   },
   {
@@ -1693,9 +1869,9 @@
    }
   },
   {
-   "id": "s:GUO LI",
+   "id": "s:GV 2021, L.P.",
    "type": "staker",
-   "label": "Guo Li",
+   "label": "GV 2021, L.P.",
    "zh_label": null,
    "lanes": [
     "13dg"
@@ -1705,23 +1881,7 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 2
-   }
-  },
-  {
-   "id": "s:HACK VC MANAGEMENT, LLC",
-   "type": "staker",
-   "label": "Hack VC Management, LLC",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 2
+    "co_target": 7
    }
   },
   {
@@ -1738,22 +1898,6 @@
     "co_hold": 0,
     "co_board": 0,
     "co_target": 1
-   }
-  },
-  {
-   "id": "s:HEINRICH MICHAEL",
-   "type": "staker",
-   "label": "Heinrich Michael",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 2
    }
   },
   {
@@ -1837,9 +1981,9 @@
    }
   },
   {
-   "id": "s:KARPUS MANAGEMENT, INC.",
+   "id": "s:KING STREET CAPITAL MANAGEMENT, L.P.",
    "type": "staker",
-   "label": "Karpus Management, Inc.",
+   "label": "KING STREET CAPITAL MANAGEMENT, L.P.",
    "zh_label": null,
    "lanes": [
     "13dg"
@@ -1853,9 +1997,9 @@
    }
   },
   {
-   "id": "s:KING STREET CAPITAL MANAGEMENT, L.P.",
+   "id": "s:KKR GROUP PARTNERSHIP L.P.",
    "type": "staker",
-   "label": "KING STREET CAPITAL MANAGEMENT, L.P.",
+   "label": "KKR Group Partnership L.P.",
    "zh_label": null,
    "lanes": [
     "13dg"
@@ -1865,13 +2009,13 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 2
+    "co_target": 7
    }
   },
   {
-   "id": "s:KRUBINER GAL",
+   "id": "s:LEGORRETA PABLO G.",
    "type": "staker",
-   "label": "Krubiner Gal",
+   "label": "Legorreta Pablo G.",
    "zh_label": null,
    "lanes": [
     "13dg"
@@ -1881,13 +2025,45 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 2
+    "co_target": 1
    }
   },
   {
-   "id": "s:LAU SATRIA",
+   "id": "s:LIM CHUN HOO",
    "type": "staker",
-   "label": "Lau Satria",
+   "label": "Lim Chun Hoo",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 1
+   }
+  },
+  {
+   "id": "s:LIM GERARD KIM MENG",
+   "type": "staker",
+   "label": "Lim Gerard Kim Meng",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 1
+   }
+  },
+  {
+   "id": "s:MEITAV INVESTMENT HOUSE LTD",
+   "type": "staker",
+   "label": "MEITAV INVESTMENT HOUSE LTD",
    "zh_label": null,
    "lanes": [
     "13dg"
@@ -1965,22 +2141,6 @@
    }
   },
   {
-   "id": "s:NR-PRL PARTNERS, LP",
-   "type": "staker",
-   "label": "NR-PRL Partners, LP",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 2
-   }
-  },
-  {
    "id": "s:OKTEM ALPER",
    "type": "staker",
    "label": "Oktem Alper",
@@ -1997,9 +2157,9 @@
    }
   },
   {
-   "id": "s:PARDO AVITAL",
+   "id": "s:ORBIMED ADVISORS LLC",
    "type": "staker",
-   "label": "Pardo Avital",
+   "label": "ORBIMED ADVISORS LLC",
    "zh_label": null,
    "lanes": [
     "13dg"
@@ -2009,7 +2169,7 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 2
+    "co_target": 7
    }
   },
   {
@@ -2042,22 +2202,6 @@
     "co_hold": 0,
     "co_board": 0,
     "co_target": 1
-   }
-  },
-  {
-   "id": "s:REIS-FARIA DANIEL",
-   "type": "staker",
-   "label": "Reis-Faria Daniel",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 2
    }
   },
   {
@@ -2105,7 +2249,7 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 2
+    "co_target": 1
    }
   },
   {
@@ -2173,57 +2317,9 @@
    }
   },
   {
-   "id": "s:STRATEGIC VALUE PARTNERS, L.P.",
-   "type": "staker",
-   "label": "Strategic Value Partners, L.P.",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 2
-   }
-  },
-  {
-   "id": "s:TO YAN",
-   "type": "staker",
-   "label": "TO YAN",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 2
-   }
-  },
-  {
    "id": "s:TWO SEAS CAPITAL LP",
    "type": "staker",
    "label": "Two Seas Capital LP",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 1
-   }
-  },
-  {
-   "id": "s:WBT VALUE LTD",
-   "type": "staker",
-   "label": "WBT Value Ltd",
    "zh_label": null,
    "lanes": [
     "13dg"
@@ -2253,41 +2349,9 @@
    }
   },
   {
-   "id": "s:WOLVERINE ASSET MANAGEMENT LLC",
-   "type": "staker",
-   "label": "WOLVERINE ASSET MANAGEMENT LLC",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 1
-   }
-  },
-  {
    "id": "s:Y.D. MORE INVESTMENTS LTD",
    "type": "staker",
    "label": "Y.D. More Investments Ltd",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 1
-   }
-  },
-  {
-   "id": "s:YULZARI YAHAV",
-   "type": "staker",
-   "label": "Yulzari Yahav",
    "zh_label": null,
    "lanes": [
     "13dg"
@@ -2334,19 +2398,6 @@
   }
  ],
  "edges": [
-  {
-   "a": "p:ADAM J. CHILL",
-   "b": "p:BERNARD M. BARUCH COLLEGE",
-   "type": "co_board",
-   "w": 1,
-   "shared": [
-    {
-     "company": "MUSTANG BIO, INC.",
-     "tk": "MBIO"
-    }
-   ],
-   "truncated": false
-  },
   {
    "a": "p:ADAM J. CHILL",
    "b": "p:LINDSAY A. ROSENWALD",
@@ -2426,19 +2477,6 @@
    "truncated": false
   },
   {
-   "a": "p:ALLEN A. SPIZZO",
-   "b": "p:ASHISH K. KULKARNI",
-   "type": "co_board",
-   "w": 1,
-   "shared": [
-    {
-     "company": "ASHLAND INC.",
-     "tk": "ASH"
-    }
-   ],
-   "truncated": false
-  },
-  {
    "a": "p:AMY B. MANSUE",
    "b": "p:PAY VERSUS PERFORMANCE",
    "type": "co_board",
@@ -2452,14 +2490,188 @@
    "truncated": false
   },
   {
-   "a": "p:ANDREW W. EVANS",
-   "b": "p:BHAVESH V. PATEL",
+   "a": "p:ANITA J. RIVAL",
+   "b": "p:CHRISTOPHER C. ERICSON",
    "type": "co_board",
-   "w": 1,
+   "w": 2,
    "shared": [
     {
-     "company": "Air Products & Chemicals, Inc.",
-     "tk": "APD"
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:ANITA J. RIVAL",
+   "b": "p:DAVID B. GOLUB",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:ANITA J. RIVAL",
+   "b": "p:GREGORY A. ROBBINS",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:ANITA J. RIVAL",
+   "b": "p:JOHN T. BAILY",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:ANITA J. RIVAL",
+   "b": "p:JONATHAN D. SIMMONS",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:ANITA J. RIVAL",
+   "b": "p:KENNETH F. BERNSTEIN",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:ANITA J. RIVAL",
+   "b": "p:LOFTON P. HOLDER",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:ANITA J. RIVAL",
+   "b": "p:MICHAEL J. FOX FOUNDATION",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:ANITA J. RIVAL",
+   "b": "p:ROBERT G. TUCHSCHERER",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:ANITA J. RIVAL",
+   "b": "p:TIMOTHY J. TOPICZ",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:ANITA J. RIVAL",
+   "b": "p:WILLIAM M. WEBSTER IV",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
     }
    ],
    "truncated": false
@@ -2478,110 +2690,6 @@
    "truncated": false
   },
   {
-   "a": "p:ANTHONY LAU",
-   "b": "p:AVTAR DHALIWAL",
-   "type": "co_board",
-   "w": 1,
-   "shared": [
-    {
-     "company": "iSpecimen Inc.",
-     "tk": "ISPC"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "p:ANTHONY W. OXLEY",
-   "b": "p:OUTSTANDING EQUITY AWARDS",
-   "type": "co_board",
-   "w": 1,
-   "shared": [
-    {
-     "company": "Forestar Group Inc.",
-     "tk": "FOR"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "p:ARIF SARWAT",
-   "b": "p:BENNETT KURTZ",
-   "type": "co_board",
-   "w": 1,
-   "shared": [
-    {
-     "company": "NEXTNRG, INC.",
-     "tk": "NXXT"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "p:ARTURO RODRIGUEZ",
-   "b": "p:DAVID E. LAZAR",
-   "type": "co_board",
-   "w": 1,
-   "shared": [
-    {
-     "company": "Aterian, Inc.",
-     "tk": "ATER"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "p:ARTURO RODRIGUEZ",
-   "b": "p:DAVID NATAN",
-   "type": "co_board",
-   "w": 1,
-   "shared": [
-    {
-     "company": "Aterian, Inc.",
-     "tk": "ATER"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "p:BERNARD M. BARUCH COLLEGE",
-   "b": "p:LINDSAY A. ROSENWALD",
-   "type": "co_board",
-   "w": 1,
-   "shared": [
-    {
-     "company": "MUSTANG BIO, INC.",
-     "tk": "MBIO"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "p:BERNARD M. BARUCH COLLEGE",
-   "b": "p:NEIL HERSKOWITZ",
-   "type": "co_board",
-   "w": 1,
-   "shared": [
-    {
-     "company": "MUSTANG BIO, INC.",
-     "tk": "MBIO"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "p:BILL J. WHITE",
-   "b": "p:JOSHUA SILVERMAN",
-   "type": "co_board",
-   "w": 1,
-   "shared": [
-    {
-     "company": "Q/C TECHNOLOGIES, INC.",
-     "tk": "QCLS"
-    }
-   ],
-   "truncated": false
-  },
-  {
    "a": "p:BRUCE T. BERNSTEIN",
    "b": "p:JOSHUA SILVERMAN",
    "type": "co_board",
@@ -2590,6 +2698,329 @@
     {
      "company": "TAO Synergies Inc.",
      "tk": "TAOX"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:CHRISTOPHER C. ERICSON",
+   "b": "p:DAVID B. GOLUB",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:CHRISTOPHER C. ERICSON",
+   "b": "p:GREGORY A. ROBBINS",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:CHRISTOPHER C. ERICSON",
+   "b": "p:JOHN T. BAILY",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:CHRISTOPHER C. ERICSON",
+   "b": "p:JONATHAN D. SIMMONS",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:CHRISTOPHER C. ERICSON",
+   "b": "p:KENNETH F. BERNSTEIN",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:CHRISTOPHER C. ERICSON",
+   "b": "p:LOFTON P. HOLDER",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:CHRISTOPHER C. ERICSON",
+   "b": "p:MICHAEL J. FOX FOUNDATION",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:CHRISTOPHER C. ERICSON",
+   "b": "p:ROBERT G. TUCHSCHERER",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:CHRISTOPHER C. ERICSON",
+   "b": "p:TIMOTHY J. TOPICZ",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:CHRISTOPHER C. ERICSON",
+   "b": "p:WILLIAM M. WEBSTER IV",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:DAVID B. GOLUB",
+   "b": "p:GREGORY A. ROBBINS",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:DAVID B. GOLUB",
+   "b": "p:JOHN T. BAILY",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:DAVID B. GOLUB",
+   "b": "p:JONATHAN D. SIMMONS",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:DAVID B. GOLUB",
+   "b": "p:KENNETH F. BERNSTEIN",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:DAVID B. GOLUB",
+   "b": "p:LOFTON P. HOLDER",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:DAVID B. GOLUB",
+   "b": "p:MICHAEL J. FOX FOUNDATION",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:DAVID B. GOLUB",
+   "b": "p:ROBERT G. TUCHSCHERER",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:DAVID B. GOLUB",
+   "b": "p:TIMOTHY J. TOPICZ",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:DAVID B. GOLUB",
+   "b": "p:WILLIAM M. WEBSTER IV",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
     }
    ],
    "truncated": false
@@ -2608,6 +3039,49 @@
    "truncated": false
   },
   {
+   "a": "p:EMPLOYMENT AGREEMENTS",
+   "b": "p:EXECUTIVE OFFICER",
+   "type": "co_board",
+   "w": 1,
+   "shared": [
+    {
+     "company": "BELLRING BRANDS, INC.",
+     "tk": "BRBR"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:EMPLOYMENT AGREEMENTS",
+   "b": "p:INSIDER PARTICIPATION",
+   "type": "co_board",
+   "w": 1,
+   "shared": [
+    {
+     "company": "Post Holdings, Inc.",
+     "tk": "POST"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:EMPLOYMENT AGREEMENTS",
+   "b": "p:ROBERT V. VITALE",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "BELLRING BRANDS, INC.",
+     "tk": "BRBR"
+    },
+    {
+     "company": "Post Holdings, Inc.",
+     "tk": "POST"
+    }
+   ],
+   "truncated": false
+  },
+  {
    "a": "p:EVAN M. GRAJ",
    "b": "p:WILLIAM W. SNYDER",
    "type": "co_board",
@@ -2619,6 +3093,487 @@
     },
     {
      "company": "PANTAGES CAPITAL ACQUISITION Corp",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:EXECUTIVE OFFICER",
+   "b": "p:OUTSTANDING EQUITY AWARDS",
+   "type": "co_board",
+   "w": 1,
+   "shared": [
+    {
+     "company": "Forestar Group Inc.",
+     "tk": "FOR"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:EXECUTIVE OFFICER",
+   "b": "p:ROBERT V. VITALE",
+   "type": "co_board",
+   "w": 1,
+   "shared": [
+    {
+     "company": "BELLRING BRANDS, INC.",
+     "tk": "BRBR"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:GREGORY A. ROBBINS",
+   "b": "p:JOHN T. BAILY",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:GREGORY A. ROBBINS",
+   "b": "p:JONATHAN D. SIMMONS",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:GREGORY A. ROBBINS",
+   "b": "p:KENNETH F. BERNSTEIN",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:GREGORY A. ROBBINS",
+   "b": "p:LOFTON P. HOLDER",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:GREGORY A. ROBBINS",
+   "b": "p:MICHAEL J. FOX FOUNDATION",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:GREGORY A. ROBBINS",
+   "b": "p:ROBERT G. TUCHSCHERER",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:GREGORY A. ROBBINS",
+   "b": "p:TIMOTHY J. TOPICZ",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:GREGORY A. ROBBINS",
+   "b": "p:WILLIAM M. WEBSTER IV",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:INSIDER PARTICIPATION",
+   "b": "p:ROBERT V. VITALE",
+   "type": "co_board",
+   "w": 1,
+   "shared": [
+    {
+     "company": "Post Holdings, Inc.",
+     "tk": "POST"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:JOHN T. BAILY",
+   "b": "p:JONATHAN D. SIMMONS",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:JOHN T. BAILY",
+   "b": "p:KENNETH F. BERNSTEIN",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:JOHN T. BAILY",
+   "b": "p:LOFTON P. HOLDER",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:JOHN T. BAILY",
+   "b": "p:MICHAEL J. FOX FOUNDATION",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:JOHN T. BAILY",
+   "b": "p:ROBERT G. TUCHSCHERER",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:JOHN T. BAILY",
+   "b": "p:TIMOTHY J. TOPICZ",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:JOHN T. BAILY",
+   "b": "p:WILLIAM M. WEBSTER IV",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:JONATHAN D. SIMMONS",
+   "b": "p:KENNETH F. BERNSTEIN",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:JONATHAN D. SIMMONS",
+   "b": "p:LOFTON P. HOLDER",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:JONATHAN D. SIMMONS",
+   "b": "p:MICHAEL J. FOX FOUNDATION",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:JONATHAN D. SIMMONS",
+   "b": "p:ROBERT G. TUCHSCHERER",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:JONATHAN D. SIMMONS",
+   "b": "p:TIMOTHY J. TOPICZ",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:JONATHAN D. SIMMONS",
+   "b": "p:WILLIAM M. WEBSTER IV",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:KENNETH F. BERNSTEIN",
+   "b": "p:LOFTON P. HOLDER",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:KENNETH F. BERNSTEIN",
+   "b": "p:MICHAEL J. FOX FOUNDATION",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:KENNETH F. BERNSTEIN",
+   "b": "p:ROBERT G. TUCHSCHERER",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:KENNETH F. BERNSTEIN",
+   "b": "p:TIMOTHY J. TOPICZ",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:KENNETH F. BERNSTEIN",
+   "b": "p:WILLIAM M. WEBSTER IV",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
      "tk": null
     }
    ],
@@ -2642,6 +3597,125 @@
    "truncated": false
   },
   {
+   "a": "p:LOFTON P. HOLDER",
+   "b": "p:MICHAEL J. FOX FOUNDATION",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:LOFTON P. HOLDER",
+   "b": "p:ROBERT G. TUCHSCHERER",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:LOFTON P. HOLDER",
+   "b": "p:TIMOTHY J. TOPICZ",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:LOFTON P. HOLDER",
+   "b": "p:WILLIAM M. WEBSTER IV",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:MICHAEL J. FOX FOUNDATION",
+   "b": "p:ROBERT G. TUCHSCHERER",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:MICHAEL J. FOX FOUNDATION",
+   "b": "p:TIMOTHY J. TOPICZ",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:MICHAEL J. FOX FOUNDATION",
+   "b": "p:WILLIAM M. WEBSTER IV",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
    "a": "p:OUTSTANDING EQUITY AWARDS",
    "b": "p:PAY VERSUS PERFORMANCE",
    "type": "co_board",
@@ -2650,6 +3724,57 @@
     {
      "company": "MICRON TECHNOLOGY INC",
      "tk": "MU"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:ROBERT G. TUCHSCHERER",
+   "b": "p:TIMOTHY J. TOPICZ",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:ROBERT G. TUCHSCHERER",
+   "b": "p:WILLIAM M. WEBSTER IV",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:TIMOTHY J. TOPICZ",
+   "b": "p:WILLIAM M. WEBSTER IV",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "GOLUB CAPITAL BDC, Inc.",
+     "tk": "GBDC"
+    },
+    {
+     "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
     }
    ],
    "truncated": false
@@ -23228,6 +24353,48 @@
   },
   {
    "a": "i:0001103804",
+   "b": "s:ACCESS INDUSTRIES MANAGEMENT, LLC",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "TREELINE BIOSCIENCES, INC.",
+     "tk": "LAB",
+     "forms": "SC 13D|SC 13D/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "i:0001103804",
+   "b": "s:ARCH VENTURE FUND XI, L.P.",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "TREELINE BIOSCIENCES, INC.",
+     "tk": "LAB",
+     "forms": "SC 13D|SC 13D/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "i:0001103804",
+   "b": "s:BILENKER JOSHUA H.",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "TREELINE BIOSCIENCES, INC.",
+     "tk": "LAB",
+     "forms": "SC 13D|SC 13D/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "i:0001103804",
    "b": "s:CASDIN CAPITAL, LLC",
    "type": "co_target",
    "w": 1,
@@ -23236,6 +24403,48 @@
      "target": "TREELINE BIOSCIENCES, INC.",
      "tk": "LAB",
      "forms": "SC 13D/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "i:0001103804",
+   "b": "s:GV 2021, L.P.",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "TREELINE BIOSCIENCES, INC.",
+     "tk": "LAB",
+     "forms": "SC 13D|SC 13D/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "i:0001103804",
+   "b": "s:KKR GROUP PARTNERSHIP L.P.",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "TREELINE BIOSCIENCES, INC.",
+     "tk": "LAB",
+     "forms": "SC 13D|SC 13D/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "i:0001103804",
+   "b": "s:ORBIMED ADVISORS LLC",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "TREELINE BIOSCIENCES, INC.",
+     "tk": "LAB",
+     "forms": "SC 13D|SC 13D/A"
     }
    ],
    "truncated": false
@@ -23325,6 +24534,90 @@
    "truncated": false
   },
   {
+   "a": "s:ACCESS INDUSTRIES MANAGEMENT, LLC",
+   "b": "s:ARCH VENTURE FUND XI, L.P.",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "TREELINE BIOSCIENCES, INC.",
+     "tk": "LAB",
+     "forms": "SC 13D"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:ACCESS INDUSTRIES MANAGEMENT, LLC",
+   "b": "s:BILENKER JOSHUA H.",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "TREELINE BIOSCIENCES, INC.",
+     "tk": "LAB",
+     "forms": "SC 13D"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:ACCESS INDUSTRIES MANAGEMENT, LLC",
+   "b": "s:CASDIN CAPITAL, LLC",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "TREELINE BIOSCIENCES, INC.",
+     "tk": "LAB",
+     "forms": "SC 13D|SC 13D/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:ACCESS INDUSTRIES MANAGEMENT, LLC",
+   "b": "s:GV 2021, L.P.",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "TREELINE BIOSCIENCES, INC.",
+     "tk": "LAB",
+     "forms": "SC 13D"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:ACCESS INDUSTRIES MANAGEMENT, LLC",
+   "b": "s:KKR GROUP PARTNERSHIP L.P.",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "TREELINE BIOSCIENCES, INC.",
+     "tk": "LAB",
+     "forms": "SC 13D"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:ACCESS INDUSTRIES MANAGEMENT, LLC",
+   "b": "s:ORBIMED ADVISORS LLC",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "TREELINE BIOSCIENCES, INC.",
+     "tk": "LAB",
+     "forms": "SC 13D"
+    }
+   ],
+   "truncated": false
+  },
+  {
    "a": "s:ADAR1 CAPITAL MANAGEMENT, LLC",
    "b": "s:FMR LLC",
    "type": "co_target",
@@ -23381,20 +24674,6 @@
    "truncated": false
   },
   {
-   "a": "s:ALLIANCEBERNSTEIN L.P.",
-   "b": "s:STRATEGIC VALUE PARTNERS, L.P.",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "New Fortress Energy Inc.",
-     "tk": "NFE",
-     "forms": "SC 13D/A|SC 13G/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
    "a": "s:ALPS ADVISORS INC",
    "b": "s:ALPS ETF TRUST",
    "type": "co_target",
@@ -23404,6 +24683,90 @@
      "target": "Hess Midstream LP",
      "tk": "HESM",
      "forms": "SC 13G/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:AMR RESOURCES SPONSOR LLC",
+   "b": "s:FITZGERALD MATTHEW LESLIE",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "AMR Resources Acquisition Corp.",
+     "tk": "AMAC",
+     "forms": "SC 13D|SC 13G"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:ARCH VENTURE FUND XI, L.P.",
+   "b": "s:BILENKER JOSHUA H.",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "TREELINE BIOSCIENCES, INC.",
+     "tk": "LAB",
+     "forms": "SC 13D"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:ARCH VENTURE FUND XI, L.P.",
+   "b": "s:CASDIN CAPITAL, LLC",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "TREELINE BIOSCIENCES, INC.",
+     "tk": "LAB",
+     "forms": "SC 13D|SC 13D/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:ARCH VENTURE FUND XI, L.P.",
+   "b": "s:GV 2021, L.P.",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "TREELINE BIOSCIENCES, INC.",
+     "tk": "LAB",
+     "forms": "SC 13D"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:ARCH VENTURE FUND XI, L.P.",
+   "b": "s:KKR GROUP PARTNERSHIP L.P.",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "TREELINE BIOSCIENCES, INC.",
+     "tk": "LAB",
+     "forms": "SC 13D"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:ARCH VENTURE FUND XI, L.P.",
+   "b": "s:ORBIMED ADVISORS LLC",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "TREELINE BIOSCIENCES, INC.",
+     "tk": "LAB",
+     "forms": "SC 13D"
     }
    ],
    "truncated": false
@@ -23445,6 +24808,20 @@
     {
      "target": "Remix Therapeutics, Inc.",
      "tk": "PASG",
+     "forms": "SC 13G"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:ATW SPAC MANAGEMENT LLC",
+   "b": "s:DEEP TRACK CAPITAL, LP",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "Rainier Acquisition Corp",
+     "tk": "RNAQ",
      "forms": "SC 13G"
     }
    ],
@@ -23493,15 +24870,57 @@
    "truncated": false
   },
   {
-   "a": "s:BODFORD ALVIN M.",
-   "b": "s:NR-PRL PARTNERS, LP",
+   "a": "s:BILENKER JOSHUA H.",
+   "b": "s:CASDIN CAPITAL, LLC",
    "type": "co_target",
    "w": 1,
    "shared": [
     {
-     "target": "Guerrilla RF, Inc.",
-     "tk": "GUER",
-     "forms": "SC 13D/A"
+     "target": "TREELINE BIOSCIENCES, INC.",
+     "tk": "LAB",
+     "forms": "SC 13D|SC 13D/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:BILENKER JOSHUA H.",
+   "b": "s:GV 2021, L.P.",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "TREELINE BIOSCIENCES, INC.",
+     "tk": "LAB",
+     "forms": "SC 13D"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:BILENKER JOSHUA H.",
+   "b": "s:KKR GROUP PARTNERSHIP L.P.",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "TREELINE BIOSCIENCES, INC.",
+     "tk": "LAB",
+     "forms": "SC 13D"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:BILENKER JOSHUA H.",
+   "b": "s:ORBIMED ADVISORS LLC",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "TREELINE BIOSCIENCES, INC.",
+     "tk": "LAB",
+     "forms": "SC 13D"
     }
    ],
    "truncated": false
@@ -23549,6 +24968,48 @@
    "truncated": false
   },
   {
+   "a": "s:CASDIN CAPITAL, LLC",
+   "b": "s:GV 2021, L.P.",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "TREELINE BIOSCIENCES, INC.",
+     "tk": "LAB",
+     "forms": "SC 13D|SC 13D/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:CASDIN CAPITAL, LLC",
+   "b": "s:KKR GROUP PARTNERSHIP L.P.",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "TREELINE BIOSCIENCES, INC.",
+     "tk": "LAB",
+     "forms": "SC 13D|SC 13D/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:CASDIN CAPITAL, LLC",
+   "b": "s:ORBIMED ADVISORS LLC",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "TREELINE BIOSCIENCES, INC.",
+     "tk": "LAB",
+     "forms": "SC 13D|SC 13D/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
    "a": "s:CHAN KAI FUNG",
    "b": "s:CHAN KAI SANG",
    "type": "co_target",
@@ -23558,6 +25019,20 @@
      "target": "ADDENTAX GROUP CORP.",
      "tk": "ATXG",
      "forms": "SC 13G"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:CLAL FINANCE & INSURANCE LTD.",
+   "b": "s:MEITAV INVESTMENT HOUSE LTD",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "TAT TECHNOLOGIES LTD",
+     "tk": "TATT",
+     "forms": "SC 13G|SC 13G/A"
     }
    ],
    "truncated": false
@@ -23600,6 +25075,20 @@
      "target": "Remix Therapeutics, Inc.",
      "tk": "PASG",
      "forms": "SC 13G"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:CONTROL EMPRESARIAL DE CAPITALES S.A. DE C.V.",
+   "b": "s:LEGORRETA PABLO G.",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "PROKIDNEY CORP.",
+     "tk": "PROK",
+     "forms": "SC 13D/A"
     }
    ],
    "truncated": false
@@ -23669,20 +25158,6 @@
     {
      "target": "Cardinal Infrastructure Group Inc.",
      "tk": "CDNL",
-     "forms": "SC 13G|SC 13G/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:FMR LLC",
-   "b": "s:WBT VALUE LTD",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Canada Goose Holdings Inc.",
-     "tk": "GOOS",
      "forms": "SC 13G|SC 13G/A"
     }
    ],
@@ -23759,71 +25234,29 @@
    "truncated": false
   },
   {
-   "a": "s:GUO LI",
-   "b": "s:LAU SATRIA",
+   "a": "s:GV 2021, L.P.",
+   "b": "s:KKR GROUP PARTNERSHIP L.P.",
    "type": "co_target",
    "w": 1,
    "shared": [
     {
-     "target": "AIOS Tech Inc.",
-     "tk": "AIOS",
-     "forms": "SC 13D|SC 13D/A"
+     "target": "TREELINE BIOSCIENCES, INC.",
+     "tk": "LAB",
+     "forms": "SC 13D"
     }
    ],
    "truncated": false
   },
   {
-   "a": "s:GUO LI",
-   "b": "s:TO YAN",
+   "a": "s:GV 2021, L.P.",
+   "b": "s:ORBIMED ADVISORS LLC",
    "type": "co_target",
    "w": 1,
    "shared": [
     {
-     "target": "AIOS Tech Inc.",
-     "tk": "AIOS",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:HACK VC MANAGEMENT, LLC",
-   "b": "s:HEINRICH MICHAEL",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "ZeroStack Corp.",
-     "tk": "ZSTK",
-     "forms": "SC 13D/A|SC 13G/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:HACK VC MANAGEMENT, LLC",
-   "b": "s:REIS-FARIA DANIEL",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "ZeroStack Corp.",
-     "tk": "ZSTK",
-     "forms": "SC 13D/A|SC 13G/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:HEINRICH MICHAEL",
-   "b": "s:REIS-FARIA DANIEL",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "ZeroStack Corp.",
-     "tk": "ZSTK",
-     "forms": "SC 13D/A"
+     "target": "TREELINE BIOSCIENCES, INC.",
+     "tk": "LAB",
+     "forms": "SC 13D"
     }
    ],
    "truncated": false
@@ -23857,71 +25290,43 @@
    "truncated": false
   },
   {
-   "a": "s:KARPUS MANAGEMENT, INC.",
-   "b": "s:WOLVERINE ASSET MANAGEMENT LLC",
+   "a": "s:KKR GROUP PARTNERSHIP L.P.",
+   "b": "s:ORBIMED ADVISORS LLC",
    "type": "co_target",
    "w": 1,
    "shared": [
     {
-     "target": "Globa Terra Acquisition Corp",
-     "tk": "GTERA",
-     "forms": "SC 13G/A"
+     "target": "TREELINE BIOSCIENCES, INC.",
+     "tk": "LAB",
+     "forms": "SC 13D"
     }
    ],
    "truncated": false
   },
   {
-   "a": "s:KING STREET CAPITAL MANAGEMENT, L.P.",
-   "b": "s:STRATEGIC VALUE PARTNERS, L.P.",
+   "a": "s:LIM CHUN HOO",
+   "b": "s:LIM GERARD KIM MENG",
    "type": "co_target",
    "w": 1,
    "shared": [
     {
-     "target": "New Fortress Energy Inc.",
-     "tk": "NFE",
-     "forms": "SC 13D|SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:KRUBINER GAL",
-   "b": "s:PARDO AVITAL",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Pagaya Technologies Ltd.",
-     "tk": "PGY",
+     "target": "Agroz Inc.",
+     "tk": "AGRZ",
      "forms": "SC 13D/A"
     }
    ],
    "truncated": false
   },
   {
-   "a": "s:KRUBINER GAL",
-   "b": "s:YULZARI YAHAV",
+   "a": "s:MEITAV INVESTMENT HOUSE LTD",
+   "b": "s:Y.D. MORE INVESTMENTS LTD",
    "type": "co_target",
    "w": 1,
    "shared": [
     {
-     "target": "Pagaya Technologies Ltd.",
-     "tk": "PGY",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:LAU SATRIA",
-   "b": "s:TO YAN",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "AIOS Tech Inc.",
-     "tk": "AIOS",
-     "forms": "SC 13D|SC 13D/A"
+     "target": "TAT TECHNOLOGIES LTD",
+     "tk": "TATT",
+     "forms": "SC 13G|SC 13G/A"
     }
    ],
    "truncated": false
@@ -23936,34 +25341,6 @@
      "target": "Lakewood-Amedex Biotherapeutics Inc.",
      "tk": "LABT",
      "forms": "SC 13G|SC 13G/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:NR-PRL PARTNERS, LP",
-   "b": "s:SALEM INVESTMENT PARTNERS V, LIMITED PARTNERSHIP",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Guerrilla RF, Inc.",
-     "tk": "GUER",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:PARDO AVITAL",
-   "b": "s:YULZARI YAHAV",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Pagaya Technologies Ltd.",
-     "tk": "PGY",
-     "forms": "SC 13D/A"
     }
    ],
    "truncated": false
@@ -23984,20 +25361,6 @@
   }
  ],
  "bridges": [
-  {
-   "tk": "ACHR",
-   "name": "Archer Aviation Inc.",
-   "in": [
-    "13f",
-    "13dg"
-   ],
-   "counts": {
-    "managers": 1,
-    "persons": 0,
-    "stakers": 1
-   },
-   "stock_routable": false
-  },
   {
    "tk": "AKAM",
    "name": "AKAMAI TECHNOLOGIES INC",
@@ -24050,24 +25413,10 @@
    ],
    "counts": {
     "managers": 1,
-    "persons": 2,
+    "persons": 1,
     "stakers": 1
    },
    "stock_routable": false
-  },
-  {
-   "tk": "BA",
-   "name": "BOEING CO",
-   "in": [
-    "13f",
-    "13dg"
-   ],
-   "counts": {
-    "managers": 3,
-    "persons": 0,
-    "stakers": 1
-   },
-   "stock_routable": true
   },
   {
    "tk": "BAC",
@@ -24138,20 +25487,6 @@
     "stakers": 1
    },
    "stock_routable": true
-  },
-  {
-   "tk": "FPS",
-   "name": "Forgent Power Solutions, Inc.",
-   "in": [
-    "13f",
-    "def14a"
-   ],
-   "counts": {
-    "managers": 1,
-    "persons": 1,
-    "stakers": 0
-   },
-   "stock_routable": false
   },
   {
    "tk": "GLNG",
@@ -24344,7 +25679,7 @@
    ],
    "counts": {
     "managers": 0,
-    "persons": 1,
+    "persons": 3,
     "stakers": 1
    },
    "stock_routable": false
@@ -24476,6 +25811,20 @@
    "stock_routable": false
   },
   {
+   "tk": "VNET",
+   "name": "VNET Group, Inc.",
+   "in": [
+    "13f",
+    "13dg"
+   ],
+   "counts": {
+    "managers": 1,
+    "persons": 0,
+    "stakers": 1
+   },
+   "stock_routable": false
+  },
+  {
    "tk": "VNOM",
    "name": "Viper Energy, Inc.",
    "in": [
@@ -24533,18 +25882,18 @@
   }
  ],
  "components": {
-  "n": 39,
-  "largest": 50
+  "n": 35,
+  "largest": 56
  },
  "windows": {
   "form13f_quarter": "2026-06-30",
   "stakes_visible_dates": {
    "start": "2026-12-01",
-   "end": "2026-12-14"
+   "end": "2026-12-15"
   },
   "smart_money_visible_dates": {
-   "start": "2026-12-07",
-   "end": "2026-12-14"
+   "start": "2026-12-08",
+   "end": "2026-12-15"
   }
  },
  "coverage": {
@@ -24554,7 +25903,7 @@
    "isolated_managers": 0
   },
   "def14a": {
-   "basis": "top_persons export: 50 most-seated of 538 upstream persons; 101/150 filings with persons (67.3%)",
+   "basis": "top_persons export: 50 most-seated of 554 upstream persons; 105/150 filings with persons (70.0%)",
    "same_name_merges_possible": true
   },
   "13dg": {
@@ -24563,5 +25912,5 @@
   }
  },
  "methodology": "Force-camp relationship graph DERIVED at export time from four COMMITTED panels (form13f x def14a_persons x stakes_13g union smart_money) \u2014 zero new fetches, display-only. Edges are pairwise projections over as-filed disclosure facts: co_hold = two curated managers' VISIBLE BOOKS (latest quarter, up to 50 positions each; the full books are larger) share a position key (ticker, else CUSIP); co_board = two proxy-statement top persons seat the same company (exact company-name match resolves the ticker); co_target = two different filers INDEPENDENTLY SEPARATELY FILED stakes converging on the same target issuer within the visible SC 13D/13G windows. Identity rule: a window filer merges into an institution node ONLY when its trimmed-uppercase name equals a curated manager's name exactly \u2014 no fuzzy matching, no name list. The three overlaps are factual coincidences of separate filings: joint filings stay verbatim (members NOT DECOMPOSED), no COORDINATION is implied and no consortium claim is made. Weights are integer counts of shared items (lists capped at 8, truncated flag set beyond). Coverage is bounded by construction \u2014 see the coverage.basis strings (visible books, a 50-person proxy export over the newest filings, latest filing windows only). A restatement of public SEC EDGAR disclosures only: NO PRICES, NO RETURNS, no performance claims; never part of any OOS pipeline.",
- "snapshot_ts": "2026-12-15T11:21:56.221782+00:00"
+ "snapshot_ts": "2026-12-16T10:59:17.668756+00:00"
 }

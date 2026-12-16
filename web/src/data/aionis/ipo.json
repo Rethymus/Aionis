@@ -1,20 +1,20 @@
 {
   "status": "ok",
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "window": {
     "start": "2026-04-27",
-    "end": "2026-12-14"
+    "end": "2026-12-15"
   },
-  "issuers": 715,
-  "total": 1721,
+  "issuers": 716,
+  "total": 1727,
   "by_status": {
-    "filed": 1414,
+    "filed": 1420,
     "priced": 307
   },
   "by_form": {
     "424B4": 307,
-    "S-1": 608,
-    "S-1/A": 806
+    "S-1": 610,
+    "S-1/A": 810
   },
   "offer_price_parsed": 68,
   "offer_price_meta": {
@@ -39,6 +39,60 @@
     "target_as_of": "2026-12-09"
   },
   "filings": [
+    {
+      "company": "BirchBioMed Inc.",
+      "ticker": "BRBM",
+      "filed_date": "2026-12-15",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1670747/000149315226056874/0001493152-26-056874-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Our Bond, Inc.",
+      "ticker": "OBAI",
+      "filed_date": "2026-12-15",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1756064/000149315226056865/0001493152-26-056865-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Superplanet, Inc.",
+      "ticker": "SUPA",
+      "filed_date": "2026-12-15",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1621672/000143774926039840/0001437749-26-039840-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Alopexx, Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-15",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1880995/000121390026129488/0001213900-26-129488-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "American Barrick Gold Corp",
+      "ticker": "ABGC",
+      "filed_date": "2026-12-15",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2162540/000119312526497719/0001193125-26-497719-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Earlens Corp",
+      "ticker": "EARS",
+      "filed_date": "2026-12-15",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1490171/000119312526496491/0001193125-26-496491-index.htm",
+      "offer_price": null
+    },
     {
       "company": "Game Foundry Ai Inc",
       "ticker": "",
@@ -10784,62 +10838,8 @@
       "status": "filed",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/2122392/000182912626006527/0001829126-26-006527-index.htm",
       "offer_price": null
-    },
-    {
-      "company": "OceanLight Acquisition Corp",
-      "ticker": "",
-      "filed_date": "2026-06-16",
-      "form": "S-1",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2137679/000182912626006500/0001829126-26-006500-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "bioAffinity Technologies, Inc.",
-      "ticker": "",
-      "filed_date": "2026-06-16",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226028877/0001493152-26-028877-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Market Technology Acquisition Corp",
-      "ticker": "",
-      "filed_date": "2026-06-16",
-      "form": "S-1",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2133136/000121390026069333/0001213900-26-069333-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Flash Sports & Media Holdings, Inc.",
-      "ticker": "UGRO",
-      "filed_date": "2026-06-16",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1706524/000121390026069301/0001213900-26-069301-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Hyperliquid Strategies Inc",
-      "ticker": "PURR",
-      "filed_date": "2026-06-16",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2078856/000119312526272886/0001193125-26-272886-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "CTT PHARMACEUTICAL HOLDINGS, INC.",
-      "ticker": "CTTH",
-      "filed_date": "2026-06-16",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1035422/000117152026000144/0001171520-26-000144-index.htm",
-      "offer_price": null
     }
   ],
   "methodology": "US IPO registration/pricing stream \u2014 SEC EDGAR EFTS whole-market form-level queries (public domain, 17 U.S.C. \u00a7105), fixed ~120-day window, filed-date point-in-time, one row per accession (an S-1/A amendment is a new filing, never a silent overwrite). Status is derived from the immutable form type: S-1 / S-1/A = filed (registration statement on file); 424B4 = priced (the statutory final prospectus under Securities Act Rule 424(b)(4) is filed after pricing \u2014 its appearance marks a priced offering). Offer price is a BOUNDED second-stage extraction, not full coverage: only the newest \u226480 priced (424B4) filings are walked politely (\u22652.1 s spacing, hard request budget disclosed in offer_price_meta.requests), their EDGAR index + primary document fetched, and the cover page regex-parsed with graded confidence \u2014 EXACT (single final printed price \u2192 exported), LOW (draft/range wording near the label \u2192 value withheld, counted, never guessed) and NO-MATCH; every unparsed row stays offer_price=null with its EDGAR index link. Share count, proceeds, and expected listing date are NOT extracted at any tier. Honest scope disclosures: (2) the 424B4 form-level catch includes priced follow-on offerings by already-listed issuers (e.g. S-3 shelf takedowns), not only first-day IPOs \u2014 this panel is the registration/pricing STREAM, not a curated IPO list; (3) no company-level state machine is applied (rows are filing-level). Ticker is parsed from the EDGAR display name where present; pre-symbol S-1 filers carry none (empty, never guessed). Counts are FILING counts, not company counts. Display-only, exploratory, not a research claim; NOT part of any OOS pipeline.",
-  "snapshot_ts": "2026-12-15T11:21:11.113139+00:00"
+  "snapshot_ts": "2026-12-16T10:58:49.273257+00:00"
 }

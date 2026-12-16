@@ -2,6 +2,426 @@
   "methodology": "Recent SC 13D institutional stake filings (SEC EDGAR, filed-date point-in-time). Public domain, permissive. Two sources: EFTS full-text search for 2015\u21922024-12 (filer + target + ticker), and the EDGAR daily crawler index for 2024-12\u2192today. The daily index lists a filing under EVERY covered company (subject AND filer entities), so rows are deduped per accession: the listed company is the subject (ticker backfilled OFFLINE from the cached SEC company_tickers snapshot \u2014 current-snapshot display label, not as-of-filing \u2014 plus the frozen EFTS name map), and the co-indexed names surface as the filer. Filings on unlisted targets (funds, LLCs, individuals) or with several listed candidates honestly keep an empty ticker / placeholder filer (counted in data_health.source_health). Real data; descriptive display, not an Aionis research claim. Percent-of-class fields (pct_now / pct_prev) are regex-parsed from each filing's primary document for the VISIBLE rows only (bounded second stage: structured cover-page tag first, then the 'Percent of class' label, then the 'X.X% of the ... class' narrative; amendments carry pct_prev from 'previous X%'-style sentences only) \u2014 misses stay honest nulls, counted in data_health.source_health. pct_status is DERIVED from parsed values only: exited = an explicit parsed 0, below_5 = a parsed value < 5; a null pct never yields a status. Group filings show the FIRST reporting person's cover-page percentage.",
   "recent_filings": [
     {
+      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
+      "target": "ACCESS INDUSTRIES MANAGEMENT, LLC",
+      "ticker": "",
+      "date": "2026-12-15",
+      "form": "SC 13D",
+      "is_amendment": false,
+      "url": "http://www.sec.gov/Archives/edgar/data/1508226/0001193125-26-498009-index.htm",
+      "pct_now": 14.8,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
+      "target": "Talawar Tx Inc.",
+      "ticker": "",
+      "date": "2026-12-15",
+      "form": "SC 13D",
+      "is_amendment": false,
+      "url": "http://www.sec.gov/Archives/edgar/data/2140859/0001193125-26-498009-index.htm",
+      "pct_now": 14.8,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "ACCESS INDUSTRIES MANAGEMENT, LLC",
+      "target": "TREELINE BIOSCIENCES, INC.",
+      "ticker": "LAB",
+      "date": "2026-12-15",
+      "form": "SC 13D",
+      "is_amendment": false,
+      "url": "http://www.sec.gov/Archives/edgar/data/1162194/0001193125-26-498097-index.htm",
+      "pct_now": 11.5,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "Stachowiak Raymond C",
+      "target": "AMERICAN SHARED HOSPITAL SERVICES",
+      "ticker": "AMS",
+      "date": "2026-12-15",
+      "form": "SC 13D/A",
+      "is_amendment": true,
+      "url": "http://www.sec.gov/Archives/edgar/data/744825/0001437749-26-039953-index.htm",
+      "pct_now": 36.4,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "Fitzgerald Matthew Leslie",
+      "target": "AMR Resources Acquisition Corp.",
+      "ticker": "AMAC",
+      "date": "2026-12-15",
+      "form": "SC 13D",
+      "is_amendment": false,
+      "url": "http://www.sec.gov/Archives/edgar/data/2110119/0001213900-26-129748-index.htm",
+      "pct_now": 25.8,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "ARCH Venture Fund XI, L.P.",
+      "target": "TREELINE BIOSCIENCES, INC.",
+      "ticker": "LAB",
+      "date": "2026-12-15",
+      "form": "SC 13D",
+      "is_amendment": false,
+      "url": "http://www.sec.gov/Archives/edgar/data/1162194/0001012975-26-001180-index.htm",
+      "pct_now": 7.4,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "Lim Chun Hoo",
+      "target": "Agroz Inc.",
+      "ticker": "AGRZ",
+      "date": "2026-12-15",
+      "form": "SC 13D/A",
+      "is_amendment": true,
+      "url": "http://www.sec.gov/Archives/edgar/data/2009233/0001213900-26-129698-index.htm",
+      "pct_now": 6.98,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "Lim Gerard Kim Meng",
+      "target": "Agroz Inc.",
+      "ticker": "AGRZ",
+      "date": "2026-12-15",
+      "form": "SC 13D/A",
+      "is_amendment": true,
+      "url": "http://www.sec.gov/Archives/edgar/data/2009233/0001213900-26-129704-index.htm",
+      "pct_now": 14.18,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "Anson Funds Management LP",
+      "target": "Lovesac Co",
+      "ticker": "LOVE",
+      "date": "2026-12-15",
+      "form": "SC 13D/A",
+      "is_amendment": true,
+      "url": "http://www.sec.gov/Archives/edgar/data/1701758/0001193125-26-497494-index.htm",
+      "pct_now": 8.3,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
+      "target": "BHAV Acquisition Corp II",
+      "ticker": "",
+      "date": "2026-12-15",
+      "form": "SC 13D/A",
+      "is_amendment": true,
+      "url": "http://www.sec.gov/Archives/edgar/data/2142627/0001185185-26-006064-index.htm",
+      "pct_now": 25.55,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
+      "target": "BHAV Partners II LLC",
+      "ticker": "",
+      "date": "2026-12-15",
+      "form": "SC 13D/A",
+      "is_amendment": true,
+      "url": "http://www.sec.gov/Archives/edgar/data/2142629/0001185185-26-006064-index.htm",
+      "pct_now": 25.55,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "Bain Capital Prairie, LLC",
+      "target": "LINCOLN NATIONAL CORP",
+      "ticker": "LNC",
+      "date": "2026-12-15",
+      "form": "SC 13D/A",
+      "is_amendment": true,
+      "url": "http://www.sec.gov/Archives/edgar/data/59558/0001193125-26-498059-index.htm",
+      "pct_now": 9.9,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "LION FUND, L.P.",
+      "target": "Biglari Holdings Inc.",
+      "ticker": "BH",
+      "date": "2026-12-15",
+      "form": "SC 13D/A",
+      "is_amendment": true,
+      "url": "http://www.sec.gov/Archives/edgar/data/1726173/0000921895-26-003343-index.htm",
+      "pct_now": 73.7,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "Bilenker Joshua H.",
+      "target": "TREELINE BIOSCIENCES, INC.",
+      "ticker": "LAB",
+      "date": "2026-12-15",
+      "form": "SC 13D",
+      "is_amendment": false,
+      "url": "http://www.sec.gov/Archives/edgar/data/1162194/0001104659-26-137357-index.htm",
+      "pct_now": 5.7,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "Boehler Adam",
+      "target": "Privia Health Group, Inc.",
+      "ticker": "PRVA",
+      "date": "2026-12-15",
+      "form": "SC 13D/A",
+      "is_amendment": true,
+      "url": "http://www.sec.gov/Archives/edgar/data/1759655/0000950103-26-019323-index.htm",
+      "pct_now": 4.79,
+      "pct_prev": null,
+      "pct_status": "below_5"
+    },
+    {
+      "filer": "ICAHN CARL C",
+      "target": "CVR ENERGY INC",
+      "ticker": "CVI",
+      "date": "2026-12-15",
+      "form": "SC 13D/A",
+      "is_amendment": true,
+      "url": "http://www.sec.gov/Archives/edgar/data/1376139/0001193125-26-498040-index.htm",
+      "pct_now": 58.0,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "Cohen Ryan",
+      "target": "GameStop Corp.",
+      "ticker": "GME",
+      "date": "2026-12-15",
+      "form": "SC 13D/A",
+      "is_amendment": true,
+      "url": "http://www.sec.gov/Archives/edgar/data/1326380/0000921895-26-003336-index.htm",
+      "pct_now": 8.4,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "Comora Mark S",
+      "target": "OPAL Fuels Inc.",
+      "ticker": "OPAL",
+      "date": "2026-12-15",
+      "form": "SC 13D/A",
+      "is_amendment": true,
+      "url": "http://www.sec.gov/Archives/edgar/data/1842279/0001213900-26-129834-index.htm",
+      "pct_now": 83.5,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "Control Empresarial de Capitales S.A. de C.V.",
+      "target": "PROKIDNEY CORP.",
+      "ticker": "PROK",
+      "date": "2026-12-15",
+      "form": "SC 13D/A",
+      "is_amendment": true,
+      "url": "http://www.sec.gov/Archives/edgar/data/1850270/0001140361-26-048199-index.htm",
+      "pct_now": 27.6,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "Equinox Partners Investment Management LLC",
+      "target": "Silvercrest Asset Management Group Inc.",
+      "ticker": "SAMG",
+      "date": "2026-12-15",
+      "form": "SC 13D/A",
+      "is_amendment": true,
+      "url": "http://www.sec.gov/Archives/edgar/data/1549966/0001013594-26-001272-index.htm",
+      "pct_now": 12.9,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "OAK HILL ADVISORS LP",
+      "target": "Expro Ltd",
+      "ticker": "XPRO",
+      "date": "2026-12-15",
+      "form": "SC 13D/A",
+      "is_amendment": true,
+      "url": "http://www.sec.gov/Archives/edgar/data/2126198/0000919574-26-008464-index.htm",
+      "pct_now": 10.4,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "Foglia Stephanie Athena",
+      "target": "Mistras Group, Inc.",
+      "ticker": "MG",
+      "date": "2026-12-15",
+      "form": "SC 13D/A",
+      "is_amendment": true,
+      "url": "http://www.sec.gov/Archives/edgar/data/1436126/0002082289-26-000016-index.htm",
+      "pct_now": 16.2,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "GV 2021, L.P.",
+      "target": "TREELINE BIOSCIENCES, INC.",
+      "ticker": "LAB",
+      "date": "2026-12-15",
+      "form": "SC 13D",
+      "is_amendment": false,
+      "url": "http://www.sec.gov/Archives/edgar/data/1162194/0001104659-26-137361-index.htm",
+      "pct_now": 7.7,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "Stevens Gregg",
+      "target": "IT TECH PACKAGING, INC.",
+      "ticker": "ITP",
+      "date": "2026-12-15",
+      "form": "SC 13D",
+      "is_amendment": false,
+      "url": "http://www.sec.gov/Archives/edgar/data/1358190/0002170180-26-000001-index.htm",
+      "pct_now": 5.1,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "Saba Capital Management, L.P.",
+      "target": "JAPAN SMALLER CAPITALIZATION FUND INC",
+      "ticker": "JOF",
+      "date": "2026-12-15",
+      "form": "SC 13D/A",
+      "is_amendment": true,
+      "url": "http://www.sec.gov/Archives/edgar/data/859796/0001062993-26-006555-index.htm",
+      "pct_now": 11.73,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "KKR Group Partnership L.P.",
+      "target": "TREELINE BIOSCIENCES, INC.",
+      "ticker": "LAB",
+      "date": "2026-12-15",
+      "form": "SC 13D",
+      "is_amendment": false,
+      "url": "http://www.sec.gov/Archives/edgar/data/1162194/0001140361-26-048171-index.htm",
+      "pct_now": 2.3,
+      "pct_prev": null,
+      "pct_status": "below_5"
+    },
+    {
+      "filer": "Legorreta Pablo G.",
+      "target": "PROKIDNEY CORP.",
+      "ticker": "PROK",
+      "date": "2026-12-15",
+      "form": "SC 13D/A",
+      "is_amendment": true,
+      "url": "http://www.sec.gov/Archives/edgar/data/1850270/0001011438-26-000757-index.htm",
+      "pct_now": 33.5,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "Ultranav International ApS",
+      "target": "Navigator Holdings Ltd.",
+      "ticker": "NVGS",
+      "date": "2026-12-15",
+      "form": "SC 13D/A",
+      "is_amendment": true,
+      "url": "http://www.sec.gov/Archives/edgar/data/1581804/0001104659-26-137319-index.htm",
+      "pct_now": 35.5,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "Nova Aura Ltd",
+      "target": "Rapid Line Inc.",
+      "ticker": "RPDL",
+      "date": "2026-12-15",
+      "form": "SC 13D/A",
+      "is_amendment": true,
+      "url": "http://www.sec.gov/Archives/edgar/data/1910975/0002086415-26-000002-index.htm",
+      "pct_now": 68.8,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "ORBIMED ADVISORS LLC",
+      "target": "TREELINE BIOSCIENCES, INC.",
+      "ticker": "LAB",
+      "date": "2026-12-15",
+      "form": "SC 13D",
+      "is_amendment": false,
+      "url": "http://www.sec.gov/Archives/edgar/data/1162194/0000947871-26-001102-index.htm",
+      "pct_now": 9.3,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "Rodrigues Dominic",
+      "target": "PROVECTUS BIOPHARMACEUTICALS, INC.",
+      "ticker": "PVCT",
+      "date": "2026-12-15",
+      "form": "SC 13D/A",
+      "is_amendment": true,
+      "url": "http://www.sec.gov/Archives/edgar/data/315545/0001493152-26-056796-index.htm",
+      "pct_now": 6.9,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "Zhou Bin",
+      "target": "Planet Green Holdings Corp.",
+      "ticker": "PLAG",
+      "date": "2026-12-15",
+      "form": "SC 13D/A",
+      "is_amendment": true,
+      "url": "http://www.sec.gov/Archives/edgar/data/1117057/0001213900-26-129760-index.htm",
+      "pct_now": 31.99,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "Ren Yinan",
+      "target": "YYForce Inc.",
+      "ticker": "YYGH",
+      "date": "2026-12-15",
+      "form": "SC 13D/A",
+      "is_amendment": true,
+      "url": "http://www.sec.gov/Archives/edgar/data/1985337/0002148796-26-000001-index.htm",
+      "pct_now": null,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "SUBIN NEIL S",
+      "target": "Scully Royalty Ltd.",
+      "ticker": "SRL",
+      "date": "2026-12-15",
+      "form": "SC 13D/A",
+      "is_amendment": true,
+      "url": "http://www.sec.gov/Archives/edgar/data/16859/0001213900-26-129870-index.htm",
+      "pct_now": 12.7,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "TORO 18 HOLDINGS LLC",
+      "target": "UNIVERSAL ELECTRONICS INC",
+      "ticker": "UEIC",
+      "date": "2026-12-15",
+      "form": "SC 13D/A",
+      "is_amendment": true,
+      "url": "http://www.sec.gov/Archives/edgar/data/101984/0000921895-26-003342-index.htm",
+      "pct_now": 4.2,
+      "pct_prev": null,
+      "pct_status": "below_5"
+    },
+    {
       "filer": "ARCH Venture Fund XII, L.P.",
       "target": "Neumora Therapeutics, Inc.",
       "ticker": "NMRA",
@@ -9,7 +429,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1885522/0001193125-26-496365-index.htm",
-      "pct_now": null,
+      "pct_now": 19.9,
       "pct_prev": null,
       "pct_status": null
     },
@@ -21,7 +441,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1817241/0001346824-26-000310-index.htm",
-      "pct_now": null,
+      "pct_now": 37.4,
       "pct_prev": null,
       "pct_status": null
     },
@@ -33,7 +453,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/746514/0001104659-26-136951-index.htm",
-      "pct_now": null,
+      "pct_now": 31.7,
       "pct_prev": null,
       "pct_status": null
     },
@@ -45,7 +465,7 @@
       "form": "SC 13D",
       "is_amendment": false,
       "url": "http://www.sec.gov/Archives/edgar/data/51434/0001628280-26-079064-index.htm",
-      "pct_now": null,
+      "pct_now": 19.9,
       "pct_prev": null,
       "pct_status": null
     },
@@ -57,7 +477,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1573767/0001213900-26-129373-index.htm",
-      "pct_now": null,
+      "pct_now": 24.1,
       "pct_prev": null,
       "pct_status": null
     },
@@ -69,7 +489,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/2047692/0001213900-26-129373-index.htm",
-      "pct_now": null,
+      "pct_now": 24.1,
       "pct_prev": null,
       "pct_status": null
     },
@@ -81,7 +501,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1469395/0002022936-26-000023-index.htm",
-      "pct_now": null,
+      "pct_now": 15.4,
       "pct_prev": null,
       "pct_status": null
     },
@@ -93,9 +513,9 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1451505/0001729638-26-000010-index.htm",
-      "pct_now": null,
+      "pct_now": 4.5,
       "pct_prev": null,
-      "pct_status": null
+      "pct_status": "below_5"
     },
     {
       "filer": "Saba Capital Management, L.P.",
@@ -105,7 +525,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/858706/0001062993-26-006520-index.htm",
-      "pct_now": null,
+      "pct_now": 26.69,
       "pct_prev": null,
       "pct_status": null
     },
@@ -117,7 +537,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1801834/0001079973-26-001615-index.htm",
-      "pct_now": null,
+      "pct_now": 9.716,
       "pct_prev": null,
       "pct_status": null
     },
@@ -129,7 +549,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1141964/0001214659-26-015397-index.htm",
-      "pct_now": null,
+      "pct_now": 69.9,
       "pct_prev": null,
       "pct_status": null
     },
@@ -141,7 +561,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1441449/0001140361-26-048072-index.htm",
-      "pct_now": null,
+      "pct_now": 97.08,
       "pct_prev": null,
       "pct_status": null
     },
@@ -153,7 +573,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/2020354/0001140361-26-048072-index.htm",
-      "pct_now": null,
+      "pct_now": 97.08,
       "pct_prev": null,
       "pct_status": null
     },
@@ -165,7 +585,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1856725/0001699737-26-000028-index.htm",
-      "pct_now": null,
+      "pct_now": 5.0,
       "pct_prev": null,
       "pct_status": null
     },
@@ -177,7 +597,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1738699/0001213900-26-129311-index.htm",
-      "pct_now": null,
+      "pct_now": 89.0,
       "pct_prev": null,
       "pct_status": null
     },
@@ -189,7 +609,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/2101411/0001213900-26-129311-index.htm",
-      "pct_now": null,
+      "pct_now": 89.0,
       "pct_prev": null,
       "pct_status": null
     },
@@ -201,9 +621,9 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1564180/0001085146-26-000968-index.htm",
-      "pct_now": null,
+      "pct_now": 4.8,
       "pct_prev": null,
-      "pct_status": null
+      "pct_status": "below_5"
     },
     {
       "filer": "Saba Capital Management, L.P.",
@@ -213,7 +633,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1057861/0001062993-26-006497-index.htm",
-      "pct_now": null,
+      "pct_now": 6.73,
       "pct_prev": null,
       "pct_status": null
     },
@@ -225,9 +645,9 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1819574/0001104659-26-136557-index.htm",
-      "pct_now": null,
+      "pct_now": 1.9,
       "pct_prev": null,
-      "pct_status": null
+      "pct_status": "below_5"
     },
     {
       "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
@@ -237,7 +657,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1895316/0001104659-26-136502-index.htm",
-      "pct_now": null,
+      "pct_now": 99.0,
       "pct_prev": null,
       "pct_status": null
     },
@@ -249,7 +669,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1480561/0001104659-26-136502-index.htm",
-      "pct_now": null,
+      "pct_now": 99.0,
       "pct_prev": null,
       "pct_status": null
     },
@@ -285,7 +705,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1981599/0001539497-26-003324-index.htm",
-      "pct_now": null,
+      "pct_now": 6.28,
       "pct_prev": null,
       "pct_status": null
     },
@@ -297,7 +717,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1842279/0001213900-26-129040-index.htm",
-      "pct_now": null,
+      "pct_now": 83.4,
       "pct_prev": null,
       "pct_status": null
     },
@@ -309,9 +729,9 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1860871/0001123292-26-001659-index.htm",
-      "pct_now": null,
+      "pct_now": 2.74,
       "pct_prev": null,
-      "pct_status": null
+      "pct_status": "below_5"
     },
     {
       "filer": "Docler Holding S.a r.l.",
@@ -321,7 +741,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1803914/0002044274-26-000008-index.htm",
-      "pct_now": null,
+      "pct_now": 19.6,
       "pct_prev": null,
       "pct_status": null
     },
@@ -333,7 +753,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1704711/0000921895-26-003329-index.htm",
-      "pct_now": null,
+      "pct_now": 9.1,
       "pct_prev": null,
       "pct_status": null
     },
@@ -345,7 +765,7 @@
       "form": "SC 13D",
       "is_amendment": false,
       "url": "http://www.sec.gov/Archives/edgar/data/1207179/0001104659-26-136489-index.htm",
-      "pct_now": null,
+      "pct_now": 9.0,
       "pct_prev": null,
       "pct_status": null
     },
@@ -357,7 +777,7 @@
       "form": "SC 13D",
       "is_amendment": false,
       "url": "http://www.sec.gov/Archives/edgar/data/1967631/0001213900-26-128643-index.htm",
-      "pct_now": null,
+      "pct_now": 13.9,
       "pct_prev": null,
       "pct_status": null
     },
@@ -369,7 +789,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/862022/0002159114-26-000002-index.htm",
-      "pct_now": null,
+      "pct_now": 6.2,
       "pct_prev": null,
       "pct_status": null
     },
@@ -381,7 +801,7 @@
       "form": "SC 13D",
       "is_amendment": false,
       "url": "http://www.sec.gov/Archives/edgar/data/1749723/0000895345-26-000519-index.htm",
-      "pct_now": null,
+      "pct_now": 14.7,
       "pct_prev": null,
       "pct_status": null
     },
@@ -393,7 +813,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/835011/0001140361-26-047859-index.htm",
-      "pct_now": null,
+      "pct_now": 30.3,
       "pct_prev": null,
       "pct_status": null
     },
@@ -405,9 +825,9 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1776111/0000947871-26-001100-index.htm",
-      "pct_now": null,
+      "pct_now": 4.2,
       "pct_prev": null,
-      "pct_status": null
+      "pct_status": "below_5"
     },
     {
       "filer": "Two Seas Capital LP",
@@ -417,9 +837,9 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/798528/0000902664-26-004833-index.htm",
-      "pct_now": null,
+      "pct_now": 2.0,
       "pct_prev": null,
-      "pct_status": null
+      "pct_status": "below_5"
     },
     {
       "filer": "PAINE SCHWARTZ FOOD CHAIN FUND V GP, LTD.",
@@ -429,7 +849,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1934114/0001140361-26-047761-index.htm",
-      "pct_now": null,
+      "pct_now": 69.3,
       "pct_prev": null,
       "pct_status": null
     },
@@ -441,7 +861,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1817229/0001346824-26-000306-index.htm",
-      "pct_now": null,
+      "pct_now": 18.4,
       "pct_prev": null,
       "pct_status": null
     },
@@ -453,7 +873,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1065521/0001493152-26-056398-index.htm",
-      "pct_now": null,
+      "pct_now": 30.4,
       "pct_prev": null,
       "pct_status": null
     },
@@ -465,7 +885,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1837240/0001493152-26-056398-index.htm",
-      "pct_now": null,
+      "pct_now": 30.4,
       "pct_prev": null,
       "pct_status": null
     },
@@ -477,7 +897,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1795851/0001663577-26-000398-index.htm",
-      "pct_now": null,
+      "pct_now": 35.4,
       "pct_prev": null,
       "pct_status": null
     },
@@ -489,7 +909,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1370416/0001193125-26-493296-index.htm",
-      "pct_now": null,
+      "pct_now": 8.8,
       "pct_prev": null,
       "pct_status": null
     },
@@ -501,7 +921,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1370755/0001062993-26-006481-index.htm",
-      "pct_now": null,
+      "pct_now": 11.08,
       "pct_prev": null,
       "pct_status": null
     },
@@ -513,7 +933,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1504234/0001062993-26-006482-index.htm",
-      "pct_now": null,
+      "pct_now": 8.42,
       "pct_prev": null,
       "pct_status": null
     },
@@ -525,7 +945,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1162194/0000919574-26-008423-index.htm",
-      "pct_now": null,
+      "pct_now": 8.6,
       "pct_prev": null,
       "pct_status": null
     },
@@ -537,7 +957,7 @@
       "form": "SC 13D",
       "is_amendment": false,
       "url": "http://www.sec.gov/Archives/edgar/data/2092592/0001140361-26-047594-index.htm",
-      "pct_now": null,
+      "pct_now": 39.9,
       "pct_prev": null,
       "pct_status": null
     },
@@ -549,7 +969,7 @@
       "form": "SC 13D",
       "is_amendment": false,
       "url": "http://www.sec.gov/Archives/edgar/data/1446698/0001140361-26-047594-index.htm",
-      "pct_now": null,
+      "pct_now": 39.9,
       "pct_prev": null,
       "pct_status": null
     },
@@ -561,7 +981,7 @@
       "form": "SC 13D",
       "is_amendment": false,
       "url": "http://www.sec.gov/Archives/edgar/data/1544227/0002088183-26-000002-index.htm",
-      "pct_now": null,
+      "pct_now": 18.1,
       "pct_prev": null,
       "pct_status": null
     },
@@ -573,7 +993,7 @@
       "form": "SC 13D",
       "is_amendment": false,
       "url": "http://www.sec.gov/Archives/edgar/data/1801834/0001178913-26-005646-index.htm",
-      "pct_now": null,
+      "pct_now": 5.2,
       "pct_prev": null,
       "pct_status": null
     },
@@ -585,7 +1005,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1840776/0001193125-26-493277-index.htm",
-      "pct_now": null,
+      "pct_now": 39.7,
       "pct_prev": null,
       "pct_status": null
     },
@@ -597,9 +1017,9 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1116463/0000945621-26-001520-index.htm",
-      "pct_now": null,
+      "pct_now": 1.4,
       "pct_prev": null,
-      "pct_status": null
+      "pct_status": "below_5"
     },
     {
       "filer": "JATT Ventures II L.P.",
@@ -609,7 +1029,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/2112446/0001213900-26-128520-index.htm",
-      "pct_now": null,
+      "pct_now": 21.6,
       "pct_prev": null,
       "pct_status": null
     },
@@ -621,7 +1041,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1801834/0001079973-26-001604-index.htm",
-      "pct_now": null,
+      "pct_now": 9.716,
       "pct_prev": null,
       "pct_status": null
     },
@@ -633,7 +1053,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/50471/0001437749-26-039419-index.htm",
-      "pct_now": null,
+      "pct_now": 49.8,
       "pct_prev": null,
       "pct_status": null
     },
@@ -645,7 +1065,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1004989/0001437749-26-039419-index.htm",
-      "pct_now": null,
+      "pct_now": 49.8,
       "pct_prev": null,
       "pct_status": null
     },
@@ -657,7 +1077,7 @@
       "form": "SC 13D",
       "is_amendment": false,
       "url": "http://www.sec.gov/Archives/edgar/data/2137779/0002137808-26-000007-index.htm",
-      "pct_now": null,
+      "pct_now": 17.2,
       "pct_prev": null,
       "pct_status": null
     },
@@ -669,7 +1089,7 @@
       "form": "SC 13D",
       "is_amendment": false,
       "url": "http://www.sec.gov/Archives/edgar/data/2137808/0002137808-26-000007-index.htm",
-      "pct_now": null,
+      "pct_now": 17.2,
       "pct_prev": null,
       "pct_status": null
     },
@@ -681,7 +1101,7 @@
       "form": "SC 13D",
       "is_amendment": false,
       "url": "http://www.sec.gov/Archives/edgar/data/1503290/0001062993-26-006484-index.htm",
-      "pct_now": null,
+      "pct_now": 6.33,
       "pct_prev": null,
       "pct_status": null
     },
@@ -693,9 +1113,9 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1162194/0000905148-26-005276-index.htm",
-      "pct_now": null,
+      "pct_now": 2.5,
       "pct_prev": null,
-      "pct_status": null
+      "pct_status": "below_5"
     },
     {
       "filer": "Vega SAS",
@@ -705,7 +1125,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/839923/0001104659-26-136357-index.htm",
-      "pct_now": null,
+      "pct_now": 9.9,
       "pct_prev": null,
       "pct_status": null
     },
@@ -717,7 +1137,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1266806/0001753926-26-002379-index.htm",
-      "pct_now": null,
+      "pct_now": 51.5,
       "pct_prev": null,
       "pct_status": null
     },
@@ -729,9 +1149,9 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1564180/0001085146-26-000966-index.htm",
-      "pct_now": null,
+      "pct_now": 4.8,
       "pct_prev": null,
-      "pct_status": null
+      "pct_status": "below_5"
     },
     {
       "filer": "AFRICK ANDREW",
@@ -741,7 +1161,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/766792/0001493152-26-056041-index.htm",
-      "pct_now": null,
+      "pct_now": 22.0,
       "pct_prev": null,
       "pct_status": null
     },
@@ -753,7 +1173,7 @@
       "form": "SC 13D",
       "is_amendment": false,
       "url": "http://www.sec.gov/Archives/edgar/data/1603993/0001213900-26-127860-index.htm",
-      "pct_now": null,
+      "pct_now": 71.02,
       "pct_prev": null,
       "pct_status": null
     },
@@ -765,7 +1185,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1895262/0000950103-26-019041-index.htm",
-      "pct_now": null,
+      "pct_now": 20.01,
       "pct_prev": null,
       "pct_status": null
     },
@@ -777,7 +1197,7 @@
       "form": "SC 13D",
       "is_amendment": false,
       "url": "http://www.sec.gov/Archives/edgar/data/2159308/0000950103-26-019065-index.htm",
-      "pct_now": null,
+      "pct_now": 49.7,
       "pct_prev": null,
       "pct_status": null
     },
@@ -789,7 +1209,7 @@
       "form": "SC 13D",
       "is_amendment": false,
       "url": "http://www.sec.gov/Archives/edgar/data/1907709/0000950103-26-019065-index.htm",
-      "pct_now": null,
+      "pct_now": 49.7,
       "pct_prev": null,
       "pct_status": null
     },
@@ -801,7 +1221,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/910612/0000904853-26-000007-index.htm",
-      "pct_now": null,
+      "pct_now": 6.5,
       "pct_prev": null,
       "pct_status": null
     },
@@ -813,7 +1233,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1816007/0001193125-26-491484-index.htm",
-      "pct_now": null,
+      "pct_now": 44.1,
       "pct_prev": null,
       "pct_status": null
     },
@@ -825,7 +1245,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1832487/0001437749-26-039283-index.htm",
-      "pct_now": null,
+      "pct_now": 9.8,
       "pct_prev": null,
       "pct_status": null
     },
@@ -837,7 +1257,7 @@
       "form": "SC 13D",
       "is_amendment": false,
       "url": "http://www.sec.gov/Archives/edgar/data/1624512/0001213900-26-127983-index.htm",
-      "pct_now": null,
+      "pct_now": 19.8,
       "pct_prev": null,
       "pct_status": null
     },
@@ -849,9 +1269,9 @@
       "form": "SC 13D",
       "is_amendment": false,
       "url": "http://www.sec.gov/Archives/edgar/data/1532619/0002005138-26-000015-index.htm",
-      "pct_now": null,
+      "pct_now": 1.2,
       "pct_prev": null,
-      "pct_status": null
+      "pct_status": "below_5"
     },
     {
       "filer": "Comora Mark S",
@@ -861,7 +1281,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1842279/0001213900-26-127879-index.htm",
-      "pct_now": null,
+      "pct_now": 83.4,
       "pct_prev": null,
       "pct_status": null
     },
@@ -873,7 +1293,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1852767/0001213900-26-128057-index.htm",
-      "pct_now": null,
+      "pct_now": 19.2,
       "pct_prev": null,
       "pct_status": null
     },
@@ -885,7 +1305,7 @@
       "form": "SC 13D",
       "is_amendment": false,
       "url": "http://www.sec.gov/Archives/edgar/data/1070732/0001062993-26-006464-index.htm",
-      "pct_now": null,
+      "pct_now": 5.86,
       "pct_prev": null,
       "pct_status": null
     },
@@ -897,7 +1317,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1549966/0001013594-26-001259-index.htm",
-      "pct_now": null,
+      "pct_now": 11.7,
       "pct_prev": null,
       "pct_status": null
     },
@@ -909,7 +1329,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1919776/0001569866-26-000026-index.htm",
-      "pct_now": null,
+      "pct_now": 20.8,
       "pct_prev": null,
       "pct_status": null
     },
@@ -921,7 +1341,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/313364/0002030533-26-000006-index.htm",
-      "pct_now": null,
+      "pct_now": 21.0,
       "pct_prev": null,
       "pct_status": null
     },
@@ -933,9 +1353,9 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1832487/0001437749-26-039284-index.htm",
-      "pct_now": null,
+      "pct_now": 4.9,
       "pct_prev": null,
-      "pct_status": null
+      "pct_status": "below_5"
     },
     {
       "filer": "STEEL PARTNERS HOLDINGS L.P.",
@@ -945,7 +1365,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1738827/0000921895-26-003327-index.htm",
-      "pct_now": null,
+      "pct_now": 9.9,
       "pct_prev": null,
       "pct_status": null
     },
@@ -957,7 +1377,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1995807/0001193125-26-492407-index.htm",
-      "pct_now": null,
+      "pct_now": 59.4,
       "pct_prev": null,
       "pct_status": null
     },
@@ -969,7 +1389,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1852767/0001213900-26-128056-index.htm",
-      "pct_now": null,
+      "pct_now": 18.7,
       "pct_prev": null,
       "pct_status": null
     },
@@ -981,9 +1401,9 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1041368/0001013594-26-001257-index.htm",
-      "pct_now": null,
+      "pct_now": 3.6,
       "pct_prev": null,
-      "pct_status": null
+      "pct_status": "below_5"
     },
     {
       "filer": "Silvercape Investments Ltd",
@@ -993,7 +1413,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1040130/0001213900-26-127852-index.htm",
-      "pct_now": null,
+      "pct_now": 11.6,
       "pct_prev": null,
       "pct_status": null
     },
@@ -1005,9 +1425,9 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/1793663/0001193125-26-492113-index.htm",
-      "pct_now": null,
+      "pct_now": 3.1,
       "pct_prev": null,
-      "pct_status": null
+      "pct_status": "below_5"
     },
     {
       "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
@@ -1017,427 +1437,7 @@
       "form": "SC 13D/A",
       "is_amendment": true,
       "url": "http://www.sec.gov/Archives/edgar/data/2046200/0001104659-26-135694-index.htm",
-      "pct_now": null,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
-      "target": "BlueArc Capital Management, LLC",
-      "ticker": "",
-      "date": "2026-12-08",
-      "form": "SC 13D/A",
-      "is_amendment": true,
-      "url": "http://www.sec.gov/Archives/edgar/data/2097963/0001104659-26-135694-index.htm",
-      "pct_now": null,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
-      "target": "Archer Aviation Inc.",
-      "ticker": "ACHR",
-      "date": "2026-12-08",
-      "form": "SC 13D",
-      "is_amendment": false,
-      "url": "http://www.sec.gov/Archives/edgar/data/1824502/0001193125-26-491269-index.htm",
-      "pct_now": null,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
-      "target": "BOEING CO",
-      "ticker": "BA",
-      "date": "2026-12-08",
-      "form": "SC 13D",
-      "is_amendment": false,
-      "url": "http://www.sec.gov/Archives/edgar/data/12927/0001193125-26-491269-index.htm",
-      "pct_now": null,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "SCHWARTZ NORMAN D",
-      "target": "BIO-RAD LABORATORIES, INC.",
-      "ticker": "BIO",
-      "date": "2026-12-08",
-      "form": "SC 13D/A",
-      "is_amendment": true,
-      "url": "http://www.sec.gov/Archives/edgar/data/12208/0000012208-26-000069-index.htm",
-      "pct_now": null,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "Bravemorning Ltd",
-      "target": "Tron Inc.",
-      "ticker": "TRON",
-      "date": "2026-12-08",
-      "form": "SC 13D/A",
-      "is_amendment": true,
-      "url": "http://www.sec.gov/Archives/edgar/data/1956744/0001493152-26-055864-index.htm",
-      "pct_now": null,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
-      "target": "Brookfield Corp Ltd.",
-      "ticker": "",
-      "date": "2026-12-08",
-      "form": "SC 13D",
-      "is_amendment": false,
-      "url": "http://www.sec.gov/Archives/edgar/data/2161815/0001104659-26-135691-index.htm",
-      "pct_now": null,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
-      "target": "Partners Value Investments L.P.",
-      "ticker": "",
-      "date": "2026-12-08",
-      "form": "SC 13D",
-      "is_amendment": false,
-      "url": "http://www.sec.gov/Archives/edgar/data/1162777/0001104659-26-135691-index.htm",
-      "pct_now": null,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "Fairmount Funds Management LLC",
-      "target": "CRESCENT BIOPHARMA, INC.",
-      "ticker": "CBIO",
-      "date": "2026-12-08",
-      "form": "SC 13D/A",
-      "is_amendment": true,
-      "url": "http://www.sec.gov/Archives/edgar/data/1253689/0001104659-26-135621-index.htm",
-      "pct_now": null,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "ICAHN CARL C",
-      "target": "Centuri Holdings, Inc.",
-      "ticker": "CTRI",
-      "date": "2026-12-08",
-      "form": "SC 13D/A",
-      "is_amendment": true,
-      "url": "http://www.sec.gov/Archives/edgar/data/1981599/0001539497-26-003272-index.htm",
-      "pct_now": null,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
-      "target": "DeFi Capital Markets, Inc.",
-      "ticker": "UUU",
-      "date": "2026-12-08",
-      "form": "SC 13D/A",
-      "is_amendment": true,
-      "url": "http://www.sec.gov/Archives/edgar/data/102109/0000921895-26-003325-index.htm",
-      "pct_now": null,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
-      "target": "Hyperscale Data, Inc.",
-      "ticker": "GPUS",
-      "date": "2026-12-08",
-      "form": "SC 13D/A",
-      "is_amendment": true,
-      "url": "http://www.sec.gov/Archives/edgar/data/896493/0000921895-26-003325-index.htm",
-      "pct_now": null,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "Saba Capital Management, L.P.",
-      "target": "ELLSWORTH GROWTH & INCOME FUND LTD",
-      "ticker": "ECF",
-      "date": "2026-12-08",
-      "form": "SC 13D/A",
-      "is_amendment": true,
-      "url": "http://www.sec.gov/Archives/edgar/data/793040/0001062993-26-006446-index.htm",
-      "pct_now": null,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "SCOTT JAMES R",
-      "target": "FIRST INTERSTATE BANCSYSTEM INC",
-      "ticker": "FIBK",
-      "date": "2026-12-08",
-      "form": "SC 13D/A",
-      "is_amendment": true,
-      "url": "http://www.sec.gov/Archives/edgar/data/860413/0001493152-26-055803-index.htm",
-      "pct_now": null,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "Fung & Tun Ltd",
-      "target": "Masonglory Ltd",
-      "ticker": "MSGY",
-      "date": "2026-12-08",
-      "form": "SC 13D/A",
-      "is_amendment": true,
-      "url": "http://www.sec.gov/Archives/edgar/data/2020228/0001185185-26-005850-index.htm",
-      "pct_now": null,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "Gates Capital Management, Inc.",
-      "target": "XBP Global Holdings, Inc.",
-      "ticker": "XBP",
-      "date": "2026-12-08",
-      "form": "SC 13D/A",
-      "is_amendment": true,
-      "url": "http://www.sec.gov/Archives/edgar/data/1839530/0000902664-26-004781-index.htm",
-      "pct_now": null,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "NR-PRL Partners, LP",
-      "target": "Guerrilla RF, Inc.",
-      "ticker": "GUER",
-      "date": "2026-12-08",
-      "form": "SC 13D/A",
-      "is_amendment": true,
-      "url": "http://www.sec.gov/Archives/edgar/data/1832487/0001437749-26-039168-index.htm",
-      "pct_now": null,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "Heinrich Michael",
-      "target": "ZeroStack Corp.",
-      "ticker": "ZSTK",
-      "date": "2026-12-08",
-      "form": "SC 13D/A",
-      "is_amendment": true,
-      "url": "http://www.sec.gov/Archives/edgar/data/1790169/0000912282-26-001620-index.htm",
-      "pct_now": null,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "ICAHN CARL C",
-      "target": "MONRO, INC.",
-      "ticker": "MNRO",
-      "date": "2026-12-08",
-      "form": "SC 13D/A",
-      "is_amendment": true,
-      "url": "http://www.sec.gov/Archives/edgar/data/876427/0001539497-26-003274-index.htm",
-      "pct_now": null,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "SINO LION VENTURES Ltd",
-      "target": "Indaptus Therapeutics, Inc.",
-      "ticker": "INDP",
-      "date": "2026-12-08",
-      "form": "SC 13D/A",
-      "is_amendment": true,
-      "url": "http://www.sec.gov/Archives/edgar/data/1857044/0001829126-26-013245-index.htm",
-      "pct_now": null,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "J&F S.A.",
-      "target": "JBS N.V.",
-      "ticker": "JBS",
-      "date": "2026-12-08",
-      "form": "SC 13D",
-      "is_amendment": false,
-      "url": "http://www.sec.gov/Archives/edgar/data/1791942/0001213900-26-127727-index.htm",
-      "pct_now": null,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "Krubiner Gal",
-      "target": "Pagaya Technologies Ltd.",
-      "ticker": "PGY",
-      "date": "2026-12-08",
-      "form": "SC 13D/A",
-      "is_amendment": true,
-      "url": "http://www.sec.gov/Archives/edgar/data/1883085/0001628280-26-077997-index.htm",
-      "pct_now": null,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "Lee Keng Jie",
-      "target": "Steakholder Foods Ltd.",
-      "ticker": "STKH",
-      "date": "2026-12-08",
-      "form": "SC 13D/A",
-      "is_amendment": true,
-      "url": "http://www.sec.gov/Archives/edgar/data/1828098/0002159490-26-000002-index.htm",
-      "pct_now": null,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "Wang Xing",
-      "target": "Li Auto Inc.",
-      "ticker": "LI",
-      "date": "2026-12-08",
-      "form": "SC 13D/A",
-      "is_amendment": true,
-      "url": "http://www.sec.gov/Archives/edgar/data/1791706/0001818599-26-000006-index.htm",
-      "pct_now": null,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
-      "target": "Metaplanet Inc.",
-      "ticker": "MPJPY",
-      "date": "2026-12-08",
-      "form": "SC 13D",
-      "is_amendment": false,
-      "url": "http://www.sec.gov/Archives/edgar/data/2100603/0001193125-26-491340-index.htm",
-      "pct_now": null,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
-      "target": "Superplanet, Inc.",
-      "ticker": "SLE",
-      "date": "2026-12-08",
-      "form": "SC 13D",
-      "is_amendment": false,
-      "url": "http://www.sec.gov/Archives/edgar/data/1621672/0001193125-26-491340-index.htm",
-      "pct_now": null,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "Strategic Value Partners, L.P.",
-      "target": "New Fortress Energy Inc.",
-      "ticker": "NFE",
-      "date": "2026-12-08",
-      "form": "SC 13D/A",
-      "is_amendment": true,
-      "url": "http://www.sec.gov/Archives/edgar/data/1749723/0001193125-26-491298-index.htm",
-      "pct_now": null,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "Pardo Avital",
-      "target": "Pagaya Technologies Ltd.",
-      "ticker": "PGY",
-      "date": "2026-12-08",
-      "form": "SC 13D/A",
-      "is_amendment": true,
-      "url": "http://www.sec.gov/Archives/edgar/data/1883085/0001628280-26-078003-index.htm",
-      "pct_now": null,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "Yulzari Yahav",
-      "target": "Pagaya Technologies Ltd.",
-      "ticker": "PGY",
-      "date": "2026-12-08",
-      "form": "SC 13D/A",
-      "is_amendment": true,
-      "url": "http://www.sec.gov/Archives/edgar/data/1883085/0001628280-26-078006-index.htm",
-      "pct_now": null,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "Reis-Faria Daniel",
-      "target": "ZeroStack Corp.",
-      "ticker": "ZSTK",
-      "date": "2026-12-08",
-      "form": "SC 13D/A",
-      "is_amendment": true,
-      "url": "http://www.sec.gov/Archives/edgar/data/1790169/0000912282-26-001621-index.htm",
-      "pct_now": null,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "683 Capital Partners, LP",
-      "target": "KNOT Offshore Partners LP",
-      "ticker": "KNOP",
-      "date": "2026-12-07",
-      "form": "SC 13D/A",
-      "is_amendment": true,
-      "url": "http://www.sec.gov/Archives/edgar/data/1564180/0001085146-26-000965-index.htm",
-      "pct_now": null,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "Guo Li",
-      "target": "AIOS Tech Inc.",
-      "ticker": "AIOS",
-      "date": "2026-12-07",
-      "form": "SC 13D/A",
-      "is_amendment": true,
-      "url": "http://www.sec.gov/Archives/edgar/data/1603993/0001213900-26-127289-index.htm",
-      "pct_now": null,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "TO YAN",
-      "target": "AIOS Tech Inc.",
-      "ticker": "AIOS",
-      "date": "2026-12-07",
-      "form": "SC 13D/A",
-      "is_amendment": true,
-      "url": "http://www.sec.gov/Archives/edgar/data/1603993/0001213900-26-127290-index.htm",
-      "pct_now": null,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "ATG Capital Opportunities Fund LP",
-      "target": "Empery Digital Inc.",
-      "ticker": "EMPD",
-      "date": "2026-12-07",
-      "form": "SC 13D/A",
-      "is_amendment": true,
-      "url": "http://www.sec.gov/Archives/edgar/data/1829794/0000921895-26-003319-index.htm",
-      "pct_now": null,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "Wu Yuao",
-      "target": "Amber International Holding Ltd",
-      "ticker": "AMBR",
-      "date": "2026-12-07",
-      "form": "SC 13D/A",
-      "is_amendment": true,
-      "url": "http://www.sec.gov/Archives/edgar/data/1697818/0001104659-26-134992-index.htm",
-      "pct_now": null,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "Mateen Justin",
-      "target": "American Bitcoin Corp.",
-      "ticker": "ABTC",
-      "date": "2026-12-07",
-      "form": "SC 13D",
-      "is_amendment": false,
-      "url": "http://www.sec.gov/Archives/edgar/data/1755953/0001193125-26-490053-index.htm",
-      "pct_now": null,
+      "pct_now": 30.1,
       "pct_prev": null,
       "pct_status": null
     }
@@ -1445,7 +1445,7 @@
   "active_filers": [
     {
       "filer": "Saba Capital Management, L.P.",
-      "count": 268
+      "count": 269
     },
     {
       "filer": "BANK OF AMERICA CORP /DE/  (BAC, BAC-PB, BAC-PE, BAC-PK, BAC-PL, BAC-PM, BAC-PN, BAC-PO, BAC-PP, BML-PG, BML-PH, BML-PJ, BML-PL)",
@@ -1461,7 +1461,7 @@
     },
     {
       "filer": "ICAHN CARL C",
-      "count": 97
+      "count": 98
     },
     {
       "filer": "FRANKLIN RESOURCES INC  (BEN)",
@@ -1484,9 +1484,9 @@
       "count": 58
     }
   ],
-  "total_filings": 15745,
-  "n_filers": 3414,
-  "latest_date": "2026-12-14",
+  "total_filings": 15780,
+  "n_filers": 3420,
+  "latest_date": "2026-12-15",
   "yearly": [
     {
       "year": 2015,
@@ -1534,8 +1534,8 @@
     },
     {
       "year": 2026,
-      "filings": 5774
+      "filings": 5809
     }
   ],
-  "snapshot_ts": "2026-12-15T11:21:44.210418+00:00"
+  "snapshot_ts": "2026-12-16T10:59:07.232107+00:00"
 }

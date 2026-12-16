@@ -1,13 +1,13 @@
 {
   "status": "ok",
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-15",
   "window": {
     "start": "2026-05-01",
-    "end": "2026-12-10"
+    "end": "2026-12-15"
   },
   "issuers": 50,
-  "total": 374,
-  "unclassified": 12,
+  "total": 381,
+  "unclassified": 13,
   "by_category": {
     "agreement_termination": 2,
     "charter_amendment": 9,
@@ -17,16 +17,97 @@
     "financial_obligation": 7,
     "major_agreement": 8,
     "merger_completion": 1,
-    "officer_changes": 88,
+    "officer_changes": 90,
     "other": 4,
-    "other_events": 59,
-    "reg_fd": 31,
-    "results": 112,
+    "other_events": 60,
+    "reg_fd": 33,
+    "results": 113,
     "security_terms": 4,
-    "unclassified": 12,
+    "unclassified": 13,
     "vote_results": 28
   },
   "events": [
+    {
+      "ticker": "JPM",
+      "company": "JPMORGAN CHASE & CO",
+      "filing_date": "2026-12-15",
+      "form": "8-K",
+      "items": [
+        "8.01",
+        "9.01"
+      ],
+      "category": "other_events",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/19617/000119312526497514/d167159d8k.htm"
+    },
+    {
+      "ticker": "UNH",
+      "company": "UNITEDHEALTH GROUP INC",
+      "filing_date": "2026-12-15",
+      "form": "8-K",
+      "items": [
+        "7.01"
+      ],
+      "category": "reg_fd",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000288/unh-20261215.htm"
+    },
+    {
+      "ticker": "PFE",
+      "company": "PFIZER INC",
+      "filing_date": "2026-12-15",
+      "form": "8-K",
+      "items": [
+        "7.01",
+        "9.01"
+      ],
+      "category": "reg_fd",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000139/pfe-20261215.htm"
+    },
+    {
+      "ticker": "AXP",
+      "company": "AMERICAN EXPRESS CO",
+      "filing_date": "2026-12-15",
+      "form": "8-K",
+      "items": [],
+      "category": "unclassified",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000454/axp-20261215.htm"
+    },
+    {
+      "ticker": "JNJ",
+      "company": "JOHNSON & JOHNSON",
+      "filing_date": "2026-12-14",
+      "form": "8-K",
+      "items": [
+        "5.02",
+        "9.01"
+      ],
+      "category": "officer_changes",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000221/jnj-20261214.htm"
+    },
+    {
+      "ticker": "KO",
+      "company": "COCA COLA CO",
+      "filing_date": "2026-12-14",
+      "form": "8-K",
+      "items": [
+        "5.02",
+        "9.01"
+      ],
+      "category": "officer_changes",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/21344/000155278126000573/e26465_ko-8k.htm"
+    },
+    {
+      "ticker": "ORCL",
+      "company": "ORACLE CORP",
+      "filing_date": "2026-12-14",
+      "form": "8-K",
+      "items": [
+        "2.02",
+        "8.01",
+        "9.01"
+      ],
+      "category": "results",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-20261214.htm"
+    },
     {
       "ticker": "COST",
       "company": "COSTCO WHOLESALE CORP /NEW",
@@ -4500,5 +4581,5 @@
     }
   ],
   "methodology": "SEC Form 8-K current reports \u2014 the legally mandated material-event disclosure (public domain, 17 U.S.C. \u00a7105), due within 4 business days of the event. Panel streams a bounded 50 large-cap issuer set (5 mega-cap seed + v2 20 + v3 25 across financials, payments, healthcare, staples, energy, industrials, tech/comm \u2014 breadth expansions 2026-08-22; still bounded, NOT full market; XOM carries both its pre-succession CIK and the 2026-07-01 8-K12B successor entity) since 2026-05-01; each row links the EDGAR primary document. Items are regex-extracted from the primary doc (nbsp/thin-space entities normalized) and mapped to ONE category by a rare-material-first precedence (delisting > merger completion > control change > non-reliance > officer changes > ... > exhibits); the full item list is preserved per row. Documents whose items cannot be extracted are counted as unclassified \u2014 never guessed. Filing-date point-in-time; 8-K/A amendments are new accessions (immutable). Display-only, not a research claim; NOT part of any OOS pipeline.",
-  "snapshot_ts": "2026-12-15T11:21:10.865582+00:00"
+  "snapshot_ts": "2026-12-16T10:58:49.102856+00:00"
 }
