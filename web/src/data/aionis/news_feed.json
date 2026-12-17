@@ -1,19 +1,15 @@
 {
   "status": "ok",
-  "as_of": "2026-12-16T07:30:00Z",
+  "as_of": "2026-12-16T21:15:00Z",
   "window": {
-    "start": "2026-11-16",
+    "start": "2026-11-20",
     "end": "2026-12-16"
   },
   "query": "(\"stock market\" OR \"S&P 500\" OR \"Federal Reserve\") sourcelang:eng | sourcelang:zho domainis:wallstreetcn.com",
-  "total": 1558,
-  "n_sources": 546,
-  "n_zho": 70,
+  "total": 1556,
+  "n_sources": 544,
+  "n_zho": 72,
   "by_day": [
-    {
-      "date": "2026-11-16",
-      "count": 4
-    },
     {
       "date": "2026-11-20",
       "count": 219
@@ -96,10 +92,28 @@
     },
     {
       "date": "2026-12-16",
-      "count": 11
+      "count": 13
     }
   ],
   "items": [
+    {
+      "seendate": "2026-12-16T21:15:00Z",
+      "title": "5000\u4ebf\u5408\u4f5c\u9996\u7b14 \uff1f Anthropic\u636e\u79f0\u6d3d\u8c08170\u4ebf\u7f8e\u5143\u503a\u52a1\u878d\u8d44\u8d2d\u4e70\u82f1\u4f1f\u8fbe\u82af\u7247",
+      "url": "https://wallstreetcn.com/articles/3788281",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-16T21:15:00Z",
+      "title": "\u62a5\u9053 \uff1a \u7f8e\u56fd\u53f8\u6cd5\u90e8\u906dAI\u7f51\u7edc\u653b\u51fb \uff0c \u5fae\u8f6fIIS\u6f0f\u6d1e\u6ce2\u53ca\u5168\u740356\u56fd",
+      "url": "https://wallstreetcn.com/articles/3788282",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
     {
       "seendate": "2026-12-16T07:30:00Z",
       "title": "InCred Holdings , Veritas Finance make subdued stock market debut",
@@ -1431,26 +1445,8 @@
       "language": "English",
       "lang": "eng",
       "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "Fed raises interest rates : What it could mean for your mortgage or car loan",
-      "url": "https://www.foxla.com/news/fed-rate-decision-interest-hike",
-      "domain": "foxla.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-09T23:45:00Z",
-      "title": "Fed rate hike will impact credit card users , but you can get proactive",
-      "url": "https://www.paradisepost.com/2026/12/09/fed-rate-hike-credit-cards/",
-      "domain": "paradisepost.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
     }
   ],
   "methodology": "GDELT Doc 2.0 artlist \u2014 a machine index of worldwide news. TWO bounded requests per refresh (one per LANGUAGE LANE, the two fixed queries above, <=200 records each, >=15s host spacing; GDELT open data: URL/title/date/domain are facts, article copyright stays with the publishers), sort=datedesc (machine ordering, not editorial). The Chinese lane is domain-anchored on wallstreetcn.com (\u534e\u5c14\u8857\u89c1\u95fb \u2014 a \u8d22\u8054\u793e-style 7\u00d724 financial newswire): \u8d22\u8054\u793e itself has ZERO GDELT crawl coverage and CJK phrase queries are rejected by the API ('phrase too short'), so a domain seed is the only proven form (probe evidence in docs/data-intake-gdelt-news-feed.md). lang = the ingest-resolved lane (API language field first, request provenance fallback; never guessed from title bytes). seendate is GDELT's first-seen UTC stamp (15-min resolution) \u2014 the display freshness anchor. Rows are metadata + outbound links only: no article text is stored, summarized or fabricated; missing source fields are shown empty, never guessed. Dedup key = exact URL WITHIN a lane; the two languages are different articles and are never collapsed across lanes. Coverage = whatever GDELT's crawl saw; gaps are gaps. The payload caps the item list at 150 newest while by_day/total cover the full trailing 30-day cache window. Display-only, not a research claim; NOT part of any OOS pipeline.",
-  "snapshot_ts": "2026-12-16T10:58:49.173220+00:00"
+  "snapshot_ts": "2026-12-17T10:43:53.279160+00:00"
 }

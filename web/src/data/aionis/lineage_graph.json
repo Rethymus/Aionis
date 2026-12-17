@@ -1,14 +1,14 @@
 {
  "status": "ok",
- "as_of": "2026-12-15",
+ "as_of": "2026-12-16",
  "source_panels": [
   "form13f",
   "def14a_persons",
   "stakes_13g",
   "smart_money"
  ],
- "n_nodes": 149,
- "n_edges": 885,
+ "n_nodes": 154,
+ "n_edges": 910,
  "nodes": [
   {
    "id": "i:0000807249",
@@ -717,6 +717,22 @@
    }
   },
   {
+   "id": "p:ADAM K. BERNSTEIN",
+   "type": "person",
+   "label": "Adam K. Bernstein",
+   "zh_label": null,
+   "lanes": [
+    "def14a"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 6,
+    "co_target": 0
+   }
+  },
+  {
    "id": "p:AL KAPOOR",
    "type": "person",
    "label": "Al Kapoor",
@@ -781,22 +797,6 @@
    }
   },
   {
-   "id": "p:AMY B. MANSUE",
-   "type": "person",
-   "label": "Amy B. Mansue",
-   "zh_label": null,
-   "lanes": [
-    "def14a"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 1,
-    "co_target": 0
-   }
-  },
-  {
    "id": "p:ANITA J. RIVAL",
    "type": "person",
    "label": "Anita J. Rival",
@@ -813,9 +813,9 @@
    }
   },
   {
-   "id": "p:ANTHONY D. EISENBERG",
+   "id": "p:ARTHUR H. PENN",
    "type": "person",
-   "label": "Anthony D. Eisenberg",
+   "label": "Arthur H. Penn",
    "zh_label": null,
    "lanes": [
     "def14a"
@@ -824,23 +824,7 @@
    "manager_routable": false,
    "degree": {
     "co_hold": 0,
-    "co_board": 1,
-    "co_target": 0
-   }
-  },
-  {
-   "id": "p:ANTHONY D. EISENBERG FOR",
-   "type": "person",
-   "label": "Anthony D. Eisenberg For",
-   "zh_label": null,
-   "lanes": [
-    "def14a"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 1,
+    "co_board": 6,
     "co_target": 0
    }
   },
@@ -889,38 +873,6 @@
    "degree": {
     "co_hold": 0,
     "co_board": 11,
-    "co_target": 0
-   }
-  },
-  {
-   "id": "p:DAVID E. LAZAR",
-   "type": "person",
-   "label": "David E. Lazar",
-   "zh_label": null,
-   "lanes": [
-    "def14a"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 1,
-    "co_target": 0
-   }
-  },
-  {
-   "id": "p:DAVID NATAN",
-   "type": "person",
-   "label": "David Natan",
-   "zh_label": null,
-   "lanes": [
-    "def14a"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 1,
     "co_target": 0
    }
   },
@@ -1001,6 +953,22 @@
    "degree": {
     "co_hold": 0,
     "co_board": 3,
+    "co_target": 0
+   }
+  },
+  {
+   "id": "p:JEFFREY FLUG",
+   "type": "person",
+   "label": "Jeffrey Flug",
+   "zh_label": null,
+   "lanes": [
+    "def14a"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 6,
     "co_target": 0
    }
   },
@@ -1101,6 +1069,22 @@
    }
   },
   {
+   "id": "p:MARSHALL BROZOST",
+   "type": "person",
+   "label": "Marshall Brozost",
+   "zh_label": null,
+   "lanes": [
+    "def14a"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 6,
+    "co_target": 0
+   }
+  },
+  {
    "id": "p:MICHAEL J. FOX FOUNDATION",
    "type": "person",
    "label": "Michael J. Fox Foundation",
@@ -1160,7 +1144,7 @@
    "manager_routable": false,
    "degree": {
     "co_hold": 0,
-    "co_board": 2,
+    "co_board": 1,
     "co_target": 0
    }
   },
@@ -1193,6 +1177,38 @@
    "degree": {
     "co_hold": 0,
     "co_board": 3,
+    "co_target": 0
+   }
+  },
+  {
+   "id": "p:SAMUEL L. KATZ",
+   "type": "person",
+   "label": "Samuel L. Katz",
+   "zh_label": null,
+   "lanes": [
+    "def14a"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 6,
+    "co_target": 0
+   }
+  },
+  {
+   "id": "p:THOMAS J. FRIEDMANN",
+   "type": "person",
+   "label": "Thomas J. Friedmann",
+   "zh_label": null,
+   "lanes": [
+    "def14a"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 6,
     "co_target": 0
    }
   },
@@ -1241,6 +1257,22 @@
    "degree": {
     "co_hold": 0,
     "co_board": 1,
+    "co_target": 0
+   }
+  },
+  {
+   "id": "p:YEARS GERALD CUMMINS",
+   "type": "person",
+   "label": "Years Gerald Cummins",
+   "zh_label": null,
+   "lanes": [
+    "def14a"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 6,
     "co_target": 0
    }
   },
@@ -1385,7 +1417,7 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 3
+    "co_target": 1
    }
   },
   {
@@ -1453,22 +1485,6 @@
    }
   },
   {
-   "id": "s:BASS MICHAEL ALAN",
-   "type": "staker",
-   "label": "Bass Michael Alan",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 1
-   }
-  },
-  {
    "id": "s:BILENKER JOSHUA H.",
    "type": "staker",
    "label": "Bilenker Joshua H.",
@@ -1482,22 +1498,6 @@
     "co_hold": 0,
     "co_board": 0,
     "co_target": 7
-   }
-  },
-  {
-   "id": "s:BODFORD ALVIN M.",
-   "type": "staker",
-   "label": "Bodford Alvin M.",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 1
    }
   },
   {
@@ -1641,7 +1641,7 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 3
+    "co_target": 1
    }
   },
   {
@@ -1661,41 +1661,9 @@
    }
   },
   {
-   "id": "s:DECHENG CAPITAL GLOBAL LIFE SCIENCES FUND V, L.P.",
-   "type": "staker",
-   "label": "Decheng Capital Global Life Sciences Fund V, L.P.",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 3
-   }
-  },
-  {
    "id": "s:DEEP TRACK CAPITAL, LP",
    "type": "staker",
    "label": "Deep Track Capital, LP",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 1
-   }
-  },
-  {
-   "id": "s:DURGUN CANKUT",
-   "type": "staker",
-   "label": "Durgun Cankut",
    "zh_label": null,
    "lanes": [
     "13dg"
@@ -1773,25 +1741,9 @@
    }
   },
   {
-   "id": "s:FORESITE CAPITAL FUND V, L.P.",
+   "id": "s:FRAPPIER MARCO",
    "type": "staker",
-   "label": "Foresite Capital Fund V, L.P.",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 3
-   }
-  },
-  {
-   "id": "s:FORSAKRINGSAKTIEBOLAGET AVANZA PENSION",
-   "type": "staker",
-   "label": "Forsakringsaktiebolaget Avanza Pension",
+   "label": "Frappier Marco",
    "zh_label": null,
    "lanes": [
     "13dg"
@@ -1805,9 +1757,9 @@
    }
   },
   {
-   "id": "s:FRAPPIER MARCO",
+   "id": "s:FRAZIER LIFE SCIENCES PUBLIC FUND, L.P.",
    "type": "staker",
-   "label": "Frappier Marco",
+   "label": "Frazier Life Sciences Public Fund, L.P.",
    "zh_label": null,
    "lanes": [
     "13dg"
@@ -1834,6 +1786,22 @@
     "co_hold": 0,
     "co_board": 0,
     "co_target": 1
+   }
+  },
+  {
+   "id": "s:GILMAN SHELDON G",
+   "type": "staker",
+   "label": "GILMAN SHELDON G",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 4
    }
   },
   {
@@ -1882,22 +1850,6 @@
     "co_hold": 0,
     "co_board": 0,
     "co_target": 7
-   }
-  },
-  {
-   "id": "s:HATSOPOULOS DAPHNE",
-   "type": "staker",
-   "label": "Hatsopoulos Daphne",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 1
    }
   },
   {
@@ -2141,22 +2093,6 @@
    }
   },
   {
-   "id": "s:OKTEM ALPER",
-   "type": "staker",
-   "label": "Oktem Alper",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 1
-   }
-  },
-  {
    "id": "s:ORBIMED ADVISORS LLC",
    "type": "staker",
    "label": "ORBIMED ADVISORS LLC",
@@ -2169,7 +2105,23 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 7
+    "co_target": 8
+   }
+  },
+  {
+   "id": "s:PERSHING EDWARD",
+   "type": "staker",
+   "label": "Pershing Edward",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 1
    }
   },
   {
@@ -2205,6 +2157,22 @@
    }
   },
   {
+   "id": "s:RODRIGUES DOMINIC",
+   "type": "staker",
+   "label": "Rodrigues Dominic",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 1
+   }
+  },
+  {
    "id": "s:RWWM, INC.",
    "type": "staker",
    "label": "RWWM, Inc.",
@@ -2224,38 +2192,6 @@
    "id": "s:S.H.N. FINANCIAL INVESTMENTS LTD.",
    "type": "staker",
    "label": "S.H.N. Financial Investments Ltd.",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 1
-   }
-  },
-  {
-   "id": "s:SALEM INVESTMENT PARTNERS V, LIMITED PARTNERSHIP",
-   "type": "staker",
-   "label": "SALEM INVESTMENT PARTNERS V, LIMITED PARTNERSHIP",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 1
-   }
-  },
-  {
-   "id": "s:SASSICAIA CAPITAL ADVISERS LLC",
-   "type": "staker",
-   "label": "Sassicaia Capital Advisers LLC",
    "zh_label": null,
    "lanes": [
     "13dg"
@@ -2317,6 +2253,102 @@
    }
   },
   {
+   "id": "s:TANG CAPITAL MANAGEMENT LLC",
+   "type": "staker",
+   "label": "TANG CAPITAL MANAGEMENT LLC",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 1
+   }
+  },
+  {
+   "id": "s:TCG CROSSOVER GP II, LLC",
+   "type": "staker",
+   "label": "TCG Crossover GP II, LLC",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 1
+   }
+  },
+  {
+   "id": "s:TEEBANK FAMILY LTD PARTNERSHIP",
+   "type": "staker",
+   "label": "TEEBANK FAMILY LTD PARTNERSHIP",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 4
+   }
+  },
+  {
+   "id": "s:TRAGER SCOTT",
+   "type": "staker",
+   "label": "TRAGER SCOTT",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 4
+   }
+  },
+  {
+   "id": "s:TRAGER STEVE",
+   "type": "staker",
+   "label": "TRAGER STEVE",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 4
+   }
+  },
+  {
+   "id": "s:TRAGER TRUST OF 2012",
+   "type": "staker",
+   "label": "Trager Trust of 2012",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 4
+   }
+  },
+  {
    "id": "s:TWO SEAS CAPITAL LP",
    "type": "staker",
    "label": "Two Seas Capital LP",
@@ -2330,6 +2362,22 @@
     "co_hold": 0,
     "co_board": 0,
     "co_target": 1
+   }
+  },
+  {
+   "id": "s:WANG DAVID YI",
+   "type": "staker",
+   "label": "Wang David Yi",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 2
    }
   },
   {
@@ -2395,6 +2443,38 @@
     "co_board": 0,
     "co_target": 1
    }
+  },
+  {
+   "id": "s:ZHENG YUSHAN J.",
+   "type": "staker",
+   "label": "Zheng Yushan J.",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 2
+   }
+  },
+  {
+   "id": "s:ZHOU WEIHAO",
+   "type": "staker",
+   "label": "ZHOU WEIHAO",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 2
+   }
   }
  ],
  "edges": [
@@ -2420,6 +2500,108 @@
     {
      "company": "MUSTANG BIO, INC.",
      "tk": "MBIO"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:ADAM K. BERNSTEIN",
+   "b": "p:ARTHUR H. PENN",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "PENNANTPARK INVESTMENT CORP",
+     "tk": "PNNT"
+    },
+    {
+     "company": "PennantPark Floating Rate Capital Ltd.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:ADAM K. BERNSTEIN",
+   "b": "p:JEFFREY FLUG",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "PENNANTPARK INVESTMENT CORP",
+     "tk": "PNNT"
+    },
+    {
+     "company": "PennantPark Floating Rate Capital Ltd.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:ADAM K. BERNSTEIN",
+   "b": "p:MARSHALL BROZOST",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "PENNANTPARK INVESTMENT CORP",
+     "tk": "PNNT"
+    },
+    {
+     "company": "PennantPark Floating Rate Capital Ltd.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:ADAM K. BERNSTEIN",
+   "b": "p:SAMUEL L. KATZ",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "PENNANTPARK INVESTMENT CORP",
+     "tk": "PNNT"
+    },
+    {
+     "company": "PennantPark Floating Rate Capital Ltd.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:ADAM K. BERNSTEIN",
+   "b": "p:THOMAS J. FRIEDMANN",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "PENNANTPARK INVESTMENT CORP",
+     "tk": "PNNT"
+    },
+    {
+     "company": "PennantPark Floating Rate Capital Ltd.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:ADAM K. BERNSTEIN",
+   "b": "p:YEARS GERALD CUMMINS",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "PENNANTPARK INVESTMENT CORP",
+     "tk": "PNNT"
+    },
+    {
+     "company": "PennantPark Floating Rate Capital Ltd.",
+     "tk": null
     }
    ],
    "truncated": false
@@ -2472,19 +2654,6 @@
     {
      "company": "TAO Synergies Inc.",
      "tk": "TAOX"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "p:AMY B. MANSUE",
-   "b": "p:PAY VERSUS PERFORMANCE",
-   "type": "co_board",
-   "w": 1,
-   "shared": [
-    {
-     "company": "NEW JERSEY RESOURCES CORP",
-     "tk": "NJR"
     }
    ],
    "truncated": false
@@ -2677,13 +2846,85 @@
    "truncated": false
   },
   {
-   "a": "p:ANTHONY D. EISENBERG",
-   "b": "p:ANTHONY D. EISENBERG FOR",
+   "a": "p:ARTHUR H. PENN",
+   "b": "p:JEFFREY FLUG",
    "type": "co_board",
-   "w": 1,
+   "w": 2,
    "shared": [
     {
-     "company": "Silver Pegasus Acquisition Corp.",
+     "company": "PENNANTPARK INVESTMENT CORP",
+     "tk": "PNNT"
+    },
+    {
+     "company": "PennantPark Floating Rate Capital Ltd.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:ARTHUR H. PENN",
+   "b": "p:MARSHALL BROZOST",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "PENNANTPARK INVESTMENT CORP",
+     "tk": "PNNT"
+    },
+    {
+     "company": "PennantPark Floating Rate Capital Ltd.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:ARTHUR H. PENN",
+   "b": "p:SAMUEL L. KATZ",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "PENNANTPARK INVESTMENT CORP",
+     "tk": "PNNT"
+    },
+    {
+     "company": "PennantPark Floating Rate Capital Ltd.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:ARTHUR H. PENN",
+   "b": "p:THOMAS J. FRIEDMANN",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "PENNANTPARK INVESTMENT CORP",
+     "tk": "PNNT"
+    },
+    {
+     "company": "PennantPark Floating Rate Capital Ltd.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:ARTHUR H. PENN",
+   "b": "p:YEARS GERALD CUMMINS",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "PENNANTPARK INVESTMENT CORP",
+     "tk": "PNNT"
+    },
+    {
+     "company": "PennantPark Floating Rate Capital Ltd.",
      "tk": null
     }
    ],
@@ -3026,19 +3267,6 @@
    "truncated": false
   },
   {
-   "a": "p:DAVID E. LAZAR",
-   "b": "p:DAVID NATAN",
-   "type": "co_board",
-   "w": 1,
-   "shared": [
-    {
-     "company": "Aterian, Inc.",
-     "tk": "ATER"
-    }
-   ],
-   "truncated": false
-  },
-  {
    "a": "p:EMPLOYMENT AGREEMENTS",
    "b": "p:EXECUTIVE OFFICER",
    "type": "co_board",
@@ -3269,6 +3497,74 @@
     {
      "company": "Post Holdings, Inc.",
      "tk": "POST"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:JEFFREY FLUG",
+   "b": "p:MARSHALL BROZOST",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "PENNANTPARK INVESTMENT CORP",
+     "tk": "PNNT"
+    },
+    {
+     "company": "PennantPark Floating Rate Capital Ltd.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:JEFFREY FLUG",
+   "b": "p:SAMUEL L. KATZ",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "PENNANTPARK INVESTMENT CORP",
+     "tk": "PNNT"
+    },
+    {
+     "company": "PennantPark Floating Rate Capital Ltd.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:JEFFREY FLUG",
+   "b": "p:THOMAS J. FRIEDMANN",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "PENNANTPARK INVESTMENT CORP",
+     "tk": "PNNT"
+    },
+    {
+     "company": "PennantPark Floating Rate Capital Ltd.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:JEFFREY FLUG",
+   "b": "p:YEARS GERALD CUMMINS",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "PENNANTPARK INVESTMENT CORP",
+     "tk": "PNNT"
+    },
+    {
+     "company": "PennantPark Floating Rate Capital Ltd.",
+     "tk": null
     }
    ],
    "truncated": false
@@ -3665,6 +3961,57 @@
    "truncated": false
   },
   {
+   "a": "p:MARSHALL BROZOST",
+   "b": "p:SAMUEL L. KATZ",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "PENNANTPARK INVESTMENT CORP",
+     "tk": "PNNT"
+    },
+    {
+     "company": "PennantPark Floating Rate Capital Ltd.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:MARSHALL BROZOST",
+   "b": "p:THOMAS J. FRIEDMANN",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "PENNANTPARK INVESTMENT CORP",
+     "tk": "PNNT"
+    },
+    {
+     "company": "PennantPark Floating Rate Capital Ltd.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:MARSHALL BROZOST",
+   "b": "p:YEARS GERALD CUMMINS",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "PENNANTPARK INVESTMENT CORP",
+     "tk": "PNNT"
+    },
+    {
+     "company": "PennantPark Floating Rate Capital Ltd.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
    "a": "p:MICHAEL J. FOX FOUNDATION",
    "b": "p:ROBERT G. TUCHSCHERER",
    "type": "co_board",
@@ -3757,6 +4104,57 @@
     },
     {
      "company": "Golub Capital BDC 4, Inc.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:SAMUEL L. KATZ",
+   "b": "p:THOMAS J. FRIEDMANN",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "PENNANTPARK INVESTMENT CORP",
+     "tk": "PNNT"
+    },
+    {
+     "company": "PennantPark Floating Rate Capital Ltd.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:SAMUEL L. KATZ",
+   "b": "p:YEARS GERALD CUMMINS",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "PENNANTPARK INVESTMENT CORP",
+     "tk": "PNNT"
+    },
+    {
+     "company": "PennantPark Floating Rate Capital Ltd.",
+     "tk": null
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "p:THOMAS J. FRIEDMANN",
+   "b": "p:YEARS GERALD CUMMINS",
+   "type": "co_board",
+   "w": 2,
+   "shared": [
+    {
+     "company": "PENNANTPARK INVESTMENT CORP",
+     "tk": "PNNT"
+    },
+    {
+     "company": "PennantPark Floating Rate Capital Ltd.",
      "tk": null
     }
    ],
@@ -24786,34 +25184,6 @@
    "truncated": false
   },
   {
-   "a": "s:ATLAS VENTURE FUND XI, L.P.",
-   "b": "s:DECHENG CAPITAL GLOBAL LIFE SCIENCES FUND V, L.P.",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Remix Therapeutics, Inc.",
-     "tk": "PASG",
-     "forms": "SC 13G"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:ATLAS VENTURE FUND XI, L.P.",
-   "b": "s:FORESITE CAPITAL FUND V, L.P.",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Remix Therapeutics, Inc.",
-     "tk": "PASG",
-     "forms": "SC 13G"
-    }
-   ],
-   "truncated": false
-  },
-  {
    "a": "s:ATW SPAC MANAGEMENT LLC",
    "b": "s:DEEP TRACK CAPITAL, LP",
    "type": "co_target",
@@ -24851,20 +25221,6 @@
      "target": "JATT II Acquisition Corp.",
      "tk": "JATT",
      "forms": "SC 13D/A|SC 13G"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:BASS MICHAEL ALAN",
-   "b": "s:HATSOPOULOS DAPHNE",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "TECOGEN INC.",
-     "tk": "TGEN",
-     "forms": "SC 13G|SC 13G/A"
     }
    ],
    "truncated": false
@@ -24921,20 +25277,6 @@
      "target": "TREELINE BIOSCIENCES, INC.",
      "tk": "LAB",
      "forms": "SC 13D"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:BODFORD ALVIN M.",
-   "b": "s:SALEM INVESTMENT PARTNERS V, LIMITED PARTNERSHIP",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Guerrilla RF, Inc.",
-     "tk": "GUER",
-     "forms": "SC 13D/A"
     }
    ],
    "truncated": false
@@ -25052,34 +25394,6 @@
    "truncated": false
   },
   {
-   "a": "s:COLUMN GROUP IV GP, LP",
-   "b": "s:DECHENG CAPITAL GLOBAL LIFE SCIENCES FUND V, L.P.",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Remix Therapeutics, Inc.",
-     "tk": "PASG",
-     "forms": "SC 13G"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:COLUMN GROUP IV GP, LP",
-   "b": "s:FORESITE CAPITAL FUND V, L.P.",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Remix Therapeutics, Inc.",
-     "tk": "PASG",
-     "forms": "SC 13G"
-    }
-   ],
-   "truncated": false
-  },
-  {
    "a": "s:CONTROL EMPRESARIAL DE CAPITALES S.A. DE C.V.",
    "b": "s:LEGORRETA PABLO G.",
    "type": "co_target",
@@ -25088,34 +25402,6 @@
     {
      "target": "PROKIDNEY CORP.",
      "tk": "PROK",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:DECHENG CAPITAL GLOBAL LIFE SCIENCES FUND V, L.P.",
-   "b": "s:FORESITE CAPITAL FUND V, L.P.",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Remix Therapeutics, Inc.",
-     "tk": "PASG",
-     "forms": "SC 13G"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:DURGUN CANKUT",
-   "b": "s:OKTEM ALPER",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Marti Technologies, Inc.",
-     "tk": "MRT",
      "forms": "SC 13D/A"
     }
    ],
@@ -25164,20 +25450,6 @@
    "truncated": false
   },
   {
-   "a": "s:FORSAKRINGSAKTIEBOLAGET AVANZA PENSION",
-   "b": "s:SASSICAIA CAPITAL ADVISERS LLC",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Lion Group Holding Ltd",
-     "tk": "LGHL",
-     "forms": "SC 13G"
-    }
-   ],
-   "truncated": false
-  },
-  {
    "a": "s:FRAPPIER MARCO",
    "b": "s:WIRED PONTOONS INC.",
    "type": "co_target",
@@ -25192,6 +25464,20 @@
    "truncated": false
   },
   {
+   "a": "s:FRAZIER LIFE SCIENCES PUBLIC FUND, L.P.",
+   "b": "s:ORBIMED ADVISORS LLC",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "MBX Biosciences, Inc.",
+     "tk": "MBX",
+     "forms": "SC 13D/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
    "a": "s:GELLER EHUD",
    "b": "s:S.H.N. FINANCIAL INVESTMENTS LTD.",
    "type": "co_target",
@@ -25201,6 +25487,62 @@
      "target": "PRF Technologies Ltd.",
      "tk": "PRFX",
      "forms": "SC 13D|SC 13D/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:GILMAN SHELDON G",
+   "b": "s:TEEBANK FAMILY LTD PARTNERSHIP",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "REPUBLIC BANCORP INC /KY/",
+     "tk": "RBCAA",
+     "forms": "SC 13D/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:GILMAN SHELDON G",
+   "b": "s:TRAGER SCOTT",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "REPUBLIC BANCORP INC /KY/",
+     "tk": "RBCAA",
+     "forms": "SC 13D/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:GILMAN SHELDON G",
+   "b": "s:TRAGER STEVE",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "REPUBLIC BANCORP INC /KY/",
+     "tk": "RBCAA",
+     "forms": "SC 13D/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:GILMAN SHELDON G",
+   "b": "s:TRAGER TRUST OF 2012",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "REPUBLIC BANCORP INC /KY/",
+     "tk": "RBCAA",
+     "forms": "SC 13D/A"
     }
    ],
    "truncated": false
@@ -25346,6 +25688,20 @@
    "truncated": false
   },
   {
+   "a": "s:PERSHING EDWARD",
+   "b": "s:RODRIGUES DOMINIC",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "PROVECTUS BIOPHARMACEUTICALS, INC.",
+     "tk": "PVCT",
+     "forms": "SC 13D/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
    "a": "s:SEVEN KNOTS, LLC",
    "b": "s:ZAINO FREDRIC GORDON",
    "type": "co_target",
@@ -25355,6 +25711,146 @@
      "target": "SmartKem, Inc.",
      "tk": "SMTK",
      "forms": "SC 13G|SC 13G/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:TANG CAPITAL MANAGEMENT LLC",
+   "b": "s:TCG CROSSOVER GP II, LLC",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "IMMUNIC, INC.",
+     "tk": "IMUX",
+     "forms": "SC 13G"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:TEEBANK FAMILY LTD PARTNERSHIP",
+   "b": "s:TRAGER SCOTT",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "REPUBLIC BANCORP INC /KY/",
+     "tk": "RBCAA",
+     "forms": "SC 13D/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:TEEBANK FAMILY LTD PARTNERSHIP",
+   "b": "s:TRAGER STEVE",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "REPUBLIC BANCORP INC /KY/",
+     "tk": "RBCAA",
+     "forms": "SC 13D/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:TEEBANK FAMILY LTD PARTNERSHIP",
+   "b": "s:TRAGER TRUST OF 2012",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "REPUBLIC BANCORP INC /KY/",
+     "tk": "RBCAA",
+     "forms": "SC 13D/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:TRAGER SCOTT",
+   "b": "s:TRAGER STEVE",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "REPUBLIC BANCORP INC /KY/",
+     "tk": "RBCAA",
+     "forms": "SC 13D/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:TRAGER SCOTT",
+   "b": "s:TRAGER TRUST OF 2012",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "REPUBLIC BANCORP INC /KY/",
+     "tk": "RBCAA",
+     "forms": "SC 13D/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:TRAGER STEVE",
+   "b": "s:TRAGER TRUST OF 2012",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "REPUBLIC BANCORP INC /KY/",
+     "tk": "RBCAA",
+     "forms": "SC 13D/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:WANG DAVID YI",
+   "b": "s:ZHENG YUSHAN J.",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "Goodvision AI Holding Ltd",
+     "tk": "ALIS",
+     "forms": "SC 13D"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:WANG DAVID YI",
+   "b": "s:ZHOU WEIHAO",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "Goodvision AI Holding Ltd",
+     "tk": "ALIS",
+     "forms": "SC 13D|SC 13G"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:ZHENG YUSHAN J.",
+   "b": "s:ZHOU WEIHAO",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "Goodvision AI Holding Ltd",
+     "tk": "ALIS",
+     "forms": "SC 13D|SC 13G"
     }
    ],
    "truncated": false
@@ -25408,12 +25904,11 @@
    "name": "ASHLAND INC.",
    "in": [
     "13f",
-    "def14a",
     "13dg"
    ],
    "counts": {
     "managers": 1,
-    "persons": 1,
+    "persons": 0,
     "stakers": 1
    },
    "stock_routable": false
@@ -25483,6 +25978,20 @@
    ],
    "counts": {
     "managers": 2,
+    "persons": 0,
+    "stakers": 1
+   },
+   "stock_routable": true
+  },
+  {
+   "tk": "GILD",
+   "name": "GILEAD SCIENCES, INC.",
+   "in": [
+    "13f",
+    "13dg"
+   ],
+   "counts": {
+    "managers": 1,
     "persons": 0,
     "stakers": 1
    },
@@ -25629,34 +26138,6 @@
    "stock_routable": true
   },
   {
-   "tk": "NBIS",
-   "name": "Nebius Group N.V.",
-   "in": [
-    "13f",
-    "13dg"
-   ],
-   "counts": {
-    "managers": 2,
-    "persons": 0,
-    "stakers": 1
-   },
-   "stock_routable": false
-  },
-  {
-   "tk": "NE",
-   "name": "Noble Corp plc",
-   "in": [
-    "13f",
-    "13dg"
-   ],
-   "counts": {
-    "managers": 1,
-    "persons": 0,
-    "stakers": 1
-   },
-   "stock_routable": false
-  },
-  {
    "tk": "NOV",
    "name": "NOV Inc.",
    "in": [
@@ -25723,6 +26204,20 @@
     "managers": 1,
     "persons": 0,
     "stakers": 2
+   },
+   "stock_routable": false
+  },
+  {
+   "tk": "RXO",
+   "name": "RXO, Inc.",
+   "in": [
+    "13f",
+    "13dg"
+   ],
+   "counts": {
+    "managers": 1,
+    "persons": 0,
+    "stakers": 1
    },
    "stock_routable": false
   },
@@ -25843,11 +26338,12 @@
    "name": "Vestis Corp",
    "in": [
     "13f",
+    "def14a",
     "13dg"
    ],
    "counts": {
     "managers": 1,
-    "persons": 0,
+    "persons": 1,
     "stakers": 1
    },
    "stock_routable": false
@@ -25882,18 +26378,18 @@
   }
  ],
  "components": {
-  "n": 35,
-  "largest": 56
+  "n": 34,
+  "largest": 57
  },
  "windows": {
   "form13f_quarter": "2026-06-30",
   "stakes_visible_dates": {
-   "start": "2026-12-01",
-   "end": "2026-12-15"
+   "start": "2026-12-02",
+   "end": "2026-12-16"
   },
   "smart_money_visible_dates": {
-   "start": "2026-12-08",
-   "end": "2026-12-15"
+   "start": "2026-12-10",
+   "end": "2026-12-16"
   }
  },
  "coverage": {
@@ -25903,7 +26399,7 @@
    "isolated_managers": 0
   },
   "def14a": {
-   "basis": "top_persons export: 50 most-seated of 554 upstream persons; 105/150 filings with persons (70.0%)",
+   "basis": "top_persons export: 50 most-seated of 589 upstream persons; 103/150 filings with persons (68.7%)",
    "same_name_merges_possible": true
   },
   "13dg": {
@@ -25912,5 +26408,5 @@
   }
  },
  "methodology": "Force-camp relationship graph DERIVED at export time from four COMMITTED panels (form13f x def14a_persons x stakes_13g union smart_money) \u2014 zero new fetches, display-only. Edges are pairwise projections over as-filed disclosure facts: co_hold = two curated managers' VISIBLE BOOKS (latest quarter, up to 50 positions each; the full books are larger) share a position key (ticker, else CUSIP); co_board = two proxy-statement top persons seat the same company (exact company-name match resolves the ticker); co_target = two different filers INDEPENDENTLY SEPARATELY FILED stakes converging on the same target issuer within the visible SC 13D/13G windows. Identity rule: a window filer merges into an institution node ONLY when its trimmed-uppercase name equals a curated manager's name exactly \u2014 no fuzzy matching, no name list. The three overlaps are factual coincidences of separate filings: joint filings stay verbatim (members NOT DECOMPOSED), no COORDINATION is implied and no consortium claim is made. Weights are integer counts of shared items (lists capped at 8, truncated flag set beyond). Coverage is bounded by construction \u2014 see the coverage.basis strings (visible books, a 50-person proxy export over the newest filings, latest filing windows only). A restatement of public SEC EDGAR disclosures only: NO PRICES, NO RETURNS, no performance claims; never part of any OOS pipeline.",
- "snapshot_ts": "2026-12-16T10:59:17.668756+00:00"
+ "snapshot_ts": "2026-12-17T10:44:32.273462+00:00"
 }

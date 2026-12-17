@@ -1,25 +1,25 @@
 {
   "status": "ok",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "window": {
     "start": "2026-04-27",
-    "end": "2026-12-15"
+    "end": "2026-12-16"
   },
-  "issuers": 716,
-  "total": 1727,
+  "issuers": 719,
+  "total": 1735,
   "by_status": {
-    "filed": 1420,
-    "priced": 307
+    "filed": 1426,
+    "priced": 309
   },
   "by_form": {
-    "424B4": 307,
-    "S-1": 610,
-    "S-1/A": 810
+    "424B4": 309,
+    "S-1": 613,
+    "S-1/A": 813
   },
   "offer_price_parsed": 68,
   "offer_price_meta": {
     "target_cap_docs": 80,
-    "priced_filings": 307,
+    "priced_filings": 309,
     "newest_targeted": 80,
     "attempted": 80,
     "fetch_failed": 0,
@@ -29,16 +29,88 @@
       "low": 0,
       "none": 12
     },
-    "coverage_pct_of_priced": 22.1,
+    "coverage_pct_of_priced": 22.0,
     "requests": {
       "task_budget": 170,
-      "cumulative_walk": 331,
+      "cumulative_walk": 335,
       "walk_cap": 156,
-      "last_walk": 0
+      "last_walk": 4
     },
-    "target_as_of": "2026-12-09"
+    "target_as_of": "2026-12-16"
   },
   "filings": [
+    {
+      "company": "AEI CapForce II Investment Corp",
+      "ticker": "AEIB",
+      "filed_date": "2026-12-16",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1875655/000149315226056931/0001493152-26-056931-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "AMERICAN REBEL HOLDINGS INC",
+      "ticker": "",
+      "filed_date": "2026-12-16",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1648087/000149315226056909/0001493152-26-056909-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "ZA Acquisition Corp. I",
+      "ticker": "",
+      "filed_date": "2026-12-16",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2127714/000121390026130190/0001213900-26-130190-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "60 DEGREES PHARMACEUTICALS, INC.",
+      "ticker": "",
+      "filed_date": "2026-12-16",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1946563/000121390026130144/0001213900-26-130144-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "60 DEGREES PHARMACEUTICALS, INC.",
+      "ticker": "",
+      "filed_date": "2026-12-16",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1946563/000121390026129951/0001213900-26-129951-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Rainier Acquisition Corp II",
+      "ticker": "",
+      "filed_date": "2026-12-16",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2163655/000110465926137717/0001104659-26-137717-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "AUDDIA INC.",
+      "ticker": "AUUD",
+      "filed_date": "2026-12-16",
+      "form": "424B4",
+      "status": "priced",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826009591/0001683168-26-009591-index.htm",
+      "offer_price": 1.0
+    },
+    {
+      "company": "Kartoon Studios Acquisition Corp",
+      "ticker": "KACQ",
+      "filed_date": "2026-12-16",
+      "form": "424B4",
+      "status": "priced",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2160422/000110465926137940/0001104659-26-137940-index.htm",
+      "offer_price": 10.0
+    },
     {
       "company": "BirchBioMed Inc.",
       "ticker": "BRBM",
@@ -5635,7 +5707,7 @@
       "form": "424B4",
       "status": "priced",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/2146310/000121390026095396/0001213900-26-095396-index.htm",
-      "offer_price": 10.0
+      "offer_price": null
     },
     {
       "company": "Sunshine Biopharma Inc.",
@@ -5770,7 +5842,7 @@
       "form": "424B4",
       "status": "priced",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1990251/000121390026094944/0001213900-26-094944-index.htm",
-      "offer_price": 0.15
+      "offer_price": null
     },
     {
       "company": "Youmi Inc.",
@@ -10766,80 +10838,8 @@
       "status": "filed",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/2135163/000182912626006553/0001829126-26-006553-index.htm",
       "offer_price": null
-    },
-    {
-      "company": "Idaho Copper Corp",
-      "ticker": "COPR",
-      "filed_date": "2026-06-17",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1263364/000149315226029066/0001493152-26-029066-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "ConnectM Technology Solutions, Inc.",
-      "ticker": "CNTM",
-      "filed_date": "2026-06-17",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1895249/000110465926074787/0001104659-26-074787-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Tianci International, Inc.",
-      "ticker": "CIIT",
-      "filed_date": "2026-06-17",
-      "form": "424B4",
-      "status": "priced",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1557798/000168316826004899/0001683168-26-004899-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Pattern Group Inc.",
-      "ticker": "PTRN",
-      "filed_date": "2026-06-17",
-      "form": "424B4",
-      "status": "priced",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1811935/000162828026043986/0001628280-26-043986-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Cantor Equity Partners VII, Inc.",
-      "ticker": "CAES",
-      "filed_date": "2026-06-17",
-      "form": "424B4",
-      "status": "priced",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2087965/000121390026069612/0001213900-26-069612-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Perceptive Capital Solutions Corp",
-      "ticker": "PCSC",
-      "filed_date": "2026-06-17",
-      "form": "424B4",
-      "status": "priced",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2017526/000114036126025588/0001140361-26-025588-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "T. Rowe Price Active Crypto ETF",
-      "ticker": "",
-      "filed_date": "2026-06-16",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2089855/000199937126012919/0001999371-26-012919-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Pelican Acquisition II Corp",
-      "ticker": "",
-      "filed_date": "2026-06-16",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2122392/000182912626006527/0001829126-26-006527-index.htm",
-      "offer_price": null
     }
   ],
   "methodology": "US IPO registration/pricing stream \u2014 SEC EDGAR EFTS whole-market form-level queries (public domain, 17 U.S.C. \u00a7105), fixed ~120-day window, filed-date point-in-time, one row per accession (an S-1/A amendment is a new filing, never a silent overwrite). Status is derived from the immutable form type: S-1 / S-1/A = filed (registration statement on file); 424B4 = priced (the statutory final prospectus under Securities Act Rule 424(b)(4) is filed after pricing \u2014 its appearance marks a priced offering). Offer price is a BOUNDED second-stage extraction, not full coverage: only the newest \u226480 priced (424B4) filings are walked politely (\u22652.1 s spacing, hard request budget disclosed in offer_price_meta.requests), their EDGAR index + primary document fetched, and the cover page regex-parsed with graded confidence \u2014 EXACT (single final printed price \u2192 exported), LOW (draft/range wording near the label \u2192 value withheld, counted, never guessed) and NO-MATCH; every unparsed row stays offer_price=null with its EDGAR index link. Share count, proceeds, and expected listing date are NOT extracted at any tier. Honest scope disclosures: (2) the 424B4 form-level catch includes priced follow-on offerings by already-listed issuers (e.g. S-3 shelf takedowns), not only first-day IPOs \u2014 this panel is the registration/pricing STREAM, not a curated IPO list; (3) no company-level state machine is applied (rows are filing-level). Ticker is parsed from the EDGAR display name where present; pre-symbol S-1 filers carry none (empty, never guessed). Counts are FILING counts, not company counts. Display-only, exploratory, not a research claim; NOT part of any OOS pipeline.",
-  "snapshot_ts": "2026-12-16T10:58:49.273257+00:00"
+  "snapshot_ts": "2026-12-17T10:43:53.648692+00:00"
 }

@@ -1,31 +1,51 @@
 {
   "status": "ok",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "n_filings_target": 150,
   "n_filings_processed": 150,
-  "n_with_persons": 105,
-  "coverage_pct": 70.0,
-  "n_persons_distinct": 554,
+  "n_with_persons": 103,
+  "coverage_pct": 68.7,
+  "n_persons_distinct": 589,
   "by_role": {
-    "ceo": 163,
-    "cfo": 88,
-    "coo": 31,
-    "cto": 6,
-    "chairman": 113,
-    "president": 105,
-    "vice_president": 71,
-    "treasurer": 12,
-    "secretary": 25,
-    "director": 409,
-    "officer": 123
+    "ceo": 190,
+    "cfo": 98,
+    "coo": 35,
+    "cto": 5,
+    "chairman": 121,
+    "president": 134,
+    "vice_president": 96,
+    "treasurer": 14,
+    "secretary": 28,
+    "director": 436,
+    "officer": 127
   },
   "confidence": {
-    "section_age_rows": 82,
-    "section_name_roles": 23,
-    "unparsed_no_persons": 45,
+    "section_age_rows": 81,
+    "section_name_roles": 22,
+    "unparsed_no_persons": 47,
     "fetch_or_doc_errors": 0
   },
   "boards": [
+    {
+      "company": "HORMEL FOODS CORP /DE/",
+      "ticker": "HRL",
+      "issuer_cik": "48465",
+      "n_persons": 23,
+      "n_directors": 22,
+      "n_officers": 15,
+      "filed_date": "2026-12-16",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000079/hrl-20261215.htm"
+    },
+    {
+      "company": "TYSON FOODS, INC.",
+      "ticker": "TSN",
+      "issuer_cik": "100493",
+      "n_persons": 19,
+      "n_directors": 11,
+      "n_officers": 17,
+      "filed_date": "2026-12-16",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/100493/000010049326000089/tsn-20261216.htm"
+    },
     {
       "company": "Simply Good Foods Co",
       "ticker": "SMPL",
@@ -217,6 +237,26 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1424864/000106299326006248/formdef14a.htm"
     },
     {
+      "company": "Azenta, Inc.",
+      "ticker": "AZTA",
+      "issuer_cik": "933974",
+      "n_persons": 8,
+      "n_directors": 8,
+      "n_officers": 7,
+      "filed_date": "2026-12-16",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/933974/000162828026079761/azta-20261216.htm"
+    },
+    {
+      "company": "HENNESSY ADVISORS INC",
+      "ticker": "HNNA",
+      "issuer_cik": "1145255",
+      "n_persons": 8,
+      "n_directors": 7,
+      "n_officers": 8,
+      "filed_date": "2026-12-16",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1145255/000143774926040031/hnna20261201_def14a.htm"
+    },
+    {
       "company": "Q/C TECHNOLOGIES, INC.",
       "ticker": "QCLS",
       "issuer_cik": "1321834",
@@ -265,6 +305,36 @@
       "n_officers": 5,
       "filed_date": "2026-11-24",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/22444/000119312526473186/cmc-20261123.htm"
+    },
+    {
+      "company": "Vestis Corp",
+      "ticker": "VSTS",
+      "issuer_cik": "1967649",
+      "n_persons": 7,
+      "n_directors": 6,
+      "n_officers": 4,
+      "filed_date": "2026-12-16",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1967649/000196764926000008/vsts-20261216.htm"
+    },
+    {
+      "company": "PENNANTPARK INVESTMENT CORP",
+      "ticker": "PNNT",
+      "issuer_cik": "1383414",
+      "n_persons": 7,
+      "n_directors": 6,
+      "n_officers": 4,
+      "filed_date": "2026-12-16",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1383414/000119312526499340/pnnt-2027-def_14a.htm"
+    },
+    {
+      "company": "PennantPark Floating Rate Capital Ltd.",
+      "ticker": "",
+      "issuer_cik": "1504619",
+      "n_persons": 7,
+      "n_directors": 6,
+      "n_officers": 4,
+      "filed_date": "2026-12-16",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1504619/000119312526499338/pflt-20261214.htm"
     },
     {
       "company": "BELLRING BRANDS, INC.",
@@ -345,26 +415,6 @@
       "n_officers": 6,
       "filed_date": "2026-11-23",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000223/zs-20261123.htm"
-    },
-    {
-      "company": "MDB Capital Holdings, LLC",
-      "ticker": "MDBH",
-      "issuer_cik": "1934642",
-      "n_persons": 7,
-      "n_directors": 7,
-      "n_officers": 4,
-      "filed_date": "2026-11-23",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1934642/000149315226053810/formdef14a.htm"
-    },
-    {
-      "company": "Trump Media & Technology Group Corp.",
-      "ticker": "",
-      "issuer_cik": "1849635",
-      "n_persons": 7,
-      "n_directors": 4,
-      "n_officers": 7,
-      "filed_date": "2026-11-23",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038072/djt20261119_def14a.htm"
     },
     {
       "company": "SPIRE INC",
@@ -455,26 +505,6 @@
       "n_officers": 6,
       "filed_date": "2026-11-24",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1921865/000147793226007283/aspi_def14a.htm"
-    },
-    {
-      "company": "Foxx Development Holdings Inc.",
-      "ticker": "",
-      "issuer_cik": "2013807",
-      "n_persons": 6,
-      "n_directors": 5,
-      "n_officers": 2,
-      "filed_date": "2026-11-23",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2013807/000121390026123171/ea0312855-03.htm"
-    },
-    {
-      "company": "SURGE COMPONENTS INC",
-      "ticker": "SPRS",
-      "issuer_cik": "747540",
-      "n_persons": 6,
-      "n_directors": 5,
-      "n_officers": 6,
-      "filed_date": "2026-11-23",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/747540/000121390026123096/ea0312935-01.htm"
     },
     {
       "company": "Post Holdings, Inc.",
@@ -637,16 +667,6 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000034/mu-20261124.htm"
     },
     {
-      "company": "Sow Good Inc.",
-      "ticker": "SOWG",
-      "issuer_cik": "1490161",
-      "n_persons": 5,
-      "n_directors": 5,
-      "n_officers": 4,
-      "filed_date": "2026-11-20",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1490161/000182912626012702/sowgood_def14a.htm"
-    },
-    {
       "company": "Brand Engagement Network Inc.",
       "ticker": "",
       "issuer_cik": "1838163",
@@ -737,14 +757,14 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1846235/000121390026124191/ea0313318-def14a_inter.htm"
     },
     {
-      "company": "Aptevo Therapeutics Inc.",
-      "ticker": "APVO",
-      "issuer_cik": "1671584",
-      "n_persons": 4,
-      "n_directors": 4,
-      "n_officers": 2,
-      "filed_date": "2026-11-23",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526472431/apvo-20261123.htm"
+      "company": "PLEXUS CORP",
+      "ticker": "PLXS",
+      "issuer_cik": "785786",
+      "n_persons": 3,
+      "n_directors": 1,
+      "n_officers": 3,
+      "filed_date": "2026-12-16",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/785786/000114036126048329/ny20083532x771_def14a.htm"
     },
     {
       "company": "DIGI INTERNATIONAL INC",
@@ -825,16 +845,6 @@
       "n_officers": 2,
       "filed_date": "2026-11-30",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1674440/000149315226054659/formdef14a.htm"
-    },
-    {
-      "company": "Streamex Corp.",
-      "ticker": "STEX",
-      "issuer_cik": "1530766",
-      "n_persons": 3,
-      "n_directors": 1,
-      "n_officers": 3,
-      "filed_date": "2026-11-23",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1530766/000149315226053755/formdef14a.htm"
     },
     {
       "company": "ENERGIZER HOLDINGS, INC.",
@@ -1045,36 +1055,6 @@
       "n_officers": 0,
       "filed_date": "2026-11-23",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1554818/000168316826009070/auddia_def14a.htm"
-    },
-    {
-      "company": "Profusa, Inc.",
-      "ticker": "",
-      "issuer_cik": "1859807",
-      "n_persons": 1,
-      "n_directors": 1,
-      "n_officers": 1,
-      "filed_date": "2026-11-23",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1859807/000121390026123213/ea0311698-02.htm"
-    },
-    {
-      "company": "American Resources Corp",
-      "ticker": "AREC",
-      "issuer_cik": "1590715",
-      "n_persons": 1,
-      "n_directors": 1,
-      "n_officers": 1,
-      "filed_date": "2026-11-20",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1590715/000165495426010043/arec_def14a.htm"
-    },
-    {
-      "company": "AMASS BRANDS",
-      "ticker": "AMSS",
-      "issuer_cik": "1851491",
-      "n_persons": 1,
-      "n_directors": 1,
-      "n_officers": 1,
-      "filed_date": "2026-11-20",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1851491/000157587226000808/amass055_def14a.htm"
     }
   ],
   "top_persons": [
@@ -1093,6 +1073,33 @@
       ]
     },
     {
+      "name": "Abigail P. Johnson",
+      "roles": [
+        "ceo",
+        "chairman",
+        "director"
+      ],
+      "n_companies": 2,
+      "n_director_seats": 2,
+      "companies": [
+        "Vestis Corp",
+        "ACUITY INC."
+      ]
+    },
+    {
+      "name": "Adam K. Bernstein",
+      "roles": [
+        "president",
+        "director"
+      ],
+      "n_companies": 2,
+      "n_director_seats": 2,
+      "companies": [
+        "PENNANTPARK INVESTMENT CORP",
+        "PennantPark Floating Rate Capital Ltd."
+      ]
+    },
+    {
       "name": "Anita J. Rival",
       "roles": [
         "ceo",
@@ -1106,6 +1113,20 @@
       "companies": [
         "Golub Capital BDC 4, Inc.",
         "GOLUB CAPITAL BDC, Inc."
+      ]
+    },
+    {
+      "name": "Arthur H. Penn",
+      "roles": [
+        "ceo",
+        "chairman",
+        "director"
+      ],
+      "n_companies": 2,
+      "n_director_seats": 2,
+      "companies": [
+        "PENNANTPARK INVESTMENT CORP",
+        "PennantPark Floating Rate Capital Ltd."
       ]
     },
     {
@@ -1168,36 +1189,6 @@
       "companies": [
         "Aterian, Inc.",
         "LQR House Inc."
-      ]
-    },
-    {
-      "name": "David Natan",
-      "roles": [
-        "ceo",
-        "cfo",
-        "president",
-        "vice_president",
-        "director"
-      ],
-      "n_companies": 2,
-      "n_director_seats": 2,
-      "companies": [
-        "Aterian, Inc.",
-        "Sow Good Inc."
-      ]
-    },
-    {
-      "name": "Donald J. Trump",
-      "roles": [
-        "chairman",
-        "president",
-        "director"
-      ],
-      "n_companies": 2,
-      "n_director_seats": 2,
-      "companies": [
-        "Zedge, Inc.",
-        "Trump Media & Technology Group Corp."
       ]
     },
     {
@@ -1265,6 +1256,18 @@
       "companies": [
         "Post Holdings, Inc.",
         "Amentum Holdings, Inc."
+      ]
+    },
+    {
+      "name": "Jeffrey Flug",
+      "roles": [
+        "director"
+      ],
+      "n_companies": 2,
+      "n_director_seats": 2,
+      "companies": [
+        "PENNANTPARK INVESTMENT CORP",
+        "PennantPark Floating Rate Capital Ltd."
       ]
     },
     {
@@ -1368,6 +1371,18 @@
       ]
     },
     {
+      "name": "Marshall Brozost",
+      "roles": [
+        "director"
+      ],
+      "n_companies": 2,
+      "n_director_seats": 2,
+      "companies": [
+        "PENNANTPARK INVESTMENT CORP",
+        "PennantPark Floating Rate Capital Ltd."
+      ]
+    },
+    {
       "name": "Michael J. Fox Foundation",
       "roles": [
         "ceo",
@@ -1437,6 +1452,31 @@
       ]
     },
     {
+      "name": "Samuel L. Katz",
+      "roles": [
+        "director"
+      ],
+      "n_companies": 2,
+      "n_director_seats": 2,
+      "companies": [
+        "PENNANTPARK INVESTMENT CORP",
+        "PennantPark Floating Rate Capital Ltd."
+      ]
+    },
+    {
+      "name": "Thomas J. Friedmann",
+      "roles": [
+        "secretary",
+        "director"
+      ],
+      "n_companies": 2,
+      "n_director_seats": 2,
+      "companies": [
+        "PENNANTPARK INVESTMENT CORP",
+        "PennantPark Floating Rate Capital Ltd."
+      ]
+    },
+    {
       "name": "Timothy J. Topicz",
       "roles": [
         "coo",
@@ -1485,6 +1525,18 @@
       ]
     },
     {
+      "name": "Years Gerald Cummins",
+      "roles": [
+        "officer"
+      ],
+      "n_companies": 2,
+      "n_director_seats": 0,
+      "companies": [
+        "PENNANTPARK INVESTMENT CORP",
+        "PennantPark Floating Rate Capital Ltd."
+      ]
+    },
+    {
       "name": "Abdul Hamid",
       "roles": [
         "director"
@@ -1493,19 +1545,6 @@
       "n_director_seats": 1,
       "companies": [
         "BioNexus Gene Lab Corp"
-      ]
-    },
-    {
-      "name": "Abigail P. Johnson",
-      "roles": [
-        "ceo",
-        "chairman",
-        "director"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 1,
-      "companies": [
-        "ACUITY INC."
       ]
     },
     {
@@ -1617,6 +1656,30 @@
       ]
     },
     {
+      "name": "Alan J. Hennessy",
+      "roles": [
+        "vice_president"
+      ],
+      "n_companies": 1,
+      "n_director_seats": 0,
+      "companies": [
+        "HENNESSY ADVISORS INC"
+      ]
+    },
+    {
+      "name": "Alan J. Malus",
+      "roles": [
+        "ceo",
+        "president",
+        "director"
+      ],
+      "n_companies": 1,
+      "n_director_seats": 1,
+      "companies": [
+        "Azenta, Inc."
+      ]
+    },
+    {
       "name": "Alan J. Tuchman",
       "roles": [
         "ceo"
@@ -1665,99 +1728,14 @@
       "companies": [
         "Nuburu, Inc."
       ]
-    },
-    {
-      "name": "Alexandria M. Lopez",
-      "roles": [
-        "director",
-        "officer"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 1,
-      "companies": [
-        "Maison Solutions Inc."
-      ]
-    },
-    {
-      "name": "Allen A. Spizzo",
-      "roles": [
-        "cfo",
-        "vice_president",
-        "director",
-        "officer"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 1,
-      "companies": [
-        "ASHLAND INC."
-      ]
-    },
-    {
-      "name": "Allen C. Dickason",
-      "roles": [
-        "cto",
-        "vice_president",
-        "director",
-        "officer"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 1,
-      "companies": [
-        "LightWave Acquisition Corp."
-      ]
-    },
-    {
-      "name": "Amy B. Mansue",
-      "roles": [
-        "ceo",
-        "president"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 0,
-      "companies": [
-        "NEW JERSEY RESOURCES CORP"
-      ]
-    },
-    {
-      "name": "Andrew W. Evans",
-      "roles": [
-        "director"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 1,
-      "companies": [
-        "Air Products & Chemicals, Inc."
-      ]
-    },
-    {
-      "name": "Anthony D. Eisenberg",
-      "roles": [
-        "director"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 1,
-      "companies": [
-        "Silver Pegasus Acquisition Corp."
-      ]
-    },
-    {
-      "name": "Anthony D. Eisenberg For",
-      "roles": [
-        "director"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 1,
-      "companies": [
-        "Silver Pegasus Acquisition Corp."
-      ]
     }
   ],
   "request_accounting": {
-    "n_http_requests_last_fetch": 11,
+    "n_http_requests_last_fetch": 22,
     "budget_seconds": 2700,
     "budget_hit": false,
-    "fetched_at": "2026-12-16T10:16:13.917654+00:00"
+    "fetched_at": "2026-12-17T10:18:42.391621+00:00"
   },
-  "methodology": "DEF 14A person-level panel (\u8463\u4e8b/\u9ad8\u7ba1\u4eba\u7ea7\u6863\u6848) over the NEWEST 150 proxy filings of the /executives DEF 14A stream \u2014 a bounded lane: each filing's primary document resolved from its EDGAR filing index (<= 2 GETs per filing, idempotent per-accession caches, >= 2.1s spacing, hard 45-minute wall-clock budget; the last fetch spent 11 HTTP requests and did not hit the budget). Parsing is CONSERVATIVE and TIERED: (1) section_age_rows (HIGH) \u2014 the classic 'Name (Age) Title Since' roster row in any spelling, a 2-4 token capitalized name with a standalone age bounded 30-99 and a role word witnessed on the same row, also reconstructed from word-fragmented inline-XBRL layouts by anchor-delimiting the joined stream; (2) section_name_roles (MEDIUM) \u2014 'First M. Last' (middle-initial) + a role word inside a located directors/executives section. Everything else yields persons=[] and parsed=false \u2014 an honest NULL, never a guessed name (\u5b81\u53ef null \u4e0d\u731c\u6d4b); coverage below counts only what was processed (105/150 filings with persons = 70.0%), never an extrapolation. Roles are canonical role WORDS witnessed near the person's row or bio \u2014 they may include past or external-company titles (e.g. a director who is CEO of another firm), displayed as text-witnessed hints not employment records; boards-card director/officer counts are independent sets (a CEO-director counts in both). Distinct-person identity keys on the normalized full name across filings \u2014 same-name merges may join namesakes and hyphenated/apostrophe/initials-first names (JW Roth) are conservatively MISSED, both disclosed. Display-only, exploratory, NOT a research claim.",
-  "snapshot_ts": "2026-12-16T10:58:49.456559+00:00"
+  "methodology": "DEF 14A person-level panel (\u8463\u4e8b/\u9ad8\u7ba1\u4eba\u7ea7\u6863\u6848) over the NEWEST 150 proxy filings of the /executives DEF 14A stream \u2014 a bounded lane: each filing's primary document resolved from its EDGAR filing index (<= 2 GETs per filing, idempotent per-accession caches, >= 2.1s spacing, hard 45-minute wall-clock budget; the last fetch spent 22 HTTP requests and did not hit the budget). Parsing is CONSERVATIVE and TIERED: (1) section_age_rows (HIGH) \u2014 the classic 'Name (Age) Title Since' roster row in any spelling, a 2-4 token capitalized name with a standalone age bounded 30-99 and a role word witnessed on the same row, also reconstructed from word-fragmented inline-XBRL layouts by anchor-delimiting the joined stream; (2) section_name_roles (MEDIUM) \u2014 'First M. Last' (middle-initial) + a role word inside a located directors/executives section. Everything else yields persons=[] and parsed=false \u2014 an honest NULL, never a guessed name (\u5b81\u53ef null \u4e0d\u731c\u6d4b); coverage below counts only what was processed (103/150 filings with persons = 68.7%), never an extrapolation. Roles are canonical role WORDS witnessed near the person's row or bio \u2014 they may include past or external-company titles (e.g. a director who is CEO of another firm), displayed as text-witnessed hints not employment records; boards-card director/officer counts are independent sets (a CEO-director counts in both). Distinct-person identity keys on the normalized full name across filings \u2014 same-name merges may join namesakes and hyphenated/apostrophe/initials-first names (JW Roth) are conservatively MISSED, both disclosed. Display-only, exploratory, NOT a research claim.",
+  "snapshot_ts": "2026-12-17T10:43:53.955766+00:00"
 }
