@@ -1,16 +1,148 @@
 {
   "status": "ok",
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "window": {
-    "start": "2026-08-20",
-    "end": "2026-12-16"
+    "start": "2026-08-21",
+    "end": "2026-12-17"
   },
-  "total": 7981,
+  "total": 7964,
   "by_form": {
-    "SC 13G": 2891,
-    "SC 13G/A": 5090
+    "SC 13G": 2880,
+    "SC 13G/A": 5084
   },
   "filings": [
+    {
+      "filer": "Funicular Funds, LP",
+      "target": "ABEONA THERAPEUTICS INC.",
+      "ticker": "ABEO",
+      "date": "2026-12-17",
+      "form": "SC 13G/A",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/318306/0002073679-26-000184-index.htm",
+      "pct_now": 11.2,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "Olmsted Investments LLC",
+      "target": "Allarity Therapeutics, Inc.",
+      "ticker": "ALLR",
+      "date": "2026-12-17",
+      "form": "SC 13G",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1860657/0002035782-26-000003-index.htm",
+      "pct_now": 6.6,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "Alta Partners LLC",
+      "target": "Real Messenger Corp",
+      "ticker": "RMSG",
+      "date": "2026-12-17",
+      "form": "SC 13G/A",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1983324/0001094891-26-000345-index.htm",
+      "pct_now": 9.3,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "Opaleye Management Inc.",
+      "target": "CODEXIS, INC.",
+      "ticker": "CDXS",
+      "date": "2026-12-17",
+      "form": "SC 13G",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1200375/0001493152-26-057213-index.htm",
+      "pct_now": 5.13,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
+      "target": "EQUINOR ASA",
+      "ticker": "EQNR",
+      "date": "2026-12-17",
+      "form": "SC 13G/A",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1140625/0001171843-26-008126-index.htm",
+      "pct_now": 2.83,
+      "pct_prev": null,
+      "pct_status": "below_5"
+    },
+    {
+      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
+      "target": "Vista Energy, S.A.B. de C.V.",
+      "ticker": "VIST",
+      "date": "2026-12-17",
+      "form": "SC 13G/A",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1762506/0001171843-26-008126-index.htm",
+      "pct_now": 2.83,
+      "pct_prev": null,
+      "pct_status": "below_5"
+    },
+    {
+      "filer": "Schreiber Zvi",
+      "target": "Freightos Ltd",
+      "ticker": "CRGO",
+      "date": "2026-12-17",
+      "form": "SC 13G",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1927719/0001976454-26-000005-index.htm",
+      "pct_now": 5.8,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "Paes-Braga Brian",
+      "target": "Gold X2 Mining Inc.",
+      "ticker": "AUXX",
+      "date": "2026-12-17",
+      "form": "SC 13G",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1961592/0000950142-26-003315-index.htm",
+      "pct_now": 6.6,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
+      "target": "NeuroSense Therapeutics Ltd.",
+      "ticker": "NRSN",
+      "date": "2026-12-17",
+      "form": "SC 13G",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1875091/0001213900-26-130645-index.htm",
+      "pct_now": 16.66,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
+      "target": "Silexion Therapeutics Corp",
+      "ticker": "SLXN",
+      "date": "2026-12-17",
+      "form": "SC 13G",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2022416/0001213900-26-130645-index.htm",
+      "pct_now": 16.66,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "S.H.N. Financial Investments Ltd.",
+      "target": "NewGen Global Ltd",
+      "ticker": "NIVF",
+      "date": "2026-12-17",
+      "form": "SC 13G",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1981662/0001079973-26-001631-index.htm",
+      "pct_now": 9.99,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "VIKING GLOBAL INVESTORS LP",
+      "target": "On Holding AG",
+      "ticker": "ONON",
+      "date": "2026-12-17",
+      "form": "SC 13G",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1858985/0000905148-26-005390-index.htm",
+      "pct_now": 6.0,
+      "pct_prev": null,
+      "pct_status": null
+    },
     {
       "filer": "VIKING GLOBAL INVESTORS LP",
       "target": "AZUL SA",
@@ -4278,140 +4410,8 @@
       "pct_now": 10.1,
       "pct_prev": null,
       "pct_status": null
-    },
-    {
-      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
-      "target": "BlackRock, Inc.",
-      "ticker": "BLK",
-      "date": "2026-12-02",
-      "form": "SC 13G/A",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2012383/0002012383-26-003999-index.htm",
-      "pct_now": 10.1,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
-      "target": "WEC ENERGY GROUP, INC.",
-      "ticker": "WEC",
-      "date": "2026-12-02",
-      "form": "SC 13G/A",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/783325/0002012383-26-003999-index.htm",
-      "pct_now": 10.1,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
-      "target": "BlackRock, Inc.",
-      "ticker": "BLK",
-      "date": "2026-12-02",
-      "form": "SC 13G/A",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2012383/0002012383-26-004001-index.htm",
-      "pct_now": 12.6,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
-      "target": "Centuri Holdings, Inc.",
-      "ticker": "CTRI",
-      "date": "2026-12-02",
-      "form": "SC 13G/A",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1981599/0002012383-26-004001-index.htm",
-      "pct_now": 12.6,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
-      "target": "BlackRock, Inc.",
-      "ticker": "BLK",
-      "date": "2026-12-02",
-      "form": "SC 13G/A",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2012383/0002012383-26-004002-index.htm",
-      "pct_now": 14.7,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
-      "target": "Huron Consulting Group Inc.",
-      "ticker": "HURN",
-      "date": "2026-12-02",
-      "form": "SC 13G/A",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1289848/0002012383-26-004002-index.htm",
-      "pct_now": 14.7,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
-      "target": "BlackRock, Inc.",
-      "ticker": "BLK",
-      "date": "2026-12-02",
-      "form": "SC 13G/A",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2012383/0002012383-26-004003-index.htm",
-      "pct_now": 15.0,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
-      "target": "MCGRATH RENTCORP",
-      "ticker": "MGRC",
-      "date": "2026-12-02",
-      "form": "SC 13G/A",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/752714/0002012383-26-004003-index.htm",
-      "pct_now": 15.0,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "Gallatin Point Capital LLC",
-      "target": "Bowhead Specialty Holdings Inc.",
-      "ticker": "BOW",
-      "date": "2026-12-02",
-      "form": "SC 13G/A",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2002473/0001193125-26-485250-index.htm",
-      "pct_now": 0.0,
-      "pct_prev": null,
-      "pct_status": "exited"
-    },
-    {
-      "filer": "K2 PRINCIPAL FUND, L.P.",
-      "target": "Cizzle Brands Corp",
-      "ticker": "CZZLF",
-      "date": "2026-12-02",
-      "form": "SC 13G",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2105038/0001461790-26-000046-index.htm",
-      "pct_now": 8.4,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "SATTERFIELD THOMAS A JR",
-      "target": "Coherus Oncology, Inc.",
-      "ticker": "CHRS",
-      "date": "2026-12-02",
-      "form": "SC 13G",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1512762/0001104659-26-133672-index.htm",
-      "pct_now": 5.3,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "Column Group IV GP, LP",
-      "target": "Remix Therapeutics, Inc.",
-      "ticker": "PASG",
-      "date": "2026-12-02",
-      "form": "SC 13G",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1787297/0001193125-26-485224-index.htm",
-      "pct_now": 4.5,
-      "pct_prev": null,
-      "pct_status": "below_5"
     }
   ],
   "methodology": "SC 13G passive-stake filing stream \u2014 SEC EDGAR daily crawler index (public domain, 17 U.S.C. \u00a7105), trailing ~120-day window, filed-date point-in-time; a SC 13G/A amendment is a new filing, never a silent overwrite. EFTS full-text search froze on the Schedule 13 family after 2024-12-17 (live-verified: forms=SC 13G returns 0 hits for 2025+ windows), so the daily index is the source. It lists a filing under EVERY covered company, so rows are DEDUPED per accession: the one listed company is the SUBJECT (ticker backfilled OFFLINE from the cached SEC company_tickers snapshot \u2014 a current-snapshot display label, not as-of-filing) and the co-indexed names surface as the FILER; ambiguous or unlisted groups honestly keep every member (placeholder filer / null ticker, counted in data_health.source_health), so the row count can slightly exceed the distinct-accession count. Honest v1 limits, disclosed not papered over: the share count and event date live INSIDE the filing documents and are NOT parsed here. The percent-of-class second stage IS bounded-parsed for the VISIBLE top-150 rows only (EDGAR index.json + primary document, \u22642 polite requests per row; structured cover-page tag first, then the 'Percent of class' label, then the 'X.X% of the ... class' narrative; /A amendments carry pct_prev from 'previous X%'-style sentences only): rows beyond the visible window are NOT parsed, and every extraction miss stays an honest null (counted in data_health.source_health), never a guess or a default. pct_status is DERIVED from parsed values only: exited = an explicit parsed 0, below_5 = a parsed value < 5; a null pct never yields a status. Group filings show the FIRST reporting person's cover-page percentage. Each row links the filing's EDGAR index page, which lists every document and names the reporting person. Counts are FILING counts, not holder counts. Display-only, exploratory, not a research claim; NOT part of any OOS pipeline.",
-  "snapshot_ts": "2026-12-17T10:44:20.508818+00:00"
+  "snapshot_ts": "2026-12-18T10:40:57.870887+00:00"
 }

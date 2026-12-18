@@ -1,44 +1,116 @@
 {
   "status": "ok",
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "window": {
     "start": "2026-04-27",
-    "end": "2026-12-16"
+    "end": "2026-12-17"
   },
-  "issuers": 719,
-  "total": 1735,
+  "issuers": 721,
+  "total": 1743,
   "by_status": {
-    "filed": 1426,
-    "priced": 309
+    "filed": 1432,
+    "priced": 311
   },
   "by_form": {
-    "424B4": 309,
-    "S-1": 613,
-    "S-1/A": 813
+    "424B4": 311,
+    "S-1": 615,
+    "S-1/A": 817
   },
-  "offer_price_parsed": 68,
+  "offer_price_parsed": 69,
   "offer_price_meta": {
     "target_cap_docs": 80,
-    "priced_filings": 309,
+    "priced_filings": 311,
     "newest_targeted": 80,
     "attempted": 80,
     "fetch_failed": 0,
     "fetch_errors": {},
     "confidence": {
-      "exact": 68,
+      "exact": 69,
       "low": 0,
-      "none": 12
+      "none": 11
     },
-    "coverage_pct_of_priced": 22.0,
+    "coverage_pct_of_priced": 22.2,
     "requests": {
       "task_budget": 170,
-      "cumulative_walk": 335,
+      "cumulative_walk": 339,
       "walk_cap": 156,
       "last_walk": 4
     },
-    "target_as_of": "2026-12-16"
+    "target_as_of": "2026-12-17"
   },
   "filings": [
+    {
+      "company": "MINERALRITE Corp",
+      "ticker": "RITE",
+      "filed_date": "2026-12-17",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1096296/000153949726003359/0001539497-26-003359-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Our Bond, Inc.",
+      "ticker": "OBAI",
+      "filed_date": "2026-12-17",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1756064/000149315226057180/0001493152-26-057180-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "ConsumerDirect, Inc",
+      "ticker": "",
+      "filed_date": "2026-12-17",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1569744/000149315226057132/0001493152-26-057132-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Laris Growth Acquisition Corp.",
+      "ticker": "LARS",
+      "filed_date": "2026-12-17",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2140589/000121390026130236/0001213900-26-130236-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Aupenheim Holdings Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-17",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2159516/000118518526006122/0001185185-26-006122-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "MNBS Acquisition Corp.",
+      "ticker": "MNBS",
+      "filed_date": "2026-12-17",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2116517/000118518526006098/0001185185-26-006098-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Nexalin Technology, Inc.",
+      "ticker": "NXL",
+      "filed_date": "2026-12-17",
+      "form": "424B4",
+      "status": "priced",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912626013539/0001829126-26-013539-index.htm",
+      "offer_price": 1.51
+    },
+    {
+      "company": "LIS Technologies Inc",
+      "ticker": "LIS",
+      "filed_date": "2026-12-17",
+      "form": "424B4",
+      "status": "priced",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226057152/0001493152-26-057152-index.htm",
+      "offer_price": 6.0
+    },
     {
       "company": "AEI CapForce II Investment Corp",
       "ticker": "AEIB",
@@ -5599,7 +5671,7 @@
       "form": "424B4",
       "status": "priced",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/2128462/000119312526378248/0001193125-26-378248-index.htm",
-      "offer_price": 10.0
+      "offer_price": null
     },
     {
       "company": "La Beaute Inc.",
@@ -10766,80 +10838,8 @@
       "status": "filed",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/2103547/000110465926075843/0001104659-26-075843-index.htm",
       "offer_price": null
-    },
-    {
-      "company": "Morgan Stanley Ethereum Trust",
-      "ticker": "",
-      "filed_date": "2026-06-18",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2103976/000110465926075838/0001104659-26-075838-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "CIMG Inc.",
-      "ticker": "CIMG",
-      "filed_date": "2026-06-18",
-      "form": "424B4",
-      "status": "priced",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1527613/000149315226029327/0001493152-26-029327-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "bioAffinity Technologies, Inc.",
-      "ticker": "",
-      "filed_date": "2026-06-18",
-      "form": "424B4",
-      "status": "priced",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1712762/000149315226029206/0001493152-26-029206-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Texas Ventures Acquisition IV Corp",
-      "ticker": "TVIV",
-      "filed_date": "2026-06-18",
-      "form": "424B4",
-      "status": "priced",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2096755/000121390026070224/0001213900-26-070224-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Kardigan, Inc.",
-      "ticker": "KARD",
-      "filed_date": "2026-06-18",
-      "form": "424B4",
-      "status": "priced",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2123613/000119312526276096/0001193125-26-276096-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "First Carolina Financial Services, Inc.",
-      "ticker": "FCBM",
-      "filed_date": "2026-06-18",
-      "form": "424B4",
-      "status": "priced",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1531193/000114036126025790/0001140361-26-025790-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "DEEP FISSION, INC.",
-      "ticker": "FISN",
-      "filed_date": "2026-06-18",
-      "form": "424B4",
-      "status": "priced",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1918102/000110465926075763/0001104659-26-075763-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Albatross Acquisition Corp",
-      "ticker": "",
-      "filed_date": "2026-06-17",
-      "form": "S-1",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2135163/000182912626006553/0001829126-26-006553-index.htm",
-      "offer_price": null
     }
   ],
   "methodology": "US IPO registration/pricing stream \u2014 SEC EDGAR EFTS whole-market form-level queries (public domain, 17 U.S.C. \u00a7105), fixed ~120-day window, filed-date point-in-time, one row per accession (an S-1/A amendment is a new filing, never a silent overwrite). Status is derived from the immutable form type: S-1 / S-1/A = filed (registration statement on file); 424B4 = priced (the statutory final prospectus under Securities Act Rule 424(b)(4) is filed after pricing \u2014 its appearance marks a priced offering). Offer price is a BOUNDED second-stage extraction, not full coverage: only the newest \u226480 priced (424B4) filings are walked politely (\u22652.1 s spacing, hard request budget disclosed in offer_price_meta.requests), their EDGAR index + primary document fetched, and the cover page regex-parsed with graded confidence \u2014 EXACT (single final printed price \u2192 exported), LOW (draft/range wording near the label \u2192 value withheld, counted, never guessed) and NO-MATCH; every unparsed row stays offer_price=null with its EDGAR index link. Share count, proceeds, and expected listing date are NOT extracted at any tier. Honest scope disclosures: (2) the 424B4 form-level catch includes priced follow-on offerings by already-listed issuers (e.g. S-3 shelf takedowns), not only first-day IPOs \u2014 this panel is the registration/pricing STREAM, not a curated IPO list; (3) no company-level state machine is applied (rows are filing-level). Ticker is parsed from the EDGAR display name where present; pre-symbol S-1 filers carry none (empty, never guessed). Counts are FILING counts, not company counts. Display-only, exploratory, not a research claim; NOT part of any OOS pipeline.",
-  "snapshot_ts": "2026-12-17T10:43:53.648692+00:00"
+  "snapshot_ts": "2026-12-18T10:40:38.530538+00:00"
 }
