@@ -1,25 +1,25 @@
 {
   "status": "ok",
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "window": {
     "start": "2026-04-27",
-    "end": "2026-12-17"
+    "end": "2026-12-18"
   },
-  "issuers": 721,
-  "total": 1743,
+  "issuers": 725,
+  "total": 1754,
   "by_status": {
-    "filed": 1432,
-    "priced": 311
+    "filed": 1442,
+    "priced": 312
   },
   "by_form": {
-    "424B4": 311,
-    "S-1": 615,
-    "S-1/A": 817
+    "424B4": 312,
+    "S-1": 618,
+    "S-1/A": 824
   },
   "offer_price_parsed": 69,
   "offer_price_meta": {
     "target_cap_docs": 80,
-    "priced_filings": 311,
+    "priced_filings": 312,
     "newest_targeted": 80,
     "attempted": 80,
     "fetch_failed": 0,
@@ -29,16 +29,115 @@
       "low": 0,
       "none": 11
     },
-    "coverage_pct_of_priced": 22.2,
+    "coverage_pct_of_priced": 22.1,
     "requests": {
       "task_budget": 170,
-      "cumulative_walk": 339,
+      "cumulative_walk": 341,
       "walk_cap": 156,
-      "last_walk": 4
+      "last_walk": 2
     },
-    "target_as_of": "2026-12-17"
+    "target_as_of": "2026-12-18"
   },
   "filings": [
+    {
+      "company": "ELT Design Holdings Ltd",
+      "ticker": "",
+      "filed_date": "2026-12-18",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2088223/000208822326000006/0002088223-26-000006-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Aimei Health Technology II Co., Ltd.",
+      "ticker": "AHJK",
+      "filed_date": "2026-12-18",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2045931/000192998026000653/0001929980-26-000653-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Neksai Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-18",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2116411/000182912626013617/0001829126-26-013617-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Londonla Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-18",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2146369/000147793226007620/0001477932-26-007620-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "EON Resources Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-18",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1842556/000121390026130866/0001213900-26-130866-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Neo Aeronautics, Inc.",
+      "ticker": "NEOA",
+      "filed_date": "2026-12-18",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2036444/000121390026130806/0001213900-26-130806-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "CoVolt Power, Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-18",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2131613/000119312526503441/0001193125-26-503441-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Diagonal Therapeutics, Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-18",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2153984/000119312526503343/0001193125-26-503343-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Blue Laser Fusion, Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-18",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1938570/000119312526501786/0001193125-26-501786-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Remix Therapeutics, Inc.",
+      "ticker": "RMTX",
+      "filed_date": "2026-12-18",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1787297/000119312526501706/0001193125-26-501706-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "TryHard Holdings Ltd",
+      "ticker": "THH",
+      "filed_date": "2026-12-18",
+      "form": "424B4",
+      "status": "priced",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2044241/000149315226057514/0001493152-26-057514-index.htm",
+      "offer_price": 1.05
+    },
     {
       "company": "MINERALRITE Corp",
       "ticker": "RITE",
@@ -5662,7 +5761,7 @@
       "form": "424B4",
       "status": "priced",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/2089447/000149315226040933/0001493152-26-040933-index.htm",
-      "offer_price": 2.0
+      "offer_price": null
     },
     {
       "company": "Three Lions Acquisition Corp.",
@@ -10739,107 +10838,8 @@
       "status": "filed",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/2096861/000114036126025837/0001140361-26-025837-index.htm",
       "offer_price": null
-    },
-    {
-      "company": "DPC Holdings Ltd",
-      "ticker": "DPC",
-      "filed_date": "2026-06-22",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2107018/000110465926076488/0001104659-26-076488-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "DPC Holdings Ltd",
-      "ticker": "DPC",
-      "filed_date": "2026-06-22",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2107018/000110465926075932/0001104659-26-075932-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Boumarang Inc.",
-      "ticker": "",
-      "filed_date": "2026-06-22",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2034161/000109690626000972/0001096906-26-000972-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Wilco 63 Corp",
-      "ticker": "WLCO",
-      "filed_date": "2026-06-22",
-      "form": "424B4",
-      "status": "priced",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2101470/000121390026070283/0001213900-26-070283-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "OceanLight Acquisition Corp",
-      "ticker": "",
-      "filed_date": "2026-06-18",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2137679/000182912626006632/0001829126-26-006632-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "OZOP ENERGY SOLUTIONS, INC.",
-      "ticker": "OZSC",
-      "filed_date": "2026-06-18",
-      "form": "S-1",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1679817/000149315226029376/0001493152-26-029376-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "HCW Biologics Inc.",
-      "ticker": "HCWB",
-      "filed_date": "2026-06-18",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1828673/000149315226029235/0001493152-26-029235-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "AIM ImmunoTech Inc.",
-      "ticker": "AIM",
-      "filed_date": "2026-06-18",
-      "form": "S-1",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/946644/000149315226029193/0001493152-26-029193-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Bleichroeder Acquisition Corp. III",
-      "ticker": "",
-      "filed_date": "2026-06-18",
-      "form": "S-1",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2128045/000121390026070217/0001213900-26-070217-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Standard Nuclear, Inc.",
-      "ticker": "",
-      "filed_date": "2026-06-18",
-      "form": "S-1",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2086716/000121390026070215/0001213900-26-070215-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Morgan Stanley Solana Trust",
-      "ticker": "",
-      "filed_date": "2026-06-18",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2103547/000110465926075843/0001104659-26-075843-index.htm",
-      "offer_price": null
     }
   ],
   "methodology": "US IPO registration/pricing stream \u2014 SEC EDGAR EFTS whole-market form-level queries (public domain, 17 U.S.C. \u00a7105), fixed ~120-day window, filed-date point-in-time, one row per accession (an S-1/A amendment is a new filing, never a silent overwrite). Status is derived from the immutable form type: S-1 / S-1/A = filed (registration statement on file); 424B4 = priced (the statutory final prospectus under Securities Act Rule 424(b)(4) is filed after pricing \u2014 its appearance marks a priced offering). Offer price is a BOUNDED second-stage extraction, not full coverage: only the newest \u226480 priced (424B4) filings are walked politely (\u22652.1 s spacing, hard request budget disclosed in offer_price_meta.requests), their EDGAR index + primary document fetched, and the cover page regex-parsed with graded confidence \u2014 EXACT (single final printed price \u2192 exported), LOW (draft/range wording near the label \u2192 value withheld, counted, never guessed) and NO-MATCH; every unparsed row stays offer_price=null with its EDGAR index link. Share count, proceeds, and expected listing date are NOT extracted at any tier. Honest scope disclosures: (2) the 424B4 form-level catch includes priced follow-on offerings by already-listed issuers (e.g. S-3 shelf takedowns), not only first-day IPOs \u2014 this panel is the registration/pricing STREAM, not a curated IPO list; (3) no company-level state machine is applied (rows are filing-level). Ticker is parsed from the EDGAR display name where present; pre-symbol S-1 filers carry none (empty, never guessed). Counts are FILING counts, not company counts. Display-only, exploratory, not a research claim; NOT part of any OOS pipeline.",
-  "snapshot_ts": "2026-12-18T10:40:38.530538+00:00"
+  "snapshot_ts": "2026-12-21T10:37:52.901411+00:00"
 }

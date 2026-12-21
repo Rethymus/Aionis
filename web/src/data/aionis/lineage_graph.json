@@ -1,14 +1,14 @@
 {
  "status": "ok",
- "as_of": "2026-12-17",
+ "as_of": "2026-12-18",
  "source_panels": [
   "form13f",
   "def14a_persons",
   "stakes_13g",
   "smart_money"
  ],
- "n_nodes": 165,
- "n_edges": 946,
+ "n_nodes": 166,
+ "n_edges": 944,
  "nodes": [
   {
    "id": "i:0000807249",
@@ -1304,7 +1304,7 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 5
+    "co_target": 2
    }
   },
   {
@@ -1400,7 +1400,7 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 5
+    "co_target": 2
    }
   },
   {
@@ -1464,7 +1464,7 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 5
+    "co_target": 2
    }
   },
   {
@@ -1580,22 +1580,6 @@
    }
   },
   {
-   "id": "s:CONTROL EMPRESARIAL DE CAPITALES S.A. DE C.V.",
-   "type": "staker",
-   "label": "Control Empresarial de Capitales S.A. de C.V.",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 1
-   }
-  },
-  {
    "id": "s:DEEP TRACK CAPITAL, LP",
    "type": "staker",
    "label": "Deep Track Capital, LP",
@@ -1609,6 +1593,22 @@
     "co_hold": 0,
     "co_board": 0,
     "co_target": 1
+   }
+  },
+  {
+   "id": "s:DIVEROLI INVESTMENT GROUP LLC",
+   "type": "staker",
+   "label": "Diveroli Investment Group LLC",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 2
    }
   },
   {
@@ -1657,6 +1657,22 @@
     "co_hold": 0,
     "co_board": 0,
     "co_target": 9
+   }
+  },
+  {
+   "id": "s:FAIRMOUNT FUNDS MANAGEMENT LLC",
+   "type": "staker",
+   "label": "Fairmount Funds Management LLC",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 3
    }
   },
   {
@@ -1720,7 +1736,7 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 1
+    "co_target": 2
    }
   },
   {
@@ -1737,6 +1753,22 @@
     "co_hold": 0,
     "co_board": 0,
     "co_target": 1
+   }
+  },
+  {
+   "id": "s:GENERAL ATLANTIC, L.P.",
+   "type": "staker",
+   "label": "GENERAL ATLANTIC, L.P.",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 3
    }
   },
   {
@@ -1788,9 +1820,9 @@
    }
   },
   {
-   "id": "s:GV 2021, L.P.",
+   "id": "s:HANSOH PHARMA INTERNATIONAL LTD",
    "type": "staker",
-   "label": "GV 2021, L.P.",
+   "label": "HANSOH PHARMA INTERNATIONAL Ltd",
    "zh_label": null,
    "lanes": [
     "13dg"
@@ -1800,7 +1832,7 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 5
+    "co_target": 3
    }
   },
   {
@@ -1884,38 +1916,6 @@
    }
   },
   {
-   "id": "s:KKR GROUP PARTNERSHIP L.P.",
-   "type": "staker",
-   "label": "KKR Group Partnership L.P.",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 5
-   }
-  },
-  {
-   "id": "s:LEGORRETA PABLO G.",
-   "type": "staker",
-   "label": "Legorreta Pablo G.",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 1
-   }
-  },
-  {
    "id": "s:LIM CHUN HOO",
    "type": "staker",
    "label": "Lim Chun Hoo",
@@ -1980,22 +1980,6 @@
    }
   },
   {
-   "id": "s:MOHN FREDERIK WILHELM",
-   "type": "staker",
-   "label": "Mohn Frederik Wilhelm",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 1
-   }
-  },
-  {
    "id": "s:MONARCH ALTERNATIVE CAPITAL LP",
    "type": "staker",
    "label": "Monarch Alternative Capital LP",
@@ -2024,7 +2008,7 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 2
+    "co_target": 3
    }
   },
   {
@@ -2072,7 +2056,7 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 2
+    "co_target": 3
    }
   },
   {
@@ -2089,22 +2073,6 @@
     "co_hold": 0,
     "co_board": 0,
     "co_target": 1
-   }
-  },
-  {
-   "id": "s:ORBIMED ADVISORS LLC",
-   "type": "staker",
-   "label": "ORBIMED ADVISORS LLC",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 5
    }
   },
   {
@@ -2156,22 +2124,6 @@
    }
   },
   {
-   "id": "s:PERSHING EDWARD",
-   "type": "staker",
-   "label": "Pershing Edward",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 1
-   }
-  },
-  {
    "id": "s:PRICE T ROWE ASSOCIATES INC /MD/",
    "type": "staker",
    "label": "PRICE T ROWE ASSOCIATES INC /MD/",
@@ -2185,6 +2137,22 @@
     "co_hold": 0,
     "co_board": 0,
     "co_target": 2
+   }
+  },
+  {
+   "id": "s:QUANTINUM INVESTMENT CO., LTD.",
+   "type": "staker",
+   "label": "Quantinum Investment Co., Ltd.",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 1
    }
   },
   {
@@ -2284,9 +2252,9 @@
    }
   },
   {
-   "id": "s:RODRIGUES DOMINIC",
+   "id": "s:ROSS JAMES SAMUEL",
    "type": "staker",
-   "label": "Rodrigues Dominic",
+   "label": "Ross James Samuel",
    "zh_label": null,
    "lanes": [
     "13dg"
@@ -2296,7 +2264,7 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 1
+    "co_target": 3
    }
   },
   {
@@ -2460,6 +2428,22 @@
    }
   },
   {
+   "id": "s:THRIVENT FINANCIAL FOR LUTHERANS",
+   "type": "staker",
+   "label": "THRIVENT FINANCIAL FOR LUTHERANS",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 1
+   }
+  },
+  {
    "id": "s:TRAGER SCOTT",
    "type": "staker",
    "label": "TRAGER SCOTT",
@@ -2508,6 +2492,38 @@
    }
   },
   {
+   "id": "s:VALETUDO THERAPEUTICS LLC",
+   "type": "staker",
+   "label": "Valetudo Therapeutics LLC",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 1
+   }
+  },
+  {
+   "id": "s:VENROCK HEALTHCARE CAPITAL PARTNERS III, L.P.",
+   "type": "staker",
+   "label": "Venrock Healthcare Capital Partners III, L.P.",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 3
+   }
+  },
+  {
    "id": "s:WANG DAVID YI",
    "type": "staker",
    "label": "Wang David Yi",
@@ -2552,7 +2568,7 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 2
+    "co_target": 3
    }
   },
   {
@@ -2568,7 +2584,7 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 1
+    "co_target": 2
    }
   },
   {
@@ -24955,20 +24971,6 @@
   },
   {
    "a": "s:(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
-   "b": "s:MOHN FREDERIK WILHELM",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Transocean Ltd.",
-     "tk": "RIG",
-     "forms": "SC 13D/A|SC 13G/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
    "b": "s:PRICE T ROWE ASSOCIATES INC /MD/",
    "type": "co_target",
    "w": 1,
@@ -24977,6 +24979,20 @@
      "target": "EQUITY LIFESTYLE PROPERTIES INC",
      "tk": "ELS",
      "forms": "SC 13G/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
+   "b": "s:THRIVENT FINANCIAL FOR LUTHERANS",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "ClearBridge Energy Midstream Opportunity Fund Inc.",
+     "tk": "EMO",
+     "forms": "SC 13G"
     }
    ],
    "truncated": false
@@ -24998,48 +25014,6 @@
   {
    "a": "s:ACCESS INDUSTRIES MANAGEMENT, LLC",
    "b": "s:BILENKER JOSHUA H.",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "TREELINE BIOSCIENCES, INC.",
-     "tk": "LAB",
-     "forms": "SC 13D"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:ACCESS INDUSTRIES MANAGEMENT, LLC",
-   "b": "s:GV 2021, L.P.",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "TREELINE BIOSCIENCES, INC.",
-     "tk": "LAB",
-     "forms": "SC 13D"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:ACCESS INDUSTRIES MANAGEMENT, LLC",
-   "b": "s:KKR GROUP PARTNERSHIP L.P.",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "TREELINE BIOSCIENCES, INC.",
-     "tk": "LAB",
-     "forms": "SC 13D"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:ACCESS INDUSTRIES MANAGEMENT, LLC",
-   "b": "s:ORBIMED ADVISORS LLC",
    "type": "co_target",
    "w": 1,
    "shared": [
@@ -25136,48 +25110,6 @@
    "truncated": false
   },
   {
-   "a": "s:ARCH VENTURE FUND XI, L.P.",
-   "b": "s:GV 2021, L.P.",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "TREELINE BIOSCIENCES, INC.",
-     "tk": "LAB",
-     "forms": "SC 13D"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:ARCH VENTURE FUND XI, L.P.",
-   "b": "s:KKR GROUP PARTNERSHIP L.P.",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "TREELINE BIOSCIENCES, INC.",
-     "tk": "LAB",
-     "forms": "SC 13D"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:ARCH VENTURE FUND XI, L.P.",
-   "b": "s:ORBIMED ADVISORS LLC",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "TREELINE BIOSCIENCES, INC.",
-     "tk": "LAB",
-     "forms": "SC 13D"
-    }
-   ],
-   "truncated": false
-  },
-  {
    "a": "s:ATW SPAC MANAGEMENT LLC",
    "b": "s:DEEP TRACK CAPITAL, LP",
    "type": "co_target",
@@ -25201,48 +25133,6 @@
      "target": "Cytosorbents Corp",
      "tk": "CTSO",
      "forms": "SC 13G/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:BILENKER JOSHUA H.",
-   "b": "s:GV 2021, L.P.",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "TREELINE BIOSCIENCES, INC.",
-     "tk": "LAB",
-     "forms": "SC 13D"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:BILENKER JOSHUA H.",
-   "b": "s:KKR GROUP PARTNERSHIP L.P.",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "TREELINE BIOSCIENCES, INC.",
-     "tk": "LAB",
-     "forms": "SC 13D"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:BILENKER JOSHUA H.",
-   "b": "s:ORBIMED ADVISORS LLC",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "TREELINE BIOSCIENCES, INC.",
-     "tk": "LAB",
-     "forms": "SC 13D"
     }
    ],
    "truncated": false
@@ -25318,15 +25208,29 @@
    "truncated": false
   },
   {
-   "a": "s:CONTROL EMPRESARIAL DE CAPITALES S.A. DE C.V.",
-   "b": "s:LEGORRETA PABLO G.",
+   "a": "s:DIVEROLI INVESTMENT GROUP LLC",
+   "b": "s:FRAPPIER MARCO",
    "type": "co_target",
    "w": 1,
    "shared": [
     {
-     "target": "PROKIDNEY CORP.",
-     "tk": "PROK",
-     "forms": "SC 13D/A"
+     "target": "Vision Marine Technologies Inc.",
+     "tk": "VMAR",
+     "forms": "SC 13G|SC 13G/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:DIVEROLI INVESTMENT GROUP LLC",
+   "b": "s:WIRED PONTOONS INC.",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "Vision Marine Technologies Inc.",
+     "tk": "VMAR",
+     "forms": "SC 13G|SC 13G/A"
     }
    ],
    "truncated": false
@@ -25584,6 +25488,48 @@
    "truncated": false
   },
   {
+   "a": "s:FAIRMOUNT FUNDS MANAGEMENT LLC",
+   "b": "s:GENERAL ATLANTIC, L.P.",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "Avere Therapeutics, Inc.",
+     "tk": "NXTC",
+     "forms": "SC 13D|SC 13G"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:FAIRMOUNT FUNDS MANAGEMENT LLC",
+   "b": "s:HANSOH PHARMA INTERNATIONAL LTD",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "Avere Therapeutics, Inc.",
+     "tk": "NXTC",
+     "forms": "SC 13D"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:FAIRMOUNT FUNDS MANAGEMENT LLC",
+   "b": "s:VENROCK HEALTHCARE CAPITAL PARTNERS III, L.P.",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "Avere Therapeutics, Inc.",
+     "tk": "NXTC",
+     "forms": "SC 13D"
+    }
+   ],
+   "truncated": false
+  },
+  {
    "a": "s:FEDERATED HERMES ETF TRUST",
    "b": "s:ZACKS TRUST",
    "type": "co_target",
@@ -25635,6 +25581,34 @@
      "target": "SIEBERT FINANCIAL CORP",
      "tk": "SIEB",
      "forms": "SC 13D/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:GENERAL ATLANTIC, L.P.",
+   "b": "s:HANSOH PHARMA INTERNATIONAL LTD",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "Avere Therapeutics, Inc.",
+     "tk": "NXTC",
+     "forms": "SC 13D|SC 13G"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:GENERAL ATLANTIC, L.P.",
+   "b": "s:VENROCK HEALTHCARE CAPITAL PARTNERS III, L.P.",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "Avere Therapeutics, Inc.",
+     "tk": "NXTC",
+     "forms": "SC 13D|SC 13G"
     }
    ],
    "truncated": false
@@ -25752,28 +25726,14 @@
    "truncated": false
   },
   {
-   "a": "s:GV 2021, L.P.",
-   "b": "s:KKR GROUP PARTNERSHIP L.P.",
+   "a": "s:HANSOH PHARMA INTERNATIONAL LTD",
+   "b": "s:VENROCK HEALTHCARE CAPITAL PARTNERS III, L.P.",
    "type": "co_target",
    "w": 1,
    "shared": [
     {
-     "target": "TREELINE BIOSCIENCES, INC.",
-     "tk": "LAB",
-     "forms": "SC 13D"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:GV 2021, L.P.",
-   "b": "s:ORBIMED ADVISORS LLC",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "TREELINE BIOSCIENCES, INC.",
-     "tk": "LAB",
+     "target": "Avere Therapeutics, Inc.",
+     "tk": "NXTC",
      "forms": "SC 13D"
     }
    ],
@@ -25934,20 +25894,6 @@
    "truncated": false
   },
   {
-   "a": "s:KKR GROUP PARTNERSHIP L.P.",
-   "b": "s:ORBIMED ADVISORS LLC",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "TREELINE BIOSCIENCES, INC.",
-     "tk": "LAB",
-     "forms": "SC 13D"
-    }
-   ],
-   "truncated": false
-  },
-  {
    "a": "s:LIM CHUN HOO",
    "b": "s:LIM GERARD KIM MENG",
    "type": "co_target",
@@ -26019,6 +25965,20 @@
   },
   {
    "a": "s:MOORE RYAN DENNIS",
+   "b": "s:ROSS JAMES SAMUEL",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "Rainmaker Worldwide Inc.",
+     "tk": "RAKR",
+     "forms": "SC 13D/A|SC 13G"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:MOORE RYAN DENNIS",
    "b": "s:WHITE KELLY MICHELLE",
    "type": "co_target",
    "w": 1,
@@ -26027,6 +25987,20 @@
      "target": "Rainmaker Worldwide Inc.",
      "tk": "RAKR",
      "forms": "SC 13D/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:O'CONNOR MICHAEL JOHN",
+   "b": "s:ROSS JAMES SAMUEL",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "Rainmaker Worldwide Inc.",
+     "tk": "RAKR",
+     "forms": "SC 13D/A|SC 13G"
     }
    ],
    "truncated": false
@@ -26074,15 +26048,15 @@
    "truncated": false
   },
   {
-   "a": "s:PERSHING EDWARD",
-   "b": "s:RODRIGUES DOMINIC",
+   "a": "s:QUANTINUM INVESTMENT CO., LTD.",
+   "b": "s:VALETUDO THERAPEUTICS LLC",
    "type": "co_target",
    "w": 1,
    "shared": [
     {
-     "target": "PROVECTUS BIOPHARMACEUTICALS, INC.",
-     "tk": "PVCT",
-     "forms": "SC 13D/A"
+     "target": "Liminatus Pharma, Inc.",
+     "tk": "LIMN",
+     "forms": "SC 13D|SC 13D/A"
     }
    ],
    "truncated": false
@@ -26363,6 +26337,20 @@
      "target": "Reservoir Media, Inc.",
      "tk": "RSVR",
      "forms": "SC 13D/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:ROSS JAMES SAMUEL",
+   "b": "s:WHITE KELLY MICHELLE",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "Rainmaker Worldwide Inc.",
+     "tk": "RAKR",
+     "forms": "SC 13D/A|SC 13G"
     }
    ],
    "truncated": false
@@ -26608,6 +26596,20 @@
    "stock_routable": true
   },
   {
+   "tk": "BFLY",
+   "name": "Butterfly Network, Inc.",
+   "in": [
+    "13f",
+    "13dg"
+   ],
+   "counts": {
+    "managers": 1,
+    "persons": 0,
+    "stakers": 1
+   },
+   "stock_routable": false
+  },
+  {
    "tk": "BLK",
    "name": "BlackRock, Inc.",
    "in": [
@@ -26718,20 +26720,6 @@
     "stakers": 1
    },
    "stock_routable": false
-  },
-  {
-   "tk": "INTU",
-   "name": "INTUIT INC.",
-   "in": [
-    "13f",
-    "def14a"
-   ],
-   "counts": {
-    "managers": 2,
-    "persons": 1,
-    "stakers": 0
-   },
-   "stock_routable": true
   },
   {
    "tk": "JPM",
@@ -26860,36 +26848,8 @@
    "stock_routable": false
   },
   {
-   "tk": "RIG",
-   "name": "Transocean Ltd.",
-   "in": [
-    "13f",
-    "13dg"
-   ],
-   "counts": {
-    "managers": 1,
-    "persons": 0,
-    "stakers": 2
-   },
-   "stock_routable": false
-  },
-  {
    "tk": "RXO",
    "name": "RXO, Inc.",
-   "in": [
-    "13f",
-    "13dg"
-   ],
-   "counts": {
-    "managers": 1,
-    "persons": 0,
-    "stakers": 1
-   },
-   "stock_routable": false
-  },
-  {
-   "tk": "SITE",
-   "name": "SiteOne Landscape Supply, Inc.",
    "in": [
     "13f",
     "13dg"
@@ -26986,20 +26946,6 @@
    "stock_routable": false
   },
   {
-   "tk": "VNOM",
-   "name": "Viper Energy, Inc.",
-   "in": [
-    "13f",
-    "13dg"
-   ],
-   "counts": {
-    "managers": 1,
-    "persons": 0,
-    "stakers": 1
-   },
-   "stock_routable": false
-  },
-  {
    "tk": "VSTS",
    "name": "Vestis Corp",
    "in": [
@@ -27037,11 +26983,11 @@
   "form13f_quarter": "2026-06-30",
   "stakes_visible_dates": {
    "start": "2026-12-02",
-   "end": "2026-12-17"
+   "end": "2026-12-18"
   },
   "smart_money_visible_dates": {
-   "start": "2026-12-14",
-   "end": "2026-12-17"
+   "start": "2026-12-15",
+   "end": "2026-12-18"
   }
  },
  "coverage": {
@@ -27051,7 +26997,7 @@
    "isolated_managers": 0
   },
   "def14a": {
-   "basis": "top_persons export: 50 most-seated of 594 upstream persons; 104/150 filings with persons (69.3%)",
+   "basis": "top_persons export: 50 most-seated of 599 upstream persons; 104/150 filings with persons (69.3%)",
    "same_name_merges_possible": true
   },
   "13dg": {
@@ -27060,5 +27006,5 @@
   }
  },
  "methodology": "Force-camp relationship graph DERIVED at export time from four COMMITTED panels (form13f x def14a_persons x stakes_13g union smart_money) \u2014 zero new fetches, display-only. Edges are pairwise projections over as-filed disclosure facts: co_hold = two curated managers' VISIBLE BOOKS (latest quarter, up to 50 positions each; the full books are larger) share a position key (ticker, else CUSIP); co_board = two proxy-statement top persons seat the same company (exact company-name match resolves the ticker); co_target = two different filers INDEPENDENTLY SEPARATELY FILED stakes converging on the same target issuer within the visible SC 13D/13G windows. Identity rule: a window filer merges into an institution node ONLY when its trimmed-uppercase name equals a curated manager's name exactly \u2014 no fuzzy matching, no name list. The three overlaps are factual coincidences of separate filings: joint filings stay verbatim (members NOT DECOMPOSED), no COORDINATION is implied and no consortium claim is made. Weights are integer counts of shared items (lists capped at 8, truncated flag set beyond). Coverage is bounded by construction \u2014 see the coverage.basis strings (visible books, a 50-person proxy export over the newest filings, latest filing windows only). A restatement of public SEC EDGAR disclosures only: NO PRICES, NO RETURNS, no performance claims; never part of any OOS pipeline.",
- "snapshot_ts": "2026-12-18T10:41:05.854704+00:00"
+ "snapshot_ts": "2026-12-21T10:38:34.082507+00:00"
 }
