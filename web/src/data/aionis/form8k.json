@@ -1,12 +1,12 @@
 {
   "status": "ok",
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-21",
   "window": {
     "start": "2026-05-01",
-    "end": "2026-12-17"
+    "end": "2026-12-21"
   },
   "issuers": 50,
-  "total": 384,
+  "total": 385,
   "unclassified": 13,
   "by_category": {
     "agreement_termination": 2,
@@ -19,7 +19,7 @@
     "merger_completion": 1,
     "officer_changes": 90,
     "other": 4,
-    "other_events": 60,
+    "other_events": 61,
     "reg_fd": 33,
     "results": 115,
     "security_terms": 4,
@@ -27,6 +27,18 @@
     "vote_results": 29
   },
   "events": [
+    {
+      "ticker": "DE",
+      "company": "DEERE & CO",
+      "filing_date": "2026-12-21",
+      "form": "8-K",
+      "items": [
+        "8.01",
+        "9.01"
+      ],
+      "category": "other_events",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926139614/de-20261221x8k.htm"
+    },
     {
       "ticker": "CSCO",
       "company": "CISCO SYSTEMS, INC.",
@@ -4616,5 +4628,5 @@
     }
   ],
   "methodology": "SEC Form 8-K current reports \u2014 the legally mandated material-event disclosure (public domain, 17 U.S.C. \u00a7105), due within 4 business days of the event. Panel streams a bounded 50 large-cap issuer set (5 mega-cap seed + v2 20 + v3 25 across financials, payments, healthcare, staples, energy, industrials, tech/comm \u2014 breadth expansions 2026-08-22; still bounded, NOT full market; XOM carries both its pre-succession CIK and the 2026-07-01 8-K12B successor entity) since 2026-05-01; each row links the EDGAR primary document. Items are regex-extracted from the primary doc (nbsp/thin-space entities normalized) and mapped to ONE category by a rare-material-first precedence (delisting > merger completion > control change > non-reliance > officer changes > ... > exhibits); the full item list is preserved per row. Documents whose items cannot be extracted are counted as unclassified \u2014 never guessed. Filing-date point-in-time; 8-K/A amendments are new accessions (immutable). Display-only, not a research claim; NOT part of any OOS pipeline.",
-  "snapshot_ts": "2026-12-21T10:37:52.624302+00:00"
+  "snapshot_ts": "2026-12-22T10:41:25.699949+00:00"
 }

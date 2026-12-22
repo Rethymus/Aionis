@@ -1,17 +1,2425 @@
 {
   "status": "ok",
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-21",
   "window": {
     "start": "2026-06-25",
-    "end": "2026-12-18"
+    "end": "2026-12-21"
   },
-  "issuers": 28643,
-  "total": 31734,
+  "issuers": 28910,
+  "total": 32035,
   "by_form": {
-    "D": 20415,
-    "D/A": 11319
+    "D": 20612,
+    "D/A": 11423
   },
   "filings": [
+    {
+      "company": "Polis MedTech Ventures LLC - Series 6",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2171378/000217137826000001/0002171378-26-000001-index.htm"
+    },
+    {
+      "company": "PSSF I Seattle Side Car, LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2171374/000217137426000001/0002171374-26-000001-index.htm"
+    },
+    {
+      "company": "Pathway RMS Holdings, LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2171373/000217137326000001/0002171373-26-000001-index.htm"
+    },
+    {
+      "company": "Hammad LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2171332/000217133226000001/0002171332-26-000001-index.htm"
+    },
+    {
+      "company": "Corvus Corax Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2171326/000217132626000001/0002171326-26-000001-index.htm"
+    },
+    {
+      "company": "Latis Materials PBC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2171315/000217131526000001/0002171315-26-000001-index.htm"
+    },
+    {
+      "company": "Plutos Savings, Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2171290/000217129026000001/0002171290-26-000001-index.htm"
+    },
+    {
+      "company": "COMPLEXE, INC.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2171276/000217127626000001/0002171276-26-000001-index.htm"
+    },
+    {
+      "company": "SPV ANT LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2171272/000217127226000001/0002171272-26-000001-index.htm"
+    },
+    {
+      "company": "Spinnaker 263 LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2171265/000217126526000001/0002171265-26-000001-index.htm"
+    },
+    {
+      "company": "Unrivaled III, a series of Capitalize Investments LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2171257/000217125726000001/0002171257-26-000001-index.htm"
+    },
+    {
+      "company": "Kara I, a series of Capitalize Investments LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2171250/000217125026000001/0002171250-26-000001-index.htm"
+    },
+    {
+      "company": "Spinnaker Consensys LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2171249/000217124926000001/0002171249-26-000001-index.htm"
+    },
+    {
+      "company": "Axel Ventures Fund LLC - Series 13",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2171197/000217119726000001/0002171197-26-000001-index.htm"
+    },
+    {
+      "company": "Grace Care Navigation Services, Inc",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2171180/000217118026000001/0002171180-26-000001-index.htm"
+    },
+    {
+      "company": "Save Hivemind, Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2171142/000217114226000001/0002171142-26-000001-index.htm"
+    },
+    {
+      "company": "Eubiosis Labs Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2171128/000217112826000001/0002171128-26-000001-index.htm"
+    },
+    {
+      "company": "Equitybee 22-57258 a Series of Equitybee cFund Master LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2171061/000217106126000001/0002171061-26-000001-index.htm"
+    },
+    {
+      "company": "Equitybee 22-98957 a Series of Equitybee cFund Master LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2171060/000217106026000001/0002171060-26-000001-index.htm"
+    },
+    {
+      "company": "Equitybee 22-61504 a Series of Equitybee cFund Master LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2171059/000217105926000001/0002171059-26-000001-index.htm"
+    },
+    {
+      "company": "Equitybee 22-86915 a Series of Equitybee cFund Master LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2171058/000217105826000001/0002171058-26-000001-index.htm"
+    },
+    {
+      "company": "PEP A Holdings, LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2171037/000217103726000001/0002171037-26-000001-index.htm"
+    },
+    {
+      "company": "Cadenza AI, Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2171025/000217102526000001/0002171025-26-000001-index.htm"
+    },
+    {
+      "company": "JSL Health Capital Co-Invest, L.P.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170994/000217099426000001/0002170994-26-000001-index.htm"
+    },
+    {
+      "company": "SiTera Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170983/000217098326000001/0002170983-26-000001-index.htm"
+    },
+    {
+      "company": "JSL Soley Coinvest, L.P.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170982/000217098226000001/0002170982-26-000001-index.htm"
+    },
+    {
+      "company": "OurCrowd",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170956/000217095626000001/0002170956-26-000001-index.htm"
+    },
+    {
+      "company": "LifeShip Ventures Fund I, LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170929/000217092926000001/0002170929-26-000001-index.htm"
+    },
+    {
+      "company": "NV Nimble Series Seed Partners LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170912/000217091226000001/0002170912-26-000001-index.htm"
+    },
+    {
+      "company": "Exeter 4002 Galvin, L.P.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170881/000217088126000001/0002170881-26-000001-index.htm"
+    },
+    {
+      "company": "Reference GSC LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170872/000217087226000001/0002170872-26-000001-index.htm"
+    },
+    {
+      "company": "Sabrina Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170870/000217087026000001/0002170870-26-000001-index.htm"
+    },
+    {
+      "company": "Venture5 Capital S002 EB a Series of CGF2026 LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170847/000217084726000001/0002170847-26-000001-index.htm"
+    },
+    {
+      "company": "4901 Timberline, LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170773/000217077326000001/0002170773-26-000001-index.htm"
+    },
+    {
+      "company": "Knox Investment Fund, L.P.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170738/000217073826000001/0002170738-26-000001-index.htm"
+    },
+    {
+      "company": "Hokali, Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170717/000217071726000001/0002170717-26-000001-index.htm"
+    },
+    {
+      "company": "Huckleberry Signals, Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170664/000217066426000001/0002170664-26-000001-index.htm"
+    },
+    {
+      "company": "Doogo Research, Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170636/000217063626000001/0002170636-26-000001-index.htm"
+    },
+    {
+      "company": "Schutte Capital I LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170632/000217063226000002/0002170632-26-000002-index.htm"
+    },
+    {
+      "company": "TowerBrook VII - NYC Co-Investment, L.P.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170495/000217049526000001/0002170495-26-000001-index.htm"
+    },
+    {
+      "company": "Digital Economy Real Estate Partners REIT II LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170485/000217048526000001/0002170485-26-000001-index.htm"
+    },
+    {
+      "company": "Digital Economy Real Estate Partners REIT III LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170484/000217048426000001/0002170484-26-000001-index.htm"
+    },
+    {
+      "company": "Digital Economy Real Estate Partners REIT IV LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170483/000217048326000001/0002170483-26-000001-index.htm"
+    },
+    {
+      "company": "DLI 1226 a Series of CGF2026 LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170462/000217046226000001/0002170462-26-000001-index.htm"
+    },
+    {
+      "company": "X Series Pi a Series of EHZ LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170458/000217045826000001/0002170458-26-000001-index.htm"
+    },
+    {
+      "company": "Aquiline Jermyn Co-Invest L.P.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170427/000217042726000001/0002170427-26-000001-index.htm"
+    },
+    {
+      "company": "EVF ASYINC 2026 SPV a Series of CGF2026 LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170382/000217038226000001/0002170382-26-000001-index.htm"
+    },
+    {
+      "company": "WAGMI 212 - WAGMI Master LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170327/000217032726000001/0002170327-26-000001-index.htm"
+    },
+    {
+      "company": "Watchtower Capital Investors III LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170118/000217011826000001/0002170118-26-000001-index.htm"
+    },
+    {
+      "company": "Avid Holdings LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170112/000217011226000003/0002170112-26-000003-index.htm"
+    },
+    {
+      "company": "AO UTICA, LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170044/000217004426000001/0002170044-26-000001-index.htm"
+    },
+    {
+      "company": "Ability.AI Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170043/000217004326000002/0002170043-26-000002-index.htm"
+    },
+    {
+      "company": "Kairos Capital Investment Holdings LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170039/000217003926000001/0002170039-26-000001-index.htm"
+    },
+    {
+      "company": "Tops Foods Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169988/000216998826000001/0002169988-26-000001-index.htm"
+    },
+    {
+      "company": "ARAME, Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169963/000216996326000001/0002169963-26-000001-index.htm"
+    },
+    {
+      "company": "Gryphon Partners VII-A, L.P.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169873/000216987326000001/0002169873-26-000001-index.htm"
+    },
+    {
+      "company": "Gryphon Partners VII-A Sidecar Fund, L.P.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169866/000216986626000001/0002169866-26-000001-index.htm"
+    },
+    {
+      "company": "Gryphon Partners VII, L.P.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169852/000216985226000001/0002169852-26-000001-index.htm"
+    },
+    {
+      "company": "Radix Capital Management LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169834/000216983426000002/0002169834-26-000002-index.htm"
+    },
+    {
+      "company": "Gryphon Partners VII Sidecar Fund, L.P.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169822/000216982226000001/0002169822-26-000001-index.htm"
+    },
+    {
+      "company": "PRESSPREO REIT I LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169705/000216970526000001/0002169705-26-000001-index.htm"
+    },
+    {
+      "company": "KZYK Alpha Fund LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169697/000216969726000001/0002169697-26-000001-index.htm"
+    },
+    {
+      "company": "TCV Flame Co, L.P.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169636/000216963626000001/0002169636-26-000001-index.htm"
+    },
+    {
+      "company": "PRIVATE TECHNOLOGY HOLDINGS LLC - G",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169536/000216953626000001/0002169536-26-000001-index.htm"
+    },
+    {
+      "company": "EMPIRE CANYON CAPITAL OPPORTUNITIES FUND LLC - B",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169525/000216952526000001/0002169525-26-000001-index.htm"
+    },
+    {
+      "company": "EMPIRE CANYON CAPITAL OPPORTUNITIES FUND LLC - A",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169524/000216952426000001/0002169524-26-000001-index.htm"
+    },
+    {
+      "company": "Silent Capital XLIV, a Series of Silent Capital Holdings, LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169515/000216951526000001/0002169515-26-000001-index.htm"
+    },
+    {
+      "company": "Phoros OGD LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169434/000216943426000001/0002169434-26-000001-index.htm"
+    },
+    {
+      "company": "LFASOCFSPVLP 1126 a Series of CGF2026 LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169323/000216932326000001/0002169323-26-000001-index.htm"
+    },
+    {
+      "company": "Wear Kinn, Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169194/000216919426000002/0002169194-26-000002-index.htm"
+    },
+    {
+      "company": "8VC AI Fund XIII-B, LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169085/000216908526000001/0002169085-26-000001-index.htm"
+    },
+    {
+      "company": "Monokrew, Inc",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169052/000216905226000003/0002169052-26-000003-index.htm"
+    },
+    {
+      "company": "PAR 26 a Series of What If Ventures Master LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168948/000216894826000001/0002168948-26-000001-index.htm"
+    },
+    {
+      "company": "Commonweal Ventures Opportunity Fund I, LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168386/000216838626000001/0002168386-26-000001-index.htm"
+    },
+    {
+      "company": "SH Bridge a Series of CGF2026 LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168208/000216820826000001/0002168208-26-000001-index.htm"
+    },
+    {
+      "company": "Initium SPT I a Series of CGF2026 LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168088/000216808826000001/0002168088-26-000001-index.htm"
+    },
+    {
+      "company": "CMP MRO Partners LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168031/000216803126000001/0002168031-26-000001-index.htm"
+    },
+    {
+      "company": "BH Real Property Investments, LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168024/000216802426000002/0002168024-26-000002-index.htm"
+    },
+    {
+      "company": "CI AI 41, a Series of CIM Funds, LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2167897/000216789726000001/0002167897-26-000001-index.htm"
+    },
+    {
+      "company": "RoadGame, Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2167779/000216777926000001/0002167779-26-000001-index.htm"
+    },
+    {
+      "company": "Laevon Holdings, Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2167566/000216756626000001/0002167566-26-000001-index.htm"
+    },
+    {
+      "company": "Unshackled-EL-1117 Fund III, a series of Platform Funds 2026, LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2167564/000216756426000001/0002167564-26-000001-index.htm"
+    },
+    {
+      "company": "Capsule 21 a series of MBX Capital Opportunities I, LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2167485/000216748526000001/0002167485-26-000001-index.htm"
+    },
+    {
+      "company": "Two-BL-1116 Fund I, a series of Platform Funds 2026, LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2167320/000216732026000001/0002167320-26-000001-index.htm"
+    },
+    {
+      "company": "Vin Apartments REIT LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2167139/000216713926000001/0002167139-26-000001-index.htm"
+    },
+    {
+      "company": "Next on Sixth REIT LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2167137/000216713726000001/0002167137-26-000001-index.htm"
+    },
+    {
+      "company": "Missing Piece Guardian, LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2167030/000216703026000001/0002167030-26-000001-index.htm"
+    },
+    {
+      "company": "WM Alternatives TowerBrook Investors VII Feeder Fund L.P.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2166953/000216695326000001/0002166953-26-000001-index.htm"
+    },
+    {
+      "company": "Max Ventures Fund IV, LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2166946/000216694626000001/0002166946-26-000001-index.htm"
+    },
+    {
+      "company": "Flipside 38, LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2166827/000216682726000001/0002166827-26-000001-index.htm"
+    },
+    {
+      "company": "Evolve Veterinary Care, Inc",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2166634/000216663426000001/0002166634-26-000001-index.htm"
+    },
+    {
+      "company": "SpringTime FI Series A SPV, a series of SpringTime Master Series LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2166616/000216661626000001/0002166616-26-000001-index.htm"
+    },
+    {
+      "company": "Gaingels Marble LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2166533/000216653326000001/0002166533-26-000001-index.htm"
+    },
+    {
+      "company": "Riptide-RE-1111 Fund II, a series of Platform Funds 2026, LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2166391/000216639126000001/0002166391-26-000001-index.htm"
+    },
+    {
+      "company": "ENR Blue Ox SPV LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2166328/000216632826000002/0002166328-26-000002-index.htm"
+    },
+    {
+      "company": "Acretrader 301 LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2166304/000216630426000001/0002166304-26-000001-index.htm"
+    },
+    {
+      "company": "HC SFV SPV a Series of CGF2026 LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2166284/000216628426000001/0002166284-26-000001-index.htm"
+    },
+    {
+      "company": "Phorcys Senior Housing Recovery Fund II LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2165975/000216597526000002/0002165975-26-000002-index.htm"
+    },
+    {
+      "company": "Carlyle Dynamo SPV, S.C.Sp.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2165913/000216591326000001/0002165913-26-000001-index.htm"
+    },
+    {
+      "company": "Carlyle Dynamo Coinvestment Feeder, S.C.Sp.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2165883/000216588326000001/0002165883-26-000001-index.htm"
+    },
+    {
+      "company": "CIEP II Varo Coinvestment, S.C.Sp.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2165858/000216585826000001/0002165858-26-000001-index.htm"
+    },
+    {
+      "company": "Telesti Labs Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2165762/000216576226000002/0002165762-26-000002-index.htm"
+    },
+    {
+      "company": "Telesti Labs Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2165762/000216576226000001/0002165762-26-000001-index.htm"
+    },
+    {
+      "company": "AVSF - PearlHealth 2026, LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2165649/000216564926000001/0002165649-26-000001-index.htm"
+    },
+    {
+      "company": "AVSF - Surge Therapeutics 2026, LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2165603/000216560326000001/0002165603-26-000001-index.htm"
+    },
+    {
+      "company": "Starship Ventures SPV XXIX a series of Starship Ventures Opportunities, LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2165487/000216548726000001/0002165487-26-000001-index.htm"
+    },
+    {
+      "company": "WAGMI 210 - WAGMI Master LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2165458/000216545826000001/0002165458-26-000001-index.htm"
+    },
+    {
+      "company": "JS Venture Fund LLC Series A43",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2164975/000216497526000003/0002164975-26-000003-index.htm"
+    },
+    {
+      "company": "Intelligent Wellness Solutions Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2164315/000216431526000002/0002164315-26-000002-index.htm"
+    },
+    {
+      "company": "SGP - Cramerton, LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2164273/000216427326000001/0002164273-26-000001-index.htm"
+    },
+    {
+      "company": "RA-1019 Fund IV, a series of Boost VC SPV, LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2164135/000216413526000001/0002164135-26-000001-index.htm"
+    },
+    {
+      "company": "COATUE LONG BIASED II OFFSHORE LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2164103/000216410326000002/0002164103-26-000002-index.htm"
+    },
+    {
+      "company": "SMV Opportunities Fund LP - Series 2",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2163557/000216355726000001/0002163557-26-000001-index.htm"
+    },
+    {
+      "company": "RECO Technologies, Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2163214/000216321426000001/0002163214-26-000001-index.htm"
+    },
+    {
+      "company": "Rado Royalties III, LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2163201/000216320126000001/0002163201-26-000001-index.htm"
+    },
+    {
+      "company": "Meridian Investments Holdings, L.P.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2163172/000216317226000001/0002163172-26-000001-index.htm"
+    },
+    {
+      "company": "Onex Paris Co-Invest LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2162965/000216296526000001/0002162965-26-000001-index.htm"
+    },
+    {
+      "company": "TDC Opportunity Fund V, L.P.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2162828/000216282826000001/0002162828-26-000001-index.htm"
+    },
+    {
+      "company": "Aliter Capital Annex, LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2162748/000216274826000001/0002162748-26-000001-index.htm"
+    },
+    {
+      "company": "ALEP EE Co-Invest LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2162288/000216228826000001/0002162288-26-000001-index.htm"
+    },
+    {
+      "company": "ALEP EE Co-Invest A LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2162267/000216226726000001/0002162267-26-000001-index.htm"
+    },
+    {
+      "company": "Fox Creek Prospect, LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2161851/000216185126000002/0002161851-26-000002-index.htm"
+    },
+    {
+      "company": "NC Victor Co-Invest Alpha, SCSp",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2161541/000216154126000001/0002161541-26-000001-index.htm"
+    },
+    {
+      "company": "NC Victor Co-Invest Beta, SCSp",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2161503/000216150326000001/0002161503-26-000001-index.htm"
+    },
+    {
+      "company": "PQ TS 202610 a Series of CGF2026 LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2161068/000216106826000001/0002161068-26-000001-index.htm"
+    },
+    {
+      "company": "GEN 2026 RC SPV a Series of CGF2026 LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2160990/000216099026000001/0002160990-26-000001-index.htm"
+    },
+    {
+      "company": "JS Venture Fund LLC Series A41",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2160787/000216078726000005/0002160787-26-000005-index.htm"
+    },
+    {
+      "company": "MGI Investments LP - Series 46",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2160688/000216068826000002/0002160688-26-000002-index.htm"
+    },
+    {
+      "company": "Coatue Long Biased II LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2160218/000216021826000001/0002160218-26-000001-index.htm"
+    },
+    {
+      "company": "TDC V SPV, L.P.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2160092/000216009226000001/0002160092-26-000001-index.htm"
+    },
+    {
+      "company": "VAR01, a series of Get Access Master Partnership, LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2159773/000215977326000002/0002159773-26-000002-index.htm"
+    },
+    {
+      "company": "Apax Digital III GP L.P. Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2159705/000215970526000001/0002159705-26-000001-index.htm"
+    },
+    {
+      "company": "Apax Digital III Co-Investment L.P.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2159432/000215943226000001/0002159432-26-000001-index.htm"
+    },
+    {
+      "company": "Lab P1 Series A a Series of CGF2026 LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2158953/000215895326000001/0002158953-26-000001-index.htm"
+    },
+    {
+      "company": "TD Venture Partners - Vaza SPV a Series of CGF2026 LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2158926/000215892626000001/0002158926-26-000001-index.htm"
+    },
+    {
+      "company": "GT2 LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2158298/000215829826000002/0002158298-26-000002-index.htm"
+    },
+    {
+      "company": "CI2 LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2158295/000215829526000001/0002158295-26-000001-index.htm"
+    },
+    {
+      "company": "ROAS Hedge LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2156595/000215659526000001/0002156595-26-000001-index.htm"
+    },
+    {
+      "company": "Planck Holdings LLC - Series GrowX Pixxel II",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2156398/000215639826000002/0002156398-26-000002-index.htm"
+    },
+    {
+      "company": "Gaingels Bharat Semi LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2155293/000215529326000001/0002155293-26-000001-index.htm"
+    },
+    {
+      "company": "BlackRock Portable Alpha Solutions Fund Ltd.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2154408/000215440826000002/0002154408-26-000002-index.htm"
+    },
+    {
+      "company": "BQ-0815 Fund I, a series of Exitfund Venture, LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2153789/000215378926000002/0002153789-26-000002-index.htm"
+    },
+    {
+      "company": "Vintage Butner SRP, LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2152507/000215250726000001/0002152507-26-000001-index.htm"
+    },
+    {
+      "company": "Vintage South Texas Gulfstream, LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2152506/000215250626000001/0002152506-26-000001-index.htm"
+    },
+    {
+      "company": "Vintage HCCG CB Capital, LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2152504/000215250426000001/0002152504-26-000001-index.htm"
+    },
+    {
+      "company": "HI'IAKA PRODUCTIONS LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2151831/000215183126000001/0002151831-26-000001-index.htm"
+    },
+    {
+      "company": "Vintage Sun Valley SRP, LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2150810/000215081026000001/0002150810-26-000001-index.htm"
+    },
+    {
+      "company": "CERBERUS TRANS-CASPIAN FUND, L.P.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2149855/000214985526000001/0002149855-26-000001-index.htm"
+    },
+    {
+      "company": "FIFTY YEARS DEEP II, LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2149023/000214902326000001/0002149023-26-000001-index.htm"
+    },
+    {
+      "company": "GREENBIRD OPPORTUNITY FUND, LLC SERIES A - PROMETHEUS",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2147194/000214719426000005/0002147194-26-000005-index.htm"
+    },
+    {
+      "company": "Vault Funeral Technology, Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2145414/000214541426000002/0002145414-26-000002-index.htm"
+    },
+    {
+      "company": "Barramundi - Series 42 - Replit",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2142348/000214234826000003/0002142348-26-000003-index.htm"
+    },
+    {
+      "company": "AMT Capital Fund 3 LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2141615/000214161526000006/0002141615-26-000006-index.htm"
+    },
+    {
+      "company": "ECP Capital Group RE Fund II, LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2136302/000213630226000008/0002136302-26-000008-index.htm"
+    },
+    {
+      "company": "LUMENEARZ, Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2165424/000213471826000138/0002134718-26-000138-index.htm"
+    },
+    {
+      "company": "Webuild Ventures O&G II, LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2149070/000213471826000137/0002134718-26-000137-index.htm"
+    },
+    {
+      "company": "Webuild Ventures O&G III, LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2158097/000213471826000135/0002134718-26-000135-index.htm"
+    },
+    {
+      "company": "Top Tier Lessons Mar 2026 a Series of CGF2021 LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2126327/000212632726000001/0002126327-26-000001-index.htm"
+    },
+    {
+      "company": "Digital Trimatch Ltd",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2110940/000211094026000003/0002110940-26-000003-index.htm"
+    },
+    {
+      "company": "Institutional Drilling Fund III LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2107894/000210789426000032/0002107894-26-000032-index.htm"
+    },
+    {
+      "company": "USEDC 2026 Drilling Fund 2 LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2107833/000210783326000036/0002107833-26-000036-index.htm"
+    },
+    {
+      "company": "Precedent I, L.P.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2105333/000210533326000001/0002105333-26-000001-index.htm"
+    },
+    {
+      "company": "5C Lending Partners Structured Feeder LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2103892/000210389226000003/0002103892-26-000003-index.htm"
+    },
+    {
+      "company": "Sixth Millennium Venture Partners Fund I, LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2102640/000210264026000001/0002102640-26-000001-index.htm"
+    },
+    {
+      "company": "Turner Impact Rebuild Altadena Fund, L.P.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2102490/000210249026000001/0002102490-26-000001-index.htm"
+    },
+    {
+      "company": "Imaginary Hazard Studios Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2102250/000210225026000002/0002102250-26-000002-index.htm"
+    },
+    {
+      "company": "PhaseFront Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2101954/000210195426000001/0002101954-26-000001-index.htm"
+    },
+    {
+      "company": "SCI Growth & Income Fund V LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2101502/000210150226000001/0002101502-26-000001-index.htm"
+    },
+    {
+      "company": "iCapital-NorthSands Capital I Access Fund, L.P.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2100608/000210060826000002/0002100608-26-000002-index.htm"
+    },
+    {
+      "company": "WeylOriel Quantum Software LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2098507/000209850726000002/0002098507-26-000002-index.htm"
+    },
+    {
+      "company": "LCP XI",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2098406/000209840626000001/0002098406-26-000001-index.htm"
+    },
+    {
+      "company": "LCP XI",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2098301/000209830126000001/0002098301-26-000001-index.htm"
+    },
+    {
+      "company": "IEQ Capital Access Fund - Big 4 Properties Founders Fund, L.P.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2096089/000209608926000002/0002096089-26-000002-index.htm"
+    },
+    {
+      "company": "Goodman Capital Liquid Credit Strategy Fund II LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2093855/000209385526000005/0002093855-26-000005-index.htm"
+    },
+    {
+      "company": "Perceptive Credit Opportunities V SLP, LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2092997/000209299726000001/0002092997-26-000001-index.htm"
+    },
+    {
+      "company": "Noviqent Financial , Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2087499/000208749926000003/0002087499-26-000003-index.htm"
+    },
+    {
+      "company": "BlueStone Quant Capital INC.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2087432/000208743226000003/0002087432-26-000003-index.htm"
+    },
+    {
+      "company": "Veylun Capital Ltd",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2086983/000208698326000004/0002086983-26-000004-index.htm"
+    },
+    {
+      "company": "Person Street Partners GP Fund I, L.P.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2085604/000208560426000002/0002085604-26-000002-index.htm"
+    },
+    {
+      "company": "Koko-V, Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2083681/000208368126000002/0002083681-26-000002-index.htm"
+    },
+    {
+      "company": "10FSSAC5 Feeder, LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2082110/000208211026000002/0002082110-26-000002-index.htm"
+    },
+    {
+      "company": "10FSSAC5-A, LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2082109/000208210926000002/0002082109-26-000002-index.htm"
+    },
+    {
+      "company": "10FSSAC5-B, LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2082097/000208209726000004/0002082097-26-000004-index.htm"
+    },
+    {
+      "company": "Arrellio, Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2080584/000208058426000002/0002080584-26-000002-index.htm"
+    },
+    {
+      "company": "LCP XI",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2065539/000206553926000001/0002065539-26-000001-index.htm"
+    },
+    {
+      "company": "CB General Partner Commitment COF IV, LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2064199/000206419926000001/0002064199-26-000001-index.htm"
+    },
+    {
+      "company": "HarbourVest Access - Dover Street XII LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2102156/000206235726000669/0002062357-26-000669-index.htm"
+    },
+    {
+      "company": "Dover Street XII AIF SCSp",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2102151/000206235726000667/0002062357-26-000667-index.htm"
+    },
+    {
+      "company": "Dover Street XII Feeder Fund L.P.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2102162/000206235726000665/0002062357-26-000665-index.htm"
+    },
+    {
+      "company": "Dover Street XII L.P.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2066831/000206235726000663/0002062357-26-000663-index.htm"
+    },
+    {
+      "company": "GIP BLK Onshore RN Issuer, L.P.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2161919/000206235726000661/0002062357-26-000661-index.htm"
+    },
+    {
+      "company": "GIP BLK Onshore RN HoldCo 1, L.P.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2161950/000206235726000658/0002062357-26-000658-index.htm"
+    },
+    {
+      "company": "Annamite Onshore Feeder Fund L.P.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2062038/000206203826000001/0002062038-26-000001-index.htm"
+    },
+    {
+      "company": "Lexington Capital Partners XI, L.P.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2061778/000206177826000001/0002061778-26-000001-index.htm"
+    },
+    {
+      "company": "Arbour Way Investors Holdco, LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2049365/000204936526000001/0002049365-26-000001-index.htm"
+    },
+    {
+      "company": "iCapital Millennium USA Access Fund II, LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2045009/000204500926000001/0002045009-26-000001-index.htm"
+    },
+    {
+      "company": "Overstory Health, Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2044572/000204457226000005/0002044572-26-000005-index.htm"
+    },
+    {
+      "company": "Peachtree Credit Fund IV, LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2039128/000203912826000026/0002039128-26-000026-index.htm"
+    },
+    {
+      "company": "TPG AG Essential Housing Fund III",
+      "ticker": "E",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2026232/000202623226000001/0002026232-26-000001-index.htm"
+    },
+    {
+      "company": "Exa Labs Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2024864/000202486426000005/0002024864-26-000005-index.htm"
+    },
+    {
+      "company": "Augment Collective, LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2023866/000202386626000064/0002023866-26-000064-index.htm"
+    },
+    {
+      "company": "AV Apex Fund, LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2008850/000200885026000002/0002008850-26-000002-index.htm"
+    },
+    {
+      "company": "Code Metal, Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2001452/000200145226000003/0002001452-26-000003-index.htm"
+    },
+    {
+      "company": "WCM Focused International Opportunities Fund LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1999310/000199931026000005/0001999310-26-000005-index.htm"
+    },
+    {
+      "company": "PIMEE ENERGY INC.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1995114/000199511426000002/0001995114-26-000002-index.htm"
+    },
+    {
+      "company": "LuminArx Pavo Fund LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1991610/000199161026000001/0001991610-26-000001-index.htm"
+    },
+    {
+      "company": "Lynstone Capital Opportunities Fund",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1984962/000198496226000001/0001984962-26-000001-index.htm"
+    },
+    {
+      "company": "Lynstone Capital Opportunities Fund",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1984958/000198495826000001/0001984958-26-000001-index.htm"
+    },
+    {
+      "company": "Intersect Agriculture, Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1969553/000196955326000006/0001969553-26-000006-index.htm"
+    },
+    {
+      "company": "Nyra Medical, Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1955347/000195534726000003/0001955347-26-000003-index.htm"
+    },
+    {
+      "company": "BoldHue, Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1944740/000194474026000003/0001944740-26-000003-index.htm"
+    },
+    {
+      "company": "FourC Health, Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1939038/000193903826000002/0001939038-26-000002-index.htm"
+    },
+    {
+      "company": "WAVE Equity Fund III LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1929099/000192909926000001/0001929099-26-000001-index.htm"
+    },
+    {
+      "company": "Avawatz Company, Inc",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1893890/000189389026000010/0001893890-26-000010-index.htm"
+    },
+    {
+      "company": "Tutor Intelligence, Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1893758/000189375826000002/0001893758-26-000002-index.htm"
+    },
+    {
+      "company": "Kaivalya Ventures Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1879272/000187927226000004/0001879272-26-000004-index.htm"
+    },
+    {
+      "company": "Fund FG-MHM, a series of Forge Investments LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1877588/000187758826000001/0001877588-26-000001-index.htm"
+    },
+    {
+      "company": "8F Fund, LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1874956/000187495626000001/0001874956-26-000001-index.htm"
+    },
+    {
+      "company": "Huxley Medical, Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1869701/000186970126000005/0001869701-26-000005-index.htm"
+    },
+    {
+      "company": "OurCrowd",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1850002/000185000226000004/0001850002-26-000004-index.htm"
+    },
+    {
+      "company": "Horizon Capital Trade Finance Domestic Fund, LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1825453/000182545326000001/0001825453-26-000001-index.htm"
+    },
+    {
+      "company": "Phantom Space Corp",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1824296/000182429626000001/0001824296-26-000001-index.htm"
+    },
+    {
+      "company": "Immersed Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1817417/000181741726000013/0001817417-26-000013-index.htm"
+    },
+    {
+      "company": "Immersed Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1817417/000181741726000011/0001817417-26-000011-index.htm"
+    },
+    {
+      "company": "Commodore Management Aggregator, LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1785165/000178516526000003/0001785165-26-000003-index.htm"
+    },
+    {
+      "company": "Woodland East Capital LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1768647/000176864726000002/0001768647-26-000002-index.htm"
+    },
+    {
+      "company": "Wildcat Exploration, LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1767595/000176759526000004/0001767595-26-000004-index.htm"
+    },
+    {
+      "company": "Fund FG-KRA, a series of Forge Investments LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1766643/000176664326000001/0001766643-26-000001-index.htm"
+    },
+    {
+      "company": "Long Path Partners Fund, LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1751978/000175197826000001/0001751978-26-000001-index.htm"
+    },
+    {
+      "company": "Long Path Smaller Companies Fund, LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1748049/000174804926000001/0001748049-26-000001-index.htm"
+    },
+    {
+      "company": "Blueshift Synergy Fund, LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1727532/000172753226000002/0001727532-26-000002-index.htm"
+    },
+    {
+      "company": "WCM INTERNATIONAL SMALL CAP GROWTH FUND LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1725605/000172560526000008/0001725605-26-000008-index.htm"
+    },
+    {
+      "company": "Oakhurst Income Fund I, LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1685391/000168539126000001/0001685391-26-000001-index.htm"
+    },
+    {
+      "company": "WCM Focused Global Growth Fund L.P.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1670495/000167049526000005/0001670495-26-000005-index.htm"
+    },
+    {
+      "company": "Oakhurst Real Estate Fund III, LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1658033/000165803326000001/0001658033-26-000001-index.htm"
+    },
+    {
+      "company": "210k Capital, LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1788029/000163658726000105/0001636587-26-000105-index.htm"
+    },
+    {
+      "company": "CENTRALIS PARTNERS LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1596851/000159685126000001/0001596851-26-000001-index.htm"
+    },
+    {
+      "company": "WCM Focused Emerging Markets Fund LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1596164/000159616426000005/0001596164-26-000005-index.htm"
+    },
+    {
+      "company": "Wasserstein Offshore, Ltd.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1589324/000158932426000004/0001589324-26-000004-index.htm"
+    },
+    {
+      "company": "WCM Focused International Growth Fund LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1577075/000157707526000006/0001577075-26-000006-index.htm"
+    },
+    {
+      "company": "Wasserstein Onshore, LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1574073/000157407326000004/0001574073-26-000004-index.htm"
+    },
+    {
+      "company": "Silchester International Investors",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2101617/000156611426000120/0001566114-26-000120-index.htm"
+    },
+    {
+      "company": "Calleva Trust - International Equity Fund",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2101605/000156611426000119/0001566114-26-000119-index.htm"
+    },
+    {
+      "company": "SILCHESTER INTERNATIONAL INVESTORS INTERNATIONAL VALUE EQUITY ALTERNATIVE EXCLUSION TRUST",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2146405/000156611426000118/0001566114-26-000118-index.htm"
+    },
+    {
+      "company": "Silchester International Investors International Value Equity Exclusion Trust",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1937842/000156611426000117/0001566114-26-000117-index.htm"
+    },
+    {
+      "company": "Silchester International Investors International Value Equity Group Trust",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1303637/000156611426000116/0001566114-26-000116-index.htm"
+    },
+    {
+      "company": "SILCHESTER INTERNATIONAL INVESTORS INTERNATIONAL VALUE EQUITY TAXABLE TRUST",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1405600/000156611426000115/0001566114-26-000115-index.htm"
+    },
+    {
+      "company": "Silchester International Investors International Value Equity Trust",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1301340/000156611426000114/0001566114-26-000114-index.htm"
+    },
+    {
+      "company": "C2 Capital Group, Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2027982/000149315226057661/0001493152-26-057661-index.htm"
+    },
+    {
+      "company": "BGHI Growth Fund LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2171387/000149315226057650/0001493152-26-057650-index.htm"
+    },
+    {
+      "company": "Strategic Moving Partners Holdings, LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170431/000149315226057568/0001493152-26-057568-index.htm"
+    },
+    {
+      "company": "PROSTAR HOLDINGS INC. /BC",
+      "ticker": "MAPPF",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1493130/000149313026000002/0001493130-26-000002-index.htm"
+    },
+    {
+      "company": "Lincoln Life Separate Account BL3, The Lincoln National Life Insurance Co",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1491556/000149155626000001/0001491556-26-000001-index.htm"
+    },
+    {
+      "company": "Lincoln Life Separate Account BLM, The Lincoln National Life Insurance Co",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1491364/000149136426000001/0001491364-26-000001-index.htm"
+    },
+    {
+      "company": "Ajax Health Fund I-B, LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2102328/000147083126001075/0001470831-26-001075-index.htm"
+    },
+    {
+      "company": "Ajax Health Fund I, LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2102329/000147083126001074/0001470831-26-001074-index.htm"
+    },
+    {
+      "company": "Cabot Industrial Value Fund VIII, L.P.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2100373/000147083126001073/0001470831-26-001073-index.htm"
+    },
+    {
+      "company": "LINCOLN LIFE SEPARATE ACCOUNT BL1 OF THE LINCOLN NATIONAL LIFE INS. CO",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1460180/000146018026000001/0001460180-26-000001-index.htm"
+    },
+    {
+      "company": "Lincoln Life Separate Account BL2 of the Lincoln National Life Insurance Co",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1460116/000146011626000001/0001460116-26-000001-index.htm"
+    },
+    {
+      "company": "Benchmark Plus Partners, L.L.C.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1443736/000144373626000006/0001443736-26-000006-index.htm"
+    },
+    {
+      "company": "HedgeForum Third Point, Ltd.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1430405/000143040526000001/0001430405-26-000001-index.htm"
+    },
+    {
+      "company": "BENCHMARK PLUS OVERSEAS PARTNERS FUND LTD",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1398750/000139875026000005/0001398750-26-000005-index.htm"
+    },
+    {
+      "company": "Servicepath Impact Investments",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168672/000137647426000761/0001376474-26-000761-index.htm"
+    },
+    {
+      "company": "Valorfirst Impact Investments",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168694/000137647426000760/0001376474-26-000760-index.htm"
+    },
+    {
+      "company": "Valorfield Impact Investments",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168687/000137647426000759/0001376474-26-000759-index.htm"
+    },
+    {
+      "company": "Valorcore Impact Investments",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168679/000137647426000758/0001376474-26-000758-index.htm"
+    },
+    {
+      "company": "Honorfirst Impact Investments",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168671/000137647426000757/0001376474-26-000757-index.htm"
+    },
+    {
+      "company": "Honorcore Impact Investments",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168668/000137647426000756/0001376474-26-000756-index.htm"
+    },
+    {
+      "company": "SEP Crow Creek Co-Invest VII-B, LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169016/000131586326000833/0001315863-26-000833-index.htm"
+    },
+    {
+      "company": "SEP Crow Creek Co-Invest VII-A, LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169354/000131586326000832/0001315863-26-000832-index.htm"
+    },
+    {
+      "company": "Blue Grotto Capital Cayman Ltd.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1754281/000131586326000831/0001315863-26-000831-index.htm"
+    },
+    {
+      "company": "Blue Grotto Capital Partners LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1754294/000131586326000830/0001315863-26-000830-index.htm"
+    },
+    {
+      "company": "BANNER VC Flagship IV, LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2171334/000123191926001756/0001231919-26-001756-index.htm"
+    },
+    {
+      "company": "TeleSoft-7 AI, LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2156339/000123191926001752/0001231919-26-001752-index.htm"
+    },
+    {
+      "company": "BHC CL Co-Invest, LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2164985/000123191926001748/0001231919-26-001748-index.htm"
+    },
+    {
+      "company": "Neo SPV 4.6, LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168461/000123191926001747/0001231919-26-001747-index.htm"
+    },
+    {
+      "company": "DVS Portfolio I LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2078219/000123191926001742/0001231919-26-001742-index.htm"
+    },
+    {
+      "company": "WO Link 1 Co-Invest, L.P.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2171375/000121390026131443/0001213900-26-131443-index.htm"
+    },
+    {
+      "company": "Biophage, Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2166401/000121390026131427/0001213900-26-131427-index.htm"
+    },
+    {
+      "company": "Altmore Opportunities I-A, LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2109343/000114036126049060/0001140361-26-049060-index.htm"
+    },
+    {
+      "company": "Space PML SPV 2 LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2143502/000112329226001714/0001123292-26-001714-index.htm"
+    },
+    {
+      "company": "Hunt Global Capital Fund, LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2097309/000101359426001283/0001013594-26-001283-index.htm"
+    },
+    {
+      "company": "Varde Relay Fund, L.P.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168757/000101297526001209/0001012975-26-001209-index.htm"
+    },
+    {
+      "company": "Apollo IG Replacement Fund",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2094527/000095014226003346/0000950142-26-003346-index.htm"
+    },
+    {
+      "company": "School Infrastructure Fund II, L.P.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2132967/000092963826004764/0000929638-26-004764-index.htm"
+    },
+    {
+      "company": "School Infrastructure International Fund II, LLC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2132696/000092963826004762/0000929638-26-004762-index.htm"
+    },
+    {
+      "company": "HYFIX SPATIAL INTELLIGENCE INC",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2088360/000092963826004760/0000929638-26-004760-index.htm"
+    },
+    {
+      "company": "KL Diversified Credit Fund Ltd",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170121/000091957426008518/0000919574-26-008518-index.htm"
+    },
+    {
+      "company": "KL EM Credit Opportunities Fund Ltd",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170046/000091957426008516/0000919574-26-008516-index.htm"
+    },
+    {
+      "company": "Bespoke Capital Strategies, L.P. - Series Tax-Exempt Hedged Equity",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2002376/000090514826005421/0000905148-26-005421-index.htm"
+    },
+    {
+      "company": "Bespoke Capital Strategies, L.P. - Series Tax-Exempt Global Equity",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2002391/000090514826005420/0000905148-26-005420-index.htm"
+    },
+    {
+      "company": "Bespoke Capital Strategies, L.P. - Series Tax-Exempt Fixed Income Strategies",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2002274/000090514826005419/0000905148-26-005419-index.htm"
+    },
+    {
+      "company": "Bespoke Capital Strategies, L.P. - Series Tax-Exempt Absolute Strategies",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2002481/000090514826005418/0000905148-26-005418-index.htm"
+    },
+    {
+      "company": "Bespoke Capital Strategies, L.P. - Series Taxable Hedged Equity",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2002320/000090514826005417/0000905148-26-005417-index.htm"
+    },
+    {
+      "company": "Bespoke Capital Strategies, L.P. - Series Taxable Global Equity",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2002332/000090514826005416/0000905148-26-005416-index.htm"
+    },
+    {
+      "company": "Bespoke Capital Strategies, L.P. - Series Taxable Absolute Strategies",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2002381/000090514826005415/0000905148-26-005415-index.htm"
+    },
+    {
+      "company": "Anchorage Structured Credit Fund III, L.P.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D/A",
+      "status": "amendment",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2098932/000090514826005413/0000905148-26-005413-index.htm"
+    },
+    {
+      "company": "Fodere Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170979/000090514826005412/0000905148-26-005412-index.htm"
+    },
+    {
+      "company": "KKR Asia V Private Investors Offshore SICAV-RAIF S.C.Sp.",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2144903/000090514826005411/0000905148-26-005411-index.htm"
+    },
+    {
+      "company": "Attestor Value Overage LP",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2166339/000090266426004920/0000902664-26-004920-index.htm"
+    },
+    {
+      "company": "Epitomi Fund Ltd",
+      "ticker": "",
+      "filed_date": "2026-12-21",
+      "form": "D",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2165291/000090266426004919/0000902664-26-004919-index.htm"
+    },
     {
       "company": "Averion Analytics Inc.",
       "ticker": "",
@@ -2403,2416 +4811,8 @@
       "form": "D/A",
       "status": "amendment",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1760088/000101359426001282/0001013594-26-001282-index.htm"
-    },
-    {
-      "company": "Tumont Capital Partners LP",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2048709/000101359426001281/0001013594-26-001281-index.htm"
-    },
-    {
-      "company": "ASP",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2166333/000101297526001208/0001012975-26-001208-index.htm"
-    },
-    {
-      "company": "ASP",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2166117/000101297526001207/0001012975-26-001207-index.htm"
-    },
-    {
-      "company": "Columbia Capital Opportunities Fund II-B, L.P.",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169760/000101297526001206/0001012975-26-001206-index.htm"
-    },
-    {
-      "company": "ASP",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2166220/000101297526001205/0001012975-26-001205-index.htm"
-    },
-    {
-      "company": "Columbia Capital Opportunities Fund II-A, L.P.",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169761/000101297526001204/0001012975-26-001204-index.htm"
-    },
-    {
-      "company": "Columbia Capital Equity Partners IX-B, L.P.",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169762/000101297526001203/0001012975-26-001203-index.htm"
-    },
-    {
-      "company": "Columbia Capital Equity Partners IX-A, L.P.",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169660/000101297526001202/0001012975-26-001202-index.htm"
-    },
-    {
-      "company": "Adams Street 2027 Direct Growth Equity Fund LP",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2166238/000101297526001201/0001012975-26-001201-index.htm"
-    },
-    {
-      "company": "Adams Street 2027 Non-US Fund LP",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2166236/000101297526001200/0001012975-26-001200-index.htm"
-    },
-    {
-      "company": "Adams Street 2027 US Fund LP",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2166178/000101297526001199/0001012975-26-001199-index.htm"
-    },
-    {
-      "company": "Adams Street 2027 Global Fund LP",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2166212/000101297526001198/0001012975-26-001198-index.htm"
-    },
-    {
-      "company": "Abbott Secondary Opportunities IV, L.P.",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169605/000101297526001197/0001012975-26-001197-index.htm"
-    },
-    {
-      "company": "Abbott Capital Private Equity Investors 2027, L.P.",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169606/000101297526001196/0001012975-26-001196-index.htm"
-    },
-    {
-      "company": "Brinley Opportunistic Credit Fund LP - Vintage I - Series I",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168562/000095014226003339/0000950142-26-003339-index.htm"
-    },
-    {
-      "company": "OHA Structured Products Fund IV",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2092184/000095014226003336/0000950142-26-003336-index.htm"
-    },
-    {
-      "company": "OHA Structured Products Fund IV",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2092183/000095014226003335/0000950142-26-003335-index.htm"
-    },
-    {
-      "company": "Antares Evergreen Feeder Fund",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168460/000095010326019491/0000950103-26-019491-index.htm"
-    },
-    {
-      "company": "Alinor Capital Feeder Fund SCA SICAV-RAIF",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2003794/000094562126001621/0000945621-26-001621-index.htm"
-    },
-    {
-      "company": "Alinor Capital Master Fund SCA SICAV-RAIF",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2003795/000094562126001620/0000945621-26-001620-index.htm"
-    },
-    {
-      "company": "Parametric Calvert ESG Defensive Equity Fund, LLC",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1895445/000094562126001619/0000945621-26-001619-index.htm"
-    },
-    {
-      "company": "Overland Blue Co-Invest RNF, L.P.",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170107/000094562126001618/0000945621-26-001618-index.htm"
-    },
-    {
-      "company": "GCM Grosvenor Credit Secondaries Fund II, L.P.",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169401/000092963826004753/0000929638-26-004753-index.htm"
-    },
-    {
-      "company": "GCM Grosvenor Credit Secondaries Fund II Feeder, L.P.",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169349/000092963826004751/0000929638-26-004751-index.htm"
-    },
-    {
-      "company": "Aureus Real Estate Opportunities Fund I LP",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168272/000092963826004749/0000929638-26-004749-index.htm"
-    },
-    {
-      "company": "QurAlis Corp",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1811817/000092963826004746/0000929638-26-004746-index.htm"
-    },
-    {
-      "company": "Dayah Energy Partners, L.P.",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1978006/000091957426008510/0000919574-26-008510-index.htm"
-    },
-    {
-      "company": "Titan Energy LP",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2165175/000091957426008508/0000919574-26-008508-index.htm"
-    },
-    {
-      "company": "FF Hybrid, LP",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1692532/000091957426008506/0000919574-26-008506-index.htm"
-    },
-    {
-      "company": "Capula Tactical Macro Fund Ltd",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1838327/000091957426008504/0000919574-26-008504-index.htm"
-    },
-    {
-      "company": "Dark Roast Capital LP",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1797415/000091957426008502/0000919574-26-008502-index.htm"
-    },
-    {
-      "company": "ATHENA GOLD CORP",
-      "ticker": "AHNRF",
-      "filed_date": "2026-12-18",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1304409/000091228226001707/0000912282-26-001707-index.htm"
-    },
-    {
-      "company": "Craft3",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1573708/000090572926000181/0000905729-26-000181-index.htm"
-    },
-    {
-      "company": "CF REIT Portfolio, LLC",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1862907/000090514826005408/0000905148-26-005408-index.htm"
-    },
-    {
-      "company": "Commonfund Multi-Strategy Equity Investors, LLC",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1412713/000090514826005407/0000905148-26-005407-index.htm"
-    },
-    {
-      "company": "Commonfund Contingent Asset Portfolio, LLC",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1629941/000090514826005406/0000905148-26-005406-index.htm"
-    },
-    {
-      "company": "Commonfund Institutional High Quality Bond Fund, LLC",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1301592/000090514826005405/0000905148-26-005405-index.htm"
-    },
-    {
-      "company": "Commonfund EM Quantitative Focus Fund, LLC",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1580894/000090514826005404/0000905148-26-005404-index.htm"
-    },
-    {
-      "company": "Commonfund Institutional Multi-Strategy Bond Fund, LLC",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1451732/000090514826005403/0000905148-26-005403-index.htm"
-    },
-    {
-      "company": "Commonfund Select Equity Fund, LLC",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1517914/000090514826005402/0000905148-26-005402-index.htm"
-    },
-    {
-      "company": "Commonfund Multi-Strategy Bond Investors, LLC",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1449111/000090514826005401/0000905148-26-005401-index.htm"
-    },
-    {
-      "company": "Commonfund Global Multi-Asset Portfolio, LLC",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1573687/000090514826005400/0000905148-26-005400-index.htm"
-    },
-    {
-      "company": "Commonfund Global Absolute Alpha Co",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1424427/000090514826005399/0000905148-26-005399-index.htm"
-    },
-    {
-      "company": "COMMONFUND INSTITUTIONAL MULTI-STRATEGY EQUITY FUND, LLC",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1357053/000090514826005398/0000905148-26-005398-index.htm"
-    },
-    {
-      "company": "COMMONFUND OCIO GLOBAL EQUITY, LLC",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1556090/000090514826005397/0000905148-26-005397-index.htm"
-    },
-    {
-      "company": "Commonfund Strategic Direct Series LLC - CF Credit Series",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1756263/000090514826005396/0000905148-26-005396-index.htm"
-    },
-    {
-      "company": "Commonfund Screened Global Equity, LLC",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1756356/000090514826005395/0000905148-26-005395-index.htm"
-    },
-    {
-      "company": "COMMONFUND OCIO EQUITY FUND, LLC",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1532154/000090514826005394/0000905148-26-005394-index.htm"
-    },
-    {
-      "company": "Commonfund Strategic Direct Series LLC - CF EM Opportunities Series",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1731554/000090514826005393/0000905148-26-005393-index.htm"
-    },
-    {
-      "company": "Fifth Wall REACT Fund, L.P.",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2022475/000090514826005392/0000905148-26-005392-index.htm"
-    },
-    {
-      "company": "MP-Iris SPV LLC",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2164986/000090514826005391/0000905148-26-005391-index.htm"
-    },
-    {
-      "company": "Pantera Growth Opportunities Fund LP",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1930159/000090266426004909/0000902664-26-004909-index.htm"
-    },
-    {
-      "company": "Pantera Growth Opportunities Offshore Fund LP",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2099632/000090266426004908/0000902664-26-004908-index.htm"
-    },
-    {
-      "company": "Marshall Wace Funds PLC - MW Market Neutral TOPS Fund",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1504525/000090266426004907/0000902664-26-004907-index.htm"
-    },
-    {
-      "company": "Marshall Wace Managed Accounts ICAV - MW Eureka Plus Fund",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1725924/000090266426004905/0000902664-26-004905-index.htm"
-    },
-    {
-      "company": "Marshall Wace Funds LP - MW Global Healthcare Opportunities",
-      "ticker": "US",
-      "filed_date": "2026-12-18",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2164814/000090266426004904/0000902664-26-004904-index.htm"
-    },
-    {
-      "company": "Marshall Wace Funds PLC - MW TOPS Fund",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1504530/000090266426004903/0000902664-26-004903-index.htm"
-    },
-    {
-      "company": "Marshall Wace Funds PLC - MW Europa Fund",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1504516/000090266426004900/0000902664-26-004900-index.htm"
-    },
-    {
-      "company": "Long Pond Opportunity III, LP",
-      "ticker": "",
-      "filed_date": "2026-12-18",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2002935/000090266426004899/0000902664-26-004899-index.htm"
-    },
-    {
-      "company": "IWS Investment Holdings, LLC, series IWS Ivy Access Fund I, LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2171080/000217108026000001/0002171080-26-000001-index.htm"
-    },
-    {
-      "company": "Frolic Catalyst Fund I, LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2171047/000217104726000001/0002171047-26-000001-index.htm"
-    },
-    {
-      "company": "TEKtube Co-Investment LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2171004/000217100426000001/0002171004-26-000001-index.htm"
-    },
-    {
-      "company": "Belridge Photonics LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170928/000217092826000001/0002170928-26-000001-index.htm"
-    },
-    {
-      "company": "Alpaca Cardless SPV LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170927/000217092726000001/0002170927-26-000001-index.htm"
-    },
-    {
-      "company": "BC360 FUND, LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170926/000217092626000001/0002170926-26-000001-index.htm"
-    },
-    {
-      "company": "BMP Isa Partners LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170925/000217092526000001/0002170925-26-000001-index.htm"
-    },
-    {
-      "company": "Bochi GLMG Partners LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170924/000217092426000001/0002170924-26-000001-index.htm"
-    },
-    {
-      "company": "DFV HostEasy SPV LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170923/000217092326000001/0002170923-26-000001-index.htm"
-    },
-    {
-      "company": "District Meridian Capital Holdings I, LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170922/000217092226000001/0002170922-26-000001-index.htm"
-    },
-    {
-      "company": "Fortius Ventures Alpha III, LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170921/000217092126000001/0002170921-26-000001-index.htm"
-    },
-    {
-      "company": "Indicator Heartwood SPV I, L.P.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170920/000217092026000001/0002170920-26-000001-index.htm"
-    },
-    {
-      "company": "Indicator Solstice SPV I, L.P.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170919/000217091926000001/0002170919-26-000001-index.htm"
-    },
-    {
-      "company": "Levelized Laser Steel I LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170918/000217091826000001/0002170918-26-000001-index.htm"
-    },
-    {
-      "company": "LSV Affiniti I LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170916/000217091626000001/0002170916-26-000001-index.htm"
-    },
-    {
-      "company": "HF Industrial Growth Fund LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170915/000217091526000001/0002170915-26-000001-index.htm"
-    },
-    {
-      "company": "Oceans Ventures SPV VIII - Etched VI LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170911/000217091126000001/0002170911-26-000001-index.htm"
-    },
-    {
-      "company": "Proto Capital Soar Health Structured Equity LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170909/000217090926000001/0002170909-26-000001-index.htm"
-    },
-    {
-      "company": "STATE LEASE 2 PARTNERSHIP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170887/000217088726000001/0002170887-26-000001-index.htm"
-    },
-    {
-      "company": "Caprock Venture Partners 2027 LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170876/000217087626000001/0002170876-26-000001-index.htm"
-    },
-    {
-      "company": "Targa Catchment Capital LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170858/000217085826000001/0002170858-26-000001-index.htm"
-    },
-    {
-      "company": "TWC GROWTH FUND 25, LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170812/000217081226000001/0002170812-26-000001-index.htm"
-    },
-    {
-      "company": "Harrison Street BI SA, L.P.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170800/000217080026000001/0002170800-26-000001-index.htm"
-    },
-    {
-      "company": "Stone Ridge FW Energy Co-Invest LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170788/000217078826000001/0002170788-26-000001-index.htm"
-    },
-    {
-      "company": "Stone Ridge Wolf Co-Invest LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170784/000217078426000001/0002170784-26-000001-index.htm"
-    },
-    {
-      "company": "VIP HEALTH CARDIO LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170774/000217077426000001/0002170774-26-000001-index.htm"
-    },
-    {
-      "company": "Deployment Company, Inc",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170770/000217077026000001/0002170770-26-000001-index.htm"
-    },
-    {
-      "company": "Condra, Inc",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170767/000217076726000001/0002170767-26-000001-index.htm"
-    },
-    {
-      "company": "Reap Fund II, LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170761/000217076126000001/0002170761-26-000001-index.htm"
-    },
-    {
-      "company": "LOTUS HOSPITALITY LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170740/000217074026000001/0002170740-26-000001-index.htm"
-    },
-    {
-      "company": "Auraphase Inc.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170725/000217072526000001/0002170725-26-000001-index.htm"
-    },
-    {
-      "company": "Chucao FOF I, LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170699/000217069926000001/0002170699-26-000001-index.htm"
-    },
-    {
-      "company": "ARES SDCP REIT LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170674/000217067426000001/0002170674-26-000001-index.htm"
-    },
-    {
-      "company": "ROSS LANE DEVELOPMENT, LLC - LAKEPOINTE SERIES",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170635/000217063526000002/0002170635-26-000002-index.htm"
-    },
-    {
-      "company": "ROSS LANE DEVELOPMENT, LLC - LAKEPOINTE SERIES",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170635/000217063526000001/0002170635-26-000001-index.htm"
-    },
-    {
-      "company": "Schutte Capital I LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170632/000217063226000001/0002170632-26-000001-index.htm"
-    },
-    {
-      "company": "StringBee Inc.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170631/000217063126000001/0002170631-26-000001-index.htm"
-    },
-    {
-      "company": "OCA JPAF LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170594/000217059426000001/0002170594-26-000001-index.htm"
-    },
-    {
-      "company": "Longleaf Angels, LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170593/000217059326000001/0002170593-26-000001-index.htm"
-    },
-    {
-      "company": "Hivest III S.L.P.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170588/000217058826000001/0002170588-26-000001-index.htm"
-    },
-    {
-      "company": "BXREX Crossroads DST",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170537/000217053726000001/0002170537-26-000001-index.htm"
-    },
-    {
-      "company": "Paceline Equity Partners Opportunity Fund III LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170503/000217050326000001/0002170503-26-000001-index.htm"
-    },
-    {
-      "company": "Henry Humphry Holdings, LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170501/000217050126000001/0002170501-26-000001-index.htm"
-    },
-    {
-      "company": "Trulogik Inc.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170440/000217044026000001/0002170440-26-000001-index.htm"
-    },
-    {
-      "company": "Altair Bengal Co-Invest LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170411/000217041126000001/0002170411-26-000001-index.htm"
-    },
-    {
-      "company": "Corten Real Estate Fund III LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170362/000217036226000001/0002170362-26-000001-index.htm"
-    },
-    {
-      "company": "Boltz Enterprises LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170353/000217035326000001/0002170353-26-000001-index.htm"
-    },
-    {
-      "company": "LUXOLIA LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170350/000217035026000001/0002170350-26-000001-index.htm"
-    },
-    {
-      "company": "Paceline Equity Partners Opportunity Fund III",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170335/000217033526000001/0002170335-26-000001-index.htm"
-    },
-    {
-      "company": "RECOVER WATER REVENUE, INC.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170307/000217030726000001/0002170307-26-000001-index.htm"
-    },
-    {
-      "company": "Brisas Brands LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170256/000217025626000001/0002170256-26-000001-index.htm"
-    },
-    {
-      "company": "Nikols Mortgage Subfund, LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170251/000217025126000001/0002170251-26-000001-index.htm"
-    },
-    {
-      "company": "OP 8200 MoPac PrefCo, LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170247/000217024726000001/0002170247-26-000001-index.htm"
-    },
-    {
-      "company": "DealerCopilot.ai, Inc.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170244/000217024426000001/0002170244-26-000001-index.htm"
-    },
-    {
-      "company": "UG Exchange Bissonnet LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170222/000217022226000001/0002170222-26-000001-index.htm"
-    },
-    {
-      "company": "CSV Rythm Health II LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170188/000217018826000001/0002170188-26-000001-index.htm"
-    },
-    {
-      "company": "BLV II Co-Invest P REIT LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170147/000217014726000001/0002170147-26-000001-index.htm"
-    },
-    {
-      "company": "BDS VI REIT LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170146/000217014626000001/0002170146-26-000001-index.htm"
-    },
-    {
-      "company": "Titan Capital Partners 2 Fund Limited Partnership",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170103/000217010326000002/0002170103-26-000002-index.htm"
-    },
-    {
-      "company": "Lion/Kopa Investors SBS, L.P.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2170022/000217002226000001/0002170022-26-000001-index.htm"
-    },
-    {
-      "company": "UG Investor FM II LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169974/000216997426000001/0002169974-26-000001-index.htm"
-    },
-    {
-      "company": "UG Pearl LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169973/000216997326000001/0002169973-26-000001-index.htm"
-    },
-    {
-      "company": "UG Yager LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169972/000216997226000001/0002169972-26-000001-index.htm"
-    },
-    {
-      "company": "NW Utica REIT LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169924/000216992426000001/0002169924-26-000001-index.htm"
-    },
-    {
-      "company": "L2E Path, LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169908/000216990826000001/0002169908-26-000001-index.htm"
-    },
-    {
-      "company": "ASPEN EQUITY FUNDING, LLC /DE",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169880/000216988026000001/0002169880-26-000001-index.htm"
-    },
-    {
-      "company": "SP Scarsdale REIT LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169863/000216986326000001/0002169863-26-000001-index.htm"
-    },
-    {
-      "company": "LCP Indy 32nd LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169841/000216984126000001/0002169841-26-000001-index.htm"
-    },
-    {
-      "company": "DPEG Midtown Plazas, LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169837/000216983726000001/0002169837-26-000001-index.htm"
-    },
-    {
-      "company": "Lion/Kopa Investors, L.P.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169826/000216982626000001/0002169826-26-000001-index.htm"
-    },
-    {
-      "company": "Windy City Private Equity Partners Offshore - 2027 LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169782/000216978226000001/0002169782-26-000001-index.htm"
-    },
-    {
-      "company": "Windy City Private Equity Partners LP - 2027 Series",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169781/000216978126000001/0002169781-26-000001-index.htm"
-    },
-    {
-      "company": "Visionaries Fund III GmbH & Co. KG",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169720/000216972026000001/0002169720-26-000001-index.htm"
-    },
-    {
-      "company": "LS AIR Access Fund, L.P.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169718/000216971826000001/0002169718-26-000001-index.htm"
-    },
-    {
-      "company": "TowerBrook Delta II",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169628/000216962826000001/0002169628-26-000001-index.htm"
-    },
-    {
-      "company": "TowerBrook Delta II",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169627/000216962726000001/0002169627-26-000001-index.htm"
-    },
-    {
-      "company": "TowerBrook Delta II",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169626/000216962626000001/0002169626-26-000001-index.htm"
-    },
-    {
-      "company": "SP LV Canyons REIT LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169617/000216961726000002/0002169617-26-000002-index.htm"
-    },
-    {
-      "company": "SIM01 UFirst, a series of Get Access Master Partnership, LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169527/000216952726000001/0002169527-26-000001-index.htm"
-    },
-    {
-      "company": "Apollo MH Property REIT, LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169487/000216948726000001/0002169487-26-000001-index.htm"
-    },
-    {
-      "company": "Merchants Capital Tax Credit Equity Fund 32, L.P.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169458/000216945826000001/0002169458-26-000001-index.htm"
-    },
-    {
-      "company": "Girard B NY REIT LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169454/000216945426000001/0002169454-26-000001-index.htm"
-    },
-    {
-      "company": "SP Severna Park REIT LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169428/000216942826000001/0002169428-26-000001-index.htm"
-    },
-    {
-      "company": "SP Scottsdale REIT LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169427/000216942726000001/0002169427-26-000001-index.htm"
-    },
-    {
-      "company": "RREEF CPIF TN REIT LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169369/000216936926000001/0002169369-26-000001-index.htm"
-    },
-    {
-      "company": "AREC Debt Fund II REIT, LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169368/000216936826000001/0002169368-26-000001-index.htm"
-    },
-    {
-      "company": "FG Healthcare US III REIT, LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169365/000216936526000001/0002169365-26-000001-index.htm"
-    },
-    {
-      "company": "Fengate SFG US III REIT, LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169364/000216936426000001/0002169364-26-000001-index.htm"
-    },
-    {
-      "company": "BV1 LOGISTICS REIT LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169363/000216936326000001/0002169363-26-000001-index.htm"
-    },
-    {
-      "company": "GAC AAC PR 1 LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169333/000216933326000001/0002169333-26-000001-index.htm"
-    },
-    {
-      "company": "Sherry Lane Place REIT, L.P.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169314/000216931426000001/0002169314-26-000001-index.htm"
-    },
-    {
-      "company": "Thicket VT 1226 a Series of CGF2026 LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169313/000216931326000001/0002169313-26-000001-index.htm"
-    },
-    {
-      "company": "Moore REIT Property, L.P.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169312/000216931226000001/0002169312-26-000001-index.htm"
-    },
-    {
-      "company": "Flashpoint DS II Alpha a series of Flashpoint DS II Master LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169274/000216927426000001/0002169274-26-000001-index.htm"
-    },
-    {
-      "company": "FCRE REIT LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169262/000216926226000001/0002169262-26-000001-index.htm"
-    },
-    {
-      "company": "Aspire 349 Apartments LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169189/000216918926000001/0002169189-26-000001-index.htm"
-    },
-    {
-      "company": "UG FM Investor LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169179/000216917926000001/0002169179-26-000001-index.htm"
-    },
-    {
-      "company": "OB-1123 Fund I, a series of Ventioneers Funds, LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169176/000216917626000001/0002169176-26-000001-index.htm"
-    },
-    {
-      "company": "MIH REIT LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169081/000216908126000001/0002169081-26-000001-index.htm"
-    },
-    {
-      "company": "PNC LIHTC Fund 108, LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169069/000216906926000001/0002169069-26-000001-index.htm"
-    },
-    {
-      "company": "BSREP V Neon REB LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169033/000216903326000001/0002169033-26-000001-index.htm"
-    },
-    {
-      "company": "BSREP V Gold REB LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169032/000216903226000001/0002169032-26-000001-index.htm"
-    },
-    {
-      "company": "BSREP V Boron REB LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169031/000216903126000001/0002169031-26-000001-index.htm"
-    },
-    {
-      "company": "BSREP V Boron Co-Invest REB LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2169030/000216903026000001/0002169030-26-000001-index.htm"
-    },
-    {
-      "company": "LFG Photonics a Series of LFG VC LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168975/000216897526000001/0002168975-26-000001-index.htm"
-    },
-    {
-      "company": "SP 51 Gateway REIT LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168919/000216891926000001/0002168919-26-000001-index.htm"
-    },
-    {
-      "company": "Harmony REIT LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168896/000216889626000001/0002168896-26-000001-index.htm"
-    },
-    {
-      "company": "Black Saddle Cub LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168856/000216885626000001/0002168856-26-000001-index.htm"
-    },
-    {
-      "company": "VZIP 1.0 L.P.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168854/000216885426000001/0002168854-26-000001-index.htm"
-    },
-    {
-      "company": "SmarterX, Inc.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168843/000216884326000001/0002168843-26-000001-index.htm"
-    },
-    {
-      "company": "ShopperCast, Inc.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168836/000216883626000002/0002168836-26-000002-index.htm"
-    },
-    {
-      "company": "Electric City Food Cooperative, Inc.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168809/000216880926000001/0002168809-26-000001-index.htm"
-    },
-    {
-      "company": "Possa, LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168779/000216877926000002/0002168779-26-000002-index.htm"
-    },
-    {
-      "company": "UG 5528 Lamar LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168768/000216876826000001/0002168768-26-000001-index.htm"
-    },
-    {
-      "company": "SRI Fifteen REIT LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168749/000216874926000001/0002168749-26-000001-index.htm"
-    },
-    {
-      "company": "Dawson BCSS SPV Holdings 1 LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168690/000216869026000001/0002168690-26-000001-index.htm"
-    },
-    {
-      "company": "Power 2026, L.P.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168598/000216859826000001/0002168598-26-000001-index.htm"
-    },
-    {
-      "company": "MinvehiclesINC 1126 a Series of CGF2026 LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168438/000216843826000001/0002168438-26-000001-index.htm"
-    },
-    {
-      "company": "IA-B4 L.P.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168417/000216841726000001/0002168417-26-000001-index.htm"
-    },
-    {
-      "company": "Physical-AI pre-Seed a Series of CGF2026 LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168357/000216835726000001/0002168357-26-000001-index.htm"
-    },
-    {
-      "company": "Fearless Prometheus SPV 1, LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168339/000216833926000001/0002168339-26-000001-index.htm"
-    },
-    {
-      "company": "Autofac Industries, Inc.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168266/000216826626000002/0002168266-26-000002-index.htm"
-    },
-    {
-      "company": "OnePoint44 U.S. Fund, LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168101/000216810126000001/0002168101-26-000001-index.htm"
-    },
-    {
-      "company": "AFI S-B 1226 a Series of CGF2026 LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168087/000216808726000001/0002168087-26-000001-index.htm"
-    },
-    {
-      "company": "IBI Nov 2026 a Series of CGF2026 LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168084/000216808426000001/0002168084-26-000001-index.htm"
-    },
-    {
-      "company": "Meridian Ridge I Copy a Series of CGF2026 LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168058/000216805826000001/0002168058-26-000001-index.htm"
-    },
-    {
-      "company": "Inflexion Co-invest Celadon Limited Partnership",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168016/000216801626000001/0002168016-26-000001-index.htm"
-    },
-    {
-      "company": "Verbena Bio Inc",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168012/000216801226000001/0002168012-26-000001-index.htm"
-    },
-    {
-      "company": "ICG Strategic Equity Fund VI",
-      "ticker": "USD",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2167940/000216794026000001/0002167940-26-000001-index.htm"
-    },
-    {
-      "company": "ICG SE VI",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2167938/000216793826000001/0002167938-26-000001-index.htm"
-    },
-    {
-      "company": "AG JV II Venture LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2167695/000216769526000001/0002167695-26-000001-index.htm"
-    },
-    {
-      "company": "MimoLabs 261027, a series of Decile SPV, LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2167642/000216764226000001/0002167642-26-000001-index.htm"
-    },
-    {
-      "company": "Silverside AI LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2167175/000216717526000001/0002167175-26-000001-index.htm"
-    },
-    {
-      "company": "NO-1105 Fund I, a series of Hustle Fund Angel Squad, LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2167161/000216716126000001/0002167161-26-000001-index.htm"
-    },
-    {
-      "company": "SBI AMBITSPV 1126 a Series of CGF2026 LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2167143/000216714326000001/0002167143-26-000001-index.htm"
-    },
-    {
-      "company": "Madison Realty Capital Debt Fund VII Holdings LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2167133/000216713326000001/0002167133-26-000001-index.htm"
-    },
-    {
-      "company": "Warburg Pincus Capital Solutions II Partners, L.P.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2166902/000216690226000001/0002166902-26-000001-index.htm"
-    },
-    {
-      "company": "Warburg Pincus Capital Solutions II, L.P.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2166900/000216690026000001/0002166900-26-000001-index.htm"
-    },
-    {
-      "company": "WP Capital Solutions II Partners, L.P.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2166898/000216689826000001/0002166898-26-000001-index.htm"
-    },
-    {
-      "company": "Dragoneer Layup, LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2166495/000216649526000003/0002166495-26-000003-index.htm"
-    },
-    {
-      "company": "ElmTree Net Lease Fund VI-A Co-Invest",
-      "ticker": "A",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2166324/000216632426000001/0002166324-26-000001-index.htm"
-    },
-    {
-      "company": "ASF SHFT a Series of CGF2026 LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2166294/000216629426000001/0002166294-26-000001-index.htm"
-    },
-    {
-      "company": "Nuvion Physical AI VIII a Series of CGF2026 LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2166283/000216628326000001/0002166283-26-000001-index.htm"
-    },
-    {
-      "company": "MI 0626 a Series of CGF2026 LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2166263/000216626326000001/0002166263-26-000001-index.htm"
-    },
-    {
-      "company": "ANTARNUC B311 a Series of CGF2026 LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2166259/000216625926000001/0002166259-26-000001-index.htm"
-    },
-    {
-      "company": "MI-1113 Fund II, a series of Earthling Ventures, LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2166057/000216605726000001/0002166057-26-000001-index.htm"
-    },
-    {
-      "company": "Totally Secure Holdings, Inc.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2165946/000216594626000001/0002165946-26-000001-index.htm"
-    },
-    {
-      "company": "WERYO Inc.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2092423/000216577226000001/0002165772-26-000001-index.htm"
-    },
-    {
-      "company": "WES Co-Investment Opportunities Funds, LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2165641/000216564126000001/0002165641-26-000001-index.htm"
-    },
-    {
-      "company": "NSC I Co-Invest I-B, L.P.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2165434/000216543426000001/0002165434-26-000001-index.htm"
-    },
-    {
-      "company": "TR-1102 Fund III, a series of MV Funds, LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2165400/000216540026000001/0002165400-26-000001-index.htm"
-    },
-    {
-      "company": "Halifax Capital Partners VI, L.P.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2165364/000216536426000001/0002165364-26-000001-index.htm"
-    },
-    {
-      "company": "Home Catalyst, LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2165273/000216527326000001/0002165273-26-000001-index.htm"
-    },
-    {
-      "company": "MHMI 1126 a Series of CGF2026 LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2165261/000216526126000001/0002165261-26-000001-index.htm"
-    },
-    {
-      "company": "Tractian Inc.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2165237/000216523726000002/0002165237-26-000002-index.htm"
-    },
-    {
-      "company": "Interlock Fund II LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2164806/000216480626000001/0002164806-26-000001-index.htm"
-    },
-    {
-      "company": "METASPEAR LTD.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2164696/000216469626000003/0002164696-26-000003-index.htm"
-    },
-    {
-      "company": "Interlock Executive Fund II LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2164625/000216462526000001/0002164625-26-000001-index.htm"
-    },
-    {
-      "company": "Interlock Fund II-A LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2164624/000216462426000001/0002164624-26-000001-index.htm"
-    },
-    {
-      "company": "HHC Hamlet Co-Invest Fund LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2164563/000216456326000001/0002164563-26-000001-index.htm"
-    },
-    {
-      "company": "DU-1027 Fund I, a series of Roll Up Vehicles, LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2163956/000216395626000001/0002163956-26-000001-index.htm"
-    },
-    {
-      "company": "Mido Capital Fund I, LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2163640/000216364026000001/0002163640-26-000001-index.htm"
-    },
-    {
-      "company": "Power Elements, Inc.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2163246/000216324626000002/0002163246-26-000002-index.htm"
-    },
-    {
-      "company": "IOS PCOLA 1 LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2162597/000216259726000001/0002162597-26-000001-index.htm"
-    },
-    {
-      "company": "ExchangeRight Net-Leased Portfolio 77 DST",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2162234/000216223426000001/0002162234-26-000001-index.htm"
-    },
-    {
-      "company": "ZE-0225 Fund V, a series of Reinforced Ventures, LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2161966/000216196626000002/0002161966-26-000002-index.htm"
-    },
-    {
-      "company": "CPCI 0926 a Series of CGF2021 LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2161689/000216168926000001/0002161689-26-000001-index.htm"
-    },
-    {
-      "company": "Manulife Comvest Credit Partners VIII Intermediate Fund, ILP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2161625/000216162526000001/0002161625-26-000001-index.htm"
-    },
-    {
-      "company": "SP VENTURE 10 CROSS DOMAIN A SERIES OF SMARTPAIRING VENTURES LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2161362/000216136226000003/0002161362-26-000003-index.htm"
-    },
-    {
-      "company": "Manulife Comvest Credit Partners VIII Ireland Feeder, ILP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2161322/000216132226000001/0002161322-26-000001-index.htm"
-    },
-    {
-      "company": "Manulife Comvest Credit Partners VIII Levered Ireland Master, ILP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2161245/000216124526000001/0002161245-26-000001-index.htm"
-    },
-    {
-      "company": "Manulife Comvest Credit Partners VIII Levered Delaware Feeder, LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2161170/000216117026000001/0002161170-26-000001-index.htm"
-    },
-    {
-      "company": "Manulife Comvest Credit Partners VIII Delaware Feeder, LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2161169/000216116926000001/0002161169-26-000001-index.htm"
-    },
-    {
-      "company": "Manulife Comvest Credit Partners VIII Ireland Treaty Feeder, ILP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2161168/000216116826000001/0002161168-26-000001-index.htm"
-    },
-    {
-      "company": "Manulife Comvest Credit Partners VIII ICAV, a sub-fund of Manulife Comvest ICAV",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2161136/000216113626000001/0002161136-26-000001-index.htm"
-    },
-    {
-      "company": "Manulife Comvest Credit Partners VIII Levered Cayman Feeder, LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2161107/000216110726000001/0002161107-26-000001-index.htm"
-    },
-    {
-      "company": "Zero Prime Ventures Fund III, LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2161106/000216110626000001/0002161106-26-000001-index.htm"
-    },
-    {
-      "company": "Manulife Comvest Credit Partners VIII Ireland Master, ILP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2161082/000216108226000001/0002161082-26-000001-index.htm"
-    },
-    {
-      "company": "GSBackers Varda Space Fund IV a Series of CGF2026 LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2161062/000216106226000001/0002161062-26-000001-index.htm"
-    },
-    {
-      "company": "Manulife Comvest Credit Partners VIII Levered ICAV, a sub-fund of Manulife Comvest ICAV",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2161010/000216101026000001/0002161010-26-000001-index.htm"
-    },
-    {
-      "company": "Two-VA-1014 Fund I, a series of Platform Funds 2026, LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2161006/000216100626000002/0002161006-26-000002-index.htm"
-    },
-    {
-      "company": "GREENPEAK AXAITRA Co-Invest GmbH & Co. geschl. InvKG",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2160762/000216076226000001/0002160762-26-000001-index.htm"
-    },
-    {
-      "company": "QDIR, Inc.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2159301/000215930126000003/0002159301-26-000003-index.htm"
-    },
-    {
-      "company": "Nuvion Series III Space Infrastructure a Series of CGF2026 LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2159013/000215901326000001/0002159013-26-000001-index.htm"
-    },
-    {
-      "company": "Alpine Investors X, LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2158989/000215898926000001/0002158989-26-000001-index.htm"
-    },
-    {
-      "company": "Alpine Investors X-A, LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2158988/000215898826000001/0002158988-26-000001-index.htm"
-    },
-    {
-      "company": "SPSL Fund 1, LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2158981/000215898126000001/0002158981-26-000001-index.htm"
-    },
-    {
-      "company": "NORTHSTAR VC SERIES 39 A SERIES OF NORTHSTAR VENTURE CAPITAL LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2158839/000215883926000003/0002158839-26-000003-index.htm"
-    },
-    {
-      "company": "Alpine Investors Heroes Maverick Co-Investment, LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2158011/000215801126000001/0002158011-26-000001-index.htm"
-    },
-    {
-      "company": "Alpine Investors Heroes Maverick Co-Investment-A, LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2158010/000215801026000001/0002158010-26-000001-index.htm"
-    },
-    {
-      "company": "VA-0925 Fund IV, a series of Karman Ventures, LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2157911/000215791126000002/0002157911-26-000002-index.htm"
-    },
-    {
-      "company": "Asia Realty Fund VI",
-      "ticker": "SO",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2157171/000215717126000001/0002157171-26-000001-index.htm"
-    },
-    {
-      "company": "TPG Asia Realty Fund VI, L.P.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2157165/000215716526000001/0002157165-26-000001-index.htm"
-    },
-    {
-      "company": "TPG Asia Realty Fund VI",
-      "ticker": "EX",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2157164/000215716426000001/0002157164-26-000001-index.htm"
-    },
-    {
-      "company": "TPG Asia Realty Holdings VI, L.P.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2157151/000215715126000001/0002157151-26-000001-index.htm"
-    },
-    {
-      "company": "TPG Asia Realty Holdings VI",
-      "ticker": "EX",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2157149/000215714926000001/0002157149-26-000001-index.htm"
-    },
-    {
-      "company": "Westholme Infrastructure Investments Inc.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2156917/000215691726000001/0002156917-26-000001-index.htm"
-    },
-    {
-      "company": "IntTher 0826 a Series of CGF2021 LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2155659/000215565926000001/0002155659-26-000001-index.htm"
-    },
-    {
-      "company": "Jaiswal Divots, LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2154695/000215469526000002/0002154695-26-000002-index.htm"
-    },
-    {
-      "company": "Blue Owl HomeCourt Crossover LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2154481/000215448126000002/0002154481-26-000002-index.htm"
-    },
-    {
-      "company": "Blue Owl HomeCourt Crossover LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2154428/000215442826000002/0002154428-26-000002-index.htm"
-    },
-    {
-      "company": "PGP Fund I, LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2153603/000215360326000003/0002153603-26-000003-index.htm"
-    },
-    {
-      "company": "PGP Fund I-A, LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2153542/000215354226000003/0002153542-26-000003-index.htm"
-    },
-    {
-      "company": "Overton & Fagundus TIC General Partnership",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2153533/000215353326000002/0002153533-26-000002-index.htm"
-    },
-    {
-      "company": "Emerging Innovation Fund LLC, Series A",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2152121/000215212126000004/0002152121-26-000004-index.htm"
-    },
-    {
-      "company": "USVC Select 4, a series of Ventureboom, LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2151028/000215102826000002/0002151028-26-000002-index.htm"
-    },
-    {
-      "company": "EquityZen Growth Technology Fund LLC - Series 2455",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2150087/000215008726000001/0002150087-26-000001-index.htm"
-    },
-    {
-      "company": "Pavestone Capital Mauritius LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2168677/000214903026000004/0002149030-26-000004-index.htm"
-    },
-    {
-      "company": "831 Golden Hour 2026 Bridge a Series of CGF2021 LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2148607/000214860726000001/0002148607-26-000001-index.htm"
-    },
-    {
-      "company": "jermond davis life estate & trust",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2147192/000214719226000013/0002147192-26-000013-index.htm"
-    },
-    {
-      "company": "Signal Strike Capital LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2142394/000214239426000005/0002142394-26-000005-index.htm"
-    },
-    {
-      "company": "EQT Infrastructure VII",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2141894/000214189426000001/0002141894-26-000001-index.htm"
-    },
-    {
-      "company": "EQT Infrastructure VII",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2141879/000214187926000001/0002141879-26-000001-index.htm"
-    },
-    {
-      "company": "EQT Infrastructure VII",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2141873/000214187326000001/0002141873-26-000001-index.htm"
-    },
-    {
-      "company": "EQT Infrastructure VII",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2141767/000214176726000001/0002141767-26-000001-index.htm"
-    },
-    {
-      "company": "EQT Infrastructure VII",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2141740/000214174026000001/0002141740-26-000001-index.htm"
-    },
-    {
-      "company": "FHBC Capital LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2138233/000213823326000003/0002138233-26-000003-index.htm"
-    },
-    {
-      "company": "STAVE FUND I LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2136026/000213602626000002/0002136026-26-000002-index.htm"
-    },
-    {
-      "company": "Pioneer Fund IV",
-      "ticker": "U.S.",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2133291/000213329126000001/0002133291-26-000001-index.htm"
-    },
-    {
-      "company": "Hudson Hill Capital Fund I LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2131405/000213140526000001/0002131405-26-000001-index.htm"
-    },
-    {
-      "company": "Hudson Hill Capital Fund I-A LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2131404/000213140426000001/0002131404-26-000001-index.htm"
-    },
-    {
-      "company": "Asilomar Investment Partners LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2130627/000213062726000003/0002130627-26-000003-index.htm"
-    },
-    {
-      "company": "Fund FG-FOX a series of Forge Investments LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2124661/000212466126000003/0002124661-26-000003-index.htm"
-    },
-    {
-      "company": "Fund FG-IAN a Series of Forge Investments LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2124658/000212465826000003/0002124658-26-000003-index.htm"
-    },
-    {
-      "company": "Fund FG- BNV a Series of Forge Investments LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2111428/000211142826000004/0002111428-26-000004-index.htm"
-    },
-    {
-      "company": "Heitman Core-Plus Real Estate Storage Trust, LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2110844/000211084426000002/0002110844-26-000002-index.htm"
-    },
-    {
-      "company": "Alterra IOS Venture IV, LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2110353/000211035326000001/0002110353-26-000001-index.htm"
-    },
-    {
-      "company": "Nationwide Private Placement Variable Account PPLI - A",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2105471/000210547126000011/0002105471-26-000011-index.htm"
-    },
-    {
-      "company": "Filmless AI, Inc.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2103815/000210381526000002/0002103815-26-000002-index.htm"
-    },
-    {
-      "company": "Level Up Fitness Inc.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2102616/000210261626000003/0002102616-26-000003-index.htm"
-    },
-    {
-      "company": "SKYT Multi Strategy Fund LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2101728/000210172826000002/0002101728-26-000002-index.htm"
-    },
-    {
-      "company": "SKYT Multi Strategy Fund LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2101728/000210172826000001/0002101728-26-000001-index.htm"
-    },
-    {
-      "company": "xBuilders Fund II, LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2101707/000210170726000001/0002101707-26-000001-index.htm"
-    },
-    {
-      "company": "Lucille Capital, L.P.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2101423/000210142326000001/0002101423-26-000001-index.htm"
-    },
-    {
-      "company": "Southeast Idaho Storage 1, LLC",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2100253/000210025326000003/0002100253-26-000003-index.htm"
-    },
-    {
-      "company": "Health Velocity Capital III, L.P.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2098304/000209830426000001/0002098304-26-000001-index.htm"
-    },
-    {
-      "company": "Ugly Duckling Fund, LP",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2097600/000209760026000002/0002097600-26-000002-index.htm"
-    },
-    {
-      "company": "Pearlmark Realty Senior Mortgage Partners I-C, L.L.C.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2096366/000209636626000001/0002096366-26-000001-index.htm"
-    },
-    {
-      "company": "Pearlmark Realty Senior Mortgage Partners I-B, L.L.C.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2094814/000209481426000001/0002094814-26-000001-index.htm"
-    },
-    {
-      "company": "Pearlmark Realty Senior Mortgage Partners I, L.P.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2094783/000209478326000001/0002094783-26-000001-index.htm"
-    },
-    {
-      "company": "Cure Ventures Fund II, L.P.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D/A",
-      "status": "amendment",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2094337/000209433726000001/0002094337-26-000001-index.htm"
-    },
-    {
-      "company": "TreadStone Technologies, Inc.",
-      "ticker": "",
-      "filed_date": "2026-12-17",
-      "form": "D",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2092565/000209256526000001/0002092565-26-000001-index.htm"
     }
   ],
   "methodology": "US Form D exempt-offering notices (\u4e00\u7ea7\u5e02\u573a) \u2014 SEC EDGAR EFTS whole-market form-level queries (public domain, 17 U.S.C. \u00a7105), fixed ~90-day window, filed-date point-in-time, one row per accession (a D/A amendment is a new filing, never a silent overwrite). forms=D expands to D + D/A (live-probed 2026-08-23; volume ~145 notices/day). Status from the immutable form type: D = new exempt-offering notice; D/A = amendment. Honest v1 limits, disclosed not papered over: (1) the offering amount, amount sold, industry, and related persons live INSIDE the filing's primary XML document and are not extracted here \u2014 each row links the filing's EDGAR index page, which lists every document; (2) Form D filers are typically private companies, so the ticker column is almost always empty (the EDGAR display name carries none) \u2014 honest, never guessed; (3) Form D covers Regulation D and other exemptions, including hedge-fund and fund notices \u2014 this panel is the exempt-offering STREAM, not a curated venture-round list; (4) EFTS serves at most 10,000 hits per query \u2014 the first 90-day probe (2026-08-23) hit the cap and received only the newest 41 days, so the fetch now queries a rolling 30-day window (~7,300 filings, under the cap) and the aggregate ACCUMULATES across runs (dedup by accession; the panel's window spans everything ever fetched). Visible rows capped at 600 newest for payload size (total/by_form count the full aggregate). Display-only, exploratory, NOT a research claim.",
-  "snapshot_ts": "2026-12-21T10:37:53.012455+00:00"
+  "snapshot_ts": "2026-12-22T10:41:25.952114+00:00"
 }
