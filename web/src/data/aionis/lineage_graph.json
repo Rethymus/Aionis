@@ -1,14 +1,14 @@
 {
  "status": "ok",
- "as_of": "2026-12-21",
+ "as_of": "2026-12-22",
  "source_panels": [
   "form13f",
   "def14a_persons",
   "stakes_13g",
   "smart_money"
  ],
- "n_nodes": 168,
- "n_edges": 930,
+ "n_nodes": 165,
+ "n_edges": 895,
  "nodes": [
   {
    "id": "i:0000807249",
@@ -1340,9 +1340,41 @@
    }
   },
   {
+   "id": "s:ACTIVANT VENTURES ADVISORS III, LLC",
+   "type": "staker",
+   "label": "Activant Ventures Advisors III, LLC",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 1
+   }
+  },
+  {
    "id": "s:ADAR1 CAPITAL MANAGEMENT, LLC",
    "type": "staker",
    "label": "ADAR1 Capital Management, LLC",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 1
+   }
+  },
+  {
+   "id": "s:ADVENT INTERNATIONAL, L.P.",
+   "type": "staker",
+   "label": "ADVENT INTERNATIONAL, L.P.",
    "zh_label": null,
    "lanes": [
     "13dg"
@@ -1391,6 +1423,22 @@
    "id": "s:ALPS ETF TRUST",
    "type": "staker",
    "label": "ALPS ETF Trust",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 1
+   }
+  },
+  {
+   "id": "s:ALTA PARTNERS LLC",
+   "type": "staker",
+   "label": "Alta Partners LLC",
    "zh_label": null,
    "lanes": [
     "13dg"
@@ -1592,7 +1640,7 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 1
+    "co_target": 4
    }
   },
   {
@@ -1612,9 +1660,57 @@
    }
   },
   {
+   "id": "s:DOCLER HOLDING S.A R.L.",
+   "type": "staker",
+   "label": "Docler Holding S.a r.l.",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 1
+   }
+  },
+  {
    "id": "s:ECOR1 CAPITAL, LLC",
    "type": "staker",
    "label": "EcoR1 Capital, LLC",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 1
+   }
+  },
+  {
+   "id": "s:ELGETHUN CAPITAL MANAGEMENT",
+   "type": "staker",
+   "label": "Elgethun Capital Management",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 1
+   }
+  },
+  {
+   "id": "s:ENGINE CAPITAL, L.P.",
+   "type": "staker",
+   "label": "ENGINE CAPITAL, L.P.",
    "zh_label": null,
    "lanes": [
     "13dg"
@@ -1640,7 +1736,7 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 8
+    "co_target": 2
    }
   },
   {
@@ -1656,7 +1752,7 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 8
+    "co_target": 2
    }
   },
   {
@@ -1708,6 +1804,22 @@
    }
   },
   {
+   "id": "s:FIG BUYER GP, LLC",
+   "type": "staker",
+   "label": "FIG Buyer GP, LLC",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 1
+   }
+  },
+  {
    "id": "s:FMR LLC",
    "type": "staker",
    "label": "FMR LLC",
@@ -1736,7 +1848,7 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 2
+    "co_target": 3
    }
   },
   {
@@ -1752,7 +1864,7 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 2
+    "co_target": 3
    }
   },
   {
@@ -1775,22 +1887,6 @@
    "id": "s:FRAZIER LIFE SCIENCES PUBLIC FUND, L.P.",
    "type": "staker",
    "label": "Frazier Life Sciences Public Fund, L.P.",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 1
-   }
-  },
-  {
-   "id": "s:GEBBIA GLORIA E",
-   "type": "staker",
-   "label": "Gebbia Gloria E",
    "zh_label": null,
    "lanes": [
     "13dg"
@@ -1832,13 +1928,29 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 3
+    "co_target": 2
    }
   },
   {
    "id": "s:GROESBECK ROBERT",
    "type": "staker",
    "label": "Groesbeck Robert",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 1
+   }
+  },
+  {
+   "id": "s:GUMSHOE CAPITAL MANAGEMENT LLC",
+   "type": "staker",
+   "label": "Gumshoe Capital Management LLC",
    "zh_label": null,
    "lanes": [
     "13dg"
@@ -1900,6 +2012,38 @@
    }
   },
   {
+   "id": "s:HERZFELD ERIK MERVIN",
+   "type": "staker",
+   "label": "Herzfeld Erik Mervin",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 1
+   }
+  },
+  {
+   "id": "s:HERZFELD THOMAS J",
+   "type": "staker",
+   "label": "HERZFELD THOMAS J",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 1
+   }
+  },
+  {
    "id": "s:HESS MICHAEL BERNARD",
    "type": "staker",
    "label": "Hess Michael Bernard",
@@ -1928,7 +2072,7 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 3
+    "co_target": 2
    }
   },
   {
@@ -1944,7 +2088,7 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 8
+    "co_target": 2
    }
   },
   {
@@ -1964,9 +2108,9 @@
    }
   },
   {
-   "id": "s:KAKAOPAY CORP",
+   "id": "s:KERSTEN GEERT R",
    "type": "staker",
-   "label": "Kakaopay Corp",
+   "label": "KERSTEN GEERT R",
    "zh_label": null,
    "lanes": [
     "13dg"
@@ -2012,6 +2156,22 @@
    }
   },
   {
+   "id": "s:KRANTZ JASON RONALD",
+   "type": "staker",
+   "label": "Krantz Jason Ronald",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 1
+   }
+  },
+  {
    "id": "s:LAROCQUE JOHN PAUL",
    "type": "staker",
    "label": "LAROCQUE JOHN PAUL",
@@ -2041,6 +2201,54 @@
     "co_hold": 0,
     "co_board": 0,
     "co_target": 2
+   }
+  },
+  {
+   "id": "s:MA KWAI HOI",
+   "type": "staker",
+   "label": "Ma Kwai Hoi",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 1
+   }
+  },
+  {
+   "id": "s:MAGNOLIA CAPITAL FUND, LP",
+   "type": "staker",
+   "label": "MAGNOLIA CAPITAL FUND, LP",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 1
+   }
+  },
+  {
+   "id": "s:MANIS STEVEN ANTHONY",
+   "type": "staker",
+   "label": "Manis Steven Anthony",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 1
    }
   },
   {
@@ -2076,38 +2284,6 @@
    }
   },
   {
-   "id": "s:MONARCH ALTERNATIVE CAPITAL LP",
-   "type": "staker",
-   "label": "Monarch Alternative Capital LP",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 3
-   }
-  },
-  {
-   "id": "s:MOORE RYAN DENNIS",
-   "type": "staker",
-   "label": "Moore Ryan Dennis",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 3
-   }
-  },
-  {
    "id": "s:MYERS CHARLES LAWRENCE",
    "type": "staker",
    "label": "Myers Charles Lawrence",
@@ -2127,38 +2303,6 @@
    "id": "s:NORTHSTRIVE FUND II LP",
    "type": "staker",
    "label": "NORTHSTRIVE FUND II LP",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 1
-   }
-  },
-  {
-   "id": "s:O'CONNOR MICHAEL JOHN",
-   "type": "staker",
-   "label": "O'CONNOR MICHAEL JOHN",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 3
-   }
-  },
-  {
-   "id": "s:OCO CAPITAL GP LLC",
-   "type": "staker",
-   "label": "OCO Capital GP LLC",
    "zh_label": null,
    "lanes": [
     "13dg"
@@ -2216,13 +2360,29 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 3
+    "co_target": 2
    }
   },
   {
    "id": "s:PAES-BRAGA BRIAN",
    "type": "staker",
    "label": "Paes-Braga Brian",
+   "zh_label": null,
+   "lanes": [
+    "13dg"
+   ],
+   "cik": null,
+   "manager_routable": false,
+   "degree": {
+    "co_hold": 0,
+    "co_board": 0,
+    "co_target": 1
+   }
+  },
+  {
+   "id": "s:PARKER CHRISTOPHER JOHN",
+   "type": "staker",
+   "label": "Parker Christopher John",
    "zh_label": null,
    "lanes": [
     "13dg"
@@ -2280,103 +2440,7 @@
    "degree": {
     "co_hold": 0,
     "co_board": 0,
-    "co_target": 3
-   }
-  },
-  {
-   "id": "s:RICHMOND HILL ADVISORS, LLC",
-   "type": "staker",
-   "label": "Richmond Hill Advisors, LLC",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 8
-   }
-  },
-  {
-   "id": "s:RICHMOND HILL CAPITAL MANAGEMENT, LLC",
-   "type": "staker",
-   "label": "Richmond Hill Capital Management, LLC",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 8
-   }
-  },
-  {
-   "id": "s:RICHMOND HILL CAPITAL PARTNERS, LP",
-   "type": "staker",
-   "label": "Richmond Hill Capital Partners, LP",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 8
-   }
-  },
-  {
-   "id": "s:RICHMOND HILL INVESTMENT CO., LP",
-   "type": "staker",
-   "label": "Richmond Hill Investment Co., LP",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 8
-   }
-  },
-  {
-   "id": "s:RICHMOND HILL INVESTMENTS, LLC",
-   "type": "staker",
-   "label": "Richmond Hill Investments, LLC",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 8
-   }
-  },
-  {
-   "id": "s:ROSS JAMES SAMUEL",
-   "type": "staker",
-   "label": "Ross James Samuel",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 3
+    "co_target": 4
    }
   },
   {
@@ -2415,38 +2479,6 @@
    "id": "s:SCHEFFLER LARRY",
    "type": "staker",
    "label": "Scheffler Larry",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 1
-   }
-  },
-  {
-   "id": "s:SEVEN KNOTS, LLC",
-   "type": "staker",
-   "label": "Seven Knots, LLC",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 1
-   }
-  },
-  {
-   "id": "s:SFS HOLDING CORP",
-   "type": "staker",
-   "label": "SFS HOLDING CORP",
    "zh_label": null,
    "lanes": [
     "13dg"
@@ -2505,22 +2537,6 @@
     "co_hold": 0,
     "co_board": 0,
     "co_target": 3
-   }
-  },
-  {
-   "id": "s:TAYLOR RYAN P.",
-   "type": "staker",
-   "label": "Taylor Ryan P.",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 8
    }
   },
   {
@@ -2588,38 +2604,6 @@
    }
   },
   {
-   "id": "s:WANG DAVID YI",
-   "type": "staker",
-   "label": "Wang David Yi",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 1
-   }
-  },
-  {
-   "id": "s:WHITE KELLY MICHELLE",
-   "type": "staker",
-   "label": "WHITE KELLY MICHELLE",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 3
-   }
-  },
-  {
    "id": "s:WIRED PONTOONS INC.",
    "type": "staker",
    "label": "WIRED PONTOONS INC.",
@@ -2655,38 +2639,6 @@
    "id": "s:ZACKS TRUST",
    "type": "staker",
    "label": "Zacks Trust",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 1
-   }
-  },
-  {
-   "id": "s:ZAINO FREDRIC GORDON",
-   "type": "staker",
-   "label": "Zaino Fredric Gordon",
-   "zh_label": null,
-   "lanes": [
-    "13dg"
-   ],
-   "cik": null,
-   "manager_routable": false,
-   "degree": {
-    "co_hold": 0,
-    "co_board": 0,
-    "co_target": 1
-   }
-  },
-  {
-   "id": "s:ZHOU WEIHAO",
-   "type": "staker",
-   "label": "ZHOU WEIHAO",
    "zh_label": null,
    "lanes": [
     "13dg"
@@ -25061,6 +25013,20 @@
    "truncated": false
   },
   {
+   "a": "s:ACTIVANT VENTURES ADVISORS III, LLC",
+   "b": "s:PARKER CHRISTOPHER JOHN",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "Better Home & Finance Holding Co",
+     "tk": "BETR",
+     "forms": "SC 13D/A|SC 13G"
+    }
+   ],
+   "truncated": false
+  },
+  {
    "a": "s:ADAR1 CAPITAL MANAGEMENT, LLC",
    "b": "s:FMR LLC",
    "type": "co_target",
@@ -25070,6 +25036,20 @@
      "target": "Mentari Therapeutics, Inc.",
      "tk": "INM",
      "forms": "SC 13G|SC 13G/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:ADVENT INTERNATIONAL, L.P.",
+   "b": "s:KRANTZ JASON RONALD",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "Definitive Healthcare Corp.",
+     "tk": "DH",
+     "forms": "SC 13D/A"
     }
    ],
    "truncated": false
@@ -25112,6 +25092,20 @@
      "target": "Hess Midstream LP",
      "tk": "HESM",
      "forms": "SC 13G/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:ALTA PARTNERS LLC",
+   "b": "s:MA KWAI HOI",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "Real Messenger Corp",
+     "tk": "RMSG",
+     "forms": "SC 13D/A|SC 13G/A"
     }
    ],
    "truncated": false
@@ -25229,6 +25223,48 @@
    "truncated": false
   },
   {
+   "a": "s:DEEP TRACK CAPITAL, LP",
+   "b": "s:FORESITE CAPITAL FUND VI LP",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "Fulcrum Slate Medicines, Inc.",
+     "tk": "FULC",
+     "forms": "SC 13G"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:DEEP TRACK CAPITAL, LP",
+   "b": "s:FORGROWTH IV PA B.V.",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "Fulcrum Slate Medicines, Inc.",
+     "tk": "FULC",
+     "forms": "SC 13D|SC 13G"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:DEEP TRACK CAPITAL, LP",
+   "b": "s:RA CAPITAL MANAGEMENT, L.P.",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "Fulcrum Slate Medicines, Inc.",
+     "tk": "FULC",
+     "forms": "SC 13D|SC 13G"
+    }
+   ],
+   "truncated": false
+  },
+  {
    "a": "s:DIVEROLI INVESTMENT GROUP LLC",
    "b": "s:FRAPPIER MARCO",
    "type": "co_target",
@@ -25257,6 +25293,20 @@
    "truncated": false
   },
   {
+   "a": "s:DOCLER HOLDING S.A R.L.",
+   "b": "s:FIG BUYER GP, LLC",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "Playboy, Inc.",
+     "tk": "PLBY",
+     "forms": "SC 13D/A|SC 13G/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
    "a": "s:ECOR1 CAPITAL, LLC",
    "b": "s:RA CAPITAL MANAGEMENT, L.P.",
    "type": "co_target",
@@ -25266,6 +25316,34 @@
      "target": "Gossamer Bio, Inc.",
      "tk": "GOSS",
      "forms": "SC 13G"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:ELGETHUN CAPITAL MANAGEMENT",
+   "b": "s:MAGNOLIA CAPITAL FUND, LP",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "BOSTON OMAHA Corp",
+     "tk": "BOC",
+     "forms": "SC 13D/A|SC 13G"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:ENGINE CAPITAL, L.P.",
+   "b": "s:GUMSHOE CAPITAL MANAGEMENT LLC",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "CARRIAGE SERVICES INC",
+     "tk": "CSV",
+     "forms": "SC 13D|SC 13G"
     }
    ],
    "truncated": false
@@ -25299,176 +25377,8 @@
    "truncated": false
   },
   {
-   "a": "s:ER RESERVOIR LLC",
-   "b": "s:RICHMOND HILL ADVISORS, LLC",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Reservoir Media, Inc.",
-     "tk": "RSVR",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:ER RESERVOIR LLC",
-   "b": "s:RICHMOND HILL CAPITAL MANAGEMENT, LLC",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Reservoir Media, Inc.",
-     "tk": "RSVR",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:ER RESERVOIR LLC",
-   "b": "s:RICHMOND HILL CAPITAL PARTNERS, LP",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Reservoir Media, Inc.",
-     "tk": "RSVR",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:ER RESERVOIR LLC",
-   "b": "s:RICHMOND HILL INVESTMENT CO., LP",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Reservoir Media, Inc.",
-     "tk": "RSVR",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:ER RESERVOIR LLC",
-   "b": "s:RICHMOND HILL INVESTMENTS, LLC",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Reservoir Media, Inc.",
-     "tk": "RSVR",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:ER RESERVOIR LLC",
-   "b": "s:TAYLOR RYAN P.",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Reservoir Media, Inc.",
-     "tk": "RSVR",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
    "a": "s:ESSEX EQUITY JOINT INVESTMENT VEHICLE, LLC",
    "b": "s:IRENIC CAPITAL MANAGEMENT LP",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Reservoir Media, Inc.",
-     "tk": "RSVR",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:ESSEX EQUITY JOINT INVESTMENT VEHICLE, LLC",
-   "b": "s:RICHMOND HILL ADVISORS, LLC",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Reservoir Media, Inc.",
-     "tk": "RSVR",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:ESSEX EQUITY JOINT INVESTMENT VEHICLE, LLC",
-   "b": "s:RICHMOND HILL CAPITAL MANAGEMENT, LLC",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Reservoir Media, Inc.",
-     "tk": "RSVR",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:ESSEX EQUITY JOINT INVESTMENT VEHICLE, LLC",
-   "b": "s:RICHMOND HILL CAPITAL PARTNERS, LP",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Reservoir Media, Inc.",
-     "tk": "RSVR",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:ESSEX EQUITY JOINT INVESTMENT VEHICLE, LLC",
-   "b": "s:RICHMOND HILL INVESTMENT CO., LP",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Reservoir Media, Inc.",
-     "tk": "RSVR",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:ESSEX EQUITY JOINT INVESTMENT VEHICLE, LLC",
-   "b": "s:RICHMOND HILL INVESTMENTS, LLC",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Reservoir Media, Inc.",
-     "tk": "RSVR",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:ESSEX EQUITY JOINT INVESTMENT VEHICLE, LLC",
-   "b": "s:TAYLOR RYAN P.",
    "type": "co_target",
    "w": 1,
    "shared": [
@@ -25635,20 +25545,6 @@
    "truncated": false
   },
   {
-   "a": "s:GEBBIA GLORIA E",
-   "b": "s:KAKAOPAY CORP",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "SIEBERT FINANCIAL CORP",
-     "tk": "SIEB",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
    "a": "s:GENERAL ATLANTIC, L.P.",
    "b": "s:HANSOH PHARMA INTERNATIONAL LTD",
    "type": "co_target",
@@ -25679,20 +25575,6 @@
   {
    "a": "s:GLENDON CAPITAL MANAGEMENT LP",
    "b": "s:INTERMARKET CORP/NY",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "PYXUS INTERNATIONAL, INC.",
-     "tk": "PYYX",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:GLENDON CAPITAL MANAGEMENT LP",
-   "b": "s:MONARCH ALTERNATIVE CAPITAL LP",
    "type": "co_target",
    "w": 1,
    "shared": [
@@ -25761,6 +25643,20 @@
    "truncated": false
   },
   {
+   "a": "s:HERZFELD ERIK MERVIN",
+   "b": "s:HERZFELD THOMAS J",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "Herzfeld Credit Income Fund, Inc",
+     "tk": "HERZ",
+     "forms": "SC 13D/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
    "a": "s:HESS MICHAEL BERNARD",
    "b": "s:PAES-BRAGA BRIAN",
    "type": "co_target",
@@ -25770,20 +25666,6 @@
      "target": "Gold X2 Mining Inc.",
      "tk": "AUXX",
      "forms": "SC 13G"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:INTERMARKET CORP/NY",
-   "b": "s:MONARCH ALTERNATIVE CAPITAL LP",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "PYXUS INTERNATIONAL, INC.",
-     "tk": "PYYX",
-     "forms": "SC 13D/A"
     }
    ],
    "truncated": false
@@ -25803,90 +25685,6 @@
    "truncated": false
   },
   {
-   "a": "s:IRENIC CAPITAL MANAGEMENT LP",
-   "b": "s:RICHMOND HILL ADVISORS, LLC",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Reservoir Media, Inc.",
-     "tk": "RSVR",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:IRENIC CAPITAL MANAGEMENT LP",
-   "b": "s:RICHMOND HILL CAPITAL MANAGEMENT, LLC",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Reservoir Media, Inc.",
-     "tk": "RSVR",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:IRENIC CAPITAL MANAGEMENT LP",
-   "b": "s:RICHMOND HILL CAPITAL PARTNERS, LP",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Reservoir Media, Inc.",
-     "tk": "RSVR",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:IRENIC CAPITAL MANAGEMENT LP",
-   "b": "s:RICHMOND HILL INVESTMENT CO., LP",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Reservoir Media, Inc.",
-     "tk": "RSVR",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:IRENIC CAPITAL MANAGEMENT LP",
-   "b": "s:RICHMOND HILL INVESTMENTS, LLC",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Reservoir Media, Inc.",
-     "tk": "RSVR",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:IRENIC CAPITAL MANAGEMENT LP",
-   "b": "s:TAYLOR RYAN P.",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Reservoir Media, Inc.",
-     "tk": "RSVR",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
    "a": "s:JANE STREET GROUP, LLC",
    "b": "s:RWWM, INC.",
    "type": "co_target",
@@ -25896,6 +25694,20 @@
      "target": "WHIRLPOOL CORP /DE/",
      "tk": "WHR",
      "forms": "SC 13G|SC 13G/A"
+    }
+   ],
+   "truncated": false
+  },
+  {
+   "a": "s:KERSTEN GEERT R",
+   "b": "s:MANIS STEVEN ANTHONY",
+   "type": "co_target",
+   "w": 1,
+   "shared": [
+    {
+     "target": "CEL SCI CORP",
+     "tk": "CVM",
+     "forms": "SC 13G"
     }
    ],
    "truncated": false
@@ -25957,104 +25769,6 @@
    "truncated": false
   },
   {
-   "a": "s:MONARCH ALTERNATIVE CAPITAL LP",
-   "b": "s:OWL CREEK ASSET MANAGEMENT, L.P.",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "PYXUS INTERNATIONAL, INC.",
-     "tk": "PYYX",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:MOORE RYAN DENNIS",
-   "b": "s:O'CONNOR MICHAEL JOHN",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Rainmaker Worldwide Inc.",
-     "tk": "RAKR",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:MOORE RYAN DENNIS",
-   "b": "s:ROSS JAMES SAMUEL",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Rainmaker Worldwide Inc.",
-     "tk": "RAKR",
-     "forms": "SC 13D/A|SC 13G"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:MOORE RYAN DENNIS",
-   "b": "s:WHITE KELLY MICHELLE",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Rainmaker Worldwide Inc.",
-     "tk": "RAKR",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:O'CONNOR MICHAEL JOHN",
-   "b": "s:ROSS JAMES SAMUEL",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Rainmaker Worldwide Inc.",
-     "tk": "RAKR",
-     "forms": "SC 13D/A|SC 13G"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:O'CONNOR MICHAEL JOHN",
-   "b": "s:WHITE KELLY MICHELLE",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Rainmaker Worldwide Inc.",
-     "tk": "RAKR",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:OCO CAPITAL GP LLC",
-   "b": "s:SFS HOLDING CORP",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "UWM Holdings Corp",
-     "tk": "UWMC",
-     "forms": "SC 13D/A|SC 13G/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
    "a": "s:OLMSTED INVESTMENTS LLC",
    "b": "s:STREETERVILLE CAPITAL LLC",
    "type": "co_target",
@@ -26097,244 +25811,6 @@
    "truncated": false
   },
   {
-   "a": "s:RICHMOND HILL ADVISORS, LLC",
-   "b": "s:RICHMOND HILL CAPITAL MANAGEMENT, LLC",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Reservoir Media, Inc.",
-     "tk": "RSVR",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:RICHMOND HILL ADVISORS, LLC",
-   "b": "s:RICHMOND HILL CAPITAL PARTNERS, LP",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Reservoir Media, Inc.",
-     "tk": "RSVR",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:RICHMOND HILL ADVISORS, LLC",
-   "b": "s:RICHMOND HILL INVESTMENT CO., LP",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Reservoir Media, Inc.",
-     "tk": "RSVR",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:RICHMOND HILL ADVISORS, LLC",
-   "b": "s:RICHMOND HILL INVESTMENTS, LLC",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Reservoir Media, Inc.",
-     "tk": "RSVR",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:RICHMOND HILL ADVISORS, LLC",
-   "b": "s:TAYLOR RYAN P.",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Reservoir Media, Inc.",
-     "tk": "RSVR",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:RICHMOND HILL CAPITAL MANAGEMENT, LLC",
-   "b": "s:RICHMOND HILL CAPITAL PARTNERS, LP",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Reservoir Media, Inc.",
-     "tk": "RSVR",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:RICHMOND HILL CAPITAL MANAGEMENT, LLC",
-   "b": "s:RICHMOND HILL INVESTMENT CO., LP",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Reservoir Media, Inc.",
-     "tk": "RSVR",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:RICHMOND HILL CAPITAL MANAGEMENT, LLC",
-   "b": "s:RICHMOND HILL INVESTMENTS, LLC",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Reservoir Media, Inc.",
-     "tk": "RSVR",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:RICHMOND HILL CAPITAL MANAGEMENT, LLC",
-   "b": "s:TAYLOR RYAN P.",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Reservoir Media, Inc.",
-     "tk": "RSVR",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:RICHMOND HILL CAPITAL PARTNERS, LP",
-   "b": "s:RICHMOND HILL INVESTMENT CO., LP",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Reservoir Media, Inc.",
-     "tk": "RSVR",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:RICHMOND HILL CAPITAL PARTNERS, LP",
-   "b": "s:RICHMOND HILL INVESTMENTS, LLC",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Reservoir Media, Inc.",
-     "tk": "RSVR",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:RICHMOND HILL CAPITAL PARTNERS, LP",
-   "b": "s:TAYLOR RYAN P.",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Reservoir Media, Inc.",
-     "tk": "RSVR",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:RICHMOND HILL INVESTMENT CO., LP",
-   "b": "s:RICHMOND HILL INVESTMENTS, LLC",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Reservoir Media, Inc.",
-     "tk": "RSVR",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:RICHMOND HILL INVESTMENT CO., LP",
-   "b": "s:TAYLOR RYAN P.",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Reservoir Media, Inc.",
-     "tk": "RSVR",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:RICHMOND HILL INVESTMENTS, LLC",
-   "b": "s:TAYLOR RYAN P.",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Reservoir Media, Inc.",
-     "tk": "RSVR",
-     "forms": "SC 13D/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:ROSS JAMES SAMUEL",
-   "b": "s:WHITE KELLY MICHELLE",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Rainmaker Worldwide Inc.",
-     "tk": "RAKR",
-     "forms": "SC 13D/A|SC 13G"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:SEVEN KNOTS, LLC",
-   "b": "s:ZAINO FREDRIC GORDON",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "SmartKem, Inc.",
-     "tk": "SMTK",
-     "forms": "SC 13G|SC 13G/A"
-    }
-   ],
-   "truncated": false
-  },
-  {
    "a": "s:TANG CAPITAL MANAGEMENT LLC",
    "b": "s:TCG CROSSOVER GP II, LLC",
    "type": "co_target",
@@ -26344,20 +25820,6 @@
      "target": "IMMUNIC, INC.",
      "tk": "IMUX",
      "forms": "SC 13G"
-    }
-   ],
-   "truncated": false
-  },
-  {
-   "a": "s:WANG DAVID YI",
-   "b": "s:ZHOU WEIHAO",
-   "type": "co_target",
-   "w": 1,
-   "shared": [
-    {
-     "target": "Goodvision AI Holding Ltd",
-     "tk": "ALIS",
-     "forms": "SC 13D|SC 13G"
     }
    ],
    "truncated": false
@@ -26437,6 +25899,20 @@
   {
    "tk": "BFLY",
    "name": "Butterfly Network, Inc.",
+   "in": [
+    "13f",
+    "13dg"
+   ],
+   "counts": {
+    "managers": 1,
+    "persons": 0,
+    "stakers": 1
+   },
+   "stock_routable": false
+  },
+  {
+   "tk": "BL",
+   "name": "BLACKLINE, INC.",
    "in": [
     "13f",
     "13dg"
@@ -26547,20 +26023,6 @@
    "stock_routable": true
   },
   {
-   "tk": "GILD",
-   "name": "GILEAD SCIENCES, INC.",
-   "in": [
-    "13f",
-    "13dg"
-   ],
-   "counts": {
-    "managers": 1,
-    "persons": 0,
-    "stakers": 1
-   },
-   "stock_routable": true
-  },
-  {
    "tk": "GLXY",
    "name": "Galaxy Digital Inc.",
    "in": [
@@ -26629,20 +26091,6 @@
     "stakers": 1
    },
    "stock_routable": true
-  },
-  {
-   "tk": "LILA",
-   "name": "Liberty Latin America Ltd.",
-   "in": [
-    "13f",
-    "13dg"
-   ],
-   "counts": {
-    "managers": 1,
-    "persons": 0,
-    "stakers": 1
-   },
-   "stock_routable": false
   },
   {
    "tk": "MATW",
@@ -26857,18 +26305,18 @@
   }
  ],
  "components": {
-  "n": 40,
+  "n": 42,
   "largest": 48
  },
  "windows": {
   "form13f_quarter": "2026-06-30",
   "stakes_visible_dates": {
-   "start": "2026-12-02",
-   "end": "2026-12-21"
+   "start": "2026-12-03",
+   "end": "2026-12-22"
   },
   "smart_money_visible_dates": {
-   "start": "2026-12-16",
-   "end": "2026-12-21"
+   "start": "2026-12-17",
+   "end": "2026-12-22"
   }
  },
  "coverage": {
@@ -26887,5 +26335,5 @@
   }
  },
  "methodology": "Force-camp relationship graph DERIVED at export time from four COMMITTED panels (form13f x def14a_persons x stakes_13g union smart_money) \u2014 zero new fetches, display-only. Edges are pairwise projections over as-filed disclosure facts: co_hold = two curated managers' VISIBLE BOOKS (latest quarter, up to 50 positions each; the full books are larger) share a position key (ticker, else CUSIP); co_board = two proxy-statement top persons seat the same company (exact company-name match resolves the ticker); co_target = two different filers INDEPENDENTLY SEPARATELY FILED stakes converging on the same target issuer within the visible SC 13D/13G windows. Identity rule: a window filer merges into an institution node ONLY when its trimmed-uppercase name equals a curated manager's name exactly \u2014 no fuzzy matching, no name list. The three overlaps are factual coincidences of separate filings: joint filings stay verbatim (members NOT DECOMPOSED), no COORDINATION is implied and no consortium claim is made. Weights are integer counts of shared items (lists capped at 8, truncated flag set beyond). Coverage is bounded by construction \u2014 see the coverage.basis strings (visible books, a 50-person proxy export over the newest filings, latest filing windows only). A restatement of public SEC EDGAR disclosures only: NO PRICES, NO RETURNS, no performance claims; never part of any OOS pipeline.",
- "snapshot_ts": "2026-12-22T10:41:57.532621+00:00"
+ "snapshot_ts": "2026-12-23T10:44:36.651824+00:00"
 }

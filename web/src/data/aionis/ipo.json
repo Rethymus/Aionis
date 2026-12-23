@@ -1,20 +1,20 @@
 {
   "status": "ok",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "window": {
     "start": "2026-04-27",
-    "end": "2026-12-21"
+    "end": "2026-12-22"
   },
-  "issuers": 726,
-  "total": 1762,
+  "issuers": 730,
+  "total": 1771,
   "by_status": {
-    "filed": 1448,
+    "filed": 1457,
     "priced": 314
   },
   "by_form": {
     "424B4": 314,
-    "S-1": 620,
-    "S-1/A": 828
+    "S-1": 625,
+    "S-1/A": 832
   },
   "offer_price_parsed": 69,
   "offer_price_meta": {
@@ -34,11 +34,92 @@
       "task_budget": 170,
       "cumulative_walk": 345,
       "walk_cap": 156,
-      "last_walk": 4
+      "last_walk": 0
     },
     "target_as_of": "2026-12-21"
   },
   "filings": [
+    {
+      "company": "YIJIA HOLDINGS INC.",
+      "ticker": "",
+      "filed_date": "2026-12-22",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2171217/000217121726000002/0002171217-26-000002-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Endovia Health Sciences, Inc.",
+      "ticker": "EDVA",
+      "filed_date": "2026-12-22",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1553788/000173112226001541/0001731122-26-001541-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Uranium Royalty Corp.",
+      "ticker": "UROY",
+      "filed_date": "2026-12-22",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2143673/000149315226057708/0001493152-26-057708-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "AZIO AI HOLDINGS, INC.",
+      "ticker": "AZIO",
+      "filed_date": "2026-12-22",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1563568/000143774926040591/0001437749-26-040591-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "CloudDepots Holdings Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-22",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2108686/000121390026131996/0001213900-26-131996-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Everli Global Holdings Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-22",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2016221/000121390026131647/0001213900-26-131647-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Beauty Star Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-22",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2165147/000121390026131505/0001213900-26-131505-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Talawar Tx Inc.",
+      "ticker": "TLWR",
+      "filed_date": "2026-12-22",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2140859/000119312526506235/0001193125-26-506235-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "NTH CYCLE HOLDINGS, INC.",
+      "ticker": "",
+      "filed_date": "2026-12-22",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2102713/000119312526505865/0001193125-26-505865-index.htm",
+      "offer_price": null
+    },
     {
       "company": "Talyxor Corp",
       "ticker": "",
@@ -10757,89 +10838,8 @@
       "status": "filed",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/2030954/000149315226029720/0001493152-26-029720-index.htm",
       "offer_price": null
-    },
-    {
-      "company": "Sinda Ltd.",
-      "ticker": "SIND",
-      "filed_date": "2026-06-23",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2096861/000114036126026079/0001140361-26-026079-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "AIAI Holdings Corp",
-      "ticker": "AIAI",
-      "filed_date": "2026-06-23",
-      "form": "424B4",
-      "status": "priced",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2096362/000149315226029830/0001493152-26-029830-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Gores Holdings XI, Inc.",
-      "ticker": "GHXI",
-      "filed_date": "2026-06-23",
-      "form": "424B4",
-      "status": "priced",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2086438/000119312526279710/0001193125-26-279710-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "AETHLON MEDICAL INC",
-      "ticker": "AEMD",
-      "filed_date": "2026-06-22",
-      "form": "S-1",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/882291/000168316826005003/0001683168-26-005003-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Neutron Holdings, Inc.",
-      "ticker": "LIME",
-      "filed_date": "2026-06-22",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1699963/000162828026044471/0001628280-26-044471-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Ambitious Entertainment, Inc.",
-      "ticker": "",
-      "filed_date": "2026-06-22",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1900851/000149315226029643/0001493152-26-029643-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "MOBIX LABS, INC",
-      "ticker": "",
-      "filed_date": "2026-06-22",
-      "form": "S-1",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1855467/000149315226029436/0001493152-26-029436-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Catheter Precision, Inc.",
-      "ticker": "VTAK",
-      "filed_date": "2026-06-22",
-      "form": "S-1",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1716621/000143774926021318/0001437749-26-021318-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "VenHub Global, Inc.",
-      "ticker": "VHUB",
-      "filed_date": "2026-06-22",
-      "form": "S-1",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1972234/000121390026070716/0001213900-26-070716-index.htm",
-      "offer_price": null
     }
   ],
   "methodology": "US IPO registration/pricing stream \u2014 SEC EDGAR EFTS whole-market form-level queries (public domain, 17 U.S.C. \u00a7105), fixed ~120-day window, filed-date point-in-time, one row per accession (an S-1/A amendment is a new filing, never a silent overwrite). Status is derived from the immutable form type: S-1 / S-1/A = filed (registration statement on file); 424B4 = priced (the statutory final prospectus under Securities Act Rule 424(b)(4) is filed after pricing \u2014 its appearance marks a priced offering). Offer price is a BOUNDED second-stage extraction, not full coverage: only the newest \u226480 priced (424B4) filings are walked politely (\u22652.1 s spacing, hard request budget disclosed in offer_price_meta.requests), their EDGAR index + primary document fetched, and the cover page regex-parsed with graded confidence \u2014 EXACT (single final printed price \u2192 exported), LOW (draft/range wording near the label \u2192 value withheld, counted, never guessed) and NO-MATCH; every unparsed row stays offer_price=null with its EDGAR index link. Share count, proceeds, and expected listing date are NOT extracted at any tier. Honest scope disclosures: (2) the 424B4 form-level catch includes priced follow-on offerings by already-listed issuers (e.g. S-3 shelf takedowns), not only first-day IPOs \u2014 this panel is the registration/pricing STREAM, not a curated IPO list; (3) no company-level state machine is applied (rows are filing-level). Ticker is parsed from the EDGAR display name where present; pre-symbol S-1 filers carry none (empty, never guessed). Counts are FILING counts, not company counts. Display-only, exploratory, not a research claim; NOT part of any OOS pipeline.",
-  "snapshot_ts": "2026-12-22T10:41:25.866664+00:00"
+  "snapshot_ts": "2026-12-23T10:44:00.254682+00:00"
 }
