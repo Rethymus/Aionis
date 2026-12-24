@@ -1,144 +1,144 @@
 {
   "status": "ok",
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "n_funds": 8,
   "n_funds_expected": 8,
   "funds": [
     {
       "ticker": "ARKK",
       "fund": "ARKK",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "n_positions": 40,
       "skipped_rows": 5,
       "top": [
         {
           "ticker": "TSLA",
           "company": "TESLA INC",
-          "weight_pct": 11.81,
-          "market_value": 671036740.8
+          "weight_pct": 11.7,
+          "market_value": 666134152.2
         },
         {
           "ticker": "SPCX",
           "company": "SPACE EXPLORATION TECH CORP",
-          "weight_pct": 9.61,
-          "market_value": 545911528.3
+          "weight_pct": 9.76,
+          "market_value": 555720725.98
         },
         {
           "ticker": "TEM",
           "company": "TEMPUS AI INC-CL A",
-          "weight_pct": 5.58,
-          "market_value": 317252601.56
+          "weight_pct": 5.42,
+          "market_value": 308441115.52
         },
         {
           "ticker": "ANT",
           "company": "ANTHROPIC PBC-CL A",
-          "weight_pct": 3.88,
-          "market_value": 220343437.65
-        },
-        {
-          "ticker": "TWST",
-          "company": "TWIST BIOSCIENCE CORP",
-          "weight_pct": 3.6,
-          "market_value": 204292593.28
+          "weight_pct": 4.24,
+          "market_value": 241484493.69
         },
         {
           "ticker": "CRCL",
           "company": "CIRCLE INTERNET GROUP INC",
-          "weight_pct": 3.56,
-          "market_value": 201970212.45
+          "weight_pct": 3.52,
+          "market_value": 200531698.7
+        },
+        {
+          "ticker": "TWST",
+          "company": "TWIST BIOSCIENCE CORP",
+          "weight_pct": 3.51,
+          "market_value": 199968543.91
         },
         {
           "ticker": "COIN",
           "company": "COINBASE GLOBAL INC -CLASS A",
-          "weight_pct": 3.16,
-          "market_value": 179399568.48
+          "weight_pct": 3.15,
+          "market_value": 179348137.54
         },
         {
           "ticker": "SHOP",
           "company": "SHOPIFY INC - CLASS A",
-          "weight_pct": 3.14,
-          "market_value": 178341956.49
+          "weight_pct": 2.99,
+          "market_value": 170050568.08
         },
         {
           "ticker": "CBRS",
           "company": "CEREBRAS SYSTEMS INC - A",
-          "weight_pct": 2.95,
-          "market_value": 167512112.46
+          "weight_pct": 2.96,
+          "market_value": 168621230.0
         },
         {
           "ticker": "PLTR",
           "company": "PALANTIR TECHNOLOGIES INC-A",
-          "weight_pct": 2.88,
-          "market_value": 163794077.25
+          "weight_pct": 2.87,
+          "market_value": 163467231.69
         }
       ]
     },
     {
       "ticker": "ARKQ",
       "fund": "ARKQ",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "n_positions": 36,
       "skipped_rows": 2,
       "top": [
         {
           "ticker": "TSLA",
           "company": "TESLA INC",
-          "weight_pct": 13.33,
-          "market_value": 213388765.92
+          "weight_pct": 13.25,
+          "market_value": 214400860.74
         },
         {
           "ticker": "SPCX",
           "company": "SPACE EXPLORATION TECH CORP",
-          "weight_pct": 10.89,
-          "market_value": 174300153.6
+          "weight_pct": 11.1,
+          "market_value": 179586543.36
         },
         {
           "ticker": "KTOS",
           "company": "KRATOS DEFENSE & SECURITY",
-          "weight_pct": 5.23,
-          "market_value": 83685147.65
+          "weight_pct": 5.09,
+          "market_value": 82349100.3
         },
         {
           "ticker": "RKLB",
           "company": "ROCKET LAB CORP",
-          "weight_pct": 4.47,
-          "market_value": 71558876.16
+          "weight_pct": 4.51,
+          "market_value": 73028479.68
         },
         {
           "ticker": "AMZN",
           "company": "AMAZON.COM INC",
-          "weight_pct": 4.03,
-          "market_value": 64469729.0
-        },
-        {
-          "ticker": "AVAV",
-          "company": "AEROVIRONMENT INC",
-          "weight_pct": 4.01,
-          "market_value": 64233978.58
+          "weight_pct": 3.99,
+          "market_value": 64566612.0
         },
         {
           "ticker": "GOOG",
           "company": "ALPHABET INC-CL C",
-          "weight_pct": 4.01,
-          "market_value": 64239233.94
+          "weight_pct": 3.96,
+          "market_value": 64122443.5
+        },
+        {
+          "ticker": "AVAV",
+          "company": "AEROVIRONMENT INC",
+          "weight_pct": 3.91,
+          "market_value": 63349200.34
+        },
+        {
+          "ticker": "NVDA",
+          "company": "NVIDIA CORP",
+          "weight_pct": 3.88,
+          "market_value": 62868285.56
         },
         {
           "ticker": "PLTR",
           "company": "PALANTIR TECHNOLOGIES INC-A",
           "weight_pct": 3.87,
-          "market_value": 61994326.75
-        },
-        {
-          "ticker": "NVDA",
-          "company": "NVIDIA CORP",
-          "weight_pct": 3.76,
-          "market_value": 60243006.68
+          "market_value": 62621049.47
         },
         {
           "ticker": "LHX",
           "company": "L3HARRIS TECHNOLOGIES INC",
-          "weight_pct": 3.58,
-          "market_value": 57354332.4
+          "weight_pct": 3.54,
+          "market_value": 57272934.33
         }
       ]
     },
@@ -214,345 +214,345 @@
     {
       "ticker": "ARKG",
       "fund": "ARKG",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "n_positions": 34,
       "skipped_rows": 2,
       "top": [
         {
           "ticker": "TEM",
           "company": "TEMPUS AI INC-CL A",
-          "weight_pct": 9.08,
-          "market_value": 161847006.3
+          "weight_pct": 8.92,
+          "market_value": 157633973.56
         },
         {
           "ticker": "TWST",
           "company": "TWIST BIOSCIENCE CORP",
-          "weight_pct": 8.76,
-          "market_value": 156070271.36
+          "weight_pct": 8.66,
+          "market_value": 153041106.01
         },
         {
           "ticker": "TXG",
           "company": "10X GENOMICS INC-CLASS A",
-          "weight_pct": 8.37,
-          "market_value": 149227254.54
+          "weight_pct": 8.51,
+          "market_value": 150481037.62
         },
         {
           "ticker": "ABSI",
           "company": "ABSCI CORP",
-          "weight_pct": 5.39,
-          "market_value": 96013640.45
+          "weight_pct": 5.4,
+          "market_value": 95481265.29
         },
         {
           "ticker": "GH",
           "company": "GUARDANT HEALTH INC",
-          "weight_pct": 5.2,
-          "market_value": 92682198.85
+          "weight_pct": 5.21,
+          "market_value": 92033525.72
         },
         {
           "ticker": "CRSP",
           "company": "CRISPR THERAPEUTICS AG",
-          "weight_pct": 4.74,
-          "market_value": 84432040.92
+          "weight_pct": 4.81,
+          "market_value": 85123109.75
         },
         {
           "ticker": "ILMN",
           "company": "ILLUMINA INC",
-          "weight_pct": 4.38,
-          "market_value": 78136886.52
+          "weight_pct": 4.36,
+          "market_value": 77152746.44
         },
         {
           "ticker": "NTRA",
           "company": "NATERA INC",
-          "weight_pct": 4.37,
-          "market_value": 77871683.34
+          "weight_pct": 4.33,
+          "market_value": 76612567.14
         },
         {
           "ticker": "LLY",
           "company": "ELI LILLY & CO",
-          "weight_pct": 4.04,
-          "market_value": 72048278.92
+          "weight_pct": 4.06,
+          "market_value": 71723921.57
         },
         {
           "ticker": "BEAM",
           "company": "BEAM THERAPEUTICS INC",
-          "weight_pct": 3.85,
-          "market_value": 68536281.66
+          "weight_pct": 3.84,
+          "market_value": 67964841.53
         }
       ]
     },
     {
       "ticker": "ARKF",
       "fund": "ARKF",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "n_positions": 35,
       "skipped_rows": 6,
       "top": [
         {
           "ticker": "SHOP",
           "company": "SHOPIFY INC - CLASS A",
-          "weight_pct": 10.35,
-          "market_value": 67327345.2
+          "weight_pct": 10.39,
+          "market_value": 68272169.6
         },
         {
           "ticker": "XYZ",
           "company": "BLOCK INC",
-          "weight_pct": 8.72,
-          "market_value": 56684795.02
+          "weight_pct": 8.58,
+          "market_value": 56387136.88
         },
         {
           "ticker": "META",
           "company": "META PLATFORMS INC-CLASS A",
-          "weight_pct": 6.02,
-          "market_value": 39180244.88
+          "weight_pct": 5.95,
+          "market_value": 39082834.84
         },
         {
           "ticker": "AMZN",
           "company": "AMAZON.COM INC",
-          "weight_pct": 4.95,
-          "market_value": 32216584.89
+          "weight_pct": 4.91,
+          "market_value": 32264998.92
         },
         {
           "ticker": "HOOD",
           "company": "ROBINHOOD MARKETS INC - A",
-          "weight_pct": 4.83,
-          "market_value": 31412930.65
+          "weight_pct": 4.81,
+          "market_value": 31600632.4
         },
         {
           "ticker": "TOST",
           "company": "TOAST INC-CLASS A",
-          "weight_pct": 4.4,
-          "market_value": 28593677.16
+          "weight_pct": 4.46,
+          "market_value": 29316913.8
         },
         {
           "ticker": "CRCL",
           "company": "CIRCLE INTERNET GROUP INC",
-          "weight_pct": 4.26,
-          "market_value": 27731113.44
+          "weight_pct": 4.24,
+          "market_value": 27868013.12
         },
         {
           "ticker": "COIN",
           "company": "COINBASE GLOBAL INC -CLASS A",
-          "weight_pct": 3.87,
-          "market_value": 25178960.04
+          "weight_pct": 3.88,
+          "market_value": 25477227.49
         },
         {
           "ticker": "PLTR",
           "company": "PALANTIR TECHNOLOGIES INC-A",
           "weight_pct": 3.25,
-          "market_value": 21139783.75
+          "market_value": 21353493.35
         },
         {
-          "ticker": "ABNB",
-          "company": "AIRBNB INC-CLASS A",
+          "ticker": "RBLX",
+          "company": "ROBLOX CORP -CLASS A",
           "weight_pct": 3.24,
-          "market_value": 21047016.88
+          "market_value": 21273027.75
         }
       ]
     },
     {
       "ticker": "ARKX",
       "fund": "ARKX",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "n_positions": 31,
       "skipped_rows": 2,
       "top": [
         {
           "ticker": "SPCX",
           "company": "SPACE EXPLORATION TECH CORP",
-          "weight_pct": 11.83,
-          "market_value": 75991851.55
+          "weight_pct": 12.07,
+          "market_value": 78296626.03
         },
         {
           "ticker": "AVAV",
           "company": "AEROVIRONMENT INC",
-          "weight_pct": 7.62,
-          "market_value": 48947356.06
+          "weight_pct": 7.44,
+          "market_value": 48273140.38
         },
         {
           "ticker": "LHX",
           "company": "L3HARRIS TECHNOLOGIES INC",
-          "weight_pct": 6.87,
-          "market_value": 44098255.2
+          "weight_pct": 6.79,
+          "market_value": 44035670.34
         },
         {
           "ticker": "RKLB",
           "company": "ROCKET LAB CORP",
-          "weight_pct": 6.23,
-          "market_value": 39990914.24
+          "weight_pct": 6.29,
+          "market_value": 40812207.02
         },
         {
           "ticker": "KTOS",
           "company": "KRATOS DEFENSE & SECURITY",
-          "weight_pct": 6.0,
-          "market_value": 38558300.3
+          "weight_pct": 5.85,
+          "market_value": 37942710.6
         },
         {
           "ticker": "DE",
           "company": "DEERE & CO",
-          "weight_pct": 5.76,
-          "market_value": 36997814.35
+          "weight_pct": 5.77,
+          "market_value": 37426582.4
         },
         {
           "ticker": "AMZN",
           "company": "AMAZON.COM INC",
-          "weight_pct": 5.32,
-          "market_value": 34159680.15
+          "weight_pct": 5.27,
+          "market_value": 34211014.2
         },
         {
           "ticker": "PLTR",
           "company": "PALANTIR TECHNOLOGIES INC-A",
           "weight_pct": 4.06,
-          "market_value": 26045275.25
+          "market_value": 26308576.21
         },
         {
           "ticker": "TSLA",
           "company": "TESLA INC",
-          "weight_pct": 4.03,
-          "market_value": 25859030.4
+          "weight_pct": 4.01,
+          "market_value": 25981678.8
         },
         {
-          "ticker": "GOOG",
-          "company": "ALPHABET INC-CL C",
-          "weight_pct": 3.67,
-          "market_value": 23588069.4
+          "ticker": "NVDA",
+          "company": "NVIDIA CORP",
+          "weight_pct": 3.71,
+          "market_value": 24056121.21
         }
       ]
     },
     {
       "ticker": "PRNT",
       "fund": "PRNT",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "n_positions": 43,
       "skipped_rows": 2,
       "top": [
         {
           "ticker": "DSY FP",
           "company": "DASSAULT SYSTEMES SE",
-          "weight_pct": 5.28,
-          "market_value": 2667050.0
+          "weight_pct": 5.26,
+          "market_value": 2671947.43
         },
         {
           "ticker": "STMN SE",
           "company": "STRAUMANN HOLDING AG-REG",
           "weight_pct": 5.08,
-          "market_value": 2566338.05
-        },
-        {
-          "ticker": "ADSK",
-          "company": "AUTODESK INC",
-          "weight_pct": 5.02,
-          "market_value": 2535562.28
+          "market_value": 2580965.51
         },
         {
           "ticker": "SIE",
           "company": "SIEMENS AG-REG",
-          "weight_pct": 5.0,
-          "market_value": 2523069.99
+          "weight_pct": 5.03,
+          "market_value": 2554241.47
         },
         {
           "ticker": "XMTR",
           "company": "XOMETRY INC-A",
-          "weight_pct": 4.99,
-          "market_value": 2519584.38
-        },
-        {
-          "ticker": "XRAY UW",
-          "company": "DENTSPLY SIRONA INC",
-          "weight_pct": 4.87,
-          "market_value": 2458911.08
-        },
-        {
-          "ticker": "PTC",
-          "company": "PTC INC",
-          "weight_pct": 4.82,
-          "market_value": 2433820.26
+          "weight_pct": 5.02,
+          "market_value": 2549816.01
         },
         {
           "ticker": "TTT",
           "company": "TITOMIC INC - CDI",
-          "weight_pct": 4.65,
-          "market_value": 2346237.07
+          "weight_pct": 4.94,
+          "market_value": 2508633.9
+        },
+        {
+          "ticker": "XRAY UW",
+          "company": "DENTSPLY SIRONA INC",
+          "weight_pct": 4.93,
+          "market_value": 2503969.66
+        },
+        {
+          "ticker": "ADSK",
+          "company": "AUTODESK INC",
+          "weight_pct": 4.9,
+          "market_value": 2485800.2
+        },
+        {
+          "ticker": "PTC",
+          "company": "PTC INC",
+          "weight_pct": 4.8,
+          "market_value": 2435928.43
         },
         {
           "ticker": "SNPS",
           "company": "SYNOPSYS INC",
-          "weight_pct": 4.51,
-          "market_value": 2274696.9
+          "weight_pct": 4.48,
+          "market_value": 2276367.49
         },
         {
           "ticker": "HPQ",
           "company": "HP INC",
-          "weight_pct": 4.45,
-          "market_value": 2245701.92
+          "weight_pct": 4.46,
+          "market_value": 2262661.28
         }
       ]
     },
     {
       "ticker": "IZRL",
       "fund": "IZRL",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "n_positions": 64,
       "skipped_rows": 2,
       "top": [
         {
           "ticker": "SLGL",
           "company": "SOL-GEL TECHNOLOGIES LTD",
-          "weight_pct": 5.6,
-          "market_value": 6914525.96
+          "weight_pct": 5.69,
+          "market_value": 7122108.04
         },
         {
           "ticker": "SILC",
           "company": "SILICOM LTD",
           "weight_pct": 2.29,
-          "market_value": 2822606.99
+          "market_value": 2865830.47
         },
         {
           "ticker": "RDWR",
           "company": "RADWARE LTD",
           "weight_pct": 2.09,
-          "market_value": 2580094.18
-        },
-        {
-          "ticker": "QLTU",
-          "company": "QUALITAU LTD",
-          "weight_pct": 1.99,
-          "market_value": 2461471.51
+          "market_value": 2618142.16
         },
         {
           "ticker": "FROG",
           "company": "JFROG LTD",
           "weight_pct": 1.97,
-          "market_value": 2430106.42
+          "market_value": 2465158.05
+        },
+        {
+          "ticker": "QLTU",
+          "company": "QUALITAU LTD",
+          "weight_pct": 1.94,
+          "market_value": 2427290.22
         },
         {
           "ticker": "RPOL",
           "company": "RP OPTICAL LAB LTD",
-          "weight_pct": 1.87,
-          "market_value": 2307657.33
-        },
-        {
-          "ticker": "AUDC",
-          "company": "AUDIOCODES LTD",
-          "weight_pct": 1.83,
-          "market_value": 2254039.2
-        },
-        {
-          "ticker": "RSKD",
-          "company": "RISKIFIED LTD-A",
-          "weight_pct": 1.83,
-          "market_value": 2260352.64
-        },
-        {
-          "ticker": "ASHO",
-          "company": "ASHOT -ASHKELON INDUSTRIES",
-          "weight_pct": 1.82,
-          "market_value": 2248302.51
+          "weight_pct": 1.85,
+          "market_value": 2313592.24
         },
         {
           "ticker": "CHKP",
           "company": "CHECK POINT SOFTWARE TECH",
-          "weight_pct": 1.79,
-          "market_value": 2206663.68
+          "weight_pct": 1.83,
+          "market_value": 2282900.16
+        },
+        {
+          "ticker": "AUDC",
+          "company": "AUDIOCODES LTD",
+          "weight_pct": 1.81,
+          "market_value": 2260747.65
+        },
+        {
+          "ticker": "AFHL",
+          "company": "AFCON HOLDINGS LTD",
+          "weight_pct": 1.8,
+          "market_value": 2248979.99
+        },
+        {
+          "ticker": "ASHO",
+          "company": "ASHOT -ASHKELON INDUSTRIES",
+          "weight_pct": 1.78,
+          "market_value": 2230534.02
         }
       ]
     }
@@ -568,7 +568,7 @@
         "ARKF",
         "ARKX"
       ],
-      "max_weight_pct": 5.32
+      "max_weight_pct": 5.27
     },
     {
       "ticker": "NVDA",
@@ -581,6 +581,18 @@
         "ARKX"
       ],
       "max_weight_pct": 4.39
+    },
+    {
+      "ticker": "ANT",
+      "company": "ANTHROPIC PBC-CL A",
+      "funds": [
+        "ARKK",
+        "ARKQ",
+        "ARKG",
+        "ARKF",
+        "ARKX"
+      ],
+      "max_weight_pct": 4.24
     },
     {
       "ticker": "PLTR",
@@ -604,19 +616,7 @@
         "ARKF",
         "ARKX"
       ],
-      "max_weight_pct": 4.01
-    },
-    {
-      "ticker": "ANT",
-      "company": "ANTHROPIC PBC-CL A",
-      "funds": [
-        "ARKK",
-        "ARKQ",
-        "ARKG",
-        "ARKF",
-        "ARKX"
-      ],
-      "max_weight_pct": 3.88
+      "max_weight_pct": 3.96
     },
     {
       "ticker": "AMD",
@@ -639,7 +639,7 @@
         "ARKW",
         "ARKX"
       ],
-      "max_weight_pct": 13.33
+      "max_weight_pct": 13.25
     },
     {
       "ticker": "SPCX",
@@ -650,7 +650,7 @@
         "ARKW",
         "ARKX"
       ],
-      "max_weight_pct": 11.83
+      "max_weight_pct": 12.07
     },
     {
       "ticker": "TSM",
@@ -672,7 +672,7 @@
         "ARKF",
         "ARKX"
       ],
-      "max_weight_pct": 1.86
+      "max_weight_pct": 1.84
     },
     {
       "ticker": "SHOP",
@@ -682,7 +682,7 @@
         "ARKW",
         "ARKF"
       ],
-      "max_weight_pct": 10.35
+      "max_weight_pct": 10.39
     },
     {
       "ticker": "XYZ",
@@ -692,7 +692,7 @@
         "ARKW",
         "ARKF"
       ],
-      "max_weight_pct": 8.72
+      "max_weight_pct": 8.58
     },
     {
       "ticker": "LHX",
@@ -702,7 +702,7 @@
         "ARKX",
         "PRNT"
       ],
-      "max_weight_pct": 6.87
+      "max_weight_pct": 6.79
     },
     {
       "ticker": "RKLB",
@@ -712,7 +712,7 @@
         "ARKQ",
         "ARKX"
       ],
-      "max_weight_pct": 6.23
+      "max_weight_pct": 6.29
     },
     {
       "ticker": "META",
@@ -722,7 +722,7 @@
         "ARKW",
         "ARKF"
       ],
-      "max_weight_pct": 6.02
+      "max_weight_pct": 5.95
     },
     {
       "ticker": "KTOS",
@@ -732,7 +732,7 @@
         "ARKQ",
         "ARKX"
       ],
-      "max_weight_pct": 6.0
+      "max_weight_pct": 5.85
     },
     {
       "ticker": "HOOD",
@@ -742,7 +742,7 @@
         "ARKW",
         "ARKF"
       ],
-      "max_weight_pct": 4.83
+      "max_weight_pct": 4.81
     },
     {
       "ticker": "SNPS",
@@ -752,7 +752,7 @@
         "ARKX",
         "PRNT"
       ],
-      "max_weight_pct": 4.51
+      "max_weight_pct": 4.48
     },
     {
       "ticker": "CRCL",
@@ -762,7 +762,7 @@
         "ARKW",
         "ARKF"
       ],
-      "max_weight_pct": 4.26
+      "max_weight_pct": 4.24
     },
     {
       "ticker": "COIN",
@@ -772,9 +772,9 @@
         "ARKW",
         "ARKF"
       ],
-      "max_weight_pct": 3.87
+      "max_weight_pct": 3.88
     }
   ],
   "methodology": "ARK Invest daily fund holdings, from ARK's own official Full Holdings CSVs on assets.ark-funds.com (free, public, published each trading day after close). The eight endpoint URLs were extracted once via browser from each fund page's live DOM (2026-08-23) \u2014 the fund pages are a JS shell with no href in raw HTML; a fund rename surfaces as an honest per-fund failure, never a silent gap. Rows: official weight/market value as published; skipped rows are counted and disclosed (the trailing disclaimer footer, warrant/unit rows with no ticker, CASHX cash rows). Top-10 per fund by weight; family overlap lists tickers held by 2+ ARK funds. ARK keeps no CSV history \u2014 the dated local snapshots are the only time series. Display-only, exploratory; no prices, no returns, no performance claim; NOT part of any research or OOS pipeline.",
-  "snapshot_ts": "2026-12-23T10:44:26.343635+00:00"
+  "snapshot_ts": "2026-12-24T10:39:54.984694+00:00"
 }
