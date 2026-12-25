@@ -1,19 +1,15 @@
 {
   "status": "ok",
-  "as_of": "2026-12-24T01:15:00Z",
+  "as_of": "2026-12-24T16:45:00Z",
   "window": {
-    "start": "2026-11-24",
+    "start": "2026-11-26",
     "end": "2026-12-24"
   },
   "query": "(\"stock market\" OR \"S&P 500\" OR \"Federal Reserve\") sourcelang:eng | sourcelang:zho domainis:wallstreetcn.com",
-  "total": 1515,
-  "n_sources": 543,
+  "total": 1364,
+  "n_sources": 502,
   "n_zho": 53,
   "by_day": [
-    {
-      "date": "2026-11-24",
-      "count": 200
-    },
     {
       "date": "2026-11-26",
       "count": 200
@@ -112,10 +108,451 @@
     },
     {
       "date": "2026-12-24",
-      "count": 7
+      "count": 56
     }
   ],
   "items": [
+    {
+      "seendate": "2026-12-24T16:45:00Z",
+      "title": "Some retailers cut costs to avoid holiday price hikes for shoppers",
+      "url": "https://www.canoncitydailyrecord.com/2026/12/24/retailers-cost-cutting-holidays/",
+      "domain": "canoncitydailyrecord.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-24T16:45:00Z",
+      "title": "US Fed likely to raise interest rates twice in early 2027 , tighter policy could weigh on emerging markets : EY - Parthenon Chief Economist",
+      "url": "http://www.parisguardian.com/news/279522504/us-fed-likely-to-raise-interest-rates-twice-in-early-2027-tighter-policy-could-weigh-on-emerging-markets-ey-parthenon-chief-economist",
+      "domain": "parisguardian.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "France"
+    },
+    {
+      "seendate": "2026-12-24T16:45:00Z",
+      "title": "Some retailers cut costs to avoid holiday price hikes for shoppers",
+      "url": "https://www.broomfieldenterprise.com/2026/12/24/retailers-cost-cutting-holidays/",
+      "domain": "broomfieldenterprise.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-24T16:45:00Z",
+      "title": "FTAI Aviation Stock Jumps 5 % as Jefferies Spots SpaceX in a Texas Permit",
+      "url": "https://www.aol.com/articles/ftai-aviation-stock-jumps-5-161246000.html",
+      "domain": "aol.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-24T16:45:00Z",
+      "title": "US Fed likely to raise interest rates twice in early 2027 , tighter policy could weigh on emerging markets : EY - Parthenon Chief Economist",
+      "url": "http://www.milwaukeesun.com/news/279522504/us-fed-likely-to-raise-interest-rates-twice-in-early-2027-tighter-policy-could-weigh-on-emerging-markets-ey-parthenon-chief-economist",
+      "domain": "milwaukeesun.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-24T16:45:00Z",
+      "title": "Will Stocks Start 2027 Strong ? Here What 25 Years of S & P 500 History Suggests",
+      "url": "https://www.aol.com/articles/stocks-start-2027-strong-heres-160902000.html",
+      "domain": "aol.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-24T16:45:00Z",
+      "title": "US Fed likely to raise interest rates twice in early 2027 , tighter policy could weigh on emerging markets : EY - Parthenon Chief Economist",
+      "url": "http://www.irishsun.com/news/279522504/us-fed-likely-to-raise-interest-rates-twice-in-early-2027-tighter-policy-could-weigh-on-emerging-markets-ey-parthenon-chief-economist",
+      "domain": "irishsun.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Ireland"
+    },
+    {
+      "seendate": "2026-12-24T16:45:00Z",
+      "title": "Home shoppers have options with sharply higher mortgage rates",
+      "url": "https://www.canoncitydailyrecord.com/2026/12/24/navigating-higher-mortgage-rates/",
+      "domain": "canoncitydailyrecord.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-24T16:45:00Z",
+      "title": "U . S . And China Extend Trade Truce Through July 2027 | Sports Radio 800 KXIC",
+      "url": "https://kxic.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027/",
+      "domain": "kxic.iheart.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-24T16:45:00Z",
+      "title": "Fed favored inflation measure shows prices climbed 3 . 8 % last month , above central bank target",
+      "url": "https://www.phillytrib.com/news/feds-favored-inflation-measure-shows-prices-climbed-3-8-last-month-above-central-banks-target/article_a1a45880-7b44-4489-9c2e-b75e30adb5f1.html",
+      "domain": "phillytrib.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-24T16:45:00Z",
+      "title": "Here what open and closed on Christmas Day 2026",
+      "url": "https://www.ktvu.com/news/whats-open-closed-christmas-day-2026",
+      "domain": "ktvu.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-24T16:45:00Z",
+      "title": "California Prediction Markets : Best Promos and Apps in California",
+      "url": "https://www.rotowire.com/news/california-prediction-markets-best-promos-and-apps-in-california-153306",
+      "domain": "rotowire.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-24T16:45:00Z",
+      "title": "Christmas Day Means a Closed Stock Market , But Money Doesnt Stop Moving",
+      "url": "http://www.milwaukeesun.com/news/279523225/christmas-day-means-a-closed-stock-market-but-money-doesnt-stop-moving",
+      "domain": "milwaukeesun.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-24T16:45:00Z",
+      "title": "Dow jumps 400 points , Wall Street on track for winning week as investors bet on Santa rally",
+      "url": "https://www.aol.com/articles/dow-jumps-400-points-wall-160424000.html",
+      "domain": "aol.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-24T16:45:00Z",
+      "title": "U . S . Stock Markets Are Closed for Christmas Day - When Trading Resumes and What Investors Should Know",
+      "url": "http://www.milwaukeesun.com/news/279522575/us-stock-markets-are-closed-for-christmas-day-when-trading-resumes-and-what-investors-should-know",
+      "domain": "milwaukeesun.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-24T16:45:00Z",
+      "title": "Here what open and closed on Christmas Day 2026 | FOX 9 Minneapolis - St . Paul",
+      "url": "https://www.fox9.com/news/whats-open-closed-christmas-day-2026",
+      "domain": "fox9.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-24T16:45:00Z",
+      "title": "Florida Prediction Markets : Best Promos and Apps in Florida",
+      "url": "https://www.rotowire.com/news/florida-prediction-markets-best-promos-and-apps-in-florida-153307",
+      "domain": "rotowire.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-24T16:45:00Z",
+      "title": "Some retailers cut costs to avoid holiday price hikes that might turn off US shoppers",
+      "url": "http://www.goskagit.com/news/ap_business/some-retailers-cut-costs-to-avoid-holiday-price-hikes-that-might-turn-off-us-shoppers/article_987bf66c-97ef-54ae-b847-f96f03b4ab88.html",
+      "domain": "goskagit.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-24T16:45:00Z",
+      "title": "U . S . And China Extend Trade Truce Through July 2027",
+      "url": "https://wmrn.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027/",
+      "domain": "wmrn.iheart.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-24T16:45:00Z",
+      "title": "U . S . And China Extend Trade Truce Through July 2027",
+      "url": "https://newsradio710.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027/",
+      "domain": "newsradio710.iheart.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-24T16:45:00Z",
+      "title": "Christmas Day Means a Closed Stock Market , But Money Doesnt Stop Moving",
+      "url": "http://www.calcuttanews.net/news/279523225/christmas-day-means-a-closed-stock-market-but-money-doesnt-stop-moving",
+      "domain": "calcuttanews.net",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "India"
+    },
+    {
+      "seendate": "2026-12-24T16:45:00Z",
+      "title": "Home shoppers have options with sharply higher mortgage rates",
+      "url": "https://www.coloradohometownweekly.com/2026/12/24/navigating-higher-mortgage-rates/",
+      "domain": "coloradohometownweekly.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-24T16:45:00Z",
+      "title": "U . S . And China Extend Trade Truce Through July 2027",
+      "url": "https://powertalk967.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027/",
+      "domain": "powertalk967.iheart.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-24T16:45:00Z",
+      "title": "U . S . And China Extend Trade Truce Through July 2027",
+      "url": "https://wlap.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027/",
+      "domain": "wlap.iheart.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-24T16:45:00Z",
+      "title": "Some retailers cut costs to avoid holiday price hikes for shoppers",
+      "url": "https://www.coloradohometownweekly.com/2026/12/24/retailers-cost-cutting-holidays/",
+      "domain": "coloradohometownweekly.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-24T16:45:00Z",
+      "title": "Wall Street ticks higher on China trade truce extension ahead of holiday weekend",
+      "url": "https://www.ktvo.com/news/nation-world/wall-street-ticks-higher-on-china-trade-truce-extension-ahead-of-holiday-weekend/article_7243eb67-1c04-5d91-b5d5-ece2b9994489.html",
+      "domain": "ktvo.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-24T16:45:00Z",
+      "title": "This Magnificent Seven Stock Could Surprise Wall Street in 2027",
+      "url": "https://www.aol.com/articles/magnificent-seven-stock-could-surprise-160449000.html",
+      "domain": "aol.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-24T16:45:00Z",
+      "title": "Home shoppers have options with sharply higher mortgage rates",
+      "url": "https://www.broomfieldenterprise.com/2026/12/24/navigating-higher-mortgage-rates/",
+      "domain": "broomfieldenterprise.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-24T16:45:00Z",
+      "title": "8th Circuit Affirms that Regulation II Exceeds Federal Reserve Au",
+      "url": "https://natlawreview.com/article/federal-reserve-seeks-en-banc-rehearing-eighth-circuit-decision-invalidating-debit",
+      "domain": "natlawreview.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-24T16:00:00Z",
+      "title": "US Fed likely to raise interest rates twice in early 2027 , tighter policy could weigh on emerging markets : EY - Parthenon Chief Economist",
+      "url": "http://www.arabherald.com/news/279522504/us-fed-likely-to-raise-interest-rates-twice-in-early-2027-tighter-policy-could-weigh-on-emerging-markets-ey-parthenon-chief-economist",
+      "domain": "arabherald.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Syria"
+    },
+    {
+      "seendate": "2026-12-24T16:00:00Z",
+      "title": "2026 : The year in five charts",
+      "url": "https://www.businessinsurance.com/2026-the-year-in-five-charts/",
+      "domain": "businessinsurance.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-24T16:00:00Z",
+      "title": "Some retailers cut costs to avoid holiday price hikes for shoppers",
+      "url": "https://www.reporterherald.com/2026/12/24/retailers-cost-cutting-holidays/",
+      "domain": "reporterherald.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-24T16:00:00Z",
+      "title": "Gas Demand After 2027 Depends on Whether Will AI Pay for Itself",
+      "url": "https://oilprice.com/Energy/Natural-Gas/Gas-Demand-After-2027-Depends-on-Whether-Will-AI-Pay-for-Itself.html",
+      "domain": "oilprice.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-24T16:00:00Z",
+      "title": "Christmas is costing Americans more , and paying it off could soon get even more expensive",
+      "url": "https://www.kmbc.com/article/christmas-is-costing-americans-more-and-paying-it-off-could-soon-get-even-more-expensive/74785182",
+      "domain": "kmbc.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-24T16:00:00Z",
+      "title": "US stocks rise in their final , abbreviated day of trading for the week",
+      "url": "http://www.hngnews.com/nation_world/us-stocks-rise-in-their-final-abbreviated-day-of-trading-for-the-week/article_30722a4d-2676-5b6d-8447-7ac1a64e2bcf.html",
+      "domain": "hngnews.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-24T16:00:00Z",
+      "title": "US Fed likely to raise interest rates twice in early 2027 , tighter policy could weigh on emerging markets : EY - Parthenon Chief Economist",
+      "url": "http://www.argentinastar.com/news/279522504/us-fed-likely-to-raise-interest-rates-twice-in-early-2027-tighter-policy-could-weigh-on-emerging-markets-ey-parthenon-chief-economist",
+      "domain": "argentinastar.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Argentina"
+    },
+    {
+      "seendate": "2026-12-24T16:00:00Z",
+      "title": "JEPI Paid About $4 , 200 a Month on $500 , 000 in 2022 . The Last 12 Checks on Those Same Shares Averaged About $3 , 000",
+      "url": "https://247wallst.com/personal-finance/2026/12/24/jepi-paid-about-4200-a-month-on-500000-in-2022-the-last-12-checks-on-those-same-shares-averaged-about-3000/",
+      "domain": "247wallst.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-24T16:00:00Z",
+      "title": "U . S . And China Extend Trade Truce Through July 2027",
+      "url": "https://veropatriot.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027/",
+      "domain": "veropatriot.iheart.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-24T16:00:00Z",
+      "title": "US Fed likely to raise interest rates twice in early 2027 , tighter policy could weigh on emerging markets : EY - Parthenon Chief Economist",
+      "url": "http://www.azerbaijannews.net/news/279522504/us-fed-likely-to-raise-interest-rates-twice-in-early-2027-tighter-policy-could-weigh-on-emerging-markets-ey-parthenon-chief-economist",
+      "domain": "azerbaijannews.net",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Azerbaijan"
+    },
+    {
+      "seendate": "2026-12-24T16:00:00Z",
+      "title": "Holiday travel faces major chaos . And , temporary ceasefire begins in Ukraine , Russia \u2013 Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/24/holiday-travel-faces-major-chaos-and-temporary-ceasefire-begins-in-ukraine-russia-9/",
+      "domain": "ghanamma.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Ghana"
+    },
+    {
+      "seendate": "2026-12-24T16:00:00Z",
+      "title": "Ticker Dec . 23 - Altoona Mirror",
+      "url": "https://www.altoonamirror.com/news/local-business/2026/12/ticker-dec23/",
+      "domain": "altoonamirror.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-24T16:00:00Z",
+      "title": "U . S . And China Extend Trade Truce Through July 2027 | Twin Cities News Talk",
+      "url": "https://twincitiesnewstalk.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027/",
+      "domain": "twincitiesnewstalk.iheart.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-24T16:00:00Z",
+      "title": "AP News Summary at 10 : 31 a . m . EST",
+      "url": "http://www.hngnews.com/nation_world/ap-news-summary-at-10-31-a-m-est/article_cf1f9882-7ec5-524c-a49c-f9fd86354c77.html",
+      "domain": "hngnews.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-24T16:00:00Z",
+      "title": "U . S . And China Extend Trade Truce Through July 2027",
+      "url": "https://wccfradio.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027/",
+      "domain": "wccfradio.iheart.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-24T16:00:00Z",
+      "title": "Private equity is cashing in on autism therapy . Children are paying the price",
+      "url": "https://www.reporterherald.com/2026/12/24/private-equity-autism-therapy/",
+      "domain": "reporterherald.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-24T16:00:00Z",
+      "title": "US stocks are higher ; Energy leads while Utilities lags",
+      "url": "https://247wallst.com/cards/us-stocks-are-higher-energy-leads-while-utilities-lags-spy-market-explainer-01mamb2n83a12zwp2txy2ne761",
+      "domain": "247wallst.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
+    {
+      "seendate": "2026-12-24T16:00:00Z",
+      "title": "US Fed likely to raise interest rates twice in early 2027 , tighter policy could weigh on emerging markets : EY - Parthenon Chief Economist",
+      "url": "http://www.israelherald.com/news/279522504/us-fed-likely-to-raise-interest-rates-twice-in-early-2027-tighter-policy-could-weigh-on-emerging-markets-ey-parthenon-chief-economist",
+      "domain": "israelherald.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Israel"
+    },
+    {
+      "seendate": "2026-12-24T16:00:00Z",
+      "title": "US Fed likely to raise interest rates twice in early 2027 , tighter policy could weigh on emerging markets : EY - Parthenon Chief Economist",
+      "url": "http://www.russiaherald.com/news/279522504/us-fed-likely-to-raise-interest-rates-twice-in-early-2027-tighter-policy-could-weigh-on-emerging-markets-ey-parthenon-chief-economist",
+      "domain": "russiaherald.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "Russia"
+    },
+    {
+      "seendate": "2026-12-24T16:00:00Z",
+      "title": "U . S . And China Extend Trade Truce Through July 2027 | NewsRadio 1370 AM & 92 . 9 FM WSPD",
+      "url": "https://wspd.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027/",
+      "domain": "wspd.iheart.com",
+      "language": "English",
+      "lang": "eng",
+      "sourcecountry": "United States"
+    },
     {
       "seendate": "2026-12-24T01:15:00Z",
       "title": "U . S . stocks extend rally Wednesday , shrugging off disappointing inflation data",
@@ -1024,449 +1461,8 @@
       "language": "English",
       "lang": "eng",
       "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-21T23:30:00Z",
-      "title": "Freshworks : 3 Key Takeaways for Long - Term Investors",
-      "url": "https://www.fool.com/earnings/takeaways/2026/12/21/freshworks-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-21T23:30:00Z",
-      "title": "Neostellar Capital : 3 Key Takeaways for Long - Term Investors",
-      "url": "https://www.fool.com/earnings/takeaways/2026/12/21/neostellar-capital-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-21T23:30:00Z",
-      "title": "Stock Market Today , Dec . 21 : AST SpaceMobile Jumps on Carrier Joint Venture Naming It Direct - to - Device Partner",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-ast-spacemobile-jumps-on-carrier-joint-venture-naming-it-direct-to-device-partner/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-21T23:30:00Z",
-      "title": "BMO Announces Cash Distributions for Certain BMO ETFs and ETF Series of BMO Mutual Funds",
-      "url": "https://www.timminspress.com/press-releases/pr-newswire/bmo-announces-cash-distributions-for-certain-bmo-etfs-and-etf-series-of-bmo-mutual-funds/",
-      "domain": "timminspress.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Canada"
-    },
-    {
-      "seendate": "2026-12-21T23:30:00Z",
-      "title": "Micron Is Moving Beyond Memory Chips Into Custom HBM . Here Why It Matters .",
-      "url": "https://www.fool.com/investing/2026/12/21/micron-moving-beyond-memory-chips-custom-hbm-why-matters/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-21T23:30:00Z",
-      "title": "Homebuilder land strategy in 2027 ; why re - trading options is back",
-      "url": "https://www.housingwire.com/articles/homebuilder-land-retrade-options/",
-      "domain": "housingwire.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-21T23:30:00Z",
-      "title": "Josh Brown Says Insurers Are a Place to Hide When Tech Gets Shaky . Here What MetLife and W . R . Berkley Pay Retirees",
-      "url": "https://www.aol.com/articles/josh-brown-says-insurers-place-220708000.html",
-      "domain": "aol.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-21T23:30:00Z",
-      "title": "Fairly Flat After Early Losses",
-      "url": "https://www.mortgagenewsdaily.com:443/markets/mbs-recap-12212026",
-      "domain": "mortgagenewsdaily.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-21T23:30:00Z",
-      "title": "Stock Market Today , Dec . 21 : Stellantis Rises as It Focuses on Core Business and May Raise U . S . Prices",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-stellantis-rises-as-it-focuses-on-core-business-and-may-raise-u-s-prices/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-21T23:30:00Z",
-      "title": "Stock market news : U . S . stocks roll to another gain",
-      "url": "https://www.bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/",
-      "domain": "bnnbloomberg.ca",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Canada"
-    },
-    {
-      "seendate": "2026-12-21T23:30:00Z",
-      "title": "GOP - led Congress tackles its last priorities . And , Israel protests turn violent \u2013 Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/21/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent-22/",
-      "domain": "ghanamma.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Ghana"
-    },
-    {
-      "seendate": "2026-12-21T23:30:00Z",
-      "title": "If a Stock Market Crash Is Coming , Warren Buffett Said This Is the No . 1 Move Investors Should Make",
-      "url": "https://www.fool.com/investing/2026/12/21/if-a-stock-market-crash-is-coming-warren-buffett-said-this-is-the-no-1-move-investors-should-make/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-21T23:30:00Z",
-      "title": "Cathie Wood Is Selling Palantir . Is the AI Stock Still a Buy for 2027 ?",
-      "url": "https://www.fool.com/investing/2026/12/21/cathie-wood-selling-palantir-is-ai-stock-still-buy-2027/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-21T23:30:00Z",
-      "title": "Musk , SpaceX begin distributing shares to millions of children in US",
-      "url": "https://wiky.com/2026/12/21/musk-spacex-begin-distributing-shares-to-millions-of-children-in-us/",
-      "domain": "wiky.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-21T23:30:00Z",
-      "title": "Bill Ackman Just Called Stocks  Stupid Cheap . Here Are the Billionaire 3 Biggest Bets",
-      "url": "https://www.fool.com/investing/2026/12/21/bill-ackman-just-called-stocks-stupid-cheap-here-are-the-billionaire-s-3-biggest-bets/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-21T23:30:00Z",
-      "title": "Prediction : Nvidia Stock Will Be Here 1 Year From Now",
-      "url": "https://www.fool.com/investing/2026/12/21/prediction-nvidia-stock-will-be-here-1-year-from-now/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-21T23:30:00Z",
-      "title": "Stock Market Today , Dec . 21 : Google Parent Alphabet Rises on Praise for Gemini Helium AI Model",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-google-parent-alphabet-rises-on-praise-for-gemini-helium-ai-model/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-21T23:30:00Z",
-      "title": "Sprout Social : 3 Key Takeaways for Long - Term Investors",
-      "url": "https://www.fool.com/earnings/takeaways/2026/12/21/sprout-social-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-21T23:30:00Z",
-      "title": "If a Stock Market Crash Is Coming , Warren Buffett Said This Is the No . 1 Move Investors Should Make",
-      "url": "https://www.aol.com/articles/stock-market-crash-coming-warren-222001000.html",
-      "domain": "aol.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-21T23:30:00Z",
-      "title": "With Services Growth Slowing , Apple Is Capping Free Siri AI Usage to Push iCloud+ Upgrades . Will It Pay Off ?",
-      "url": "https://www.fool.com/investing/2026/12/21/with-services-growth-slowing-apple-is-capping-free-siri-ai-usage-to-push-icloud-upgrades-will-it-pay-off/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-21T23:30:00Z",
-      "title": "BMO Announces Cash Distributions for Certain BMO ETFs and ETF Series of BMO Mutual Funds",
-      "url": "https://edmontonsun.com/press-releases/pr-newswire/bmo-announces-cash-distributions-for-certain-bmo-etfs-and-etf-series-of-bmo-mutual-funds/",
-      "domain": "edmontonsun.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Canada"
-    },
-    {
-      "seendate": "2026-12-21T23:30:00Z",
-      "title": "Nate Allman died at 32 without a will , so under Hawaii law his parents split the crypto founder $1 . 1B estate 50 - 50",
-      "url": "https://www.aol.com/articles/nate-allman-died-32-without-223000000.html",
-      "domain": "aol.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-21T23:30:00Z",
-      "title": "He Gen X and Has Survived Three Market Crashes , So at 58 He Keeps His $800 , 000 401 ( k ) in Cash . Playing It Safe Costs Him About $308 , 000 Before He Even Retires",
-      "url": "https://www.aol.com/articles/gen-x-survived-three-market-220140000.html",
-      "domain": "aol.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-21T23:30:00Z",
-      "title": "Stock Market Today , Dec . 21 : Rivian Jumps Amid Autonomy and Santa Claus Rally Optimism",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-rivian-jumps-amid-autonomy-and-santa-claus-rally-optimism/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-21T23:30:00Z",
-      "title": "Mortgage Rates Continue Moderately Higher",
-      "url": "https://www.mortgagenewsdaily.com:443/markets/mortgage-rates-12212026",
-      "domain": "mortgagenewsdaily.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-21T23:30:00Z",
-      "title": "US stocks tick higher as Wall Street heads for a 4th straight gain",
-      "url": "https://www.kvoa.com/news/national/us-stocks-tick-higher-as-wall-street-heads-for-a-4th-straight-gain/article_879b9bc9-4c09-58aa-8f11-9398fd9c9308.html",
-      "domain": "kvoa.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-21T23:30:00Z",
-      "title": "US Regulators Shelve Long - Awaited Bank Liquidity Rules",
-      "url": "https://arynews.tv/us-bank-regulators-shelve-long-awaited-liquidity-rules",
-      "domain": "arynews.tv",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Pakistan"
-    },
-    {
-      "seendate": "2026-12-21T23:30:00Z",
-      "title": "Living With Anyone Is Better Than Living With No One : Wes Moss on the Free 60 % Retirement Boost",
-      "url": "https://www.aol.com/articles/living-anyone-better-living-no-221845000.html",
-      "domain": "aol.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-21T23:30:00Z",
-      "title": "Tarsus : 3 Key Takeaways for Long - Term Investors",
-      "url": "https://www.fool.com/earnings/takeaways/2026/12/21/tarsus-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-21T23:30:00Z",
-      "title": "The Pentagon Ban on Chinese Rare - Earth Magnets Starts Jan . 1 . Here the Stock With the Most to Gain -- and It Down About 80 %.",
-      "url": "https://www.fool.com/investing/2026/12/21/the-pentagon-s-ban-on-chinese-rare-earth-magnets-starts-jan-1-here-s-the-stock-with-the-most-to-gain-and-it-s-down-about-80/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-21T23:30:00Z",
-      "title": "Anthropic Addition to the NASDAQ - 100 Marred by a Stunning Fall From Grace . What Gives ?",
-      "url": "https://www.aol.com/articles/anthropics-addition-nasdaq-100-marred-222822000.html",
-      "domain": "aol.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-21T23:30:00Z",
-      "title": "Anthropic Addition to the NASDAQ - 100 Marred by a Stunning Fall From Grace . What Gives ?",
-      "url": "https://www.fool.com/investing/2026/12/21/anthropic-s-addition-to-the-nasdaq-100-marred-by-a-stunning-fall-from-grace-what-gives/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-21T23:30:00Z",
-      "title": "Why Sandisk Stock Is Still Going Down | The Motley Fool",
-      "url": "https://www.fool.com/investing/2026/12/21/why-sandisk-stock-is-still-going-down/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-21T23:30:00Z",
-      "title": "Tech stocks lift TSX higher , U . S . markets also rise",
-      "url": "https://www.bnnbloomberg.ca/markets/2026/12/21/tech-stocks-lift-sptsx-composite-higher/",
-      "domain": "bnnbloomberg.ca",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Canada"
-    },
-    {
-      "seendate": "2026-12-21T23:30:00Z",
-      "title": "Fortune Brands Innovations : 3 Key Takeaways for Long - Term Investors",
-      "url": "https://www.fool.com/earnings/takeaways/2026/12/21/fortune-brands-innovations-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-21T23:15:00Z",
-      "title": "Fed Keeps Large Bank Capital Surcharges at 2026 Levels Through 2027",
-      "url": "https://econotimes.com/Fed-Keeps-Large-Banks-Capital-Surcharges-at-2026-Levels-Through-2027-1788585",
-      "domain": "econotimes.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-21T23:15:00Z",
-      "title": "US stocks extend their rebound , but AI chip export restrictions weigh on semiconductor shares",
-      "url": "https://investinglive.com/stocks/us-stocks-extend-their-rebound-but-ai-chip-export-restrictions-weigh-on-semiconductor-shares/",
-      "domain": "investinglive.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": ""
-    },
-    {
-      "seendate": "2026-12-21T23:15:00Z",
-      "title": "Gold forecast to average $4 , 500 by late 2027 as ING bets on a Fed turn",
-      "url": "https://investinglive.com/commodities/gold-forecast-to-average-4-500-by-late-2027-as-ing-bets-on-a-fed-turn/",
-      "domain": "investinglive.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": ""
-    },
-    {
-      "seendate": "2026-12-21T23:15:00Z",
-      "title": "BMO Announces Cash Distributions for Certain BMO ETFs and ETF Series of BMO Mutual Funds",
-      "url": "https://www.elliotlakestandard.ca/press-releases/pr-newswire/bmo-announces-cash-distributions-for-certain-bmo-etfs-and-etf-series-of-bmo-mutual-funds/",
-      "domain": "elliotlakestandard.ca",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Canada"
-    },
-    {
-      "seendate": "2026-12-21T23:15:00Z",
-      "title": "Fed has room for two rate hikes in 2027 , Goldman Sachs Asset Management says",
-      "url": "https://investinglive.com/central-banks/fed-has-room-for-two-rate-hikes-in-2027-goldman-sachs-asset-management-says/",
-      "domain": "investinglive.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": ""
-    },
-    {
-      "seendate": "2026-12-21T23:15:00Z",
-      "title": "BMO Announces Cash Distributions for Certain BMO ETFs and ETF Series of BMO Mutual Funds",
-      "url": "https://capebretonpost.com/press-releases/pr-newswire/bmo-announces-cash-distributions-for-certain-bmo-etfs-and-etf-series-of-bmo-mutual-funds/",
-      "domain": "capebretonpost.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Canada"
-    },
-    {
-      "seendate": "2026-12-21T23:15:00Z",
-      "title": "Bitcoin technicals : Weekend rally fails as sellers take back control below the 100 and 200 - hour MAs",
-      "url": "https://investinglive.com/cryptocurrency/bitcoin-technicals-weekend-rally-fails-as-sellers-take-back-control-below-the-100-and-200-hour-mas/",
-      "domain": "investinglive.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": ""
-    },
-    {
-      "seendate": "2026-12-21T13:15:00Z",
-      "title": "Meet Daniela Amodei , America Richest SelfMade Woman ; How a Flute Player Built a $2 Trillion Company ?",
-      "url": "https://www.jagranjosh.com/general-knowledge/meet-daniela-amodei-americas-richest-selfmade-woman-how-a-flute-player-built-anthropic-company-check-her-net-worth-biography-1820015081-1",
-      "domain": "jagranjosh.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "India"
-    },
-    {
-      "seendate": "2026-12-21T13:15:00Z",
-      "title": "Forex Today 21 / 12 : Dollar Holds Near 21 - Month High",
-      "url": "https://www.dailyforex.com/forex-news/2026/12/forex-today-21-december-2026/252982",
-      "domain": "dailyforex.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "seendate": "2026-12-21T13:15:00Z",
-      "title": "Stocks to buy in 2027 : HDFC Bank , Nestle India among Nirmal Bang top six bets for New Year ; sees up to 36 % upside",
-      "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-buy-in-2027-hdfc-bank-nestle-india-among-nirmal-bang-s-top-six-bets-for-new-year-sees-up-to-36-upside-14108612.html",
-      "domain": "moneycontrol.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "India"
-    },
-    {
-      "seendate": "2026-12-21T13:15:00Z",
-      "title": "GOP - led Congress tackles its last priorities . And , Israel protests turn violent",
-      "url": "https://www.northernpublicradio.org/2026-12-21/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent",
-      "domain": "northernpublicradio.org",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-21T13:15:00Z",
-      "title": "Imperial Brands suitors sweeten offer for FTSE tobacco giant to \u00a329bn",
-      "url": "https://www.cityam.com/imperial-brands-suitors-sweeten-offer-for-ftse-tobacco-giant/",
-      "domain": "cityam.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "seendate": "2026-12-21T13:15:00Z",
-      "title": "Scotts Miracle - Gro underperformed in 2026 . JPMorgan says it a buy",
-      "url": "https://www.cnbc.com/2026/12/21/scotts-miracle-gro-underperformed-in-2026-jpmorgan-says-its-a-buy.html",
-      "domain": "cnbc.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-21T13:15:00Z",
-      "title": "US futures climb following last week blistering pace",
-      "url": "http://www.reflector.com/news/national/us-futures-climb-following-last-weeks-blistering-pace/article_e39ffa9d-9412-59df-a2e3-0e1ff7a52a4d.html",
-      "domain": "reflector.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
     }
   ],
   "methodology": "GDELT Doc 2.0 artlist \u2014 a machine index of worldwide news. TWO bounded requests per refresh (one per LANGUAGE LANE, the two fixed queries above, <=200 records each, >=15s host spacing; GDELT open data: URL/title/date/domain are facts, article copyright stays with the publishers), sort=datedesc (machine ordering, not editorial). The Chinese lane is domain-anchored on wallstreetcn.com (\u534e\u5c14\u8857\u89c1\u95fb \u2014 a \u8d22\u8054\u793e-style 7\u00d724 financial newswire): \u8d22\u8054\u793e itself has ZERO GDELT crawl coverage and CJK phrase queries are rejected by the API ('phrase too short'), so a domain seed is the only proven form (probe evidence in docs/data-intake-gdelt-news-feed.md). lang = the ingest-resolved lane (API language field first, request provenance fallback; never guessed from title bytes). seendate is GDELT's first-seen UTC stamp (15-min resolution) \u2014 the display freshness anchor. Rows are metadata + outbound links only: no article text is stored, summarized or fabricated; missing source fields are shown empty, never guessed. Dedup key = exact URL WITHIN a lane; the two languages are different articles and are never collapsed across lanes. Coverage = whatever GDELT's crawl saw; gaps are gaps. The payload caps the item list at 150 newest while by_day/total cover the full trailing 30-day cache window. Display-only, not a research claim; NOT part of any OOS pipeline.",
-  "snapshot_ts": "2026-12-24T11:42:15.440023+00:00"
+  "snapshot_ts": "2026-12-25T10:36:43.075762+00:00"
 }
