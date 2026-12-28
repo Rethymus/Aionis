@@ -1,9 +1,9 @@
 {
   "status": "ok",
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-28",
   "n_tracked": 57,
   "n_changed": 16,
-  "n_as_of_advanced": 3,
+  "n_as_of_advanced": 2,
   "changes": [
     {
       "file": "sigma_survey",
@@ -87,10 +87,10 @@
     },
     {
       "file": "taco",
-      "changed": true,
+      "changed": false,
       "as_of_before": null,
       "as_of_after": null,
-      "sha_before": "0199b0b8ce81",
+      "sha_before": "1c4d90034655",
       "sha_after": "1c4d90034655"
     },
     {
@@ -130,16 +130,16 @@
       "changed": true,
       "as_of_before": null,
       "as_of_after": null,
-      "sha_before": "dedac731b5e6",
-      "sha_after": "9ccbdb1522b1"
+      "sha_before": "9ccbdb1522b1",
+      "sha_after": "01ca583e5515"
     },
     {
       "file": "theme_signals",
-      "changed": false,
+      "changed": true,
       "as_of_before": null,
       "as_of_after": null,
       "sha_before": "d76c6a74ab6f",
-      "sha_after": "d76c6a74ab6f"
+      "sha_after": "60f8338bb653"
     },
     {
       "file": "model_health",
@@ -159,10 +159,10 @@
     },
     {
       "file": "cot",
-      "changed": true,
+      "changed": false,
       "as_of_before": null,
       "as_of_after": null,
-      "sha_before": "a93d2a5c0665",
+      "sha_before": "5535a1fd583a",
       "sha_after": "5535a1fd583a"
     },
     {
@@ -183,10 +183,10 @@
     },
     {
       "file": "news_feed",
-      "changed": true,
-      "as_of_before": "2026-12-24T01:15:00Z",
+      "changed": false,
+      "as_of_before": "2026-12-24T16:45:00Z",
       "as_of_after": "2026-12-24T16:45:00Z",
-      "sha_before": "1e5ee9a0dbef",
+      "sha_before": "0cf708ff5bd4",
       "sha_after": "0cf708ff5bd4"
     },
     {
@@ -218,16 +218,16 @@
       "changed": true,
       "as_of_before": "2026-12-21",
       "as_of_after": "2026-12-21",
-      "sha_before": "91c6b5ffc389",
-      "sha_after": "dfbca6a66790"
+      "sha_before": "dfbca6a66790",
+      "sha_after": "50aaa8739f0e"
     },
     {
       "file": "filing_stream",
-      "changed": false,
+      "changed": true,
       "as_of_before": "2026-12-23",
       "as_of_after": "2026-12-23",
       "sha_before": "79c608771a6f",
-      "sha_after": "79c608771a6f"
+      "sha_after": "f3efcc8f6586"
     },
     {
       "file": "politician_trades",
@@ -282,8 +282,8 @@
       "changed": true,
       "as_of_before": null,
       "as_of_after": null,
-      "sha_before": "2979a12f834f",
-      "sha_after": "282895bc46c5"
+      "sha_before": "282895bc46c5",
+      "sha_after": "0721952ca95d"
     },
     {
       "file": "macro_drivers",
@@ -306,24 +306,24 @@
       "changed": true,
       "as_of_before": "2026-12-23",
       "as_of_after": "2026-12-23",
-      "sha_before": "2f2dd46f0b2c",
-      "sha_after": "eca26a0c7539"
+      "sha_before": "eca26a0c7539",
+      "sha_after": "4bb8074f467f"
     },
     {
       "file": "ark",
-      "changed": false,
+      "changed": true,
       "as_of_before": "2026-12-24",
-      "as_of_after": "2026-12-24",
+      "as_of_after": "2026-12-28",
       "sha_before": "d6b2cc1dd6f2",
-      "sha_after": "d6b2cc1dd6f2"
+      "sha_after": "44334ce3398b"
     },
     {
       "file": "theme_etfs",
       "changed": true,
-      "as_of_before": "2026-12-23",
+      "as_of_before": "2026-12-24",
       "as_of_after": "2026-12-24",
-      "sha_before": "6ca99686bb38",
-      "sha_after": "d31f9ee4777d"
+      "sha_before": "d31f9ee4777d",
+      "sha_after": "9f566fa2505b"
     },
     {
       "file": "reddit_meta",
@@ -336,10 +336,10 @@
     {
       "file": "reddit_trending",
       "changed": true,
-      "as_of_before": "2026-12-24T10:24:45+00:00",
-      "as_of_after": "2026-12-25T10:31:23+00:00",
-      "sha_before": "2d4197b891de",
-      "sha_after": "4df1342363f9"
+      "as_of_before": "2026-12-25T10:31:23+00:00",
+      "as_of_after": "2026-12-28T10:25:13+00:00",
+      "sha_before": "4df1342363f9",
+      "sha_after": "a189ffbfa917"
     },
     {
       "file": "ledger_audit",
@@ -426,16 +426,16 @@
       "changed": false,
       "as_of_before": "2026-12-11",
       "as_of_after": "2026-12-11",
-      "sha_before": "ae4a689ded60",
-      "sha_after": "ae4a689ded60"
+      "sha_before": "e4a1cea73e21",
+      "sha_after": "e4a1cea73e21"
     },
     {
       "file": "evidence_matrix",
       "changed": false,
       "as_of_before": "2026-08-05",
       "as_of_after": "2026-08-05",
-      "sha_before": "c38b12c03d6e",
-      "sha_after": "c38b12c03d6e"
+      "sha_before": "ab612068dff4",
+      "sha_after": "ab612068dff4"
     },
     {
       "file": "lineage_graph",
@@ -450,18 +450,18 @@
       "changed": true,
       "as_of_before": null,
       "as_of_after": null,
-      "sha_before": "5ad6fabed0ed",
-      "sha_after": "373294d71923"
+      "sha_before": "373294d71923",
+      "sha_after": "ae834cf2d4a5"
     },
     {
       "file": "api_catalog",
       "changed": true,
       "as_of_before": null,
       "as_of_after": null,
-      "sha_before": "fba7fd5b214c",
-      "sha_after": "b633b54ee891"
+      "sha_before": "b633b54ee891",
+      "sha_after": "01db77ac958f"
     }
   ],
   "methodology": "Per-panel committed-transition registry captured by the export wrapper (sha256[:12] + as_of before/after each exporter run). changed=false means byte-identical this run (honest no-op). Display-only view over git history; the audit trail of record is runs/ + the repository itself.",
-  "snapshot_ts": "2026-12-25T10:37:09.827912+00:00"
+  "snapshot_ts": "2026-12-28T10:34:26.767891+00:00"
 }

@@ -8,69 +8,69 @@
       "ticker": "SOXX",
       "issuer": "iShares (BlackRock)",
       "fund": "iShares Semiconductor ETF",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "n_positions": 30,
-      "skipped_rows": 6,
+      "skipped_rows": 7,
       "top": [
         {
           "ticker": "AVGO",
           "company": "BROADCOM INC",
-          "weight_pct": 9.5,
-          "market_value": 3647275439.1
+          "weight_pct": 9.56,
+          "market_value": 3607559570.12
         },
         {
           "ticker": "AMD",
           "company": "ADVANCED MICRO DEVICES",
-          "weight_pct": 8.79,
-          "market_value": 3373538017.5
+          "weight_pct": 8.75,
+          "market_value": 3302757754.3
         },
         {
           "ticker": "MU",
           "company": "MICRON TECHNOLOGY INC",
-          "weight_pct": 8.61,
-          "market_value": 3304959183.63
+          "weight_pct": 8.57,
+          "market_value": 3233302443.58
         },
         {
           "ticker": "INTC",
           "company": "INTEL CORPORATION",
-          "weight_pct": 7.55,
-          "market_value": 2899585648.0
+          "weight_pct": 7.5,
+          "market_value": 2831056366.45
         },
         {
           "ticker": "NVDA",
           "company": "NVIDIA CORP",
-          "weight_pct": 7.11,
-          "market_value": 2731802710.3
+          "weight_pct": 7.23,
+          "market_value": 2730348480.99
         },
         {
           "ticker": "MRVL",
           "company": "MARVELL TECHNOLOGY",
-          "weight_pct": 4.38,
-          "market_value": 1680432240.24
-        },
-        {
-          "ticker": "NXPI",
-          "company": "NXP SEMICONDUCTORS NV",
-          "weight_pct": 4.28,
-          "market_value": 1644619345.96
+          "weight_pct": 4.31,
+          "market_value": 1627218448.29
         },
         {
           "ticker": "MPWR",
           "company": "MONOLITHIC POWER SYSTEMS",
-          "weight_pct": 4.25,
-          "market_value": 1630035356.34
+          "weight_pct": 4.24,
+          "market_value": 1601602005.03
+        },
+        {
+          "ticker": "NXPI",
+          "company": "NXP SEMICONDUCTORS NV",
+          "weight_pct": 4.18,
+          "market_value": 1578625889.28
+        },
+        {
+          "ticker": "TXN",
+          "company": "TEXAS INSTRUMENT",
+          "weight_pct": 4.02,
+          "market_value": 1516109132.13
         },
         {
           "ticker": "ADI",
           "company": "ANALOG DEVICES",
           "weight_pct": 3.98,
-          "market_value": 1529823794.34
-        },
-        {
-          "ticker": "TXN",
-          "company": "TEXAS INSTRUMENT",
-          "weight_pct": 3.98,
-          "market_value": 1527787456.8
+          "market_value": 1503712159.56
         }
       ]
     },
@@ -737,7 +737,7 @@
         "AIQ",
         "BOTZ"
       ],
-      "max_weight_pct": 7.11
+      "max_weight_pct": 7.23
     },
     {
       "ticker": "GOOGL",
@@ -760,7 +760,7 @@
         "BAI",
         "AIQ"
       ],
-      "max_weight_pct": 9.5
+      "max_weight_pct": 9.56
     },
     {
       "ticker": "AMD",
@@ -771,7 +771,7 @@
         "BAI",
         "AIQ"
       ],
-      "max_weight_pct": 8.79
+      "max_weight_pct": 8.75
     },
     {
       "ticker": "MU",
@@ -782,7 +782,7 @@
         "BAI",
         "AIQ"
       ],
-      "max_weight_pct": 8.61
+      "max_weight_pct": 8.57
     },
     {
       "ticker": "TSLA",
@@ -826,7 +826,7 @@
         "BAI",
         "AIQ"
       ],
-      "max_weight_pct": 4.38
+      "max_weight_pct": 4.31
     },
     {
       "ticker": "SNOW",
@@ -931,5 +931,5 @@
     }
   ],
   "methodology": "Thematic ETF daily holdings from the issuers' own official files \u2014 iShares/BlackRock latest-holdings.csv endpoints and Global X (Mirae Asset) dated full-holdings CSVs linked from each fund page (free, public, published every business day; all endpoint URLs verified live 2026-08-23 by downloading each file \u2014 Global X's date-in-filename links are re-extracted from the fund page's own HTML on every fetch, so a rename surfaces as an honest per-fund failure, never a silent gap). Rows: official weight/market value as published; iShares rows are kept for the Equity asset class only (futures/cash/FX legs skipped and counted), Global X rows with no ticker (cash/FX bookkeeping) are skipped and counted. Top-10 per fund by weight; the resonance table lists tickers held by 2+ of these theme ETFs across issuers. Candidates without a reachable free official file were honestly dropped (Amplify BLOK, Invesco, VanEck, First Trust, SPDR-XLS; see docs/data-intake-etf-holdings.md). Neither issuer keeps a CSV history \u2014 the dated local snapshots are the only time series. Display-only, exploratory; no prices, no returns, no performance claim; NOT part of any research or OOS pipeline.",
-  "snapshot_ts": "2026-12-25T10:37:02.004089+00:00"
+  "snapshot_ts": "2026-12-28T10:34:16.766306+00:00"
 }
