@@ -1,16 +1,280 @@
 {
   "status": "ok",
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-28",
   "window": {
-    "start": "2026-08-31",
-    "end": "2026-12-23"
+    "start": "2026-09-01",
+    "end": "2026-12-28"
   },
-  "total": 7932,
+  "total": 7950,
   "by_form": {
-    "SC 13G": 2866,
-    "SC 13G/A": 5066
+    "SC 13G": 2881,
+    "SC 13G/A": 5069
   },
   "filings": [
+    {
+      "filer": "ARCLINE CAPITAL PARTNERS LP",
+      "target": "MAXCYTE, INC.",
+      "ticker": "MXCT",
+      "date": "2026-12-28",
+      "form": "SC 13G",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1287098/0001193125-26-510701-index.htm",
+      "pct_now": 9.74,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "Doma Perpetual Capital Management LLC",
+      "target": "Abacus Global Management, Inc.",
+      "ticker": "ABX",
+      "date": "2026-12-28",
+      "form": "SC 13G",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1814287/0001172661-26-005509-index.htm",
+      "pct_now": 5.6,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "WANG JUNYUAN",
+      "target": "Agencia Comercial Spirits Ltd.",
+      "ticker": "AGCC",
+      "date": "2026-12-28",
+      "form": "SC 13G/A",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2060016/0001213900-26-132833-index.htm",
+      "pct_now": 0.164,
+      "pct_prev": 6.24,
+      "pct_status": "below_5"
+    },
+    {
+      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
+      "target": "Ares Private Markets Fund",
+      "ticker": null,
+      "date": "2026-12-28",
+      "form": "SC 13G",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1876006/0000314984-26-000058-index.htm",
+      "pct_now": 18.8,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
+      "target": "THRIVENT FINANCIAL FOR LUTHERANS",
+      "ticker": null,
+      "date": "2026-12-28",
+      "form": "SC 13G",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/314984/0000314984-26-000058-index.htm",
+      "pct_now": 18.8,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "Logos Global Management LP",
+      "target": "Avalo Therapeutics, Inc.",
+      "ticker": "AVTX",
+      "date": "2026-12-28",
+      "form": "SC 13G",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1534120/0000935836-26-000682-index.htm",
+      "pct_now": 5.6,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "Davis Joann Kay",
+      "target": "BLOOMIA HOLDINGS, INC.",
+      "ticker": "TULP",
+      "date": "2026-12-28",
+      "form": "SC 13G",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/875355/0002170232-26-000002-index.htm",
+      "pct_now": 7.2,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "Chechin-Laurans Ludovic",
+      "target": "DDC Enterprise Ltd",
+      "ticker": "DDC",
+      "date": "2026-12-28",
+      "form": "SC 13G/A",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1808110/0002168296-26-000003-index.htm",
+      "pct_now": 13.9,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
+      "target": "Commodore Capital LP",
+      "ticker": null,
+      "date": "2026-12-28",
+      "form": "SC 13G",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1831942/0001493152-26-058508-index.htm",
+      "pct_now": 6.7,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
+      "target": "Fairmount Biotech Opportunities Corp.",
+      "ticker": null,
+      "date": "2026-12-28",
+      "form": "SC 13G",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2160342/0001493152-26-058508-index.htm",
+      "pct_now": 6.7,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "Mink Brook Asset Management LLC",
+      "target": "Empery Digital Inc.",
+      "ticker": "EMPD",
+      "date": "2026-12-28",
+      "form": "SC 13G",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1829794/0002052205-26-000011-index.htm",
+      "pct_now": 7.4,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "PRESCOTT GROUP CAPITAL MANAGEMENT, L.L.C.",
+      "target": "Endava plc",
+      "ticker": "DAVA",
+      "date": "2026-12-28",
+      "form": "SC 13G/A",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1656081/0001166152-26-000016-index.htm",
+      "pct_now": 10.3,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "Ozolins Nicholas Christopher",
+      "target": "Expion Energy, Inc.",
+      "ticker": "XPON",
+      "date": "2026-12-28",
+      "form": "SC 13G",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1894954/0002171956-26-000001-index.htm",
+      "pct_now": 8.8,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "FMR LLC",
+      "target": "Sprouts Farmers Market, Inc.",
+      "ticker": "SFM",
+      "date": "2026-12-28",
+      "form": "SC 13G/A",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1575515/0000315066-26-003022-index.htm",
+      "pct_now": 5.5,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
+      "target": "Fairmount Biotech Opportunities Corp.",
+      "ticker": null,
+      "date": "2026-12-28",
+      "form": "SC 13G",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2160342/0001193125-26-510680-index.htm",
+      "pct_now": 6.7,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
+      "target": "PERCEPTIVE ADVISORS LLC",
+      "ticker": null,
+      "date": "2026-12-28",
+      "form": "SC 13G",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1224962/0001193125-26-510680-index.htm",
+      "pct_now": 6.7,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "SEG JETS SPV I, LLC",
+      "target": "Flyte Aviation, Inc.",
+      "ticker": "VTAK",
+      "date": "2026-12-28",
+      "form": "SC 13G/A",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1716621/0001213900-26-132942-index.htm",
+      "pct_now": 9.94,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "Orca Capital AG",
+      "target": "Huachen AI Parking Management Technology Holding Co., Ltd",
+      "ticker": "HCAI",
+      "date": "2026-12-28",
+      "form": "SC 13G",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1958399/0001493152-26-058491-index.htm",
+      "pct_now": 9.9,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "MJL Manager LLC",
+      "target": "IN8BIO, INC.",
+      "ticker": "INAB",
+      "date": "2026-12-28",
+      "form": "SC 13G",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1740279/0002103370-26-000008-index.htm",
+      "pct_now": 9.2,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "Phoenix Financial Ltd.",
+      "target": "Kosmos Energy Ltd.",
+      "ticker": "KOS",
+      "date": "2026-12-28",
+      "form": "SC 13G",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1509991/0001178913-26-005889-index.htm",
+      "pct_now": 5.61,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "Logos Global Management LP",
+      "target": "Serapha Bio, Inc.",
+      "ticker": "BOLD",
+      "date": "2026-12-28",
+      "form": "SC 13G",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1782303/0000935836-26-000684-index.htm",
+      "pct_now": 5.9,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "venBio Global Strategic Fund V, L.P.",
+      "target": "Oak Hill Bio Inc.",
+      "ticker": "RACC",
+      "date": "2026-12-28",
+      "form": "SC 13G",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2118032/0000905148-26-005446-index.htm",
+      "pct_now": 5.6,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "Orca Capital AG",
+      "target": "Ohmyswift Ltd",
+      "ticker": "OMH",
+      "date": "2026-12-28",
+      "form": "SC 13G",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1944902/0001493152-26-058482-index.htm",
+      "pct_now": 9.9,
+      "pct_prev": null,
+      "pct_status": null
+    },
+    {
+      "filer": "Vivo Opportunity Fund Holdings, L.P.",
+      "target": "Serapha Bio, Inc.",
+      "ticker": "BOLD",
+      "date": "2026-12-28",
+      "form": "SC 13G",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1782303/0001213900-26-133081-index.htm",
+      "pct_now": 5.4,
+      "pct_prev": null,
+      "pct_status": null
+    },
     {
       "filer": "A-6684 Ltd.",
       "target": "TOFUTTI BRANDS INC",
@@ -4146,272 +4410,8 @@
       "pct_now": 4.5,
       "pct_prev": null,
       "pct_status": "below_5"
-    },
-    {
-      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
-      "target": "JPMORGAN CHASE & CO",
-      "ticker": "JPM",
-      "date": "2026-12-04",
-      "form": "SC 13G/A",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/19617/0000019617-26-000418-index.htm",
-      "pct_now": 4.5,
-      "pct_prev": null,
-      "pct_status": "below_5"
-    },
-    {
-      "filer": "FIRST MANHATTAN CO. LLC.",
-      "target": "Bridger Aerospace Group Holdings, Inc.",
-      "ticker": "BAER",
-      "date": "2026-12-04",
-      "form": "SC 13G/A",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1941536/0000728083-26-000011-index.htm",
-      "pct_now": 19.4,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
-      "target": "COHEN & STEERS, INC.",
-      "ticker": "CNS",
-      "date": "2026-12-04",
-      "form": "SC 13G/A",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1284812/0001193125-26-487807-index.htm",
-      "pct_now": 4.72,
-      "pct_prev": null,
-      "pct_status": "below_5"
-    },
-    {
-      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
-      "target": "EQUITY LIFESTYLE PROPERTIES INC",
-      "ticker": "ELS",
-      "date": "2026-12-04",
-      "form": "SC 13G/A",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/895417/0001193125-26-487807-index.htm",
-      "pct_now": 4.72,
-      "pct_prev": null,
-      "pct_status": "below_5"
-    },
-    {
-      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
-      "target": "COHEN & STEERS, INC.",
-      "ticker": "CNS",
-      "date": "2026-12-04",
-      "form": "SC 13G/A",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1284812/0001193125-26-487854-index.htm",
-      "pct_now": 4.51,
-      "pct_prev": null,
-      "pct_status": "below_5"
-    },
-    {
-      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
-      "target": "Extra Space Storage Inc.",
-      "ticker": "EXR",
-      "date": "2026-12-04",
-      "form": "SC 13G/A",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1289490/0001193125-26-487854-index.htm",
-      "pct_now": 4.51,
-      "pct_prev": null,
-      "pct_status": "below_5"
-    },
-    {
-      "filer": "Capital World Investors",
-      "target": "Quantinuum Inc.",
-      "ticker": "QNT",
-      "date": "2026-12-04",
-      "form": "SC 13G/A",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2110105/0001422849-26-000218-index.htm",
-      "pct_now": 2.6,
-      "pct_prev": null,
-      "pct_status": "below_5"
-    },
-    {
-      "filer": "Primavera Capital Management Ltd",
-      "target": "DSC Holdings Ltd.",
-      "ticker": "DSC",
-      "date": "2026-12-04",
-      "form": "SC 13G",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1966041/0000945621-26-001500-index.htm",
-      "pct_now": 9.8,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
-      "target": "Federated Hermes ETF Trust",
-      "ticker": null,
-      "date": "2026-12-04",
-      "form": "SC 13G",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1849998/0000810972-26-000054-index.htm",
-      "pct_now": 21.3,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
-      "target": "Robert W. Baird & Co. Inc",
-      "ticker": null,
-      "date": "2026-12-04",
-      "form": "SC 13G",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/810972/0000810972-26-000054-index.htm",
-      "pct_now": 21.3,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "Federated Hermes ETF Trust",
-      "target": "TRUIST FINANCIAL CORP",
-      "ticker": "TFC",
-      "date": "2026-12-04",
-      "form": "SC 13G/A",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/92230/0000092230-26-000132-index.htm",
-      "pct_now": 3.8,
-      "pct_prev": null,
-      "pct_status": "below_5"
-    },
-    {
-      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
-      "target": "Fidelity National Information Services, Inc.",
-      "ticker": "FIS",
-      "date": "2026-12-04",
-      "form": "SC 13G/A",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1136893/0000019617-26-000419-index.htm",
-      "pct_now": 1.6,
-      "pct_prev": null,
-      "pct_status": "below_5"
-    },
-    {
-      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
-      "target": "JPMORGAN CHASE & CO",
-      "ticker": "JPM",
-      "date": "2026-12-04",
-      "form": "SC 13G/A",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/19617/0000019617-26-000419-index.htm",
-      "pct_now": 1.6,
-      "pct_prev": null,
-      "pct_status": "below_5"
-    },
-    {
-      "filer": "Frasers Group plc",
-      "target": "Under Armour, Inc.",
-      "ticker": "UAA",
-      "date": "2026-12-04",
-      "form": "SC 13G/A",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1336917/0002034067-26-000006-index.htm",
-      "pct_now": 10.1,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "VANGUARD PORTFOLIO MANAGEMENT LLC",
-      "target": "Global Net Lease, Inc.",
-      "ticker": "GNL",
-      "date": "2026-12-04",
-      "form": "SC 13G/A",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1526113/0002100121-26-001151-index.htm",
-      "pct_now": 10.05,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "Hudson Bay Capital Management LP",
-      "target": "Jackson Acquisition Co II",
-      "ticker": "JACS",
-      "date": "2026-12-04",
-      "form": "SC 13G/A",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2039058/0001393825-26-000086-index.htm",
-      "pct_now": 8.6,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "JANE STREET GROUP, LLC",
-      "target": "Strategy Inc",
-      "ticker": "MSTR",
-      "date": "2026-12-04",
-      "form": "SC 13G",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1050446/0001595888-26-000175-index.htm",
-      "pct_now": 5.3,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
-      "target": "JPMORGAN CHASE & CO",
-      "ticker": "JPM",
-      "date": "2026-12-04",
-      "form": "SC 13G/A",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/19617/0000019617-26-000420-index.htm",
-      "pct_now": 3.4,
-      "pct_prev": null,
-      "pct_status": "below_5"
-    },
-    {
-      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
-      "target": "Post Holdings, Inc.",
-      "ticker": "POST",
-      "date": "2026-12-04",
-      "form": "SC 13G/A",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1530950/0000019617-26-000420-index.htm",
-      "pct_now": 3.4,
-      "pct_prev": null,
-      "pct_status": "below_5"
-    },
-    {
-      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
-      "target": "JPMORGAN CHASE & CO",
-      "ticker": "JPM",
-      "date": "2026-12-04",
-      "form": "SC 13G/A",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/19617/0000019617-26-000421-index.htm",
-      "pct_now": 4.4,
-      "pct_prev": null,
-      "pct_status": "below_5"
-    },
-    {
-      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
-      "target": "SILGAN HOLDINGS INC",
-      "ticker": "SLGN",
-      "date": "2026-12-04",
-      "form": "SC 13G/A",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/849869/0000019617-26-000421-index.htm",
-      "pct_now": 4.4,
-      "pct_prev": null,
-      "pct_status": "below_5"
-    },
-    {
-      "filer": "San Bernardino County Employees' Retirement Association",
-      "target": "Kayne Anderson BDC, Inc.",
-      "ticker": "KBDC",
-      "date": "2026-12-04",
-      "form": "SC 13G",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1747172/0001140361-26-046915-index.htm",
-      "pct_now": 7.2,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "Kopernik Global Investors, LLC",
-      "target": "SEABRIDGE GOLD INC",
-      "ticker": "SA",
-      "date": "2026-12-04",
-      "form": "SC 13G/A",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1231346/0000930413-26-003624-index.htm",
-      "pct_now": 12.3,
-      "pct_prev": null,
-      "pct_status": null
-    },
-    {
-      "filer": "(\u7533\u62a5\u4eba\u89c1\u539f\u6587)",
-      "target": "Linden Capital L.P.",
-      "ticker": null,
-      "date": "2026-12-04",
-      "form": "SC 13G",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1349339/0001193125-26-488051-index.htm",
-      "pct_now": 9.8,
-      "pct_prev": null,
-      "pct_status": null
     }
   ],
   "methodology": "SC 13G passive-stake filing stream \u2014 SEC EDGAR daily crawler index (public domain, 17 U.S.C. \u00a7105), trailing ~120-day window, filed-date point-in-time; a SC 13G/A amendment is a new filing, never a silent overwrite. EFTS full-text search froze on the Schedule 13 family after 2024-12-17 (live-verified: forms=SC 13G returns 0 hits for 2025+ windows), so the daily index is the source. It lists a filing under EVERY covered company, so rows are DEDUPED per accession: the one listed company is the SUBJECT (ticker backfilled OFFLINE from the cached SEC company_tickers snapshot \u2014 a current-snapshot display label, not as-of-filing) and the co-indexed names surface as the FILER; ambiguous or unlisted groups honestly keep every member (placeholder filer / null ticker, counted in data_health.source_health), so the row count can slightly exceed the distinct-accession count. Honest v1 limits, disclosed not papered over: the share count and event date live INSIDE the filing documents and are NOT parsed here. The percent-of-class second stage IS bounded-parsed for the VISIBLE top-150 rows only (EDGAR index.json + primary document, \u22642 polite requests per row; structured cover-page tag first, then the 'Percent of class' label, then the 'X.X% of the ... class' narrative; /A amendments carry pct_prev from 'previous X%'-style sentences only): rows beyond the visible window are NOT parsed, and every extraction miss stays an honest null (counted in data_health.source_health), never a guess or a default. pct_status is DERIVED from parsed values only: exited = an explicit parsed 0, below_5 = a parsed value < 5; a null pct never yields a status. Group filings show the FIRST reporting person's cover-page percentage. Each row links the filing's EDGAR index page, which lists every document and names the reporting person. Counts are FILING counts, not holder counts. Display-only, exploratory, not a research claim; NOT part of any OOS pipeline.",
-  "snapshot_ts": "2026-12-28T10:34:16.674658+00:00"
+  "snapshot_ts": "2026-12-29T10:38:20.206705+00:00"
 }

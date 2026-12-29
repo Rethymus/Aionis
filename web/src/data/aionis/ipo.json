@@ -1,20 +1,20 @@
 {
   "status": "ok",
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-28",
   "window": {
     "start": "2026-04-27",
-    "end": "2026-12-23"
+    "end": "2026-12-28"
   },
-  "issuers": 734,
-  "total": 1789,
+  "issuers": 736,
+  "total": 1799,
   "by_status": {
-    "filed": 1474,
+    "filed": 1484,
     "priced": 315
   },
   "by_form": {
     "424B4": 315,
-    "S-1": 629,
-    "S-1/A": 845
+    "S-1": 635,
+    "S-1/A": 849
   },
   "offer_price_parsed": 70,
   "offer_price_meta": {
@@ -39,6 +39,96 @@
     "target_as_of": "2026-12-23"
   },
   "filings": [
+    {
+      "company": "Lavenzia Corp",
+      "ticker": "",
+      "filed_date": "2026-12-28",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2166689/000216668926000003/0002166689-26-000003-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "AMASS BRANDS",
+      "ticker": "AMSS",
+      "filed_date": "2026-12-28",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1851491/000157587226000858/0001575872-26-000858-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "PGGC Technology Holding Group Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-28",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2159455/000152013826000600/0001520138-26-000600-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Elements Ventures Group Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-28",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1954227/000147793226007755/0001477932-26-007755-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "iSpecimen Inc.",
+      "ticker": "ISPC",
+      "filed_date": "2026-12-28",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1558569/000121390026133161/0001213900-26-133161-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Aptevo Therapeutics Inc.",
+      "ticker": "APVO",
+      "filed_date": "2026-12-28",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1671584/000119312526509266/0001193125-26-509266-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "ClearThink 2 Acquisition Corp.",
+      "ticker": "",
+      "filed_date": "2026-12-28",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2164352/000118518526006258/0001185185-26-006258-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "T3 Defense Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-28",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1787518/000118518526006243/0001185185-26-006243-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Z Squared Inc.",
+      "ticker": "ZSQR",
+      "filed_date": "2026-12-28",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1759186/000118518526006231/0001185185-26-006231-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Giant Oak Acquisition Corp",
+      "ticker": "",
+      "filed_date": "2026-12-28",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1858939/000110465926140689/0001104659-26-140689-index.htm",
+      "offer_price": null
+    },
     {
       "company": "RZ Wellness Ltd",
       "ticker": "",
@@ -10748,98 +10838,8 @@
       "status": "filed",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1482554/000149315226030172/0001493152-26-030172-index.htm",
       "offer_price": null
-    },
-    {
-      "company": "Advasa Holdings, Inc.",
-      "ticker": "ADBT",
-      "filed_date": "2026-06-25",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2084227/000149315226030005/0001493152-26-030005-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Gameverse Interactive Corp",
-      "ticker": "",
-      "filed_date": "2026-06-25",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2017541/000149315226029982/0001493152-26-029982-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "CREATIVE MEDICAL TECHNOLOGY HOLDINGS, INC.",
-      "ticker": "CELZ",
-      "filed_date": "2026-06-25",
-      "form": "S-1",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1187953/000147793226004010/0001477932-26-004010-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Arterior Solutions Corp",
-      "ticker": "",
-      "filed_date": "2026-06-25",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2133770/000147793226003992/0001477932-26-003992-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Texas Precious Metals Trust",
-      "ticker": "",
-      "filed_date": "2026-06-25",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2087989/000143774926021713/0001437749-26-021713-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Texas Precious Metals Trust",
-      "ticker": "",
-      "filed_date": "2026-06-25",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2087989/000143774926021706/0001437749-26-021706-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Track Group, Inc.",
-      "ticker": "TRCK",
-      "filed_date": "2026-06-25",
-      "form": "S-1",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1045942/000143774926021596/0001437749-26-021596-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "T3 Defense Inc.",
-      "ticker": "",
-      "filed_date": "2026-06-25",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1787518/000121390026072134/0001213900-26-072134-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Cryptex Digital Market Cap ETF",
-      "ticker": "BAGZ",
-      "filed_date": "2026-06-25",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2115027/000121390026071931/0001213900-26-071931-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Hyperliquid Strategies Inc",
-      "ticker": "PURR",
-      "filed_date": "2026-06-25",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2078856/000119312526283059/0001193125-26-283059-index.htm",
-      "offer_price": null
     }
   ],
   "methodology": "US IPO registration/pricing stream \u2014 SEC EDGAR EFTS whole-market form-level queries (public domain, 17 U.S.C. \u00a7105), fixed ~120-day window, filed-date point-in-time, one row per accession (an S-1/A amendment is a new filing, never a silent overwrite). Status is derived from the immutable form type: S-1 / S-1/A = filed (registration statement on file); 424B4 = priced (the statutory final prospectus under Securities Act Rule 424(b)(4) is filed after pricing \u2014 its appearance marks a priced offering). Offer price is a BOUNDED second-stage extraction, not full coverage: only the newest \u226480 priced (424B4) filings are walked politely (\u22652.1 s spacing, hard request budget disclosed in offer_price_meta.requests), their EDGAR index + primary document fetched, and the cover page regex-parsed with graded confidence \u2014 EXACT (single final printed price \u2192 exported), LOW (draft/range wording near the label \u2192 value withheld, counted, never guessed) and NO-MATCH; every unparsed row stays offer_price=null with its EDGAR index link. Share count, proceeds, and expected listing date are NOT extracted at any tier. Honest scope disclosures: (2) the 424B4 form-level catch includes priced follow-on offerings by already-listed issuers (e.g. S-3 shelf takedowns), not only first-day IPOs \u2014 this panel is the registration/pricing STREAM, not a curated IPO list; (3) no company-level state machine is applied (rows are filing-level). Ticker is parsed from the EDGAR display name where present; pre-symbol S-1 filers carry none (empty, never guessed). Counts are FILING counts, not company counts. Display-only, exploratory, not a research claim; NOT part of any OOS pipeline.",
-  "snapshot_ts": "2026-12-28T10:33:53.328980+00:00"
+  "snapshot_ts": "2026-12-29T10:37:59.478674+00:00"
 }

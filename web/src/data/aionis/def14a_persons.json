@@ -1,28 +1,28 @@
 {
   "status": "ok",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-28",
   "n_filings_target": 150,
   "n_filings_processed": 150,
-  "n_with_persons": 104,
-  "coverage_pct": 69.3,
-  "n_persons_distinct": 604,
+  "n_with_persons": 103,
+  "coverage_pct": 68.7,
+  "n_persons_distinct": 622,
   "by_role": {
-    "ceo": 194,
-    "cfo": 91,
-    "coo": 33,
+    "ceo": 199,
+    "cfo": 92,
+    "coo": 35,
     "cto": 5,
-    "chairman": 117,
-    "president": 135,
-    "vice_president": 110,
-    "treasurer": 19,
-    "secretary": 35,
-    "director": 437,
-    "officer": 124
+    "chairman": 122,
+    "president": 137,
+    "vice_president": 114,
+    "treasurer": 16,
+    "secretary": 36,
+    "director": 452,
+    "officer": 137
   },
   "confidence": {
-    "section_age_rows": 77,
-    "section_name_roles": 27,
-    "unparsed_no_persons": 46,
+    "section_age_rows": 80,
+    "section_name_roles": 23,
+    "unparsed_no_persons": 47,
     "fetch_or_doc_errors": 0
   },
   "boards": [
@@ -35,6 +35,16 @@
       "n_officers": 15,
       "filed_date": "2026-12-16",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000079/hrl-20261215.htm"
+    },
+    {
+      "company": "SCOTTS MIRACLE-GRO CO",
+      "ticker": "SMG",
+      "issuer_cik": "825542",
+      "n_persons": 20,
+      "n_directors": 11,
+      "n_officers": 13,
+      "filed_date": "2026-12-28",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/825542/000082554226000075/smg-20261228.htm"
     },
     {
       "company": "TYSON FOODS, INC.",
@@ -467,6 +477,16 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1571934/000110465926134868/tm2631178d1_def14a.htm"
     },
     {
+      "company": "Algorhythm Holdings, Inc.",
+      "ticker": "RIME",
+      "issuer_cik": "923601",
+      "n_persons": 6,
+      "n_directors": 5,
+      "n_officers": 2,
+      "filed_date": "2026-12-28",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/923601/000149315226058441/formdef14a.htm"
+    },
+    {
       "company": "UGI CORP /PA/",
       "ticker": "UGI",
       "issuer_cik": "884614",
@@ -637,6 +657,16 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1814215/000114036126046679/edge20085950x1_def14a.htm"
     },
     {
+      "company": "Good Times Restaurants Inc.",
+      "ticker": "GTIM",
+      "issuer_cik": "825324",
+      "n_persons": 4,
+      "n_directors": 4,
+      "n_officers": 4,
+      "filed_date": "2026-12-28",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/825324/000121465926015836/p1223263def14a.htm"
+    },
+    {
       "company": "Ocean Power Technologies, Inc.",
       "ticker": "OPTT",
       "issuer_cik": "1378140",
@@ -715,26 +745,6 @@
       "n_officers": 4,
       "filed_date": "2026-12-04",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1410428/000110465926134867/tm2629934d3_def14a.htm"
-    },
-    {
-      "company": "Jet.AI Inc.",
-      "ticker": "JTAI",
-      "issuer_cik": "1861622",
-      "n_persons": 4,
-      "n_directors": 4,
-      "n_officers": 3,
-      "filed_date": "2026-12-01",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1861622/000149315226054728/formdef14a.htm"
-    },
-    {
-      "company": "KEYCO FUND, INC.",
-      "ticker": "",
-      "issuer_cik": "313180",
-      "n_persons": 4,
-      "n_directors": 3,
-      "n_officers": 1,
-      "filed_date": "2026-12-01",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/313180/000116204426001030/keycodef14aproxy.htm"
     },
     {
       "company": "GridAI Power Corp.",
@@ -827,14 +837,14 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1934245/000149315226054845/formdef14a.htm"
     },
     {
-      "company": "Data Storage Corp",
-      "ticker": "DTST",
-      "issuer_cik": "1419951",
-      "n_persons": 3,
-      "n_directors": 1,
-      "n_officers": 3,
-      "filed_date": "2026-11-30",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1419951/000173112226001501/e8096_def14a.htm"
+      "company": "EWSB Bancorp, Inc. /MD/",
+      "ticker": "EWSB",
+      "issuer_cik": "2013792",
+      "n_persons": 2,
+      "n_directors": 2,
+      "n_officers": 1,
+      "filed_date": "2026-12-28",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2013792/000110465926140947/tm2632252d1_def14a.htm"
     },
     {
       "company": "WILSHIRE VARIABLE INSURANCE TRUST",
@@ -1045,38 +1055,20 @@
       "n_officers": 1,
       "filed_date": "2026-12-04",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1897463/000110465926134844/tm2618324d37_def14a.htm"
-    },
-    {
-      "company": "CaliberCos Inc.",
-      "ticker": "CWD",
-      "issuer_cik": "1627282",
-      "n_persons": 1,
-      "n_directors": 1,
-      "n_officers": 0,
-      "filed_date": "2026-12-01",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1627282/000121390026125527/ea0313840-def14a_caliber.htm"
-    },
-    {
-      "company": "Sizzle Acquisition Corp. II",
-      "ticker": "",
-      "issuer_cik": "2030663",
-      "n_persons": 1,
-      "n_directors": 0,
-      "n_officers": 1,
-      "filed_date": "2026-12-01",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2030663/000121390026125466/ea0313948-01.htm"
     }
   ],
   "top_persons": [
     {
       "name": "Pay Versus Performance",
       "roles": [
+        "ceo",
         "director",
         "officer"
       ],
-      "n_companies": 4,
+      "n_companies": 5,
       "n_director_seats": 3,
       "companies": [
+        "SCOTTS MIRACLE-GRO CO",
         "ENERPAC TOOL GROUP CORP",
         "MOOG INC.",
         "Embecta Corp.",
@@ -1744,11 +1736,11 @@
     }
   ],
   "request_accounting": {
-    "n_http_requests_last_fetch": 0,
+    "n_http_requests_last_fetch": 20,
     "budget_seconds": 2700,
     "budget_hit": false,
-    "fetched_at": "2026-12-28T10:15:03.315387+00:00"
+    "fetched_at": "2026-12-29T10:18:36.880513+00:00"
   },
-  "methodology": "DEF 14A person-level panel (\u8463\u4e8b/\u9ad8\u7ba1\u4eba\u7ea7\u6863\u6848) over the NEWEST 150 proxy filings of the /executives DEF 14A stream \u2014 a bounded lane: each filing's primary document resolved from its EDGAR filing index (<= 2 GETs per filing, idempotent per-accession caches, >= 2.1s spacing, hard 45-minute wall-clock budget; the last fetch spent 0 HTTP requests and did not hit the budget). Parsing is CONSERVATIVE and TIERED: (1) section_age_rows (HIGH) \u2014 the classic 'Name (Age) Title Since' roster row in any spelling, a 2-4 token capitalized name with a standalone age bounded 30-99 and a role word witnessed on the same row, also reconstructed from word-fragmented inline-XBRL layouts by anchor-delimiting the joined stream; (2) section_name_roles (MEDIUM) \u2014 'First M. Last' (middle-initial) + a role word inside a located directors/executives section. Everything else yields persons=[] and parsed=false \u2014 an honest NULL, never a guessed name (\u5b81\u53ef null \u4e0d\u731c\u6d4b); coverage below counts only what was processed (104/150 filings with persons = 69.3%), never an extrapolation. Roles are canonical role WORDS witnessed near the person's row or bio \u2014 they may include past or external-company titles (e.g. a director who is CEO of another firm), displayed as text-witnessed hints not employment records; boards-card director/officer counts are independent sets (a CEO-director counts in both). Distinct-person identity keys on the normalized full name across filings \u2014 same-name merges may join namesakes and hyphenated/apostrophe/initials-first names (JW Roth) are conservatively MISSED, both disclosed. Display-only, exploratory, NOT a research claim.",
-  "snapshot_ts": "2026-12-28T10:33:53.545182+00:00"
+  "methodology": "DEF 14A person-level panel (\u8463\u4e8b/\u9ad8\u7ba1\u4eba\u7ea7\u6863\u6848) over the NEWEST 150 proxy filings of the /executives DEF 14A stream \u2014 a bounded lane: each filing's primary document resolved from its EDGAR filing index (<= 2 GETs per filing, idempotent per-accession caches, >= 2.1s spacing, hard 45-minute wall-clock budget; the last fetch spent 20 HTTP requests and did not hit the budget). Parsing is CONSERVATIVE and TIERED: (1) section_age_rows (HIGH) \u2014 the classic 'Name (Age) Title Since' roster row in any spelling, a 2-4 token capitalized name with a standalone age bounded 30-99 and a role word witnessed on the same row, also reconstructed from word-fragmented inline-XBRL layouts by anchor-delimiting the joined stream; (2) section_name_roles (MEDIUM) \u2014 'First M. Last' (middle-initial) + a role word inside a located directors/executives section. Everything else yields persons=[] and parsed=false \u2014 an honest NULL, never a guessed name (\u5b81\u53ef null \u4e0d\u731c\u6d4b); coverage below counts only what was processed (103/150 filings with persons = 68.7%), never an extrapolation. Roles are canonical role WORDS witnessed near the person's row or bio \u2014 they may include past or external-company titles (e.g. a director who is CEO of another firm), displayed as text-witnessed hints not employment records; boards-card director/officer counts are independent sets (a CEO-director counts in both). Distinct-person identity keys on the normalized full name across filings \u2014 same-name merges may join namesakes and hyphenated/apostrophe/initials-first names (JW Roth) are conservatively MISSED, both disclosed. Display-only, exploratory, NOT a research claim.",
+  "snapshot_ts": "2026-12-29T10:37:59.703363+00:00"
 }
