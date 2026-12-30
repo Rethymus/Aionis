@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "as_of": "2026-12-29T10:25:47+00:00",
+  "as_of": "2026-12-30T12:22:00+00:00",
   "source": "ApeWisdom (apewisdom.io) free public API \u2014 filter/stocks",
-  "count_declared": 147,
+  "count_declared": 185,
   "n_rows": 100,
   "served_pages": 1,
   "pagination_ok": false,
@@ -13,170 +13,170 @@
   "tickers": [
     {
       "rank": 1,
-      "ticker": "KO",
-      "name": "Coca-Cola",
-      "mentions": 7,
-      "upvotes": 132,
-      "rank_24h_ago": 0,
+      "ticker": "VOO",
+      "name": "Vanguard S&amp;P 500 ETF",
+      "mentions": 12,
+      "upvotes": 14,
+      "rank_24h_ago": 93,
       "mentions_24h_ago": null
     },
     {
       "rank": 2,
-      "ticker": "TGT",
-      "name": "Target",
-      "mentions": 7,
-      "upvotes": 20,
-      "rank_24h_ago": 0,
+      "ticker": "CPA",
+      "name": "Copa Holdings",
+      "mentions": 9,
+      "upvotes": 142,
+      "rank_24h_ago": 68,
       "mentions_24h_ago": null
     },
     {
       "rank": 3,
-      "ticker": "NKE",
-      "name": "Nike",
-      "mentions": 6,
-      "upvotes": 19,
-      "rank_24h_ago": 30,
-      "mentions_24h_ago": 1
+      "ticker": "KO",
+      "name": "Coca-Cola",
+      "mentions": 8,
+      "upvotes": 26,
+      "rank_24h_ago": 1,
+      "mentions_24h_ago": 7
     },
     {
       "rank": 4,
-      "ticker": "KTOS",
-      "name": "Kratos Defense &amp; Security Solutions",
+      "ticker": "SPY",
+      "name": "SPDR S&amp;P 500 ETF Trust",
       "mentions": 6,
-      "upvotes": 29,
-      "rank_24h_ago": 0,
-      "mentions_24h_ago": null
+      "upvotes": 8,
+      "rank_24h_ago": 6,
+      "mentions_24h_ago": 5
     },
     {
       "rank": 5,
-      "ticker": "COKE",
-      "name": "Coca-Cola Consolidated",
+      "ticker": "NKE",
+      "name": "Nike",
       "mentions": 5,
-      "upvotes": 126,
-      "rank_24h_ago": 0,
-      "mentions_24h_ago": null
+      "upvotes": 6,
+      "rank_24h_ago": 3,
+      "mentions_24h_ago": 6
     },
     {
       "rank": 6,
-      "ticker": "SPY",
-      "name": "SPDR S&amp;P 500 ETF Trust",
-      "mentions": 5,
-      "upvotes": 2,
-      "rank_24h_ago": 103,
-      "mentions_24h_ago": null
-    },
-    {
-      "rank": 7,
       "ticker": "NVDA",
       "name": "NVIDIA",
-      "mentions": 2,
-      "upvotes": 28,
-      "rank_24h_ago": 1,
+      "mentions": 4,
+      "upvotes": 2,
+      "rank_24h_ago": 7,
       "mentions_24h_ago": 3
     },
     {
+      "rank": 7,
+      "ticker": "NYT",
+      "name": "New York Times",
+      "mentions": 4,
+      "upvotes": 47,
+      "rank_24h_ago": 53,
+      "mentions_24h_ago": 1
+    },
+    {
       "rank": 8,
-      "ticker": "CW",
-      "name": "Curtiss-Wright",
-      "mentions": 2,
-      "upvotes": 7,
-      "rank_24h_ago": 0,
+      "ticker": "AMD",
+      "name": "AMD",
+      "mentions": 3,
+      "upvotes": 2,
+      "rank_24h_ago": 17,
       "mentions_24h_ago": null
     },
     {
       "rank": 9,
-      "ticker": "MSFT",
-      "name": "Microsoft",
-      "mentions": 1,
-      "upvotes": 1,
-      "rank_24h_ago": 3,
-      "mentions_24h_ago": null
-    },
-    {
-      "rank": 10,
       "ticker": "AAPL",
       "name": "Apple",
-      "mentions": 1,
+      "mentions": 2,
       "upvotes": 0,
-      "rank_24h_ago": 4,
-      "mentions_24h_ago": null
-    },
-    {
-      "rank": 11,
-      "ticker": "AMZN",
-      "name": "Amazon",
-      "mentions": 1,
-      "upvotes": 1,
-      "rank_24h_ago": 5,
-      "mentions_24h_ago": null
-    },
-    {
-      "rank": 12,
-      "ticker": "GOOG",
-      "name": "Alphabet (Google)",
-      "mentions": 1,
-      "upvotes": 1,
-      "rank_24h_ago": 6,
-      "mentions_24h_ago": null
-    },
-    {
-      "rank": 13,
-      "ticker": "MA",
-      "name": "Mastercard",
-      "mentions": 1,
-      "upvotes": 2,
-      "rank_24h_ago": 7,
-      "mentions_24h_ago": null
-    },
-    {
-      "rank": 14,
-      "ticker": "TSLA",
-      "name": "Tesla",
-      "mentions": 1,
-      "upvotes": 3,
-      "rank_24h_ago": 8,
-      "mentions_24h_ago": 1
-    },
-    {
-      "rank": 15,
-      "ticker": "TSM",
-      "name": "TSMC",
-      "mentions": 1,
-      "upvotes": 8,
-      "rank_24h_ago": 9,
-      "mentions_24h_ago": null
-    },
-    {
-      "rank": 16,
-      "ticker": "INTC",
-      "name": "Intel",
-      "mentions": 1,
-      "upvotes": 1,
       "rank_24h_ago": 10,
       "mentions_24h_ago": null
     },
     {
-      "rank": 17,
-      "ticker": "AMD",
-      "name": "AMD",
-      "mentions": 1,
-      "upvotes": 57,
-      "rank_24h_ago": 11,
+      "rank": 10,
+      "ticker": "MU",
+      "name": "Micron Technology",
+      "mentions": 2,
+      "upvotes": 4,
+      "rank_24h_ago": 35,
       "mentions_24h_ago": 1
     },
     {
-      "rank": 18,
-      "ticker": "ORCL",
-      "name": "Oracle",
+      "rank": 11,
+      "ticker": "IT",
+      "name": "Gartner",
+      "mentions": 2,
+      "upvotes": 17,
+      "rank_24h_ago": 40,
+      "mentions_24h_ago": null
+    },
+    {
+      "rank": 12,
+      "ticker": "COKE",
+      "name": "Coca-Cola Consolidated",
+      "mentions": 2,
+      "upvotes": 7,
+      "rank_24h_ago": 5,
+      "mentions_24h_ago": 5
+    },
+    {
+      "rank": 13,
+      "ticker": "SGOV",
+      "name": "iShares Trust - iShares 0-3 Month Treasury Bond ETF",
+      "mentions": 2,
+      "upvotes": 5,
+      "rank_24h_ago": 113,
+      "mentions_24h_ago": null
+    },
+    {
+      "rank": 14,
+      "ticker": "GME",
+      "name": "GameStop",
+      "mentions": 2,
+      "upvotes": 2,
+      "rank_24h_ago": 116,
+      "mentions_24h_ago": null
+    },
+    {
+      "rank": 15,
+      "ticker": "IREN",
+      "name": "Iris Energy",
+      "mentions": 2,
+      "upvotes": 85,
+      "rank_24h_ago": 0,
+      "mentions_24h_ago": null
+    },
+    {
+      "rank": 16,
+      "ticker": "MSFT",
+      "name": "Microsoft",
       "mentions": 1,
-      "upvotes": -2,
+      "upvotes": 1,
+      "rank_24h_ago": 9,
+      "mentions_24h_ago": null
+    },
+    {
+      "rank": 17,
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "mentions": 1,
+      "upvotes": 1,
+      "rank_24h_ago": 11,
+      "mentions_24h_ago": null
+    },
+    {
+      "rank": 18,
+      "ticker": "GOOG",
+      "name": "Alphabet (Google)",
+      "mentions": 1,
+      "upvotes": 1,
       "rank_24h_ago": 12,
       "mentions_24h_ago": null
     },
     {
       "rank": 19,
-      "ticker": "NFLX",
-      "name": "Netflix",
+      "ticker": "MA",
+      "name": "Mastercard",
       "mentions": 1,
       "upvotes": 2,
       "rank_24h_ago": 13,
@@ -184,197 +184,197 @@
     },
     {
       "rank": 20,
-      "ticker": "IBM",
-      "name": "IBM",
+      "ticker": "TSLA",
+      "name": "Tesla",
       "mentions": 1,
-      "upvotes": 1,
-      "rank_24h_ago": 15,
+      "upvotes": 6,
+      "rank_24h_ago": 14,
       "mentions_24h_ago": null
     },
     {
       "rank": 21,
-      "ticker": "AVGO",
-      "name": "Broadcom",
+      "ticker": "TSM",
+      "name": "TSMC",
       "mentions": 1,
-      "upvotes": 3,
-      "rank_24h_ago": 16,
+      "upvotes": 8,
+      "rank_24h_ago": 15,
       "mentions_24h_ago": null
     },
     {
       "rank": 22,
-      "ticker": "ALL",
-      "name": "Allstate",
+      "ticker": "INTC",
+      "name": "Intel",
       "mentions": 1,
-      "upvotes": 9,
-      "rank_24h_ago": 18,
+      "upvotes": -1,
+      "rank_24h_ago": 16,
       "mentions_24h_ago": null
     },
     {
       "rank": 23,
-      "ticker": "AMAT",
-      "name": "Applied Materials",
+      "ticker": "CSCO",
+      "name": "Cisco",
       "mentions": 1,
       "upvotes": 2,
-      "rank_24h_ago": 17,
-      "mentions_24h_ago": 1
+      "rank_24h_ago": 0,
+      "mentions_24h_ago": null
     },
     {
       "rank": 24,
-      "ticker": "ADM",
-      "name": "Archer Daniels Midland",
+      "ticker": "ORCL",
+      "name": "Oracle",
       "mentions": 1,
-      "upvotes": 1,
-      "rank_24h_ago": 19,
-      "mentions_24h_ago": 1
+      "upvotes": -2,
+      "rank_24h_ago": 18,
+      "mentions_24h_ago": null
     },
     {
       "rank": 25,
-      "ticker": "CAT",
-      "name": "Caterpillar",
+      "ticker": "NFLX",
+      "name": "Netflix",
       "mentions": 1,
-      "upvotes": -5,
-      "rank_24h_ago": 20,
-      "mentions_24h_ago": 1
+      "upvotes": 2,
+      "rank_24h_ago": 19,
+      "mentions_24h_ago": null
     },
     {
       "rank": 26,
-      "ticker": "DTE",
-      "name": "DTE Energy",
+      "ticker": "IBM",
+      "name": "IBM",
       "mentions": 1,
       "upvotes": 1,
-      "rank_24h_ago": 21,
+      "rank_24h_ago": 20,
       "mentions_24h_ago": null
     },
     {
       "rank": 27,
-      "ticker": "ES",
-      "name": "Eversource Energy",
+      "ticker": "AVGO",
+      "name": "Broadcom",
       "mentions": 1,
-      "upvotes": -2,
-      "rank_24h_ago": 22,
+      "upvotes": 3,
+      "rank_24h_ago": 21,
       "mentions_24h_ago": null
     },
     {
       "rank": 28,
-      "ticker": "GD",
-      "name": "General Dynamics",
+      "ticker": "AIR",
+      "name": "AAR",
       "mentions": 1,
       "upvotes": 2,
-      "rank_24h_ago": 23,
-      "mentions_24h_ago": 1
-    },
-    {
-      "rank": 29,
-      "ticker": "GE",
-      "name": "General Electric",
-      "mentions": 1,
-      "upvotes": 2,
-      "rank_24h_ago": 24,
+      "rank_24h_ago": 0,
       "mentions_24h_ago": null
     },
     {
-      "rank": 30,
-      "ticker": "GL",
-      "name": "Globe Life",
+      "rank": 29,
+      "ticker": "ALL",
+      "name": "Allstate",
       "mentions": 1,
-      "upvotes": 3,
-      "rank_24h_ago": 26,
+      "upvotes": 9,
+      "rank_24h_ago": 22,
+      "mentions_24h_ago": 1
+    },
+    {
+      "rank": 30,
+      "ticker": "AMAT",
+      "name": "Applied Materials",
+      "mentions": 1,
+      "upvotes": 2,
+      "rank_24h_ago": 23,
       "mentions_24h_ago": null
     },
     {
       "rank": 31,
-      "ticker": "ICE",
-      "name": "Intercontinental Exchange",
+      "ticker": "ANET",
+      "name": "Arista Networks",
       "mentions": 1,
-      "upvotes": 6,
-      "rank_24h_ago": 27,
+      "upvotes": 2,
+      "rank_24h_ago": 0,
       "mentions_24h_ago": null
     },
     {
       "rank": 32,
-      "ticker": "IP",
-      "name": "International Paper",
+      "ticker": "ADSK",
+      "name": "Autodesk",
       "mentions": 1,
-      "upvotes": 14,
+      "upvotes": 6,
       "rank_24h_ago": 0,
       "mentions_24h_ago": null
     },
     {
       "rank": 33,
-      "ticker": "LRCX",
-      "name": "Lam Research",
+      "ticker": "CAT",
+      "name": "Caterpillar",
       "mentions": 1,
-      "upvotes": 2,
-      "rank_24h_ago": 27,
-      "mentions_24h_ago": 1
+      "upvotes": -5,
+      "rank_24h_ago": 25,
+      "mentions_24h_ago": null
     },
     {
       "rank": 34,
-      "ticker": "LW",
-      "name": "Lamb Weston",
+      "ticker": "DTE",
+      "name": "DTE Energy",
       "mentions": 1,
       "upvotes": 1,
-      "rank_24h_ago": 28,
-      "mentions_24h_ago": 1
+      "rank_24h_ago": 26,
+      "mentions_24h_ago": null
     },
     {
       "rank": 35,
-      "ticker": "MU",
-      "name": "Micron Technology",
+      "ticker": "ES",
+      "name": "Eversource Energy",
       "mentions": 1,
       "upvotes": -2,
-      "rank_24h_ago": 29,
+      "rank_24h_ago": 27,
       "mentions_24h_ago": null
     },
     {
       "rank": 36,
-      "ticker": "NOW",
-      "name": "ServiceNow",
+      "ticker": "GD",
+      "name": "General Dynamics",
       "mentions": 1,
-      "upvotes": 1,
-      "rank_24h_ago": 31,
+      "upvotes": 2,
+      "rank_24h_ago": 28,
       "mentions_24h_ago": null
     },
     {
       "rank": 37,
-      "ticker": "SO",
-      "name": "Southern Company",
+      "ticker": "GL",
+      "name": "Globe Life",
       "mentions": 1,
-      "upvotes": 2,
-      "rank_24h_ago": 32,
-      "mentions_24h_ago": 1
+      "upvotes": 3,
+      "rank_24h_ago": 30,
+      "mentions_24h_ago": null
     },
     {
       "rank": 38,
-      "ticker": "CRM",
-      "name": "Salesforce",
+      "ticker": "ICE",
+      "name": "Intercontinental Exchange",
       "mentions": 1,
-      "upvotes": 22,
-      "rank_24h_ago": 35,
+      "upvotes": 6,
+      "rank_24h_ago": 31,
       "mentions_24h_ago": null
     },
     {
       "rank": 39,
-      "ticker": "APH",
-      "name": "Amphenol",
+      "ticker": "IP",
+      "name": "International Paper",
       "mentions": 1,
-      "upvotes": 4,
-      "rank_24h_ago": 0,
-      "mentions_24h_ago": null
+      "upvotes": 15,
+      "rank_24h_ago": 32,
+      "mentions_24h_ago": 1
     },
     {
       "rank": 40,
-      "ticker": "IT",
-      "name": "Gartner",
+      "ticker": "LRCX",
+      "name": "Lam Research",
       "mentions": 1,
       "upvotes": 2,
-      "rank_24h_ago": 37,
+      "rank_24h_ago": 33,
       "mentions_24h_ago": null
     },
     {
       "rank": 41,
-      "ticker": "PEG",
-      "name": "PSEG",
+      "ticker": "LOW",
+      "name": "Lowe's Companies",
       "mentions": 1,
       "upvotes": 2,
       "rank_24h_ago": 0,
@@ -382,251 +382,251 @@
     },
     {
       "rank": 42,
-      "ticker": "RL",
-      "name": "Ralph Lauren",
+      "ticker": "NEM",
+      "name": "Newmont",
       "mentions": 1,
-      "upvotes": 1,
-      "rank_24h_ago": 38,
-      "mentions_24h_ago": 1
+      "upvotes": 4,
+      "rank_24h_ago": 0,
+      "mentions_24h_ago": null
     },
     {
       "rank": 43,
-      "ticker": "ASML",
-      "name": "ASML",
+      "ticker": "PWR",
+      "name": "Quanta Services",
+      "mentions": 1,
+      "upvotes": 4,
+      "rank_24h_ago": 0,
+      "mentions_24h_ago": null
+    },
+    {
+      "rank": 44,
+      "ticker": "QCOM",
+      "name": "QUALCOMM",
+      "mentions": 1,
+      "upvotes": 3,
+      "rank_24h_ago": 0,
+      "mentions_24h_ago": null
+    },
+    {
+      "rank": 45,
+      "ticker": "NOW",
+      "name": "ServiceNow",
       "mentions": 1,
       "upvotes": 1,
+      "rank_24h_ago": 36,
+      "mentions_24h_ago": null
+    },
+    {
+      "rank": 46,
+      "ticker": "SO",
+      "name": "Southern Company",
+      "mentions": 1,
+      "upvotes": 2,
+      "rank_24h_ago": 37,
+      "mentions_24h_ago": null
+    },
+    {
+      "rank": 47,
+      "ticker": "SNPS",
+      "name": "Synopsys",
+      "mentions": 1,
+      "upvotes": 2,
+      "rank_24h_ago": 0,
+      "mentions_24h_ago": null
+    },
+    {
+      "rank": 48,
+      "ticker": "JPM",
+      "name": "JPMorgan Chase",
+      "mentions": 1,
+      "upvotes": 2,
+      "rank_24h_ago": 33,
+      "mentions_24h_ago": null
+    },
+    {
+      "rank": 49,
+      "ticker": "CRM",
+      "name": "Salesforce",
+      "mentions": 1,
+      "upvotes": 22,
+      "rank_24h_ago": 38,
+      "mentions_24h_ago": null
+    },
+    {
+      "rank": 50,
+      "ticker": "APH",
+      "name": "Amphenol",
+      "mentions": 1,
+      "upvotes": 2,
       "rank_24h_ago": 39,
       "mentions_24h_ago": 1
     },
     {
-      "rank": 44,
-      "ticker": "TD",
-      "name": "Toronto Dominion Bank",
+      "rank": 51,
+      "ticker": "ISRG",
+      "name": "Intuitive Surgical",
       "mentions": 1,
-      "upvotes": 1,
-      "rank_24h_ago": 40,
+      "upvotes": 2,
+      "rank_24h_ago": 0,
+      "mentions_24h_ago": null
+    },
+    {
+      "rank": 52,
+      "ticker": "PEG",
+      "name": "PSEG",
+      "mentions": 1,
+      "upvotes": 4,
+      "rank_24h_ago": 41,
       "mentions_24h_ago": 1
     },
     {
-      "rank": 45,
-      "ticker": "ON",
-      "name": "ON Semiconductor",
+      "rank": 53,
+      "ticker": "RL",
+      "name": "Ralph Lauren",
       "mentions": 1,
       "upvotes": 1,
       "rank_24h_ago": 42,
       "mentions_24h_ago": null
     },
     {
-      "rank": 46,
-      "ticker": "MRNA",
-      "name": "Moderna",
+      "rank": 54,
+      "ticker": "TGT",
+      "name": "Target",
       "mentions": 1,
       "upvotes": 1,
-      "rank_24h_ago": 43,
-      "mentions_24h_ago": null
+      "rank_24h_ago": 2,
+      "mentions_24h_ago": 7
     },
     {
-      "rank": 47,
-      "ticker": "MRVL",
-      "name": "Marvell Technology Group",
+      "rank": 55,
+      "ticker": "ASML",
+      "name": "ASML",
       "mentions": 1,
       "upvotes": 3,
-      "rank_24h_ago": 44,
-      "mentions_24h_ago": null
+      "rank_24h_ago": 43,
+      "mentions_24h_ago": 1
     },
     {
-      "rank": 48,
-      "ticker": "LULU",
-      "name": "lululemon athletica",
+      "rank": 56,
+      "ticker": "ON",
+      "name": "ON Semiconductor",
       "mentions": 1,
-      "upvotes": 2,
-      "rank_24h_ago": 0,
-      "mentions_24h_ago": null
-    },
-    {
-      "rank": 49,
-      "ticker": "IQ",
-      "name": "iQIYI",
-      "mentions": 1,
-      "upvotes": 0,
+      "upvotes": 1,
       "rank_24h_ago": 45,
       "mentions_24h_ago": null
     },
     {
-      "rank": 50,
-      "ticker": "CELH",
-      "name": "Celsius Holdings",
+      "rank": 57,
+      "ticker": "OKTA",
+      "name": "Okta",
       "mentions": 1,
-      "upvotes": 1,
-      "rank_24h_ago": 46,
-      "mentions_24h_ago": 1
-    },
-    {
-      "rank": 51,
-      "ticker": "CC",
-      "name": "Chemours",
-      "mentions": 1,
-      "upvotes": 4,
-      "rank_24h_ago": 48,
-      "mentions_24h_ago": null
-    },
-    {
-      "rank": 52,
-      "ticker": "HR",
-      "name": "Healthcare Realty",
-      "mentions": 1,
-      "upvotes": 2,
-      "rank_24h_ago": 49,
-      "mentions_24h_ago": null
-    },
-    {
-      "rank": 53,
-      "ticker": "NYT",
-      "name": "New York Times",
-      "mentions": 1,
-      "upvotes": -3,
+      "upvotes": -1,
       "rank_24h_ago": 0,
       "mentions_24h_ago": null
     },
     {
-      "rank": 54,
-      "ticker": "BMO",
-      "name": "Bank of Montreal",
+      "rank": 58,
+      "ticker": "MRNA",
+      "name": "Moderna",
       "mentions": 1,
       "upvotes": 1,
-      "rank_24h_ago": 50,
+      "rank_24h_ago": 46,
+      "mentions_24h_ago": null
+    },
+    {
+      "rank": 59,
+      "ticker": "MRVL",
+      "name": "Marvell Technology Group",
+      "mentions": 1,
+      "upvotes": 3,
+      "rank_24h_ago": 47,
+      "mentions_24h_ago": null
+    },
+    {
+      "rank": 60,
+      "ticker": "LULU",
+      "name": "lululemon athletica",
+      "mentions": 1,
+      "upvotes": 1,
+      "rank_24h_ago": 48,
       "mentions_24h_ago": 1
     },
     {
-      "rank": 55,
-      "ticker": "IBKR",
-      "name": "Interactive Brokers",
+      "rank": 61,
+      "ticker": "KTOS",
+      "name": "Kratos Defense &amp; Security Solutions",
+      "mentions": 1,
+      "upvotes": 3,
+      "rank_24h_ago": 4,
+      "mentions_24h_ago": 6
+    },
+    {
+      "rank": 62,
+      "ticker": "KMDA",
+      "name": "Kamada",
+      "mentions": 1,
+      "upvotes": 2,
+      "rank_24h_ago": 0,
+      "mentions_24h_ago": null
+    },
+    {
+      "rank": 63,
+      "ticker": "IQ",
+      "name": "iQIYI",
+      "mentions": 1,
+      "upvotes": 1,
+      "rank_24h_ago": 49,
+      "mentions_24h_ago": null
+    },
+    {
+      "rank": 64,
+      "ticker": "FLEX",
+      "name": "Flex",
+      "mentions": 1,
+      "upvotes": 4,
+      "rank_24h_ago": 0,
+      "mentions_24h_ago": null
+    },
+    {
+      "rank": 65,
+      "ticker": "CGNX",
+      "name": "Cognex",
+      "mentions": 1,
+      "upvotes": 1,
+      "rank_24h_ago": 0,
+      "mentions_24h_ago": null
+    },
+    {
+      "rank": 66,
+      "ticker": "CC",
+      "name": "Chemours",
       "mentions": 1,
       "upvotes": 4,
       "rank_24h_ago": 51,
       "mentions_24h_ago": null
     },
     {
-      "rank": 56,
-      "ticker": "CRWD",
-      "name": "CrowdStrike",
-      "mentions": 1,
-      "upvotes": 1,
-      "rank_24h_ago": 52,
-      "mentions_24h_ago": null
-    },
-    {
-      "rank": 57,
-      "ticker": "CASY",
-      "name": "Casey's General Stores",
-      "mentions": 1,
-      "upvotes": 8,
-      "rank_24h_ago": 0,
-      "mentions_24h_ago": null
-    },
-    {
-      "rank": 58,
-      "ticker": "UUUU",
-      "name": "Energy Fuels",
-      "mentions": 1,
-      "upvotes": 1,
-      "rank_24h_ago": 0,
-      "mentions_24h_ago": null
-    },
-    {
-      "rank": 59,
-      "ticker": "UI",
-      "name": "Ubiquiti",
-      "mentions": 1,
-      "upvotes": 1,
-      "rank_24h_ago": 53,
-      "mentions_24h_ago": null
-    },
-    {
-      "rank": 60,
-      "ticker": "SNAP",
-      "name": "Snap",
-      "mentions": 1,
-      "upvotes": 5,
-      "rank_24h_ago": 54,
-      "mentions_24h_ago": 1
-    },
-    {
-      "rank": 61,
-      "ticker": "RBC",
-      "name": "Regal Beloit",
-      "mentions": 1,
-      "upvotes": 1,
-      "rank_24h_ago": 56,
-      "mentions_24h_ago": 1
-    },
-    {
-      "rank": 62,
-      "ticker": "PANW",
-      "name": "Palo Alto Networks",
-      "mentions": 1,
-      "upvotes": 5,
-      "rank_24h_ago": 57,
-      "mentions_24h_ago": null
-    },
-    {
-      "rank": 63,
-      "ticker": "OR",
-      "name": "Osisko Gold Royalties",
-      "mentions": 1,
-      "upvotes": 1,
-      "rank_24h_ago": 58,
-      "mentions_24h_ago": null
-    },
-    {
-      "rank": 64,
-      "ticker": "KKR",
-      "name": "KKR & Co.",
-      "mentions": 1,
-      "upvotes": 1,
-      "rank_24h_ago": 0,
-      "mentions_24h_ago": null
-    },
-    {
-      "rank": 65,
-      "ticker": "ITT",
-      "name": "ITT",
-      "mentions": 1,
-      "upvotes": 1,
-      "rank_24h_ago": 60,
-      "mentions_24h_ago": null
-    },
-    {
-      "rank": 66,
-      "ticker": "HBM",
-      "name": "Hudbay Minerals",
-      "mentions": 1,
-      "upvotes": 57,
-      "rank_24h_ago": 61,
-      "mentions_24h_ago": 1
-    },
-    {
       "rank": 67,
-      "ticker": "ET",
-      "name": "Energy Transfer Partners",
+      "ticker": "DECK",
+      "name": "Deckers Brands",
       "mentions": 1,
-      "upvotes": 57,
-      "rank_24h_ago": 62,
-      "mentions_24h_ago": 1
+      "upvotes": 1,
+      "rank_24h_ago": 0,
+      "mentions_24h_ago": null
     },
     {
       "rank": 68,
-      "ticker": "CPA",
-      "name": "Copa Holdings",
+      "ticker": "DKS",
+      "name": "Dick's Sporting Goods",
       "mentions": 1,
-      "upvotes": 2,
-      "rank_24h_ago": 64,
+      "upvotes": 1,
+      "rank_24h_ago": 0,
       "mentions_24h_ago": null
     },
     {
       "rank": 69,
-      "ticker": "CCEP",
-      "name": "Coca-Cola European Partners",
+      "ticker": "ESE",
+      "name": "ESCO Technologies",
       "mentions": 1,
       "upvotes": 4,
       "rank_24h_ago": 0,
@@ -634,284 +634,284 @@
     },
     {
       "rank": 70,
-      "ticker": "KOF",
-      "name": "Coca-Cola FEMSA",
+      "ticker": "HR",
+      "name": "Healthcare Realty",
+      "mentions": 1,
+      "upvotes": 2,
+      "rank_24h_ago": 52,
+      "mentions_24h_ago": null
+    },
+    {
+      "rank": 71,
+      "ticker": "NEU",
+      "name": "NewMarket Corp",
+      "mentions": 1,
+      "upvotes": 2,
+      "rank_24h_ago": 0,
+      "mentions_24h_ago": null
+    },
+    {
+      "rank": 72,
+      "ticker": "PLNT",
+      "name": "Planet Fitness",
+      "mentions": 1,
+      "upvotes": 16,
+      "rank_24h_ago": 0,
+      "mentions_24h_ago": null
+    },
+    {
+      "rank": 73,
+      "ticker": "IBKR",
+      "name": "Interactive Brokers",
+      "mentions": 1,
+      "upvotes": 4,
+      "rank_24h_ago": 55,
+      "mentions_24h_ago": null
+    },
+    {
+      "rank": 74,
+      "ticker": "CRWD",
+      "name": "CrowdStrike",
+      "mentions": 1,
+      "upvotes": -1,
+      "rank_24h_ago": 56,
+      "mentions_24h_ago": null
+    },
+    {
+      "rank": 75,
+      "ticker": "CASY",
+      "name": "Casey's General Stores",
+      "mentions": 1,
+      "upvotes": 13,
+      "rank_24h_ago": 57,
+      "mentions_24h_ago": 1
+    },
+    {
+      "rank": 76,
+      "ticker": "BELFB",
+      "name": "Bel Fuse",
       "mentions": 1,
       "upvotes": 4,
       "rank_24h_ago": 0,
       "mentions_24h_ago": null
     },
     {
-      "rank": 71,
-      "ticker": "BE",
-      "name": "Bloom Energy",
-      "mentions": 1,
-      "upvotes": 1,
-      "rank_24h_ago": 66,
-      "mentions_24h_ago": null
-    },
-    {
-      "rank": 72,
-      "ticker": "AM",
-      "name": "Antero Midstream",
-      "mentions": 1,
-      "upvotes": 9,
-      "rank_24h_ago": 68,
-      "mentions_24h_ago": null
-    },
-    {
-      "rank": 73,
-      "ticker": "AGI",
-      "name": "Alamos Gold",
-      "mentions": 1,
-      "upvotes": 1,
-      "rank_24h_ago": 69,
-      "mentions_24h_ago": 1
-    },
-    {
-      "rank": 74,
-      "ticker": "JD",
-      "name": "Jingdong Mall",
-      "mentions": 1,
-      "upvotes": -1,
-      "rank_24h_ago": 70,
-      "mentions_24h_ago": null
-    },
-    {
-      "rank": 75,
-      "ticker": "PLTR",
-      "name": "Palantir",
-      "mentions": 1,
-      "upvotes": 2,
-      "rank_24h_ago": 71,
-      "mentions_24h_ago": null
-    },
-    {
-      "rank": 76,
-      "ticker": "DRIP",
-      "name": "Direxion Shares ETF Trust - Direxion Daily S&P Oil & Gas Exp. & Prod.",
-      "mentions": 1,
-      "upvotes": 1,
-      "rank_24h_ago": 72,
-      "mentions_24h_ago": 1
-    },
-    {
       "rank": 77,
-      "ticker": "JUST",
-      "name": "Goldman Sachs ETF Trust - Goldman Sachs Just Us Large Cap Equity ETF",
+      "ticker": "UUUU",
+      "name": "Energy Fuels",
       "mentions": 1,
-      "upvotes": 2,
-      "rank_24h_ago": 73,
-      "mentions_24h_ago": null
+      "upvotes": 1,
+      "rank_24h_ago": 58,
+      "mentions_24h_ago": 1
     },
     {
       "rank": 78,
-      "ticker": "SPCX",
-      "name": "SpaceX",
+      "ticker": "VMI",
+      "name": "Valmont Industries",
       "mentions": 1,
-      "upvotes": 1,
-      "rank_24h_ago": 75,
-      "mentions_24h_ago": 1
+      "upvotes": 4,
+      "rank_24h_ago": 0,
+      "mentions_24h_ago": null
     },
     {
       "rank": 79,
-      "ticker": "SCHD",
-      "name": "Schwab Strategic Trust - CSIM Schwab US Dividend Equity ETF",
+      "ticker": "UI",
+      "name": "Ubiquiti",
       "mentions": 1,
-      "upvotes": -2,
-      "rank_24h_ago": 76,
+      "upvotes": 1,
+      "rank_24h_ago": 59,
       "mentions_24h_ago": null
     },
     {
       "rank": 80,
-      "ticker": "DSI",
-      "name": "BlackRock Institutional Trust Company N.A. - BTC iShares MSCI KLD 400",
-      "mentions": 1,
-      "upvotes": 125,
-      "rank_24h_ago": 77,
-      "mentions_24h_ago": 1
-    },
-    {
-      "rank": 81,
-      "ticker": "SMH",
-      "name": "VanEck Vectors ETF Trust - VanEck Vectors Semiconductor ETF",
-      "mentions": 1,
-      "upvotes": 57,
-      "rank_24h_ago": 78,
-      "mentions_24h_ago": 1
-    },
-    {
-      "rank": 82,
-      "ticker": "SOXL",
-      "name": "Direxion Shares ETF Trust - Direxion Daily Semiconductor Bull 3X Share",
-      "mentions": 1,
-      "upvotes": 1,
-      "rank_24h_ago": 78,
-      "mentions_24h_ago": null
-    },
-    {
-      "rank": 83,
-      "ticker": "QYLD",
-      "name": "Global X Funds - Global X NASDAQ 100 Covered Call ETF",
-      "mentions": 1,
-      "upvotes": 0,
-      "rank_24h_ago": 79,
-      "mentions_24h_ago": 1
-    },
-    {
-      "rank": 84,
-      "ticker": "SOXX",
-      "name": "BlackRock Institutional Trust Company N.A. - BTC iShares PHLX Semicond",
-      "mentions": 1,
-      "upvotes": 57,
-      "rank_24h_ago": 80,
-      "mentions_24h_ago": 1
-    },
-    {
-      "rank": 85,
-      "ticker": "UST",
-      "name": "ProShares Trust - ProShares Ultra 7-10 Year Treasury",
+      "ticker": "TTM",
+      "name": "Tata Motors",
       "mentions": 1,
       "upvotes": 3,
       "rank_24h_ago": 0,
       "mentions_24h_ago": null
     },
     {
-      "rank": 86,
-      "ticker": "MAGA",
-      "name": "ETF Series Solutions Trust - Point Bridge GOP Stock Tracker ETF",
+      "rank": 81,
+      "ticker": "SERV",
+      "name": "ServiceMaster",
       "mentions": 1,
       "upvotes": 1,
-      "rank_24h_ago": 81,
+      "rank_24h_ago": 0,
       "mentions_24h_ago": null
     },
     {
-      "rank": 87,
-      "ticker": "VXUS",
-      "name": "Vanguard Group, Inc. - Vanguard Total International Stock ETF",
-      "mentions": 1,
-      "upvotes": 1,
-      "rank_24h_ago": 82,
-      "mentions_24h_ago": null
-    },
-    {
-      "rank": 88,
-      "ticker": "VGSH",
-      "name": "Vanguard Group, Inc. - Vanguard Short-Term Treasury ETF",
-      "mentions": 1,
-      "upvotes": 2,
-      "rank_24h_ago": 84,
-      "mentions_24h_ago": 1
-    },
-    {
-      "rank": 89,
-      "ticker": "EDC",
-      "name": "Direxion Shares ETF Trust - Direxion Daily Emerging Markets Bull 3X Sh",
-      "mentions": 1,
-      "upvotes": -2,
-      "rank_24h_ago": 85,
-      "mentions_24h_ago": 1
-    },
-    {
-      "rank": 90,
-      "ticker": "GLD",
-      "name": "SSgA SPDR Gold Shares",
-      "mentions": 1,
-      "upvotes": -2,
-      "rank_24h_ago": 86,
-      "mentions_24h_ago": null
-    },
-    {
-      "rank": 91,
-      "ticker": "BIL",
-      "name": "SPDR Series Trust - SPDR Bloomberg Barclays 1-3 Month T-Bill ETF",
+      "rank": 82,
+      "ticker": "RTX",
+      "name": "Raytheon Technologies",
       "mentions": 1,
       "upvotes": 2,
       "rank_24h_ago": 0,
       "mentions_24h_ago": null
     },
     {
-      "rank": 92,
-      "ticker": "VOO",
-      "name": "Vanguard S&amp;P 500 ETF",
+      "rank": 83,
+      "ticker": "PANW",
+      "name": "Palo Alto Networks",
       "mentions": 1,
-      "upvotes": 1,
-      "rank_24h_ago": 87,
+      "upvotes": 3,
+      "rank_24h_ago": 62,
       "mentions_24h_ago": null
     },
     {
-      "rank": 93,
-      "ticker": "VT",
-      "name": "Vanguard Group, Inc. - Vanguard Total World Stock ETF",
+      "rank": 84,
+      "ticker": "OR",
+      "name": "Osisko Gold Royalties",
       "mentions": 1,
       "upvotes": 1,
-      "rank_24h_ago": 89,
+      "rank_24h_ago": 63,
+      "mentions_24h_ago": null
+    },
+    {
+      "rank": 85,
+      "ticker": "KKR",
+      "name": "KKR & Co.",
+      "mentions": 1,
+      "upvotes": 1,
+      "rank_24h_ago": 64,
+      "mentions_24h_ago": 1
+    },
+    {
+      "rank": 86,
+      "ticker": "ITT",
+      "name": "ITT",
+      "mentions": 1,
+      "upvotes": 4,
+      "rank_24h_ago": 65,
+      "mentions_24h_ago": null
+    },
+    {
+      "rank": 87,
+      "ticker": "HBM",
+      "name": "Hudbay Minerals",
+      "mentions": 1,
+      "upvotes": 57,
+      "rank_24h_ago": 66,
+      "mentions_24h_ago": null
+    },
+    {
+      "rank": 88,
+      "ticker": "ET",
+      "name": "Energy Transfer Partners",
+      "mentions": 1,
+      "upvotes": 1,
+      "rank_24h_ago": 67,
+      "mentions_24h_ago": null
+    },
+    {
+      "rank": 89,
+      "ticker": "ENR",
+      "name": "Energizer Holdings",
+      "mentions": 1,
+      "upvotes": 3,
+      "rank_24h_ago": 0,
+      "mentions_24h_ago": null
+    },
+    {
+      "rank": 90,
+      "ticker": "CW",
+      "name": "Curtiss-Wright",
+      "mentions": 1,
+      "upvotes": 3,
+      "rank_24h_ago": 8,
+      "mentions_24h_ago": 2
+    },
+    {
+      "rank": 91,
+      "ticker": "CCEP",
+      "name": "Coca-Cola European Partners",
+      "mentions": 1,
+      "upvotes": 3,
+      "rank_24h_ago": 69,
+      "mentions_24h_ago": 1
+    },
+    {
+      "rank": 92,
+      "ticker": "KOF",
+      "name": "Coca-Cola FEMSA",
+      "mentions": 1,
+      "upvotes": 3,
+      "rank_24h_ago": 70,
+      "mentions_24h_ago": 1
+    },
+    {
+      "rank": 93,
+      "ticker": "NET",
+      "name": "Cloudflare",
+      "mentions": 1,
+      "upvotes": 3,
+      "rank_24h_ago": 0,
       "mentions_24h_ago": null
     },
     {
       "rank": 94,
-      "ticker": "VTI",
-      "name": "Vanguard Total Stock Market ETF",
+      "ticker": "BE",
+      "name": "Bloom Energy",
       "mentions": 1,
       "upvotes": 1,
-      "rank_24h_ago": 90,
-      "mentions_24h_ago": 1
+      "rank_24h_ago": 71,
+      "mentions_24h_ago": null
     },
     {
       "rank": 95,
-      "ticker": "TQQQ",
-      "name": "ProShares Trust - ProShares UltraPro QQQ",
+      "ticker": "AM",
+      "name": "Antero Midstream",
       "mentions": 1,
-      "upvotes": -1,
-      "rank_24h_ago": 91,
+      "upvotes": 9,
+      "rank_24h_ago": 72,
       "mentions_24h_ago": null
     },
     {
       "rank": 96,
-      "ticker": "FTEC",
-      "name": "Fidelity Covington Trust - Fidelity MSCI Information Technology Index",
+      "ticker": "AGI",
+      "name": "Alamos Gold",
       "mentions": 1,
-      "upvotes": 125,
-      "rank_24h_ago": 92,
-      "mentions_24h_ago": 1
+      "upvotes": 1,
+      "rank_24h_ago": 73,
+      "mentions_24h_ago": null
     },
     {
       "rank": 97,
-      "ticker": "XLY",
-      "name": "SSgA Active Trust - SSgA Consumer Discretionary Select Sector SPDR",
+      "ticker": "AEM",
+      "name": "Agnico Eagle Mines",
       "mentions": 1,
-      "upvotes": 1,
-      "rank_24h_ago": 93,
-      "mentions_24h_ago": 1
+      "upvotes": 4,
+      "rank_24h_ago": 0,
+      "mentions_24h_ago": null
     },
     {
       "rank": 98,
-      "ticker": "SPXL",
-      "name": "Direxion Shares ETF Trust - Direxion Daily S&P 500 Bull 3X Shares",
+      "ticker": "AER",
+      "name": "AerCap",
       "mentions": 1,
-      "upvotes": -1,
+      "upvotes": 2,
       "rank_24h_ago": 0,
       "mentions_24h_ago": null
     },
     {
       "rank": 99,
-      "ticker": "URA",
-      "name": "Global X Funds - Global X Uranium ETF",
+      "ticker": "JD",
+      "name": "Jingdong Mall",
       "mentions": 1,
-      "upvotes": -2,
-      "rank_24h_ago": 94,
-      "mentions_24h_ago": 1
+      "upvotes": -1,
+      "rank_24h_ago": 74,
+      "mentions_24h_ago": null
     },
     {
       "rank": 100,
-      "ticker": "SCHG",
-      "name": "Schwab Strategic Trust - CSIM Schwab U.S. Large-Cap Growth ETF",
+      "ticker": "PLTR",
+      "name": "Palantir",
       "mentions": 1,
-      "upvotes": 125,
-      "rank_24h_ago": 95,
-      "mentions_24h_ago": 1
+      "upvotes": 2,
+      "rank_24h_ago": 75,
+      "mentions_24h_ago": null
     }
   ],
   "methodology": "Reddit trending-stocks board from ApeWisdom's free public JSON API (apewisdom.io \u2014 the .com domain does not connect; verified live via browser 2026-08-23, no key, no auth). ApeWisdom aggregates ticker mentions across subreddits (wallstreetbets & friends); peer /reddit boards disclose the same source. Fields are first-party and stored verbatim: rank, ticker, name, mentions, upvotes, and the 24h-ago rank/mentions lags (null = unranked then). Only the filter/stocks endpoint carried data on verification day \u2014 all-posts and crypto returned honest zero envelopes, recorded in sibling_filters. The free API's pagination is dead as of 2026-08-23: the envelope declares 3 pages/290 tickers but serves page 1 only (100 rows) for every pagination form (?page=N and path /N \u2014 browser-verified); the ingest trusts the envelope's own current_page echo and the board shows the honest first 100 of a declared 290, never padded. TODAY snapshot only: ApeWisdom keeps no history, so this panel is never PIT and never a research signal. Politeness: >=2s between page GETs. Display-only, NOT part of any research or OOS pipeline.",
-  "snapshot_ts": "2026-12-29T10:38:20.385804+00:00"
+  "snapshot_ts": "2026-12-30T12:35:43.586715+00:00"
 }

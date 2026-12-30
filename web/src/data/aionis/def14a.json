@@ -1,16 +1,32 @@
 {
   "status": "ok",
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "window": {
     "start": "2026-04-27",
-    "end": "2026-12-28"
+    "end": "2026-12-29"
   },
-  "issuers": 2071,
-  "total": 2235,
+  "issuers": 2072,
+  "total": 2237,
   "by_form": {
-    "DEF 14A": 2235
+    "DEF 14A": 2237
   },
   "filings": [
+    {
+      "company": "Quartzsea Acquisition Corp",
+      "ticker": "",
+      "filed_date": "2026-12-29",
+      "form": "DEF 14A",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2047455/000182912626013865/0001829126-26-013865-index.htm"
+    },
+    {
+      "company": "SCIENTIFIC INDUSTRIES INC",
+      "ticker": "SCND",
+      "filed_date": "2026-12-29",
+      "form": "DEF 14A",
+      "status": "new",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/87802/000165495426010866/0001654954-26-010866-index.htm"
+    },
     {
       "company": "GRI Bio, Inc.",
       "ticker": "GRI",
@@ -4794,24 +4810,8 @@
       "form": "DEF 14A",
       "status": "new",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/2078856/000119312526412569/0001193125-26-412569-index.htm"
-    },
-    {
-      "company": "XBiotech Inc.",
-      "ticker": "XBIT",
-      "filed_date": "2026-10-02",
-      "form": "DEF 14A",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1626878/000117184326006362/0001171843-26-006362-index.htm"
-    },
-    {
-      "company": "Covista Inc.",
-      "ticker": "CVSA",
-      "filed_date": "2026-10-02",
-      "form": "DEF 14A",
-      "status": "new",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/730464/000110465926113316/0001104659-26-113316-index.htm"
     }
   ],
   "methodology": "US DEF 14A definitive proxy statements (\u4ee3\u7406\u59d4\u6258\u4e66 \u2014 the board/executive governance stream) \u2014 SEC EDGAR EFTS whole-market form-level queries (public domain, 17 U.S.C. \u00a7105), fixed ~120-day window, filed-date point-in-time, one row per accession (an amendment would be a new filing, never a silent overwrite). forms=DEF%2014A (live-probed 2026-08-23: 1,387 filings, every row form DEF 14A; proxy amendments are in practice filed as DEFA14A additional materials \u2014 a separate root form outside this panel's scope, and the DEF 14A/A -> amendment arm is kept as defense-in-depth). Status from the immutable form type: DEF 14A = new definitive proxy statement. Honest v1 limits, disclosed not papered over: (1) director/executive names, compensation, and beneficial ownership live INSIDE the proxy statement's primary HTML document and are not parsed \u2014 person-level extraction is deferred (each filing is thousands of lines of HTML; resolving + parsing one per filing would cost ~1,400 extra requests for the window); the amounts are not extracted either \u2014 each row links the filing's EDGAR index page, which lists every document; (2) the ticker is parsed from the EDGAR display name and is empty for ~25% of filers (honest, never guessed); (3) DEF 14A volume is strongly seasonal (Jan-Apr proxy season), so the growing fixed-anchor window will eventually approach EFTS's 10,000-hit cap \u2014 the fetch splits adaptively near it (not triggered at the 2026-08-23 probe). Visible rows capped at 600 newest for payload size (total/by_form count the full aggregate). Display-only, exploratory, NOT a research claim.",
-  "snapshot_ts": "2026-12-29T10:37:59.649073+00:00"
+  "snapshot_ts": "2026-12-30T12:35:22.029954+00:00"
 }

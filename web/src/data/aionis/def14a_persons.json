@@ -1,28 +1,28 @@
 {
   "status": "ok",
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "n_filings_target": 150,
   "n_filings_processed": 150,
-  "n_with_persons": 103,
-  "coverage_pct": 68.7,
-  "n_persons_distinct": 622,
+  "n_with_persons": 104,
+  "coverage_pct": 69.3,
+  "n_persons_distinct": 625,
   "by_role": {
     "ceo": 199,
     "cfo": 92,
-    "coo": 35,
-    "cto": 5,
-    "chairman": 122,
-    "president": 137,
-    "vice_president": 114,
-    "treasurer": 16,
-    "secretary": 36,
-    "director": 452,
+    "coo": 34,
+    "cto": 3,
+    "chairman": 123,
+    "president": 140,
+    "vice_president": 117,
+    "treasurer": 17,
+    "secretary": 35,
+    "director": 454,
     "officer": 137
   },
   "confidence": {
-    "section_age_rows": 80,
+    "section_age_rows": 81,
     "section_name_roles": 23,
-    "unparsed_no_persons": 47,
+    "unparsed_no_persons": 46,
     "fetch_or_doc_errors": 0
   },
   "boards": [
@@ -547,6 +547,16 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1680048/000110465926133768/tmb-20261221xdef14a.htm"
     },
     {
+      "company": "SCIENTIFIC INDUSTRIES INC",
+      "ticker": "SCND",
+      "issuer_cik": "87802",
+      "n_persons": 5,
+      "n_directors": 4,
+      "n_officers": 5,
+      "filed_date": "2026-12-29",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/87802/000165495426010866/scnd_def14a.htm"
+    },
+    {
       "company": "FRANKLIN COVEY CO",
       "ticker": "FC",
       "issuer_cik": "886206",
@@ -827,16 +837,6 @@
       "doc_url": "https://www.sec.gov/Archives/edgar/data/2011286/000110465926135590/amtm-20270121xdef14a.htm"
     },
     {
-      "company": "Newton Golf Company, Inc.",
-      "ticker": "NWTG",
-      "issuer_cik": "1934245",
-      "n_persons": 3,
-      "n_directors": 3,
-      "n_officers": 2,
-      "filed_date": "2026-12-01",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1934245/000149315226054845/formdef14a.htm"
-    },
-    {
       "company": "EWSB Bancorp, Inc. /MD/",
       "ticker": "EWSB",
       "issuer_cik": "2013792",
@@ -965,6 +965,16 @@
       "n_officers": 2,
       "filed_date": "2026-12-01",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1847345/000149315226054854/formdef14a.htm"
+    },
+    {
+      "company": "Quartzsea Acquisition Corp",
+      "ticker": "",
+      "issuer_cik": "2047455",
+      "n_persons": 1,
+      "n_directors": 1,
+      "n_officers": 0,
+      "filed_date": "2026-12-29",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2047455/000182912626013865/quartzseaacq_def14a.htm"
     },
     {
       "company": "EDGEWELL PERSONAL CARE Co",
@@ -1663,21 +1673,6 @@
       ]
     },
     {
-      "name": "Akinobu Yorihiro",
-      "roles": [
-        "ceo",
-        "cto",
-        "secretary",
-        "director",
-        "officer"
-      ],
-      "n_companies": 1,
-      "n_director_seats": 1,
-      "companies": [
-        "Newton Golf Company, Inc."
-      ]
-    },
-    {
       "name": "Alan Aldworth",
       "roles": [
         "director"
@@ -1733,14 +1728,25 @@
       "companies": [
         "TAO Synergies Inc."
       ]
+    },
+    {
+      "name": "Alan N. Harris",
+      "roles": [
+        "director"
+      ],
+      "n_companies": 1,
+      "n_director_seats": 1,
+      "companies": [
+        "UGI CORP /PA/"
+      ]
     }
   ],
   "request_accounting": {
-    "n_http_requests_last_fetch": 20,
+    "n_http_requests_last_fetch": 0,
     "budget_seconds": 2700,
     "budget_hit": false,
-    "fetched_at": "2026-12-29T10:18:36.880513+00:00"
+    "fetched_at": "2026-12-30T12:13:38.706008+00:00"
   },
-  "methodology": "DEF 14A person-level panel (\u8463\u4e8b/\u9ad8\u7ba1\u4eba\u7ea7\u6863\u6848) over the NEWEST 150 proxy filings of the /executives DEF 14A stream \u2014 a bounded lane: each filing's primary document resolved from its EDGAR filing index (<= 2 GETs per filing, idempotent per-accession caches, >= 2.1s spacing, hard 45-minute wall-clock budget; the last fetch spent 20 HTTP requests and did not hit the budget). Parsing is CONSERVATIVE and TIERED: (1) section_age_rows (HIGH) \u2014 the classic 'Name (Age) Title Since' roster row in any spelling, a 2-4 token capitalized name with a standalone age bounded 30-99 and a role word witnessed on the same row, also reconstructed from word-fragmented inline-XBRL layouts by anchor-delimiting the joined stream; (2) section_name_roles (MEDIUM) \u2014 'First M. Last' (middle-initial) + a role word inside a located directors/executives section. Everything else yields persons=[] and parsed=false \u2014 an honest NULL, never a guessed name (\u5b81\u53ef null \u4e0d\u731c\u6d4b); coverage below counts only what was processed (103/150 filings with persons = 68.7%), never an extrapolation. Roles are canonical role WORDS witnessed near the person's row or bio \u2014 they may include past or external-company titles (e.g. a director who is CEO of another firm), displayed as text-witnessed hints not employment records; boards-card director/officer counts are independent sets (a CEO-director counts in both). Distinct-person identity keys on the normalized full name across filings \u2014 same-name merges may join namesakes and hyphenated/apostrophe/initials-first names (JW Roth) are conservatively MISSED, both disclosed. Display-only, exploratory, NOT a research claim.",
-  "snapshot_ts": "2026-12-29T10:37:59.703363+00:00"
+  "methodology": "DEF 14A person-level panel (\u8463\u4e8b/\u9ad8\u7ba1\u4eba\u7ea7\u6863\u6848) over the NEWEST 150 proxy filings of the /executives DEF 14A stream \u2014 a bounded lane: each filing's primary document resolved from its EDGAR filing index (<= 2 GETs per filing, idempotent per-accession caches, >= 2.1s spacing, hard 45-minute wall-clock budget; the last fetch spent 0 HTTP requests and did not hit the budget). Parsing is CONSERVATIVE and TIERED: (1) section_age_rows (HIGH) \u2014 the classic 'Name (Age) Title Since' roster row in any spelling, a 2-4 token capitalized name with a standalone age bounded 30-99 and a role word witnessed on the same row, also reconstructed from word-fragmented inline-XBRL layouts by anchor-delimiting the joined stream; (2) section_name_roles (MEDIUM) \u2014 'First M. Last' (middle-initial) + a role word inside a located directors/executives section. Everything else yields persons=[] and parsed=false \u2014 an honest NULL, never a guessed name (\u5b81\u53ef null \u4e0d\u731c\u6d4b); coverage below counts only what was processed (104/150 filings with persons = 69.3%), never an extrapolation. Roles are canonical role WORDS witnessed near the person's row or bio \u2014 they may include past or external-company titles (e.g. a director who is CEO of another firm), displayed as text-witnessed hints not employment records; boards-card director/officer counts are independent sets (a CEO-director counts in both). Distinct-person identity keys on the normalized full name across filings \u2014 same-name merges may join namesakes and hyphenated/apostrophe/initials-first names (JW Roth) are conservatively MISSED, both disclosed. Display-only, exploratory, NOT a research claim.",
+  "snapshot_ts": "2026-12-30T12:35:22.091660+00:00"
 }

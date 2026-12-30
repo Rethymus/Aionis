@@ -1,20 +1,20 @@
 {
   "status": "ok",
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "window": {
     "start": "2026-04-27",
-    "end": "2026-12-28"
+    "end": "2026-12-29"
   },
-  "issuers": 736,
-  "total": 1799,
+  "issuers": 739,
+  "total": 1807,
   "by_status": {
-    "filed": 1484,
+    "filed": 1492,
     "priced": 315
   },
   "by_form": {
     "424B4": 315,
-    "S-1": 635,
-    "S-1/A": 849
+    "S-1": 639,
+    "S-1/A": 853
   },
   "offer_price_parsed": 70,
   "offer_price_meta": {
@@ -39,6 +39,78 @@
     "target_as_of": "2026-12-23"
   },
   "filings": [
+    {
+      "company": "Aimei Health Technology II Co., Ltd.",
+      "ticker": "AHJK",
+      "filed_date": "2026-12-29",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2045931/000192998026000681/0001929980-26-000681-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Valion Bio, Inc.",
+      "ticker": "VBIO",
+      "filed_date": "2026-12-29",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1787740/000168316826009811/0001683168-26-009811-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "KAT Construction Services, Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-29",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2142104/000121390026133634/0001213900-26-133634-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Siris Performance Acquisition Corp.",
+      "ticker": "",
+      "filed_date": "2026-12-29",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2167374/000121390026133632/0001213900-26-133632-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Soteria Battery Innovation Group Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-29",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1807687/000121390026133301/0001213900-26-133301-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Teamshares Inc",
+      "ticker": "TMS",
+      "filed_date": "2026-12-29",
+      "form": "S-1",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/2048951/000119312526511076/0001193125-26-511076-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "Z Squared Inc.",
+      "ticker": "ZSQR",
+      "filed_date": "2026-12-29",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1759186/000118518526006276/0001185185-26-006276-index.htm",
+      "offer_price": null
+    },
+    {
+      "company": "DMINT, Inc.",
+      "ticker": "",
+      "filed_date": "2026-12-29",
+      "form": "S-1/A",
+      "status": "filed",
+      "doc_url": "https://www.sec.gov/Archives/edgar/data/1996450/000118518526006261/0001185185-26-006261-index.htm",
+      "offer_price": null
+    },
     {
       "company": "Lavenzia Corp",
       "ticker": "",
@@ -10766,80 +10838,8 @@
       "status": "filed",
       "doc_url": "https://www.sec.gov/Archives/edgar/data/1759186/000118518526002685/0001185185-26-002685-index.htm",
       "offer_price": null
-    },
-    {
-      "company": "Futurewave Acquisition Corp",
-      "ticker": "FWAC",
-      "filed_date": "2026-06-26",
-      "form": "424B4",
-      "status": "priced",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2116105/000182912626006890/0001829126-26-006890-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "DSC Holdings Ltd.",
-      "ticker": "",
-      "filed_date": "2026-06-26",
-      "form": "424B4",
-      "status": "priced",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1966041/000121390026072276/0001213900-26-072276-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "DPC Holdings Ltd",
-      "ticker": "DPC",
-      "filed_date": "2026-06-26",
-      "form": "424B4",
-      "status": "priced",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2107018/000110465926077968/0001104659-26-077968-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "MobbQuest Inc.",
-      "ticker": "",
-      "filed_date": "2026-06-25",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2109817/000210981726000006/0002109817-26-000006-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Canary Staked INJ ETF",
-      "ticker": "",
-      "filed_date": "2026-06-25",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/2073616/000199937126013516/0001999371-26-013516-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Vivakor, Inc.",
-      "ticker": "VIVK",
-      "filed_date": "2026-06-25",
-      "form": "S-1/A",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1450704/000182912626006843/0001829126-26-006843-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "LINCOLN BANCORP /IA/",
-      "ticker": "",
-      "filed_date": "2026-06-25",
-      "form": "S-1",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/906205/000162828026045588/0001628280-26-045588-index.htm",
-      "offer_price": null
-    },
-    {
-      "company": "Hartford Creative Group, Inc.",
-      "ticker": "HFUS",
-      "filed_date": "2026-06-25",
-      "form": "S-1",
-      "status": "filed",
-      "doc_url": "https://www.sec.gov/Archives/edgar/data/1482554/000149315226030172/0001493152-26-030172-index.htm",
-      "offer_price": null
     }
   ],
   "methodology": "US IPO registration/pricing stream \u2014 SEC EDGAR EFTS whole-market form-level queries (public domain, 17 U.S.C. \u00a7105), fixed ~120-day window, filed-date point-in-time, one row per accession (an S-1/A amendment is a new filing, never a silent overwrite). Status is derived from the immutable form type: S-1 / S-1/A = filed (registration statement on file); 424B4 = priced (the statutory final prospectus under Securities Act Rule 424(b)(4) is filed after pricing \u2014 its appearance marks a priced offering). Offer price is a BOUNDED second-stage extraction, not full coverage: only the newest \u226480 priced (424B4) filings are walked politely (\u22652.1 s spacing, hard request budget disclosed in offer_price_meta.requests), their EDGAR index + primary document fetched, and the cover page regex-parsed with graded confidence \u2014 EXACT (single final printed price \u2192 exported), LOW (draft/range wording near the label \u2192 value withheld, counted, never guessed) and NO-MATCH; every unparsed row stays offer_price=null with its EDGAR index link. Share count, proceeds, and expected listing date are NOT extracted at any tier. Honest scope disclosures: (2) the 424B4 form-level catch includes priced follow-on offerings by already-listed issuers (e.g. S-3 shelf takedowns), not only first-day IPOs \u2014 this panel is the registration/pricing STREAM, not a curated IPO list; (3) no company-level state machine is applied (rows are filing-level). Ticker is parsed from the EDGAR display name where present; pre-symbol S-1 filers carry none (empty, never guessed). Counts are FILING counts, not company counts. Display-only, exploratory, not a research claim; NOT part of any OOS pipeline.",
-  "snapshot_ts": "2026-12-29T10:37:59.478674+00:00"
+  "snapshot_ts": "2026-12-30T12:35:21.825490+00:00"
 }
