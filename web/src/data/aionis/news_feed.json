@@ -1,19 +1,15 @@
 {
   "status": "ok",
-  "as_of": "2026-12-30T11:45:00Z",
+  "as_of": "2026-12-31T09:30:00Z",
   "window": {
-    "start": "2026-11-30",
-    "end": "2026-12-30"
+    "start": "2026-12-01",
+    "end": "2026-12-31"
   },
   "query": "(\"stock market\" OR \"S&P 500\" OR \"Federal Reserve\") sourcelang:eng | sourcelang:zho domainis:wallstreetcn.com",
-  "total": 1548,
-  "n_sources": 574,
-  "n_zho": 91,
+  "total": 1391,
+  "n_sources": 515,
+  "n_zho": 177,
   "by_day": [
-    {
-      "date": "2026-11-30",
-      "count": 243
-    },
     {
       "date": "2026-12-01",
       "count": 74
@@ -108,14 +104,315 @@
     },
     {
       "date": "2026-12-29",
-      "count": 217
+      "count": 246
     },
     {
       "date": "2026-12-30",
-      "count": 200
+      "count": 235
+    },
+    {
+      "date": "2026-12-31",
+      "count": 22
     }
   ],
   "items": [
+    {
+      "seendate": "2026-12-31T09:30:00Z",
+      "title": "11\u6708\u516c\u52df\u603b\u89c4\u6a21\u51fa\u7089 \uff01 37 . 74\u4e07\u4ebf\u51e0\u4e4e\u56de\u5230\u5e74\u521d\u539f\u70b9",
+      "url": "https://wallstreetcn.com/articles/3789321",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-31T09:30:00Z",
+      "title": "\u6fb3\u5927\u5229\u4e9a\u6700\u5927\u96f6\u552e\u5546\u906d\u9ed1\u5ba2\u653b\u51fb \uff0c \u5723\u8bde\u8282\u9500\u552e\u989d\u635f\u59316 . 5\u4ebf\u7f8e\u5143",
+      "url": "https://wallstreetcn.com/articles/3789308",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-31T09:30:00Z",
+      "title": "\u4e2d\u56fd\u5916\u6c47\u4ea4\u6613\u4e2d\u5fc3\u53d1\u5e032027\u5e74\u5ea6\u94f6\u884c\u95f4\u5916\u6c47\u5e02\u573a\u6536\u8d39\u65b9\u6848\u7684\u901a\u77e5",
+      "url": "https://wallstreetcn.com/livenews/3224075",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-31T09:30:00Z",
+      "title": "SemiAnalysis 2027\u5e74\u5c55\u671b \uff1a \u7f51\u7edc\u5b89\u5168\u6210AI\u7b97\u529b\u65b0\u5f15\u64ce \uff0c Anthropic\u5e02\u503c\u51b2\u523a4 . 75\u4e07\u4ebf\u7f8e\u5143 \uff0c AI\u667a\u80fd\u4f53\u62c9\u52a8CPU\u9700\u6c42",
+      "url": "https://wallstreetcn.com/articles/3789307",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-31T09:30:00Z",
+      "title": "\u5149\u6a21\u5757\u5e74\u672b  \u6025\u5355\u6da8\u4ef7 \uff01 \u56db\u5927\u6838\u5fc3\u96f6\u90e8\u4ef6\u5168\u9762\u7d27\u7f3a",
+      "url": "https://wallstreetcn.com/articles/3789319",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-31T09:30:00Z",
+      "title": "\u534e\u53d1 \u3001 \u683c\u529b\u7b49\u516d\u5bb6\u73e0\u6d77\u56fd\u4f01\u4e0e\u94f6\u56e2\u7b7e\u7ea6 \uff0c \u4f18\u5316\u503a\u52a1\u7ed3\u6784",
+      "url": "https://wallstreetcn.com/articles/3789313",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-31T07:15:00Z",
+      "title": "2026\u5e74 \uff0c \u4ee5\u94dc\u5f00\u59cb \uff0c \u4ee5\u94dc\u7ed3\u675f \u5b8c\u5168\u8d85\u9884\u671f\u7684\u94dc\u5173\u7a0e",
+      "url": "https://wallstreetcn.com/articles/3789297",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-31T07:15:00Z",
+      "title": "\u7ecf\u7eac\u628a\u5bf9\u7406\u60f3\u9a6c\u8d6b\u82af\u7247\u7684\u7b79\u7801\u7ffb\u500d\u4e86 - \u534e\u5c14\u8857\u89c1\u95fb",
+      "url": "https://wallstreetcn.com/articles/3789295",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-31T07:15:00Z",
+      "title": "\u5e03\u6cb9\u4e00\u5ea6\u6da83 . 5 %\uff01 \u7279\u6717\u666e\u88ab\u66dd\u8003\u8651\u518d\u6b21\u5927\u89c4\u6a21\u6253\u51fb\u4f0a\u6717",
+      "url": "https://wallstreetcn.com/articles/3789298",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-31T07:15:00Z",
+      "title": "\u4e09\u91cd\u5927\u5c71\u538b\u9876 \uff0c \u9ec4\u91d1\u521b13\u5e74\u6765\u6700\u5dee\u5e74\u5ea6\u8868\u73b0 \uff0c 2027\u5e74\u8fd8\u4f1a\u66f4\u5dee\u5417 \uff1f",
+      "url": "https://wallstreetcn.com/articles/3789299",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-31T07:15:00Z",
+      "title": "\u4e2d\u56fd\u8bda\u901a\u8c0b\u52122027\u5e74\u91cd\u70b9\u4efb\u52a1 \uff0c \u7a81\u51fa  \u79d1\u6280+\u8d44\u672c  \u7279\u8272 \uff0c \u505a\u5f3a\u4e2d\u578b\u652f\u67f1\u4f01\u4e1a",
+      "url": "https://wallstreetcn.com/articles/3789306",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-31T07:15:00Z",
+      "title": "\u5409\u52292027\u5e74\u843d\u5b50 \uff1a \u9886\u514b\u63a8\u9996\u6b3e\u6362\u7535\u8f66 \uff0c \u5177\u8eab\u673a\u5668\u4eba\u8fdb\u5382\u4e0a\u5c97",
+      "url": "https://wallstreetcn.com/articles/3789294",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-31T07:15:00Z",
+      "title": "\u7f8e\u56fd\u5173\u7a0e\u5f15\u7206\u94dc\u4ef7 \uff0c \u7ebd\u94dc\u4e00\u5ea6\u98d9\u534718 %\uff0c \u7f8e\u80a1\u671f\u8d27\u4e0b\u8dcc \uff0c \u7f8e\u4f0a\u6218\u4e8b\u91cd\u71c3\u98ce\u9669\u63a8\u9ad8\u5e03\u6cb9 \uff0c \u9ec4\u91d1\u8d70\u5f3a",
+      "url": "https://wallstreetcn.com/articles/3789302",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-31T00:15:00Z",
+      "title": "\u7f8e\u80a1\u56de\u8c03\u5230\u4ec0\u4e48\u7a0b\u5ea6 \uff0c \u7f8e\u8054\u50a8\u624d\u4f1a\u5728\u610f \uff1f 12\u6708\u7eaa\u8981\u900f\u9732\u4e86\u5b98\u5458\u7684\u5bb9\u5fcd\u5ea6",
+      "url": "https://wallstreetcn.com/articles/3789262",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-31T00:15:00Z",
+      "title": "\u96f6\u90e8\u4ef6\u5e93\u5b58\u53ea\u591f\u4e00\u5929 \uff1f Cox\u8b66\u544a \uff1a \u82e5\u7f8e\u56fd\u5bf9\u52a0\u62ff\u5927\u52a0\u7a0e \uff0c \u5317\u7f8e\u6c7d\u8f66\u7ec4\u88c5\u5382\u6216\u5728\u6570\u5468\u5185\u505c\u4ea7",
+      "url": "https://wallstreetcn.com/articles/3789258",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-31T00:15:00Z",
+      "title": "\u79f0\u5ba2\u6237\u662f  \u75af\u5b50 \u3001 \u628a\u4ed6\u4eec\u5f53  \u5976\u725b  \u6324 \uff0c Gucci\u6bcd\u516c\u53f8CEO\u9053\u6b49 \uff0c \u80a1\u4ef7\u521b\u5341\u5e74\u65b0\u4f4e",
+      "url": "https://wallstreetcn.com/articles/3789268",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-31T00:15:00Z",
+      "title": "\u534e\u5c14\u8857\u89c1\u95fb\u65e9\u9910FM - Radio | 2026\u5e7412\u670831\u65e5",
+      "url": "https://wallstreetcn.com/articles/3789267",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-31T00:15:00Z",
+      "title": "\u81ea\u7814\u82af\u7247\u8fd8\u4e0d\u591f \uff1f OpenAI\u786c\u4ef6\u526f\u603b\u88c1 \uff1a \u4e0d\u6392\u9664\u81ea\u5efa\u6676\u5706\u5382 \uff0c \u5b9e\u73b0\u5f7b\u5e95\u7684\u5782\u76f4\u6574\u5408",
+      "url": "https://wallstreetcn.com/articles/3789265",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-31T00:15:00Z",
+      "title": "\u9a6c\u65af\u514b\u79f0\u5df2\u6295\u8fd0\u8d85120\u4e07\u5757\u82f1\u4f1f\u8fbeBlackwell \uff0c \u5176\u4e2d100\u4e07\u5757\u662fGB300",
+      "url": "https://wallstreetcn.com/articles/3789263",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-31T00:15:00Z",
+      "title": "\u53e4\u5df4\u5c40\u52bf\u7275\u52a8\u52a0\u52d2\u6bd4\u4e24\u5927\u822a\u9053 \uff01 \u5168\u7403\u8fd1\u4e09\u6210LNG\u51fa\u8d27\u6765\u81ea\u58a8\u897f\u54e5\u6e7e \uff0c \u6b27\u4e9a\u4e70\u5bb6\u6050\u591a\u4ed8\u8fd0\u8d39",
+      "url": "https://wallstreetcn.com/articles/3789266",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-31T00:15:00Z",
+      "title": "\u610f\u5927\u5229\u56db\u5b63\u5ea6\u7f51\u7edc\u653b\u51fb\u6fc0\u589e\u903e\u5341\u500d \uff0c \u5171\u4eabIT\u670d\u52a1\u5546\u9047\u88ad\u6ce2\u53ca\u6570\u5341\u5bb6\u91d1\u878d\u673a\u6784",
+      "url": "https://wallstreetcn.com/articles/3789261",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-31T00:15:00Z",
+      "title": "\u53e4\u5df4\u9a7b\u8054\u5408\u56fd\u5927\u4f7f\u79f0\u7f8e\u519b\u51fb\u4e2d\u519b\u65b9\u8bbe\u65bd \uff0c \u5426\u8ba4\u7a7a\u88ad\u524d\u540e\u4e0e\u7f8e\u56fd\u653f\u5e9c\u5bf9\u8bdd",
+      "url": "https://wallstreetcn.com/articles/3789264",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-30T21:45:00Z",
+      "title": "\u6c47\u4e30\u8c03\u67e5 \uff1a \u65b0\u5174\u5e02\u573a\u6295\u8d44\u8005\u4fe1\u5fc3\u8dcc\u81f3\u4e24\u5e74\u6700\u4f4e \uff0c \u7f8e\u56fd\u9ad8\u5229\u7387\u548cAI\u70ed\u6f6e\u6d88\u9000\u662f\u4e24\u5927\u62c5\u5fe7",
+      "url": "https://wallstreetcn.com/articles/3789257",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-30T21:45:00Z",
+      "title": "96\u5c81\u7d22\u7f57\u65af\u91cd\u7ec4\u5bb6\u65cf\u529e\u516c\u5ba4 \uff0c \u91cd\u542f\u540d\u9707\u534e\u5c14\u8857\u7684  \u91cf\u5b50  \u4e4b\u540d \uff0c \u513f\u5b50\u5c06\u83b7\u5f97\u76f4\u63a5\u76d1\u7763\u6743",
+      "url": "https://wallstreetcn.com/articles/3789253",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-30T21:45:00Z",
+      "title": "AI\u653b\u51fb\u5347\u7ea7 \u3001 \u5168\u7403\u94f6\u884c\u4e1a\u52a0\u7d27\u7f51\u5b89\u9632\u5fa1 \uff0c \u6b27\u6d32\u591a\u884c\u9650\u5236\u7ebf\u4e0a\u670d\u52a1 \uff0c \u4e2d\u56fd\u534f\u4f1a\u6566\u4fc3\u5168\u9762\u6392\u67e5\u98ce\u9669\u9690\u60a3",
+      "url": "https://wallstreetcn.com/articles/3789255",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-30T21:45:00Z",
+      "title": "AI\u6545\u4e8b\u964d\u6e29 \u3001 \u5408\u5e76SpaceX\u843d\u7a7a \uff0c \u7279\u65af\u62c9\u80a1\u4ef7\u4eca\u5e74\u8dcc12 %",
+      "url": "https://wallstreetcn.com/articles/3789251",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-30T17:30:00Z",
+      "title": "\u9a6c\u65af\u514b\u906dAnthropic\u5c01\u6740 \uff1f SpaceX\u88ab\u66dd\u76d7\u7528Claude\u8bad\u7ec3Grok \uff0c \u4e00\u5ea6\u6b83\u53ca\u7279\u65af\u62c9  \u65ad\u4f9b",
+      "url": "https://wallstreetcn.com/articles/3789254",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-30T15:45:00Z",
+      "title": "\u56fd\u5bb6\u5e7f\u64ad\u7535\u89c6\u603b\u5c40\u53ec\u5f00\u5fae\u77ed\u5267\u7e41\u8363\u53d1\u5c55\u63a8\u8fdb\u4f1a",
+      "url": "https://wallstreetcn.com/livenews/3223662",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-30T12:15:00Z",
+      "title": "M Stand\u51fa\u552e\u63a7\u80a1\u80a1\u6743 \uff0c \u4e2d\u9ad8\u7aef\u5496\u5561\u5e76\u8d2d\u6f6e\u8d77",
+      "url": "https://wallstreetcn.com/articles/3789228",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-30T12:15:00Z",
+      "title": "\u56fd\u5bb6\u961f  \u53d1\u58f0 \uff01 \u4e2d\u56fd\u56fd\u65b0 \u3001 \u4e2d\u56fd\u8bda\u901a \uff1a \u7ee7\u7eed\u589e\u6301\u4e2d\u56fd\u80a1\u7968\u8d44\u4ea7",
+      "url": "https://wallstreetcn.com/articles/3789227",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-30T12:15:00Z",
+      "title": "\u8c01\u5728\u4e70\u6e2f\u80a1 \uff1f - \u534e\u5c14\u8857\u89c1\u95fb",
+      "url": "https://wallstreetcn.com/articles/3789231",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-30T12:15:00Z",
+      "title": "AI\u7126\u8651\u7b3c\u7f69\u4f20\u5a92\u884c\u4e1a \uff01 \u7f8e\u80a1\u4f20\u5a92\u5a31\u4e50\u6307\u6570\u4eca\u5e74\u8dcc4 . 6 %\uff0c \u521b2022\u5e74\u4ee5\u6765\u6700\u5dee\u8868\u73b0",
+      "url": "https://wallstreetcn.com/articles/3789235",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-30T12:15:00Z",
+      "title": "\u544a\u522b  \u72ec\u72fc \uff1a 2027 \uff0c \u8f66\u5708\u8fce\u6765  \u65b0\u8bf8\u4faf",
+      "url": "https://wallstreetcn.com/articles/3789225",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
     {
       "seendate": "2026-12-30T11:45:00Z",
       "title": "Volatile AI stocks should cause investors to check their exposure , experts say",
@@ -855,6 +1152,105 @@
       "sourcecountry": "United States"
     },
     {
+      "seendate": "2026-12-30T10:15:00Z",
+      "title": "\u62b5\u5236  \u5185\u5377\u5f0f  \u7ade\u4e89 \uff01 \u7f8e\u56e2\u5916\u5356 \u3001 \u6dd8\u5b9d\u95ea\u8d2d \u3001 \u4eac\u4e1c\u5916\u5356\u88ab\u7ea6\u8c08",
+      "url": "https://wallstreetcn.com/articles/3789223",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-30T10:15:00Z",
+      "title": "AI\u524d\u666f\u7591\u8651\u52a0\u6df1 \uff0c \u4e09\u661f\u7535\u5b50\u56db\u5b63\u5ea6\u80a1\u4ef7\u8dcc34 %\uff0c \u521b2000\u5e74\u6765\u6700\u5dee\u5b63\u5ea6",
+      "url": "https://wallstreetcn.com/articles/3789215",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-30T10:15:00Z",
+      "title": "\u5b81\u5fb7\u65f6\u4ee3\u5e02\u503c\u91cd\u8fd4\u4e07\u4ebf \uff01 \u65b0\u80fd\u6e90\u8f66\u8865\u8d34\u6269\u56f4\u53e0\u52a0\u9502\u7535\u4ea7\u80fd\u8c03\u63a7 \uff0c \u677f\u5757\u96c6\u4f53\u7206\u53d1",
+      "url": "https://wallstreetcn.com/articles/3789218",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-30T10:15:00Z",
+      "title": "OpenAI\u57fa\u91d1\u4f1a\u63d0\u524d\u4e09\u4e2a\u6708\u5b8c\u621010\u4ebf\u7f8e\u5143\u6350\u8d60\u627f\u8bfa \uff0c \u5b9e\u9645\u5df2\u62e8\u4ed8\u7ea6\u4e09\u5206\u4e4b\u4e00",
+      "url": "https://wallstreetcn.com/articles/3789219",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-30T10:15:00Z",
+      "title": "\u5b9e\u6d4b\u817e\u8baf\u5c0f\u5143 \uff1a \u63a5\u5165\u5168\u91cf\u5fae\u4fe1\u5c0f\u7a0b\u5e8f\u540e \uff0c \u80fd\u5e2e\u7528\u6237\u529e\u591a\u5c11\u4e8b \uff1f",
+      "url": "https://wallstreetcn.com/articles/3789220",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-30T10:15:00Z",
+      "title": "\u79f0  \u4eba\u7c7b\u592a\u8822 \u3001 AI\u5c06\u638f\u7a7a\u793e\u4f1a\u7ecf\u6d4e \uff0c Meta\u9996\u5e2dAI\u5b98\u5f15\u4f17\u6012",
+      "url": "https://wallstreetcn.com/articles/3789209",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-30T10:15:00Z",
+      "title": "\u7532\u9aa8\u6587\u62df\u501f\u8fd1160\u4ebf\u7f8e\u5143\u8d2d\u4e70OpenAI\u81ea\u7814\u82af\u7247 \uff0c \u535a\u901a\u63d0\u4f9b\u8d44\u91d1",
+      "url": "https://wallstreetcn.com/articles/3789212",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-30T10:15:00Z",
+      "title": "\u8fbe\u5229\u6b27\u5e74\u672b\u53d1\u58f0 \uff1a \u4eba\u7c7b\u9020\u51fa\u4e86\u4e00\u4e2a\u53ef\u80fd\u53d6\u4ee3\u81ea\u5df1\u7684  \u65b0\u7269\u79cd",
+      "url": "https://wallstreetcn.com/articles/3789210",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-30T10:15:00Z",
+      "title": "\u9ad8\u76db\u62c6\u89e3\u672a\u6765\u4e94\u5e74\u82af\u7247\u4ea7\u4e1a \uff1a \u6469\u5c14\u5b9a\u5f8b\u903c\u8fd1\u6781\u9650 \uff0c \u53f0\u79ef\u7535\u7684\u62a4\u57ce\u6cb3\u53cd\u800c\u66f4\u6df1\u4e86",
+      "url": "https://wallstreetcn.com/articles/3789216",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-30T10:15:00Z",
+      "title": "\u9996\u6b21\u53cd\u8d85\u82f1\u4f1f\u8fbe \uff0c \u5730\u5e73\u7ebf\u767b\u9876\u9ad8\u9636\u667a\u9a7e\u82af\u7247\u5e02\u573a",
+      "url": "https://wallstreetcn.com/articles/3789211",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
+      "seendate": "2026-12-30T10:15:00Z",
+      "title": "\u963f\u7ef4\u5854\u629b\u51fa  \u4f2a\u65d7\u8230  \u7ea2\u7ebf - \u534e\u5c14\u8857\u89c1\u95fb",
+      "url": "https://wallstreetcn.com/articles/3789217",
+      "domain": "wallstreetcn.com",
+      "language": "Chinese",
+      "lang": "zho",
+      "sourcecountry": "China"
+    },
+    {
       "seendate": "2026-12-30T10:00:00Z",
       "title": "Global markets volatile ahead of Fed minutes amid AI code breach dragging tech stocks",
       "url": "https://aa.com.tr/en/economy/global-markets-volatile-ahead-of-fed-minutes-amid-ai-code-breach-dragging-tech-stocks/4175536",
@@ -1069,404 +1465,8 @@
       "language": "English",
       "lang": "eng",
       "sourcecountry": "Vietnam"
-    },
-    {
-      "seendate": "2026-12-30T09:45:00Z",
-      "title": "Syrian gold prices fall as global bullion faces annual decline",
-      "url": "https://sana.sy/en/economic/2372579/",
-      "domain": "sana.sy",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Syria"
-    },
-    {
-      "seendate": "2026-12-30T09:45:00Z",
-      "title": "Economy proves resilient in 2026 but will be tested in year ahead",
-      "url": "https://www.hexham-courant.co.uk/news/national/26853340.economy-proves-resilient-2026-will-tested-year-ahead/",
-      "domain": "hexham-courant.co.uk",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "seendate": "2026-12-30T09:45:00Z",
-      "title": "Volatile AI stocks should cause investors to check their exposure , experts say \u2013 Winnipeg Free Press",
-      "url": "https://www.winnipegfreepress.com/business/2026/12/30/volatile-ai-stocks-should-cause-investors-to-check-their-exposure-experts-say",
-      "domain": "winnipegfreepress.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Canada"
-    },
-    {
-      "seendate": "2026-12-30T09:45:00Z",
-      "title": "10 outstanding achievements of Vietnam finance sector in 2026",
-      "url": "https://vir.com.vn/10-outstanding-achievements-of-vietnams-finance-sector-in-2026-168099.html",
-      "domain": "vir.com.vn",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Vietnam"
-    },
-    {
-      "seendate": "2026-12-30T09:45:00Z",
-      "title": "Economy proves resilient in 2026 but will be tested in year ahead",
-      "url": "https://www.countypress.co.uk/news/national/26853340.economy-proves-resilient-2026-will-tested-year-ahead/",
-      "domain": "countypress.co.uk",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": ""
-    },
-    {
-      "seendate": "2026-12-30T09:45:00Z",
-      "title": "Asian markets mixed as India gains and South Korea blocks Naver deal",
-      "url": "https://sana.sy/en/economic/2372582/",
-      "domain": "sana.sy",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Syria"
-    },
-    {
-      "seendate": "2026-12-30T09:45:00Z",
-      "title": "Google says hacker stole code of two Gemini AI models in data breach",
-      "url": "https://www.samaa.tv/2087363088-google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach",
-      "domain": "samaa.tv",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Pakistan"
-    },
-    {
-      "seendate": "2026-12-30T09:45:00Z",
-      "title": "BlackRock\u00ae Canada Announces Final Annual Reinvested Capital Gains Distributions for the iShares\u00ae ETFs",
-      "url": "https://ottawasun.com/press-releases/globe-newswire/blackrock-canada-announces-final-annual-reinvested-capital-gains-distributions-for-the-ishares-etfs/",
-      "domain": "ottawasun.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Canada"
-    },
-    {
-      "seendate": "2026-12-30T09:30:00Z",
-      "title": "Smallcap realty stock tanks 24 % in 6 days despite 55 - 60 % revenue , PAT growth outlook in FY27 , \u20b920K cr project pipeline",
-      "url": "https://www.livemint.com/market/stock-market-news/smallcap-realty-stock-down-24-in-6-days-despite-55-60-revenue-pat-growth-outlook-in-fy27-rs-20000-crore-project-pipeline-11798613969496.html",
-      "domain": "livemint.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "India"
-    },
-    {
-      "seendate": "2026-12-30T09:30:00Z",
-      "title": "Stock futures mixed as investors await Fed minutes",
-      "url": "https://seekingalpha.com/news/4687417-sp500-nasdaq-dow-jones-outlook-stock-market",
-      "domain": "seekingalpha.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-30T09:30:00Z",
-      "title": "Forex Today 30 / 12 : FOMC Minutes Expected to Support Hike",
-      "url": "https://www.dailyforex.com/forex-news/2026/12/forex-today-30-december-2026/253310",
-      "domain": "dailyforex.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "seendate": "2026-12-30T09:30:00Z",
-      "title": "Berkshire Hathaway Stock Is on Pace for Its 11th Straight Winning Year . Can It Win Again in 2027 ?",
-      "url": "https://www.fool.com/investing/2026/12/30/berkshire-hathaway-stock-is-on-pace-for-its-11th-straight-winning-year-can-it-win-again-in-2027/?source=iedfolrf0000001",
-      "domain": "fool.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-30T09:30:00Z",
-      "title": "Asian shares are mixed after a pullback in major tech stocks drags Wall St lower",
-      "url": "https://www.niagarafallsreview.ca/business/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/article_be7dbf62-21ca-56e7-b268-a16346368be6.html",
-      "domain": "niagarafallsreview.ca",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Canada"
-    },
-    {
-      "seendate": "2026-12-30T09:15:00Z",
-      "title": "Economy proves resilient in 2026 but will be tested in year ahead",
-      "url": "https://www.echo-news.co.uk/news/national/26853340.economy-proves-resilient-2026-will-tested-year-ahead/",
-      "domain": "echo-news.co.uk",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "seendate": "2026-12-30T09:15:00Z",
-      "title": "Just 22 % of billionaires surveyed by UBS plan to buy more real estate , down from 43 % two years ago",
-      "url": "https://fortune.com/2026/12/30/billionaires-real-estate-stocks-ubs-survey-warren-buffett/",
-      "domain": "fortune.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-30T09:15:00Z",
-      "title": "US Borrowing Costs Top 5 %, Gold Falls 1 . 35 % | Global Economy , Dec 30",
-      "url": "https://www.riotimesonline.com/global-economy-briefing-december-30-2026/",
-      "domain": "riotimesonline.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Brazil"
-    },
-    {
-      "seendate": "2026-12-30T09:15:00Z",
-      "title": "Asian shares are mixed after a pullback in major tech stocks drags Wall St lower",
-      "url": "https://isp.netscape.com:443/pf/story/0001/20261230/0251181728131a5f5d53b2f2fbecf9ad",
-      "domain": "isp.netscape.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-30T09:15:00Z",
-      "title": "BlackRock\u00ae Canada Announces Final Annual Reinvested Capital Gains Distributions for the iShares\u00ae ETFs",
-      "url": "https://www.stratfordbeaconherald.com/press-releases/globe-newswire/blackrock-canada-announces-final-annual-reinvested-capital-gains-distributions-for-the-ishares-etfs/",
-      "domain": "stratfordbeaconherald.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Canada"
-    },
-    {
-      "seendate": "2026-12-30T09:15:00Z",
-      "title": "Winners , losers of 2026 as PSE finishes at worst level in 15 years",
-      "url": "https://www.rappler.com/business/philippine-stock-exchange-winners-lossers-market-2026/",
-      "domain": "rappler.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Philippines"
-    },
-    {
-      "seendate": "2026-12-30T09:15:00Z",
-      "title": "Economy proves resilient in 2026 but will be tested in year ahead",
-      "url": "https://www.bournemouthecho.co.uk/news/national/26853340.economy-proves-resilient-2026-will-tested-year-ahead/",
-      "domain": "bournemouthecho.co.uk",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "seendate": "2026-12-30T09:15:00Z",
-      "title": "Economy proves resilient in 2026 but will be tested in year ahead",
-      "url": "https://www.warringtonguardian.co.uk/news/national/26853340.economy-proves-resilient-2026-will-tested-year-ahead/",
-      "domain": "warringtonguardian.co.uk",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "seendate": "2026-12-30T09:15:00Z",
-      "title": "S\u00e3o Paulo Museums Today : Daily Brief , Wed 30 Dec",
-      "url": "https://www.riotimesonline.com/sao-paulo-daily-brief-for-wednesday-december-30-2026/",
-      "domain": "riotimesonline.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Brazil"
-    },
-    {
-      "seendate": "2026-12-30T09:15:00Z",
-      "title": "Economy proves resilient in 2026 but will be tested in year ahead",
-      "url": "https://www.newhamrecorder.co.uk/news/national/26853340.economy-proves-resilient-2026-will-tested-year-ahead/",
-      "domain": "newhamrecorder.co.uk",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "seendate": "2026-12-30T09:15:00Z",
-      "title": "BlackRock\u00ae Canada Announces Final Annual Reinvested Capital Gains Distributions for the iShares\u00ae ETFs",
-      "url": "https://www.intelligencer.ca/press-releases/globe-newswire/blackrock-canada-announces-final-annual-reinvested-capital-gains-distributions-for-the-ishares-etfs/",
-      "domain": "intelligencer.ca",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Canada"
-    },
-    {
-      "seendate": "2026-12-30T09:15:00Z",
-      "title": "Nigeria Would Waive 4 % Import Charge on Food",
-      "url": "https://www.riotimesonline.com/nigeria-4-percent-import-charge-waiver-2027-budget/",
-      "domain": "riotimesonline.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Brazil"
-    },
-    {
-      "seendate": "2026-12-30T09:15:00Z",
-      "title": "Economy proves resilient in 2026 but will be tested in year ahead",
-      "url": "https://www.penarthtimes.co.uk/news/national/26853340.economy-proves-resilient-2026-will-tested-year-ahead/",
-      "domain": "penarthtimes.co.uk",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "seendate": "2026-12-30T09:15:00Z",
-      "title": "Google says hacker stole code of two Gemini AI models in data breach",
-      "url": "https://www.rappler.com/technology/google-says-hacker-stole-code-gemini-ai-models-data-breach/",
-      "domain": "rappler.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Philippines"
-    },
-    {
-      "seendate": "2026-12-30T09:15:00Z",
-      "title": "Mortgage rates today , Dec . 30 , 2026",
-      "url": "https://fortune.com/article/current-mortgage-rates-12-30-2026/",
-      "domain": "fortune.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United States"
-    },
-    {
-      "seendate": "2026-12-30T09:15:00Z",
-      "title": "Economy proves resilient in 2026 but will be tested in year ahead",
-      "url": "https://www.chesterstandard.co.uk/news/national/26853340.economy-proves-resilient-2026-will-tested-year-ahead/",
-      "domain": "chesterstandard.co.uk",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "seendate": "2026-12-30T09:00:00Z",
-      "title": "Economy proves resilient in 2026 but will be tested in year ahead",
-      "url": "https://www.bromsgroveadvertiser.co.uk/news/national/26853340.economy-proves-resilient-2026-will-tested-year-ahead/",
-      "domain": "bromsgroveadvertiser.co.uk",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "seendate": "2026-12-30T09:00:00Z",
-      "title": "Amundi Core S & P 500 Swap UCITS ETF Acc : Net Asset Value ( s )",
-      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70488490-amundi-core-s-p-500-swap-ucits-etf-acc-net-asset-value-s-015.htm",
-      "domain": "finanznachrichten.de",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Germany"
-    },
-    {
-      "seendate": "2026-12-30T09:00:00Z",
-      "title": "Economy proves resilient in 2026 but will be tested in year ahead",
-      "url": "https://www.eastlondonadvertiser.co.uk/news/national/26853340.economy-proves-resilient-2026-will-tested-year-ahead/",
-      "domain": "eastlondonadvertiser.co.uk",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "seendate": "2026-12-30T09:00:00Z",
-      "title": "Economy proves resilient in 2026 but will be tested in year ahead",
-      "url": "https://www.wirralglobe.co.uk/news/national/26853340.economy-proves-resilient-2026-will-tested-year-ahead/",
-      "domain": "wirralglobe.co.uk",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "seendate": "2026-12-30T09:00:00Z",
-      "title": "Economy proves resilient in 2026 but will be tested in year ahead",
-      "url": "https://www.ealingtimes.co.uk/news/national/26853340.economy-proves-resilient-2026-will-tested-year-ahead/",
-      "domain": "ealingtimes.co.uk",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "seendate": "2026-12-30T09:00:00Z",
-      "title": "Economy proves resilient in 2026 but will be tested in year ahead",
-      "url": "https://www.ipswichstar.co.uk/news/national/26853340.economy-proves-resilient-2026-will-tested-year-ahead/",
-      "domain": "ipswichstar.co.uk",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "seendate": "2026-12-30T09:00:00Z",
-      "title": "Decline continues in US stock markets",
-      "url": "https://en.apa.az/bourse/decline-continues-in-us-stock-markets-545324",
-      "domain": "en.apa.az",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Azerbaijan"
-    },
-    {
-      "seendate": "2026-12-30T09:00:00Z",
-      "title": "Economy proves resilient in 2026 but will be tested in year ahead",
-      "url": "https://www.northwaleschronicle.co.uk/news/national/26853340.economy-proves-resilient-2026-will-tested-year-ahead/",
-      "domain": "northwaleschronicle.co.uk",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "seendate": "2026-12-30T09:00:00Z",
-      "title": "Today in Norway : A roundup of the latest news on Wednesday",
-      "url": "https://www.thelocal.no/20261230/today-in-norway-a-roundup-of-the-latest-news-on-wednesday-269",
-      "domain": "thelocal.no",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Norway"
-    },
-    {
-      "seendate": "2026-12-30T09:00:00Z",
-      "title": "Economy proves resilient in 2026 but will be tested in year ahead",
-      "url": "https://www.malverngazette.co.uk/news/national/26853340.economy-proves-resilient-2026-will-tested-year-ahead/",
-      "domain": "malverngazette.co.uk",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "seendate": "2026-12-30T09:00:00Z",
-      "title": "Amundi S & P 500 Swap UCITS ETF USD Dist : Net Asset Value ( s )",
-      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70488483-amundi-s-p-500-swap-ucits-etf-usd-dist-net-asset-value-s-015.htm",
-      "domain": "finanznachrichten.de",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Germany"
-    },
-    {
-      "seendate": "2026-12-30T09:00:00Z",
-      "title": "Three Swiss firms among world 100 most valuable",
-      "url": "https://www.swissinfo.ch/eng/swiss-economy/three-swiss-firms-among-100-most-valuable/92613425",
-      "domain": "swissinfo.ch",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Switzerland"
-    },
-    {
-      "seendate": "2026-12-30T09:00:00Z",
-      "title": "Indian equity markets open higher despite weak global cues",
-      "url": "https://www.ibtimes.co.in/indian-equity-markets-open-higher-despite-weak-global-cues-909613",
-      "domain": "ibtimes.co.in",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "India"
-    },
-    {
-      "seendate": "2026-12-30T09:00:00Z",
-      "title": "Economy proves resilient in 2026 but will be tested in year ahead",
-      "url": "https://www.ludlowadvertiser.co.uk/news/national/26853340.economy-proves-resilient-2026-will-tested-year-ahead/",
-      "domain": "ludlowadvertiser.co.uk",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "United Kingdom"
-    },
-    {
-      "seendate": "2026-12-30T09:00:00Z",
-      "title": "BlackRock\u00ae Canada Announces Final Annual Reinvested Capital Gains Distributions for the iShares\u00ae ETFs",
-      "url": "https://www.thesudburystar.com/press-releases/globe-newswire/blackrock-canada-announces-final-annual-reinvested-capital-gains-distributions-for-the-ishares-etfs/",
-      "domain": "thesudburystar.com",
-      "language": "English",
-      "lang": "eng",
-      "sourcecountry": "Canada"
     }
   ],
   "methodology": "GDELT Doc 2.0 artlist \u2014 a machine index of worldwide news. TWO bounded requests per refresh (one per LANGUAGE LANE, the two fixed queries above, <=200 records each, >=15s host spacing; GDELT open data: URL/title/date/domain are facts, article copyright stays with the publishers), sort=datedesc (machine ordering, not editorial). The Chinese lane is domain-anchored on wallstreetcn.com (\u534e\u5c14\u8857\u89c1\u95fb \u2014 a \u8d22\u8054\u793e-style 7\u00d724 financial newswire): \u8d22\u8054\u793e itself has ZERO GDELT crawl coverage and CJK phrase queries are rejected by the API ('phrase too short'), so a domain seed is the only proven form (probe evidence in docs/data-intake-gdelt-news-feed.md). lang = the ingest-resolved lane (API language field first, request provenance fallback; never guessed from title bytes). seendate is GDELT's first-seen UTC stamp (15-min resolution) \u2014 the display freshness anchor. Rows are metadata + outbound links only: no article text is stored, summarized or fabricated; missing source fields are shown empty, never guessed. Dedup key = exact URL WITHIN a lane; the two languages are different articles and are never collapsed across lanes. Coverage = whatever GDELT's crawl saw; gaps are gaps. The payload caps the item list at 150 newest while by_day/total cover the full trailing 30-day cache window. Display-only, not a research claim; NOT part of any OOS pipeline.",
-  "snapshot_ts": "2026-12-30T12:35:21.715426+00:00"
+  "snapshot_ts": "2026-12-31T10:36:38.997615+00:00"
 }
